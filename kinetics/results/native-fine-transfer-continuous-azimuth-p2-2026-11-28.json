@@ -1,0 +1,35 @@
+{
+  "panel": 2,
+  "q": 0.0016676779943751536,
+  "k": 0.0015,
+  "omega": 0.0023041975951177784,
+  "stock_output_rule": 34,
+  "archived_stock_34": [
+    635.9840042861604,
+    101.51388675491448,
+    534.4701175312439
+  ],
+  "replayed_three_node_midpoint_34": [
+    635.9840042861591,
+    101.51388675491461,
+    534.4701175312427
+  ],
+  "independent_continuous_azimuth": [
+    635.9840042861578,
+    101.5138867549146,
+    534.4701175312415
+  ],
+  "observed_forward_inverse_relative_change": [
+    2.1450886240301706e-15,
+    1.3998926816299853e-16
+  ],
+  "observed_normalized_net_change": 1.966331238694323e-15,
+  "support": [
+    1656,
+    1616,
+    40
+  ],
+  "archived_canary_sha256": "3b8de3988e675316a7e38ed7dcbd7505c8d687f275788cd57db1b04b2435a04d",
+  "source_sha256": "5431b086a1b7ecf6464f492d9076bbd84e72171a6fa860f920524a2c7c43dbe9",
+  "scope": "Exact-azimuth expression on one fixed-q probe only; no radial/cosine/q or total bridge result. Original jobs still unchanged."
+}
