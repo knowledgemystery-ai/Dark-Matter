@@ -1,0 +1,47 @@
+{
+  "scope": "Same finite numerical route but no Bose stimulation, retaining inverse and Pauli. Comparison is diagnostic, not distinct physics.",
+  "exact_q_first_sha256": "f76752758c1d66a9354657d6c8d37b3196655235a1d2e586d86b836ae7568d82",
+  "exact_later_sha256": "20e6b972dedeb4f20ad33043465a167cb62b8164fe3bf4ff5947f6fcde250fa9",
+  "clock_comparison": [
+    {
+      "steps": 4000,
+      "sha256": "95dc6e3c7ec64df1a8f7e7082c9c55afde19dec01d3ed3c535248129abe36a95",
+      "values": [
+        {
+          "tGamma": 0.01,
+          "quiet_number": 0.00011114119132672876,
+          "quiet_cold_share": 0.05074221394368613,
+          "full_to_quiet_number": 1.1256311706469542,
+          "full_to_quiet_cold_number": 3.3734512889357973
+        },
+        {
+          "tGamma": 0.02,
+          "quiet_number": 0.0002168879702163587,
+          "quiet_cold_share": 0.040567553704353096,
+          "full_to_quiet_number": 30.417892303314897,
+          "full_to_quiet_cold_number": 725.9089346349961
+        }
+      ]
+    },
+    {
+      "steps": 8000,
+      "sha256": "2a419bf6b4edd0dadb0a6edf35a071c12f2a81f18bb3b17b6b7ad758d3ead572",
+      "values": [
+        {
+          "tGamma": 0.01,
+          "quiet_number": 0.00011114119141219284,
+          "quiet_cold_share": 0.05074221442109905,
+          "full_to_quiet_number": 1.1256311697813792,
+          "full_to_quiet_cold_number": 3.3734512546022843
+        },
+        {
+          "tGamma": 0.02,
+          "quiet_number": 0.0002168879702783443,
+          "quiet_cold_share": 0.04056755386628198,
+          "full_to_quiet_number": 30.417892294621602,
+          "full_to_quiet_cold_number": 725.9089315300065
+        }
+      ]
+    }
+  ]
+}
