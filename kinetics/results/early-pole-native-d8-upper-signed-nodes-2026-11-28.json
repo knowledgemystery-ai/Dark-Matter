@@ -1,0 +1,63 @@
+{
+  "scope": "Existing discrete D8 upper q quadrature nodes and their approximate angular integrals only. No association or interpolation between radial meshes, no proven pointwise continuum zero or suppression of a different chart.",
+  "held_n": 2.586253803697513e-09,
+  "upper_sha256": "cd1cc9e02949d2eaeb7b21a7babf776b2ce22614c7d8b09f33b31df094bf68df",
+  "meshes": [
+    {
+      "mesh": 1,
+      "observed_number_sum": -5.69007352964835e-24,
+      "relative_reclosure": 4.280186102532055e-15,
+      "counts": [
+        74,
+        0,
+        78
+      ],
+      "adjacent_sample_sign_changes": [
+        {
+          "left": 1.2217162771792213e-05,
+          "right": 1.2268316439426119e-05,
+          "signs": [
+            1,
+            -1
+          ],
+          "panels": [
+            176,
+            176
+          ],
+          "finite_scalar_bins": [
+            26,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "mesh": 2,
+      "observed_number_sum": -5.690073529648575e-24,
+      "relative_reclosure": 1.7034570989271707e-15,
+      "counts": [
+        148,
+        0,
+        156
+      ],
+      "adjacent_sample_sign_changes": [
+        {
+          "left": 1.2228939785131198e-05,
+          "right": 1.2256539426087134e-05,
+          "signs": [
+            1,
+            -1
+          ],
+          "panels": [
+            176,
+            176
+          ],
+          "finite_scalar_bins": [
+            26,
+            26
+          ]
+        }
+      ]
+    }
+  ]
+}

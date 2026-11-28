@@ -42,7 +42,7 @@ def ledgers(A,B,r,n,pattern):
         yield j,a,k,c-a
 
 
-def signed(root,below,middle,core,exact_bin_sink=None):
+def signed(root,below,middle,core,exact_bin_sink=None,exact_panel_sink=None):
     old=prior(root)
     q=[old['central_q'],[5e-6,8e-6],old['upper_q']]
     n=F(old['held_occupation'])
@@ -94,6 +94,8 @@ def signed(root,below,middle,core,exact_bin_sink=None):
             r=reflect(e,I)
             s=1 if k!=2 and i!=2 else -1
             A,B=(np.array([z['coeff'] for z in p]) for p in (a,b))
+            if exact_panel_sink is not None:
+                exact_panel_sink(span,k,tuple(tuple(z) for z in xa),A.copy(),B.copy(),tuple(I))
             for type_,a_s,k_s,c_s in ledgers(A,B,r,n,s):
                 label=dict(level=k,moment=type_,q=span,required_sign=s)
                 checks.append((label,a_s,k_s,c_s))
