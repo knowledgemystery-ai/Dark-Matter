@@ -1,0 +1,222 @@
+{
+  "scope": "Interior fixed-bath quantum free-energy dissipation for the separate reconstructed common-event operator. No boundary differentiability or physical prediction.",
+  "recorded_archive_floor": 2e-13,
+  "states": [
+    {
+      "grid_index": 0,
+      "state": "exact-common-temperature",
+      "shell_gradient_rate": -6.673953863812475e-34,
+      "interpolated_affinity_rate": -1.6021027634977545e-33,
+      "original_forward_reverse_rate": -3.6129575163588365e-33,
+      "gross_scale": 0.12474772680852045,
+      "relative_gross_reclosure": 1.6119369902007206e-32
+    },
+    {
+      "grid_index": 0,
+      "state": "interior-0",
+      "shell_gradient_rate": -14.192115568240435,
+      "interpolated_affinity_rate": -14.192115568240439,
+      "original_forward_reverse_rate": -14.192115568240439,
+      "gross_scale": 15.117246074162228,
+      "relative_gross_reclosure": 2.3501064025627343e-16
+    },
+    {
+      "grid_index": 0,
+      "state": "interior-1",
+      "shell_gradient_rate": -77.67266688051654,
+      "interpolated_affinity_rate": -77.67266688051654,
+      "original_forward_reverse_rate": -77.67266688051656,
+      "gross_scale": 82.3834837227885,
+      "relative_gross_reclosure": 1.7249640429166592e-16
+    },
+    {
+      "grid_index": 0,
+      "state": "interior-2",
+      "shell_gradient_rate": -47.843053710754894,
+      "interpolated_affinity_rate": -47.84305371075489,
+      "original_forward_reverse_rate": -47.84305371075489,
+      "gross_scale": 50.71318593477409,
+      "relative_gross_reclosure": 1.4011005671660636e-16
+    },
+    {
+      "grid_index": 0,
+      "state": "interior-3",
+      "shell_gradient_rate": -10.659927799752504,
+      "interpolated_affinity_rate": -10.659927799752506,
+      "original_forward_reverse_rate": -10.659927799752506,
+      "gross_scale": 11.31912205295135,
+      "relative_gross_reclosure": 1.5693415364640253e-16
+    },
+    {
+      "grid_index": 0,
+      "state": "archived-floor-seed0-733376573583727b3895b7366632e450edfc523f3a2596e01cec4d02fa30af2d",
+      "shell_gradient_rate": -0.9034021575740218,
+      "interpolated_affinity_rate": -0.90340215757402,
+      "original_forward_reverse_rate": -0.9034021575740337,
+      "gross_scale": 1052.6852754379963,
+      "relative_gross_reclosure": 1.3077760111752234e-17
+    },
+    {
+      "grid_index": 0,
+      "state": "archived-floor-seed3-92d653466eff96cfc4345064f7488966352ead688078c4a5df9def38a6852ce9",
+      "shell_gradient_rate": -0.0394556634120764,
+      "interpolated_affinity_rate": -0.03945566341207638,
+      "original_forward_reverse_rate": -0.03945566341207638,
+      "gross_scale": 0.40699294909174366,
+      "relative_gross_reclosure": 5.114752419710648e-17
+    },
+    {
+      "grid_index": 0,
+      "state": "archived-floor-seed4-3835cd9f190cf0116bd9cf7921209e2c6e6bab6371cba1a190f4ee5b39e63cf2",
+      "shell_gradient_rate": -0.03915787912579769,
+      "interpolated_affinity_rate": -0.039157879125797684,
+      "original_forward_reverse_rate": -0.039157879125797684,
+      "gross_scale": 0.07203086784993293,
+      "relative_gross_reclosure": 9.633222687755926e-17
+    },
+    {
+      "grid_index": 1,
+      "state": "exact-common-temperature",
+      "shell_gradient_rate": -1.2467391963572194e-33,
+      "interpolated_affinity_rate": -2.246204531723505e-33,
+      "original_forward_reverse_rate": -5.01703928863424e-33,
+      "gross_scale": 0.12498703730305158,
+      "relative_gross_reclosure": 2.2168977013131302e-32
+    },
+    {
+      "grid_index": 1,
+      "state": "interior-0",
+      "shell_gradient_rate": -37.166196446872874,
+      "interpolated_affinity_rate": -37.16619644687286,
+      "original_forward_reverse_rate": -37.16619644687286,
+      "gross_scale": 39.29053965286536,
+      "relative_gross_reclosure": 3.616864222470826e-16
+    },
+    {
+      "grid_index": 1,
+      "state": "interior-1",
+      "shell_gradient_rate": -60.568840076075716,
+      "interpolated_affinity_rate": -60.56884007607573,
+      "original_forward_reverse_rate": -60.56884007607572,
+      "gross_scale": 63.75491073155045,
+      "relative_gross_reclosure": 2.228981979919778e-16
+    },
+    {
+      "grid_index": 1,
+      "state": "interior-2",
+      "shell_gradient_rate": -90.00119558649178,
+      "interpolated_affinity_rate": -90.00119558649178,
+      "original_forward_reverse_rate": -90.00119558649178,
+      "gross_scale": 95.6044391332654,
+      "relative_gross_reclosure": 0.0
+    },
+    {
+      "grid_index": 1,
+      "state": "interior-3",
+      "shell_gradient_rate": -142.12664534548432,
+      "interpolated_affinity_rate": -142.1266453454843,
+      "original_forward_reverse_rate": -142.1266453454843,
+      "gross_scale": 150.277791625316,
+      "relative_gross_reclosure": 1.891278087268355e-16
+    },
+    {
+      "grid_index": 1,
+      "state": "archived-floor-seed0-84c688d5702f221ad616c80dc65f43fab711d161696816c250b64e39f006911d",
+      "shell_gradient_rate": -0.08082066472455222,
+      "interpolated_affinity_rate": -0.08082066472455222,
+      "original_forward_reverse_rate": -0.08082066472455225,
+      "gross_scale": 753.9575215173019,
+      "relative_gross_reclosure": 3.6813182206568086e-20
+    },
+    {
+      "grid_index": 1,
+      "state": "archived-floor-seed3-5ee104b55916959a5a5373d5f233cdde1de1e8f2fa1e1797cf4298237721acb3",
+      "shell_gradient_rate": -0.04005809345966033,
+      "interpolated_affinity_rate": -0.040058093459660354,
+      "original_forward_reverse_rate": -0.040058093459660354,
+      "gross_scale": 1.4088355649917395,
+      "relative_gross_reclosure": 1.9701075345717622e-17
+    },
+    {
+      "grid_index": 1,
+      "state": "archived-floor-seed4-4040188f537007e2a58e0fea9daca7bfa308824a4a86e2b2f343500a03611b23",
+      "shell_gradient_rate": -0.03926289607394713,
+      "interpolated_affinity_rate": -0.039262896073947146,
+      "original_forward_reverse_rate": -0.039262896073947146,
+      "gross_scale": 0.07504320228833436,
+      "relative_gross_reclosure": 1.8493064507685316e-16
+    },
+    {
+      "grid_index": 2,
+      "state": "exact-common-temperature",
+      "shell_gradient_rate": -7.444060649818861e-34,
+      "interpolated_affinity_rate": -1.8366402342260342e-33,
+      "original_forward_reverse_rate": -4.085212009064852e-33,
+      "gross_scale": 0.1250644995126331,
+      "relative_gross_reclosure": 1.7979296951583642e-32
+    },
+    {
+      "grid_index": 2,
+      "state": "interior-0",
+      "shell_gradient_rate": -64.59952865263739,
+      "interpolated_affinity_rate": -64.59952865263742,
+      "original_forward_reverse_rate": -64.5995286526374,
+      "gross_scale": 68.87772698603332,
+      "relative_gross_reclosure": 4.1264006049687467e-16
+    },
+    {
+      "grid_index": 2,
+      "state": "interior-1",
+      "shell_gradient_rate": -87.35855319980529,
+      "interpolated_affinity_rate": -87.3585531998053,
+      "original_forward_reverse_rate": -87.3585531998053,
+      "gross_scale": 92.2679913862168,
+      "relative_gross_reclosure": 1.540171678357881e-16
+    },
+    {
+      "grid_index": 2,
+      "state": "interior-2",
+      "shell_gradient_rate": -204.87079699229457,
+      "interpolated_affinity_rate": -204.87079699229457,
+      "original_forward_reverse_rate": -204.87079699229457,
+      "gross_scale": 216.19410658898965,
+      "relative_gross_reclosure": 0.0
+    },
+    {
+      "grid_index": 2,
+      "state": "interior-3",
+      "shell_gradient_rate": -29.424684467789433,
+      "interpolated_affinity_rate": -29.42468446778942,
+      "original_forward_reverse_rate": -29.42468446778942,
+      "gross_scale": 31.309642248291603,
+      "relative_gross_reclosure": 4.538810952391962e-16
+    },
+    {
+      "grid_index": 2,
+      "state": "archived-floor-seed0-905be7be3238a193851f72f54c0a7b7f0f74c80e5889d106ed965efedb22ca7f",
+      "shell_gradient_rate": -0.22563092162216195,
+      "interpolated_affinity_rate": -0.2256309216221622,
+      "original_forward_reverse_rate": -0.22563092162216256,
+      "gross_scale": 1192.8669581950253,
+      "relative_gross_reclosure": 3.024834249321071e-19
+    },
+    {
+      "grid_index": 2,
+      "state": "archived-floor-seed3-9f9c190c02737cedb24d6a2d008c3ec6b8fd0c4ef1da1f86be2ac4d19829158a",
+      "shell_gradient_rate": -0.05956009491678252,
+      "interpolated_affinity_rate": -0.05956009491678264,
+      "original_forward_reverse_rate": -0.05956009491678051,
+      "gross_scale": 383.02254355206935,
+      "relative_gross_reclosure": 5.56165809130743e-18
+    },
+    {
+      "grid_index": 2,
+      "state": "archived-floor-seed4-f499d43eed0f6ffd1ff4404f492188d4507228ebccf139fc72076e9143dab9b0",
+      "shell_gradient_rate": -0.03928866481963007,
+      "interpolated_affinity_rate": -0.03928866481963007,
+      "original_forward_reverse_rate": -0.03928866481963007,
+      "gross_scale": 0.07630421873294076,
+      "relative_gross_reclosure": 0.0
+    }
+  ]
+}
