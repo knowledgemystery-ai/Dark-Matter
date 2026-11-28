@@ -1,0 +1,22 @@
+{
+  "scope": "Only exact real positive and negative transfer control panels. No complete production or gate result.",
+  "qualified_panel_ids": [
+    3,
+    329
+  ],
+  "local_checks": "passed for both meshes, both signs",
+  "branch": "third-N34-explicit-recovered-admission",
+  "admission_sha256": "1da1064561633a65d1a07f5caa59bf2639003435be67839301a8ff2337bfc9b3",
+  "evaluator_sha256": "869d75bc37c60fdcdcb91a03ce788d040a53ced44d9de461499c0aad4997f855",
+  "recovery_worker_sha256": "24446215e72ca59acf9733d2b563e1473a5bfd9e661e379a8590388a632bda0a",
+  "raw_row_sha256": [
+    {
+      "recovered-third-candidate-1-003.json": "04991919b39600b1c00bfcf5faa3710dd36bab5f8cdbaceba4833c1c9016a88d",
+      "recovered-third-candidate-1-329.json": "9077f2ab1e2c0265a907c43a0aef236ac5aaf242a32732025e200da236ed8d11"
+    },
+    {
+      "recovered-third-candidate-2-003.json": "a657ff5e3ff9022758fbb07ace7b8ec647aecd8dfb8b9535daf68e0063ccb65b",
+      "recovered-third-candidate-2-329.json": "700fe96e9dc8b385d9290455c8c2120a7d1cefb220c3f0901a640ad44d67ff6e"
+    }
+  ]
+}
