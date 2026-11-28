@@ -1,0 +1,285 @@
+{
+  "scope": "Within each anchor, common q/E event positions and weights; change receiving bins, deposition and fermion reconstruction only. Static, no finite integration.",
+  "anchors": [
+    {
+      "anchor_receiving_shells": 240,
+      "same_positive_qE_samples": 81046,
+      "exact_event_sha256": "fbe58d5c70d97e033860390a9fc969216978b0176653b23795c75898f9824fbf",
+      "continuous_reference": {
+        "xi": 0.99,
+        "q_peak": 0.0008637590310583944,
+        "rate_per_rest_decay": 1066.9728608920295,
+        "positive_to_negative_zero": 0.015097664866565818,
+        "peak_exact_E_quadrature_relative_error": 5.995204332975845e-15
+      },
+      "receiving_comparison": [
+        {
+          "receiving_shells": 150,
+          "unchanged_event_sha256": "fbe58d5c70d97e033860390a9fc969216978b0176653b23795c75898f9824fbf",
+          "static_moment_gates": {
+            "common_T_all_events_max_relative_gross_residual": 2.7309581358580283e-15,
+            "physical_boundary_min_scalar_empty": 0.0,
+            "physical_boundary_min_fermion_empty": 0.0,
+            "physical_boundary_max_fermion_full": 0.0,
+            "random_fixture_paired_checks": {
+              "relative_gross_energy_defect": 0.0,
+              "relative_gross_paired_count_defect": 0.0,
+              "blocked_mixed_fermion_stencils": 27332
+            }
+          },
+          "direct_cold_source_before_receiving": 3.821215843045096e-07,
+          "direct_source_rel_error": -1.4544298573282433e-06,
+          "relative_uniform_ray_peak_height": -0.15525880981920004,
+          "uniform_scalar_ray": {
+            "counts": 81046,
+            "peak_gain_per_occupation": 901.3159244005461,
+            "peak_q": 0.0008533390796643146,
+            "max_normalized_reclosure": 7.950483501499297e-11,
+            "positive_scalar_slope_weight": 7.432855240447531e-07,
+            "negative_scalar_slope_weight": -0.32872235933170424,
+            "donor_reconstruction_max_abs_error": 0.00015573560207254172,
+            "angular_gross_positive_slope": 1.1196755699596594e-06
+          }
+        },
+        {
+          "receiving_shells": 180,
+          "unchanged_event_sha256": "fbe58d5c70d97e033860390a9fc969216978b0176653b23795c75898f9824fbf",
+          "static_moment_gates": {
+            "common_T_all_events_max_relative_gross_residual": 2.740204498117892e-15,
+            "physical_boundary_min_scalar_empty": 0.0,
+            "physical_boundary_min_fermion_empty": 0.0,
+            "physical_boundary_max_fermion_full": 0.0,
+            "random_fixture_paired_checks": {
+              "relative_gross_energy_defect": 0.0,
+              "relative_gross_paired_count_defect": 0.0,
+              "blocked_mixed_fermion_stencils": 29862
+            }
+          },
+          "direct_cold_source_before_receiving": 3.821215843045096e-07,
+          "direct_source_rel_error": -1.4544298573282433e-06,
+          "relative_uniform_ray_peak_height": -0.09867022243943291,
+          "uniform_scalar_ray": {
+            "counts": 81046,
+            "peak_gain_per_occupation": 961.6944113709749,
+            "peak_q": 0.0009343094429786508,
+            "max_normalized_reclosure": 1.5889509509248568e-10,
+            "positive_scalar_slope_weight": 7.914418886136715e-07,
+            "negative_scalar_slope_weight": -0.32864333947301033,
+            "donor_reconstruction_max_abs_error": 0.00010823924151299319,
+            "angular_gross_positive_slope": 1.2235126975046362e-06
+          }
+        },
+        {
+          "receiving_shells": 240,
+          "unchanged_event_sha256": "fbe58d5c70d97e033860390a9fc969216978b0176653b23795c75898f9824fbf",
+          "static_moment_gates": {
+            "common_T_all_events_max_relative_gross_residual": 2.7489753887286047e-15,
+            "physical_boundary_min_scalar_empty": 0.0,
+            "physical_boundary_min_fermion_empty": 0.0,
+            "physical_boundary_max_fermion_full": 0.0,
+            "random_fixture_paired_checks": {
+              "relative_gross_energy_defect": 0.0,
+              "relative_gross_paired_count_defect": 0.0,
+              "blocked_mixed_fermion_stencils": 26850
+            }
+          },
+          "direct_cold_source_before_receiving": 3.821215843045096e-07,
+          "direct_source_rel_error": -1.4544298573282433e-06,
+          "relative_uniform_ray_peak_height": -0.06111745985795114,
+          "uniform_scalar_ray": {
+            "counts": 81046,
+            "peak_gain_per_occupation": 1001.7621898969377,
+            "peak_q": 0.0008679317839582165,
+            "max_normalized_reclosure": 8.54562807308694e-11,
+            "positive_scalar_slope_weight": 8.393345642545917e-07,
+            "negative_scalar_slope_weight": -0.3285646772274556,
+            "donor_reconstruction_max_abs_error": 6.093476997000996e-05,
+            "angular_gross_positive_slope": 1.3334042036603093e-06
+          }
+        },
+        {
+          "receiving_shells": 360,
+          "unchanged_event_sha256": "fbe58d5c70d97e033860390a9fc969216978b0176653b23795c75898f9824fbf",
+          "static_moment_gates": {
+            "common_T_all_events_max_relative_gross_residual": 2.8060535089588185e-15,
+            "physical_boundary_min_scalar_empty": 0.0,
+            "physical_boundary_min_fermion_empty": 0.0,
+            "physical_boundary_max_fermion_full": 0.0,
+            "random_fixture_paired_checks": {
+              "relative_gross_energy_defect": 1.770686391895649e-16,
+              "relative_gross_paired_count_defect": 0.0,
+              "blocked_mixed_fermion_stencils": 20607
+            }
+          },
+          "direct_cold_source_before_receiving": 3.821215843045096e-07,
+          "direct_source_rel_error": -1.4544298573282433e-06,
+          "relative_uniform_ray_peak_height": 0.06461517577050135,
+          "uniform_scalar_ray": {
+            "counts": 81046,
+            "peak_gain_per_occupation": 1135.9154998409226,
+            "peak_q": 0.0009136905466637645,
+            "max_normalized_reclosure": 1.0585021939905328e-10,
+            "positive_scalar_slope_weight": 8.742124386183161e-07,
+            "negative_scalar_slope_weight": -0.32850842077332626,
+            "donor_reconstruction_max_abs_error": 2.7098090508818895e-05,
+            "angular_gross_positive_slope": 1.4159755069746007e-06
+          }
+        }
+      ]
+    },
+    {
+      "anchor_receiving_shells": 480,
+      "same_positive_qE_samples": 318056,
+      "exact_event_sha256": "11430eac657393689ad545025e17db838ab6765fd6f67f612507231911fdc66a",
+      "continuous_reference": {
+        "xi": 0.99,
+        "q_peak": 0.0008637590310583944,
+        "rate_per_rest_decay": 1066.9728608920295,
+        "positive_to_negative_zero": 0.015097664866565818,
+        "peak_exact_E_quadrature_relative_error": 5.995204332975845e-15
+      },
+      "receiving_comparison": [
+        {
+          "receiving_shells": 150,
+          "unchanged_event_sha256": "11430eac657393689ad545025e17db838ab6765fd6f67f612507231911fdc66a",
+          "static_moment_gates": {
+            "common_T_all_events_max_relative_gross_residual": 2.867272812444239e-15,
+            "physical_boundary_min_scalar_empty": 0.0,
+            "physical_boundary_min_fermion_empty": 0.0,
+            "physical_boundary_max_fermion_full": 0.0,
+            "random_fixture_paired_checks": {
+              "relative_gross_energy_defect": 2.009867564297502e-16,
+              "relative_gross_paired_count_defect": 4.3941049048369577e-16,
+              "blocked_mixed_fermion_stencils": 105660
+            }
+          },
+          "direct_cold_source_before_receiving": 3.8212210492153923e-07,
+          "direct_source_rel_error": -9.199367512202627e-08,
+          "relative_uniform_ray_peak_height": -0.15451449143527285,
+          "uniform_scalar_ray": {
+            "counts": 318056,
+            "peak_gain_per_occupation": 902.1100919160594,
+            "peak_q": 0.0009429513826088707,
+            "max_normalized_reclosure": 2.0543609354891168e-10,
+            "positive_scalar_slope_weight": 7.432576944186256e-07,
+            "negative_scalar_slope_weight": -0.32872203943527933,
+            "donor_reconstruction_max_abs_error": 0.00015575799390842027,
+            "angular_gross_positive_slope": 1.1196832856019968e-06
+          }
+        },
+        {
+          "receiving_shells": 180,
+          "unchanged_event_sha256": "11430eac657393689ad545025e17db838ab6765fd6f67f612507231911fdc66a",
+          "static_moment_gates": {
+            "common_T_all_events_max_relative_gross_residual": 2.7751290219120264e-15,
+            "physical_boundary_min_scalar_empty": 0.0,
+            "physical_boundary_min_fermion_empty": 0.0,
+            "physical_boundary_max_fermion_full": 0.0,
+            "random_fixture_paired_checks": {
+              "relative_gross_energy_defect": 6.207211012134171e-16,
+              "relative_gross_paired_count_defect": 1.7062624151441536e-16,
+              "blocked_mixed_fermion_stencils": 98398
+            }
+          },
+          "direct_cold_source_before_receiving": 3.8212210492153923e-07,
+          "direct_source_rel_error": -9.199367512202627e-08,
+          "relative_uniform_ray_peak_height": -0.10398626097742514,
+          "uniform_scalar_ray": {
+            "counts": 318056,
+            "peak_gain_per_occupation": 956.022342523481,
+            "peak_q": 0.000859708095145329,
+            "max_normalized_reclosure": 1.5902002892569175e-10,
+            "positive_scalar_slope_weight": 7.913976488847902e-07,
+            "negative_scalar_slope_weight": -0.3286430300736379,
+            "donor_reconstruction_max_abs_error": 0.00010825643516906847,
+            "angular_gross_positive_slope": 1.2235091942574655e-06
+          }
+        },
+        {
+          "receiving_shells": 240,
+          "unchanged_event_sha256": "11430eac657393689ad545025e17db838ab6765fd6f67f612507231911fdc66a",
+          "static_moment_gates": {
+            "common_T_all_events_max_relative_gross_residual": 2.764327900806561e-15,
+            "physical_boundary_min_scalar_empty": 0.0,
+            "physical_boundary_min_fermion_empty": 0.0,
+            "physical_boundary_max_fermion_full": 0.0,
+            "random_fixture_paired_checks": {
+              "relative_gross_energy_defect": 3.986175916411367e-16,
+              "relative_gross_paired_count_defect": 2.1793537797043783e-16,
+              "blocked_mixed_fermion_stencils": 105865
+            }
+          },
+          "direct_cold_source_before_receiving": 3.8212210492153923e-07,
+          "direct_source_rel_error": -9.199367512202627e-08,
+          "relative_uniform_ray_peak_height": -0.060959823785752154,
+          "uniform_scalar_ray": {
+            "counts": 318056,
+            "peak_gain_per_occupation": 1001.9303833078716,
+            "peak_q": 0.0008679317839582165,
+            "max_normalized_reclosure": 1.5342423947915473e-10,
+            "positive_scalar_slope_weight": 8.392898794100203e-07,
+            "negative_scalar_slope_weight": -0.3285643705006638,
+            "donor_reconstruction_max_abs_error": 6.0945382289262495e-05,
+            "angular_gross_positive_slope": 1.3333993909895548e-06
+          }
+        },
+        {
+          "receiving_shells": 360,
+          "unchanged_event_sha256": "11430eac657393689ad545025e17db838ab6765fd6f67f612507231911fdc66a",
+          "static_moment_gates": {
+            "common_T_all_events_max_relative_gross_residual": 2.867272812444239e-15,
+            "physical_boundary_min_scalar_empty": 0.0,
+            "physical_boundary_min_fermion_empty": 0.0,
+            "physical_boundary_max_fermion_full": 0.0,
+            "random_fixture_paired_checks": {
+              "relative_gross_energy_defect": 1.5809567597988169e-16,
+              "relative_gross_paired_count_defect": 3.4637814112164016e-16,
+              "blocked_mixed_fermion_stencils": 119080
+            }
+          },
+          "direct_cold_source_before_receiving": 3.8212210492153923e-07,
+          "direct_source_rel_error": -9.199367512202627e-08,
+          "relative_uniform_ray_peak_height": -0.008497881301778865,
+          "uniform_scalar_ray": {
+            "counts": 318056,
+            "peak_gain_per_occupation": 1057.9058521679497,
+            "peak_q": 0.0009136905466637645,
+            "max_normalized_reclosure": 1.6822399463150823e-10,
+            "positive_scalar_slope_weight": 8.741582449909847e-07,
+            "negative_scalar_slope_weight": -0.32850811127501417,
+            "donor_reconstruction_max_abs_error": 2.7103118421759054e-05,
+            "angular_gross_positive_slope": 1.4159767392043506e-06
+          }
+        },
+        {
+          "receiving_shells": 480,
+          "unchanged_event_sha256": "11430eac657393689ad545025e17db838ab6765fd6f67f612507231911fdc66a",
+          "static_moment_gates": {
+            "common_T_all_events_max_relative_gross_residual": 2.9016562886150712e-15,
+            "physical_boundary_min_scalar_empty": 0.0,
+            "physical_boundary_min_fermion_empty": 0.0,
+            "physical_boundary_max_fermion_full": 0.0,
+            "random_fixture_paired_checks": {
+              "relative_gross_energy_defect": 1.9940730496117852e-16,
+              "relative_gross_paired_count_defect": 2.1801098361284957e-16,
+              "blocked_mixed_fermion_stencils": 106040
+            }
+          },
+          "direct_cold_source_before_receiving": 3.8212210492153923e-07,
+          "direct_source_rel_error": -9.199367512202627e-08,
+          "relative_uniform_ray_peak_height": -0.015588787045382801,
+          "uniform_scalar_ray": {
+            "counts": 318056,
+            "peak_gain_per_occupation": 1050.3400481803808,
+            "peak_q": 0.0008537677060895939,
+            "max_normalized_reclosure": 1.1475552163661465e-10,
+            "positive_scalar_slope_weight": 8.867495764759948e-07,
+            "negative_scalar_slope_weight": -0.3284884103582181,
+            "donor_reconstruction_max_abs_error": 1.5248713579427142e-05,
+            "angular_gross_positive_slope": 1.445679709724578e-06
+          }
+        }
+      ]
+    }
+  ]
+}

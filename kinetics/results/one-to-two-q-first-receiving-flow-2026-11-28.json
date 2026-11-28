@@ -1,0 +1,112 @@
+{
+  "scope": "Receiving-shell refinement with identical fixed-bath physics, endpoint .02 and q-first order per piece. Fixed q comparisons use constant occupation inside each shell, not continuous reconstruction.",
+  "q_cuts": [
+    0.001,
+    0.003,
+    0.01,
+    0.1
+  ],
+  "exact_original_late_reference_sha256": "20e6b972dedeb4f20ad33043465a167cb62b8164fe3bf4ff5947f6fcde250fa9",
+  "relative_number_grid_spread": 0.34655796099446534,
+  "charts": [
+    {
+      "receiving_shells": 150,
+      "old_static_receiving_probe_sha256": "e754a925a31caa4323fe4128f44a93b7b0e41aca38ecb59dfe808148dc009c8c",
+      "clocks": [
+        {
+          "step_count": 8000,
+          "generated": 0.005098415798877687,
+          "fractional_shell_cumulative_shares": [
+            0.5325764331104121,
+            0.9550698382473364,
+            0.9554768635568806,
+            0.9586609530633163
+          ],
+          "mean_q": 0.0499023040541543,
+          "gross_energy_limited": 0.0,
+          "raw_sha256": "ae7b7d090e9adb29bf499cc8d1e2dc1a0b8187a5f590d707bd4875b9cae4d51e"
+        },
+        {
+          "step_count": 16000,
+          "generated": 0.005098425901559975,
+          "fractional_shell_cumulative_shares": [
+            0.5325767141265905,
+            0.9550699274202313,
+            0.9554769518031813,
+            0.9586610349817154
+          ],
+          "mean_q": 0.04990220704151698,
+          "gross_energy_limited": 0.0,
+          "raw_sha256": "3d0d6df66127f2f299e69adffc7f0df6618353a40a2093754f3ccc985a5c8e2a"
+        }
+      ],
+      "relative_number_timestep_change": 1.9815296883329836e-06
+    },
+    {
+      "receiving_shells": 180,
+      "old_static_receiving_probe_sha256": "e754a925a31caa4323fe4128f44a93b7b0e41aca38ecb59dfe808148dc009c8c",
+      "clocks": [
+        {
+          "step_count": 8000,
+          "generated": 0.006597266460566932,
+          "fractional_shell_cumulative_shares": [
+            0.5555260170435541,
+            0.9652732641776303,
+            0.9655903733601611,
+            0.9680483003910049
+          ],
+          "mean_q": 0.03878442170696838,
+          "gross_energy_limited": 0.0,
+          "raw_sha256": "2b7bb962cac2719f21ce3a025932387932d496119092037128fb7b2f5bd831d4"
+        },
+        {
+          "step_count": 16000,
+          "generated": 0.006597274919925767,
+          "fractional_shell_cumulative_shares": [
+            0.5555262707119362,
+            0.9652733088602057,
+            0.9655904175051563,
+            0.9680483413652705
+          ],
+          "mean_q": 0.038784373137413314,
+          "gross_energy_limited": 0.0,
+          "raw_sha256": "b64aca07d61b38a08c937eba8a39256e1c4dd2588b14802faae89968cf4ae39d"
+        }
+      ],
+      "relative_number_timestep_change": 1.2822504651399669e-06
+    },
+    {
+      "receiving_shells": 240,
+      "old_static_receiving_probe_sha256": "e754a925a31caa4323fe4128f44a93b7b0e41aca38ecb59dfe808148dc009c8c",
+      "clocks": [
+        {
+          "step_count": 8000,
+          "generated": 0.007802408797993222,
+          "fractional_shell_cumulative_shares": [
+            0.5783311354114924,
+            0.9706387858543141,
+            0.9709034545478298,
+            0.9729803967138021
+          ],
+          "mean_q": 0.03294116755561098,
+          "gross_energy_limited": 0.0,
+          "raw_sha256": "c7769e718ca157b2cbad74713fa2752bcc4fbfe40520708cf680a6e39da1954b"
+        },
+        {
+          "step_count": 16000,
+          "generated": 0.0078024149002093686,
+          "fractional_shell_cumulative_shares": [
+            0.5783313966525027,
+            0.9706388089760362,
+            0.9709034773278509,
+            0.9729804178500469
+          ],
+          "mean_q": 0.032941142451594865,
+          "gross_energy_limited": 0.0,
+          "raw_sha256": "666e2aea733b81d6e604eae430bf5cf424673dff1a67fce8330c9a0f5120ed92"
+        }
+      ],
+      "relative_number_timestep_change": 7.820932652613521e-07
+    }
+  ]
+}
