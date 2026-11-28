@@ -1,0 +1,86 @@
+{
+  "scope": "Independent finite q/E check at tGamma=.01 and original G180 receiving chart; no later prediction.",
+  "xi": 0.99,
+  "tGamma": 0.01,
+  "exact_angle_source_sha256": "59feec6674411a2d76c94ddbbd3b897205fe9e582c3b967bc4aa7b78f49d327e",
+  "comparisons": [
+    {
+      "order": 1,
+      "source_geometry_sha256": "3ce327cea02d06d8c27d3a33260bb24e76cdbc3eeb0d86dd09e193ba81f1740c",
+      "sampled_events": 11328,
+      "clocks": [
+        {
+          "steps": 4000,
+          "generated": 0.00012447567504459035,
+          "cold_shell_mean_fraction": 0.14882352005606903,
+          "mean_q": 1.009691715246352,
+          "relative_gross_energy_limited": 0.0,
+          "raw_sha256": "1f19c31ce7b0600d571f62452321498ee6e0fa94fe14609bf184a976e8e99f5d"
+        },
+        {
+          "steps": 8000,
+          "generated": 0.00012447571425336455,
+          "cold_shell_mean_fraction": 0.1488237881202886,
+          "mean_q": 1.0096913975890849,
+          "relative_gross_energy_limited": 0.0,
+          "raw_sha256": "300cf98d3ad0bb2a6b9be1db76fda2f0e585d54742a7574468e95240dbea4eaa"
+        }
+      ],
+      "relative_time_spread": 3.149913573308183e-07,
+      "fraction_of_split240": 0.9949727179061175,
+      "fraction_of_global120": 0.020434466522378916
+    },
+    {
+      "order": 2,
+      "source_geometry_sha256": "56b5127266a8313163ee3cbcdf8988a1bc2179ad1fa7da5601a6968774253b16",
+      "sampled_events": 45598,
+      "clocks": [
+        {
+          "steps": 4000,
+          "generated": 0.0001251039461681358,
+          "cold_shell_mean_fraction": 0.15207117791626143,
+          "mean_q": 1.00579339481231,
+          "relative_gross_energy_limited": 0.0,
+          "raw_sha256": "8016e8e7ff8be82f08616da881645f38b371e57dcf5e2314ce4a1d6180b009ab"
+        },
+        {
+          "steps": 8000,
+          "generated": 0.00012510398930020282,
+          "cold_shell_mean_fraction": 0.15207147020759978,
+          "mean_q": 1.0057930484625726,
+          "relative_gross_energy_limited": 0.0,
+          "raw_sha256": "63f60b7f1172bde9fde6d88d8be3e102905c6969c6f2a817ea1d8904fbb5599f"
+        }
+      ],
+      "relative_time_spread": 3.447697172198616e-07,
+      "fraction_of_split240": 0.9999947138407853,
+      "fraction_of_global120": 0.020537606845681906
+    },
+    {
+      "order": 3,
+      "source_geometry_sha256": "fc1b71111afa780c502352e9a7c4430712375ca9ff7a3636fa5d58d8f2a9e748",
+      "sampled_events": 102363,
+      "clocks": [
+        {
+          "steps": 4000,
+          "generated": 0.00012510818960501392,
+          "cold_shell_mean_fraction": 0.15209946493905838,
+          "mean_q": 1.0057598532492382,
+          "relative_gross_energy_limited": 0.0,
+          "raw_sha256": "9a8aabc3e2c793913ac5de37383f045a11dc00791871b87b753d9fb9711f822b"
+        },
+        {
+          "steps": 8000,
+          "generated": 0.00012510823278110195,
+          "cold_shell_mean_fraction": 0.15209975750907528,
+          "mean_q": 1.0057595065692788,
+          "relative_gross_energy_limited": 0.0,
+          "raw_sha256": "f4aa7422a638d2c7991a6efd702cefc8589eef77b88799a658902a526a08e426"
+        }
+      ],
+      "relative_time_spread": 3.451098866680269e-07,
+      "fraction_of_split240": 1.000028633290446,
+      "fraction_of_global120": 0.020538303473685945
+    }
+  ]
+}
