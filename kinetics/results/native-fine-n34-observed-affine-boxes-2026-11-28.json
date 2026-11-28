@@ -1,0 +1,83 @@
+{
+  "q": [
+    0.0015,
+    0.004
+  ],
+  "held_n": "1/100000000",
+  "coords": [
+    "number",
+    "scalar_energy",
+    "centered_scalar_energy"
+  ],
+  "complete_scalar_affine": [
+    {
+      "held_net_box": [
+        -0.0002583729106781042,
+        -0.00025837291067542394
+      ],
+      "held_net_sign": -1,
+      "conditional_neutral_n_box": [
+        0.00843767692744912,
+        0.008437676927787421
+      ]
+    },
+    {
+      "held_net_box": [
+        -6.866765226094253e-07,
+        -6.866765226010127e-07
+      ],
+      "held_net_sign": -1,
+      "conditional_neutral_n_box": [
+        0.0066420680357334875,
+        0.006642068036003398
+      ]
+    },
+    {
+      "held_net_box": [
+        -4.6136089140045706e-07,
+        -4.613608913943818e-07
+      ],
+      "held_net_sign": -1,
+      "conditional_neutral_n_box": [
+        0.006016749734387368,
+        0.006016749734634589
+      ]
+    }
+  ],
+  "complete_charged_affine": {
+    "held_net_box": [
+      9.133428317911201e-08,
+      9.133428318136526e-08
+    ],
+    "held_net_sign": 1,
+    "conditional_neutral_n_box": [
+      0.002782436141408373,
+      0.002782436141548078
+    ]
+  },
+  "separately_before_after_charged_affine": [
+    {
+      "held_net_box": [
+        -3.047996437073222e-08,
+        -3.047996437072399e-08
+      ],
+      "held_net_sign": -1,
+      "conditional_neutral_n_box": [
+        0.08106767752865311,
+        0.08106767752875742
+      ]
+    },
+    {
+      "held_net_box": [
+        1.2181424754984422e-07,
+        1.2181424755208928e-07
+      ],
+      "held_net_sign": 1,
+      "conditional_neutral_n_box": [
+        0.0036689598671491657,
+        0.003668959867309384
+      ]
+    }
+  ],
+  "scope": "Observed paired panel boxes only. Neither the accepted aggregate drift gate nor an a priori continuum or physical bound."
+}
