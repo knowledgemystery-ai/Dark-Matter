@@ -1,0 +1,290 @@
+{
+  "scope": "Instantaneous fixed-bath direct-event rate audit on archived states, not accumulated flow or physical saturation.",
+  "receiving_shells": 180,
+  "cases": [
+    {
+      "family": "qE2",
+      "tGamma": 0.01,
+      "source_sha256": "63f60b7f1172bde9fde6d88d8be3e102905c6969c6f2a817ea1d8904fbb5599f",
+      "all": {
+        "event_count": 45598,
+        "spontaneous": 0.011470432693184485,
+        "stimulated": 0.2756354719059393,
+        "inverse": 0.2678739854385972,
+        "stable_net": 0.019231919160526592,
+        "net_over_gross": 0.03465336223123227,
+        "stimulated_over_inverse": 1.0289743942646539
+      },
+      "physics_q_bands": [
+        {
+          "q_lower": 0.0,
+          "q_upper": 0.001,
+          "event_count": 1682,
+          "spontaneous": 3.8209018770498377e-07,
+          "stimulated": 0.09988346429019666,
+          "inverse": 0.0965537719994058,
+          "stable_net": 0.003330074380978581,
+          "net_over_gross": 0.01695232516279165,
+          "stimulated_over_inverse": 1.03448536729162
+        },
+        {
+          "q_lower": 0.001,
+          "q_upper": 0.003,
+          "event_count": 2130,
+          "spontaneous": 8.559956605327138e-06,
+          "stimulated": 0.16989963088625812,
+          "inverse": 0.16544842181362915,
+          "stable_net": 0.004459769029234289,
+          "net_over_gross": 0.013298586820479522,
+          "stimulated_over_inverse": 1.026903907718401
+        },
+        {
+          "q_lower": 0.003,
+          "q_upper": 0.01,
+          "event_count": 2968,
+          "spontaneous": 5.5792910923190337e-05,
+          "stimulated": 0.004217488536789326,
+          "inverse": 0.00417082161402345,
+          "stable_net": 0.00010245983368906527,
+          "net_over_gross": 0.012133891893546031,
+          "stimulated_over_inverse": 1.011188904030076
+        },
+        {
+          "q_lower": 0.01,
+          "q_upper": 0.1,
+          "event_count": 8176,
+          "spontaneous": 0.0008428890531841763,
+          "stimulated": 0.00151114585258815,
+          "inverse": 0.0015396039431023914,
+          "stable_net": 0.000814430962669935,
+          "net_over_gross": 0.2091696210873049,
+          "stimulated_over_inverse": 0.9815159667252497
+        },
+        {
+          "q_lower": 0.1,
+          "q_upper": null,
+          "event_count": 30642,
+          "spontaneous": 0.01056280868228409,
+          "stimulated": 0.00012374234010701897,
+          "inverse": 0.00016136606843638362,
+          "stable_net": 0.010525184953954724,
+          "net_over_gross": 0.9702493912729427,
+          "stimulated_over_inverse": 0.7668423808429261
+        }
+      ]
+    },
+    {
+      "family": "qE2",
+      "tGamma": 0.02,
+      "source_sha256": "b64aca07d61b38a08c937eba8a39256e1c4dd2588b14802faae89968cf4ae39d",
+      "all": {
+        "event_count": 45598,
+        "spontaneous": 0.01135723597436131,
+        "stimulated": 176.86065841982625,
+        "inverse": 175.96769840045783,
+        "stable_net": 0.9043172553427866,
+        "net_over_gross": 0.0025629690177069978,
+        "stimulated_over_inverse": 1.0050745678183293
+      },
+      "physics_q_bands": [
+        {
+          "q_lower": 0.0,
+          "q_upper": 0.001,
+          "event_count": 1682,
+          "spontaneous": 3.8185018403757176e-07,
+          "stimulated": 98.8356868917475,
+          "inverse": 98.32308569821896,
+          "stable_net": 0.5126015753787329,
+          "net_over_gross": 0.002599943018777095,
+          "stimulated_over_inverse": 1.0052134368026433
+        },
+        {
+          "q_lower": 0.001,
+          "q_upper": 0.003,
+          "event_count": 2130,
+          "spontaneous": 8.554252962304562e-06,
+          "stimulated": 78.00773394784261,
+          "inverse": 77.62725714580678,
+          "stable_net": 0.3804853562887821,
+          "net_over_gross": 0.002444728738070262,
+          "stimulated_over_inverse": 1.0049013299712648
+        },
+        {
+          "q_lower": 0.003,
+          "q_upper": 0.01,
+          "event_count": 2968,
+          "spontaneous": 5.574737086502473e-05,
+          "stimulated": 0.014090622388796761,
+          "inverse": 0.014037866695821192,
+          "stable_net": 0.00010850306384059385,
+          "net_over_gross": 0.0038497783685562856,
+          "stimulated_over_inverse": 1.003758099013098
+        },
+        {
+          "q_lower": 0.01,
+          "q_upper": 0.1,
+          "event_count": 8176,
+          "spontaneous": 0.0008383110981334394,
+          "stimulated": 0.0029048715599641357,
+          "inverse": 0.002994342182323085,
+          "stable_net": 0.0007488404757744907,
+          "net_over_gross": 0.1111447443253859,
+          "stimulated_over_inverse": 0.9701201075524588
+        },
+        {
+          "q_lower": 0.1,
+          "q_upper": null,
+          "event_count": 30642,
+          "spontaneous": 0.010454241402216503,
+          "stimulated": 0.00024208628736285947,
+          "inverse": 0.0003233475539227519,
+          "stable_net": 0.010372980135656611,
+          "net_over_gross": 0.9413145039617355,
+          "stimulated_over_inverse": 0.7486875481998981
+        }
+      ]
+    },
+    {
+      "family": "split240",
+      "tGamma": 0.01,
+      "source_sha256": "b2224f0fa2cd859ae5afd7635aff48292dac77af9dd21234445392ee6b118b21",
+      "all": {
+        "event_count": 57600,
+        "spontaneous": 0.011470490327763152,
+        "stimulated": 0.27566634704194315,
+        "inverse": 0.2679035962692658,
+        "stable_net": 0.01923324110044054,
+        "net_over_gross": 0.034651963955748245,
+        "stimulated_over_inverse": 1.0289759110395633
+      },
+      "physics_q_bands": [
+        {
+          "q_lower": 0.0,
+          "q_upper": 0.001,
+          "event_count": 1440,
+          "spontaneous": 3.8355542079422154e-07,
+          "stimulated": 0.1006618073072177,
+          "inverse": 0.0973064958492658,
+          "stable_net": 0.0033556950133726724,
+          "net_over_gross": 0.016950635320706436,
+          "stimulated_over_inverse": 1.03448188559939
+        },
+        {
+          "q_lower": 0.001,
+          "q_upper": 0.003,
+          "event_count": 3139,
+          "spontaneous": 8.551960546310328e-06,
+          "stimulated": 0.16914849666206877,
+          "inverse": 0.16472162471752066,
+          "stable_net": 0.004435423905094417,
+          "net_over_gross": 0.013284537945242975,
+          "stimulated_over_inverse": 1.0268748681427815
+        },
+        {
+          "q_lower": 0.003,
+          "q_upper": 0.01,
+          "event_count": 5812,
+          "spontaneous": 5.5751113069045604e-05,
+          "stimulated": 0.004220409664912635,
+          "inverse": 0.004173737487043615,
+          "stable_net": 0.00010242329093806646,
+          "net_over_gross": 0.012121245454753397,
+          "stimulated_over_inverse": 1.0111823462816967
+        },
+        {
+          "q_lower": 0.01,
+          "q_upper": 0.1,
+          "event_count": 13297,
+          "spontaneous": 0.0008433159461239991,
+          "stimulated": 0.001511958278919641,
+          "inverse": 0.0015404335574956383,
+          "stable_net": 0.0008148406675480014,
+          "net_over_gross": 0.20916370349956706,
+          "stimulated_over_inverse": 0.9815147635304108
+        },
+        {
+          "q_lower": 0.1,
+          "q_upper": null,
+          "event_count": 33912,
+          "spontaneous": 0.010562487752603001,
+          "stimulated": 0.00012367512882444383,
+          "inverse": 0.00016130465794006316,
+          "stable_net": 0.010524858223487381,
+          "net_over_gross": 0.9702594808687544,
+          "stimulated_over_inverse": 0.7667176534381199
+        }
+      ]
+    },
+    {
+      "family": "split240",
+      "tGamma": 0.02,
+      "source_sha256": "a62af91e8e3c222cdec2ee461cee050c5854250040a7b220b36594b1df1f21a1",
+      "all": {
+        "event_count": 57600,
+        "spontaneous": 0.011357244750052717,
+        "stimulated": 177.0058668643603,
+        "inverse": 176.11356346679162,
+        "stable_net": 0.9036606423187217,
+        "net_over_gross": 0.0025589970461708574,
+        "stimulated_over_inverse": 1.0050666364361933
+      },
+      "physics_q_bands": [
+        {
+          "q_lower": 0.0,
+          "q_upper": 0.001,
+          "event_count": 1440,
+          "spontaneous": 3.8331452274300433e-07,
+          "stimulated": 99.59448373830209,
+          "inverse": 99.07762120868405,
+          "stable_net": 0.516862912932536,
+          "net_over_gross": 0.002601587737106977,
+          "stimulated_over_inverse": 1.005216743431187
+        },
+        {
+          "q_lower": 0.001,
+          "q_upper": 0.003,
+          "event_count": 3139,
+          "spontaneous": 8.546261594955598e-06,
+          "stimulated": 77.39412071168375,
+          "inverse": 77.01856203746469,
+          "stable_net": 0.3755672204806506,
+          "net_over_gross": 0.002432230261191066,
+          "stimulated_over_inverse": 1.0048762098938744
+        },
+        {
+          "q_lower": 0.003,
+          "q_upper": 0.01,
+          "event_count": 5812,
+          "spontaneous": 5.5705836424435324e-05,
+          "stimulated": 0.014114085992728787,
+          "inverse": 0.014061086616334092,
+          "stable_net": 0.00010870521281912839,
+          "net_over_gross": 0.003850578473108223,
+          "stimulated_over_inverse": 1.003769223378023
+        },
+        {
+          "q_lower": 0.01,
+          "q_upper": 0.1,
+          "event_count": 13297,
+          "spontaneous": 0.0008387584928915811,
+          "stimulated": 0.0029063821786870334,
+          "inverse": 0.0029958954411293355,
+          "stable_net": 0.0007492452304492791,
+          "net_over_gross": 0.11114689462007626,
+          "stimulated_over_inverse": 0.9701213663155884
+        },
+        {
+          "q_lower": 0.1,
+          "q_upper": null,
+          "event_count": 33912,
+          "spontaneous": 0.010453850844619002,
+          "stimulated": 0.0002419462030551711,
+          "inverse": 0.00032323858540732564,
+          "stable_net": 0.010372558462266847,
+          "net_over_gross": 0.9413308757370936,
+          "stimulated_over_inverse": 0.7485065644322295
+        }
+      ]
+    }
+  ]
+}
