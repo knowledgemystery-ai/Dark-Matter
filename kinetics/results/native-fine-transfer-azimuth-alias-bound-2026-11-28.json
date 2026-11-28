@@ -1,0 +1,81 @@
+{
+  "grid": "native fine",
+  "k": 0.0015,
+  "omega": 0.0023041975951177784,
+  "daughter_mass": 0.003,
+  "charged_propagator_common_amplitude_over_center_upper": "30800/45929",
+  "fourier_radius_parameter_upper": "77/200",
+  "conservative_propagator_ratio_limits": [
+    0.6509884167538268,
+    0.6675382397562578
+  ],
+  "degree_upper_bound": 8,
+  "rows": [
+    {
+      "azimuth_order": 18,
+      "upper_relative_alias_bound": 2.485124988639459,
+      "certifies_azimuth_below_3e_minus_5": false
+    },
+    {
+      "azimuth_order": 20,
+      "upper_relative_alias_bound": 0.5524035628704443,
+      "certifies_azimuth_below_3e_minus_5": false
+    },
+    {
+      "azimuth_order": 22,
+      "upper_relative_alias_bound": 0.11723208320293428,
+      "certifies_azimuth_below_3e_minus_5": false
+    },
+    {
+      "azimuth_order": 24,
+      "upper_relative_alias_bound": 0.02396840597411611,
+      "certifies_azimuth_below_3e_minus_5": false
+    },
+    {
+      "azimuth_order": 26,
+      "upper_relative_alias_bound": 0.004753165052234126,
+      "certifies_azimuth_below_3e_minus_5": false
+    },
+    {
+      "azimuth_order": 28,
+      "upper_relative_alias_bound": 0.0009190078389058561,
+      "certifies_azimuth_below_3e_minus_5": false
+    },
+    {
+      "azimuth_order": 30,
+      "upper_relative_alias_bound": 0.00017393223893349984,
+      "certifies_azimuth_below_3e_minus_5": false
+    },
+    {
+      "azimuth_order": 32,
+      "upper_relative_alias_bound": 3.232409418093558e-05,
+      "certifies_azimuth_below_3e_minus_5": false
+    },
+    {
+      "azimuth_order": 34,
+      "upper_relative_alias_bound": 5.9134955794260215e-06,
+      "certifies_azimuth_below_3e_minus_5": true
+    },
+    {
+      "azimuth_order": 36,
+      "upper_relative_alias_bound": 1.067120348355502e-06,
+      "certifies_azimuth_below_3e_minus_5": true
+    },
+    {
+      "azimuth_order": 40,
+      "upper_relative_alias_bound": 3.356360637868271e-08,
+      "certifies_azimuth_below_3e_minus_5": true
+    },
+    {
+      "azimuth_order": 48,
+      "upper_relative_alias_bound": 2.982706402905765e-11,
+      "certifies_azimuth_below_3e_minus_5": true
+    }
+  ],
+  "first_recorded_order_below_3e_minus_5": 34,
+  "anchor_archive_hashes": [
+    "78ec6d29b51e7a6acc5a941349d1192a2236878eeb0dbe2116e74fce51a10d90",
+    "2aabd21da569656ff9768ff0fdae728d6181e93de451333d7428cc5934088790"
+  ],
+  "scope": "Exact-arithmetic azimuth midpoint truncation only for this pole, relative to a nonnegative angular kernel mean. Not a bound for floating error, signed net, radial/cosine/q quadrature, or a full bridge result."
+}
