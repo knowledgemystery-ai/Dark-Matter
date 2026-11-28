@@ -42,7 +42,7 @@ def ledgers(A,B,r,n,pattern):
         yield j,a,k,c-a
 
 
-def signed(root,below,middle,core):
+def signed(root,below,middle,core,exact_bin_sink=None):
     old=prior(root)
     q=[old['central_q'],[5e-6,8e-6],old['upper_q']]
     n=F(old['held_occupation'])
@@ -82,6 +82,7 @@ def signed(root,below,middle,core):
     checks=[]
     used=set()
     counts=[]
+    bin_rows=[]
     for i,span in enumerate(q):
         amount=[]
         for j,k in enumerate(LEVELS):
@@ -92,9 +93,23 @@ def signed(root,below,middle,core):
             I=list(map(int,address(e,xa)));used.update(I);amount.append(len(I))
             r=reflect(e,I)
             s=1 if k!=2 and i!=2 else -1
-            for type_,a_s,k_s,c_s in ledgers(*(np.array([z['coeff'] for z in p]) for p in (a,b)),r,n,s):
-                checks.append((dict(level=k,moment=type_,q=span,required_sign=s),a_s,k_s,c_s))
+            A,B=(np.array([z['coeff'] for z in p]) for p in (a,b))
+            for type_,a_s,k_s,c_s in ledgers(A,B,r,n,s):
+                label=dict(level=k,moment=type_,q=span,required_sign=s)
+                checks.append((label,a_s,k_s,c_s))
+                if exact_bin_sink is not None:
+                    held_grad=(np.minimum(A,B) if s>0 else np.maximum(A,B))[:,type_,2]
+                    g={}
+                    for index,d in zip(I,held_grad,strict=True):
+                        g[index]=g.get(index,F(0))+s*n*F(d)
+                    if sum(g.values())!=a_s:
+                        raise ArithmeticError('Exact per-bin anchor coefficients fail to reclose')
+                    if sum(g[i]*w for i,w in dict(zip(I,r,strict=True)).items())!=k_s:
+                        raise ArithmeticError('Exact per-bin slope coefficients fail to reclose')
+                    bin_rows.append((label,g,a_s+c_s))
         counts.append(amount)
+    if exact_bin_sink is not None:
+        exact_bin_sink([(i,F(float(e[i])),F(float(e[i+1]))) for i in sorted(used)],bin_rows)
     extra=[(dict(positive_scalar_bin_index=i),F(1),w,F(0)) for i,w in zip(sorted(used),reflect(e,sorted(used)),strict=True)]
     both=[]
     for js in ((0,),(0,1,2)):
