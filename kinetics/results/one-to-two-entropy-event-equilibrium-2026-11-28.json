@@ -1,0 +1,80 @@
+[
+  {
+    "grid_index": 0,
+    "original_grid": [
+      100,
+      140,
+      72
+    ],
+    "original_event_count_relative_gross_residual": 0.5988787862704883,
+    "redistributed_original_event_count_relative_gross_residual": 0.5988787862704883,
+    "entropy_event_count_relative_gross_residual": 2.8307071074892414e-15,
+    "original_thermal_total_positive_net_per_T3": 0.0,
+    "original_thermal_total_negative_net_per_T3": -0.0004727694541331248,
+    "entropy_thermal_total_signed_net_per_T3": 4.1954537531862557e-19,
+    "original_absolute_relative_energy_defect": 0.0689700946631014,
+    "entropy_full_gate": {
+      "common_T_all_events_max_relative_gross_residual": 2.8307071074892414e-15,
+      "physical_boundary_min_scalar_empty": 0.0,
+      "physical_boundary_min_fermion_empty": 0.0,
+      "physical_boundary_max_fermion_full": 0.0,
+      "random_fixture_paired_checks": {
+        "relative_gross_energy_defect": 0.0,
+        "relative_gross_paired_count_defect": 2.0957727203076556e-16,
+        "blocked_mixed_fermion_stencils": 3366
+      }
+    }
+  },
+  {
+    "grid_index": 1,
+    "original_grid": [
+      150,
+      180,
+      96
+    ],
+    "original_event_count_relative_gross_residual": 0.3187870336396265,
+    "redistributed_original_event_count_relative_gross_residual": 0.31878703363962657,
+    "entropy_event_count_relative_gross_residual": 2.8034744834856002e-15,
+    "original_thermal_total_positive_net_per_T3": 0.0,
+    "original_thermal_total_negative_net_per_T3": -0.00021028451394210438,
+    "entropy_thermal_total_signed_net_per_T3": -2.1220968896094584e-18,
+    "original_absolute_relative_energy_defect": 0.046080824097836384,
+    "entropy_full_gate": {
+      "common_T_all_events_max_relative_gross_residual": 2.8034744834856002e-15,
+      "physical_boundary_min_scalar_empty": 0.0,
+      "physical_boundary_min_fermion_empty": 0.0,
+      "physical_boundary_max_fermion_full": 0.0,
+      "random_fixture_paired_checks": {
+        "relative_gross_energy_defect": 0.0,
+        "relative_gross_paired_count_defect": 2.1132339976190842e-16,
+        "blocked_mixed_fermion_stencils": 5833
+      }
+    }
+  },
+  {
+    "grid_index": 2,
+    "original_grid": [
+      180,
+      240,
+      120
+    ],
+    "original_event_count_relative_gross_residual": 0.25040706928252904,
+    "redistributed_original_event_count_relative_gross_residual": 0.25040706928252904,
+    "entropy_event_count_relative_gross_residual": 2.7988561706108937e-15,
+    "original_thermal_total_positive_net_per_T3": 0.0,
+    "original_thermal_total_negative_net_per_T3": -0.00014587348663946395,
+    "entropy_thermal_total_signed_net_per_T3": -2.1495653410170018e-19,
+    "original_absolute_relative_energy_defect": 0.03834691236996747,
+    "entropy_full_gate": {
+      "common_T_all_events_max_relative_gross_residual": 2.7988561706108937e-15,
+      "physical_boundary_min_scalar_empty": 0.0,
+      "physical_boundary_min_fermion_empty": 0.0,
+      "physical_boundary_max_fermion_full": 0.0,
+      "random_fixture_paired_checks": {
+        "relative_gross_energy_defect": 0.0,
+        "relative_gross_paired_count_defect": 0.0,
+        "blocked_mixed_fermion_stencils": 9318
+      }
+    }
+  }
+]
