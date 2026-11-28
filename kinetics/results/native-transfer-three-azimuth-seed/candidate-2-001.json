@@ -1,0 +1,43 @@
+{
+  "panel": 1,
+  "limits": [
+    0.0015674614943771024,
+    0.0016314750444362837
+  ],
+  "effective_azimuth": 34,
+  "candidate": "quadratic-three-node",
+  "outer_rule": [
+    6,
+    12,
+    12
+  ],
+  "coefficient_hash": "08e198a2d8015394fed2098364abfad2bd7c68e0ec981f080a00708d3b87704c",
+  "exact_canary_hashes": [
+    "3b8de3988e675316a7e38ed7dcbd7505c8d687f275788cd57db1b04b2435a04d",
+    "10232147177460d7b76518bb6a9becc5f14286bee101353fd4dae2e1d5879a06",
+    "bad53b31ce93e86e683bf1a8ff4db990c4871423cb889e55a8b335406bee3566",
+    "4a180e7043624623d4877c56142c888c39dd28b8e0ca55caad58302541eabfc7",
+    "a75f465418f2651b010ec584e0548e5893aa93187250e24ca463d1c7d86348e0",
+    "d62911ce3cb7acd217eca239bc302f1ff26cf4b66289f9d82123efcae6010132"
+  ],
+  "runner_sha256": "dceb198f566c263af3d499e14d6f47ecbd2014a24c4f3a179bbe8dbd2b19b069",
+  "candidate_kernel_sha256": "b8b20779675fab52843c922fc41d25f35b41c0c4724d544dbe8bddec88bbff59",
+  "maximum_angular_defect": 2.042810365310288e-14,
+  "number_scalar_energy_and_centered_coefficients": [
+    [
+      0.00012151741956834779,
+      1.2998794673098506e-05,
+      0.0001085186248952492
+    ],
+    [
+      2.2148824549377504e-07,
+      2.368586511917256e-08,
+      1.9780238037460235e-07
+    ],
+    [
+      1.1551825807880722e-07,
+      1.2350189025892525e-08,
+      1.0316806905291462e-07
+    ]
+  ]
+}

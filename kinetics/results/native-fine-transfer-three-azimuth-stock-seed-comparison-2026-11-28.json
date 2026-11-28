@@ -1,0 +1,25 @@
+{
+  "comparisons": [
+    {
+      "panel": 0,
+      "q": [
+        0.0015,
+        0.0015674614943771024
+      ],
+      "max_moment_difference": 3.787933279004721e-11,
+      "max_charged_difference": 3.756743004481394e-11,
+      "passes_local_unchanged_tolerance": true
+    },
+    {
+      "panel": 1,
+      "q": [
+        0.0015674614943771024,
+        0.0016314750444362837
+      ],
+      "max_moment_difference": 6.397586068665494e-11,
+      "max_charged_difference": 6.352729983558704e-11,
+      "passes_local_unchanged_tolerance": true
+    }
+  ],
+  "scope": "Only explicitly completed stock/candidate panels; changes both evaluator and azimuth order (24 to 34), no inference on whole bridge."
+}
