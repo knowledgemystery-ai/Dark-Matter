@@ -1,0 +1,27 @@
+{
+  "exact_prior_bracket": [
+    "1804672980072959/147573952589676412928",
+    "3617491936357765/295147905179352825856"
+  ],
+  "inner_q": [
+    1.2250375308099206e-05,
+    1.2253825263218698e-05
+  ],
+  "same_bin_positive_donor": "798419076407985/1048576",
+  "expected_profile_target": "781647249841617/302231454903657293676544",
+  "angular_meshes": [
+    [
+      10,
+      16,
+      24
+    ],
+    [
+      14,
+      22,
+      36
+    ]
+  ],
+  "frozen_probe_source_sha256": "1b11f7a14524fdf2a4f228a15e46d16c9b0f051fbd166f9988829bf0c5ba8008",
+  "input_pair_sha256": "df37d0b723da9cefb2b1426895f615b3601df6e27de6ef666dc7cabea1ac6e8c",
+  "scope": "Two new prespecified numerical abscissas only, not interpolation as proof of a physical root."
+}

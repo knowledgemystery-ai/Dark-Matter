@@ -1,0 +1,42 @@
+{
+  "accepted": true,
+  "points": [
+    {
+      "side": "left",
+      "q": 1.2250375308099206e-05,
+      "thresholds": [
+        2.5861267040788808e-09,
+        2.58612670407885e-09
+      ],
+      "exact_signed_bounds": [
+        "182065611434856282645361377223756393661217/12259964326927110866866776217202473468949912977468817408",
+        "45516403188269565498288416875902930878841/3064991081731777716716694054300618367237478244367204352"
+      ],
+      "observed_gross_max_relative_difference": 1.8547022850842638e-13,
+      "sign": 1,
+      "passes_fixed_angle_component_gate": true,
+      "exact_input_sha256": "2b0fa24b6138f8b8a4baef6f3da46b0a1ed1a8efcaa38774aef3122041f127af"
+    },
+    {
+      "side": "right",
+      "q": 1.2253825263218698e-05,
+      "thresholds": [
+        2.586379761252776e-09,
+        2.586379761252751e-09
+      ],
+      "exact_signed_bounds": [
+        "-180594992549620247607294360019675534196301/12259964326927110866866776217202473468949912977468817408",
+        "-90297495966209121769710277634849149833441/6129982163463555433433388108601236734474956488734408704"
+      ],
+      "observed_gross_max_relative_difference": 8.802190739713539e-14,
+      "sign": -1,
+      "passes_fixed_angle_component_gate": true,
+      "exact_input_sha256": "040f6590c6e5f167eea60f96f1facee4963ecdd9e462480a26e4ab8a3bbaf2c5"
+    }
+  ],
+  "exact_previous_width": "8145976211847/295147905179352825856",
+  "exact_candidate_width": "1018247026481/295147905179352825856",
+  "width_reduction": 7.999999999999018,
+  "plan_sha256": "1aed6b382cdad6d1b5828eeb0bf4b21187a73e0518d1f4e605989b2784970117",
+  "scope": "Four actual angular evaluations at two fixed proposed q values in one finite scalar bin. Exact sampled sign evidence only; no uniqueness, continuity, or continuum error inference."
+}
