@@ -1,0 +1,91 @@
+{
+  "root_occupation": "1/100000000",
+  "scope": "Complete native fine candidate, azimuth truncation only; no floating, radial, cosine, scalar-q, support-tail, or physical uncertainty bounded.",
+  "receipt_sha256": "0d4668518eec195dc1b2990e1a6e58245be26c5c6ab5560d076ba6be9fa07277",
+  "signed_ledger_by_candidate_order": [
+    {
+      "charge_gross_forward": {
+        "estimate": -3.291674615420235e-05,
+        "azimuth_only_interval": [
+          -3.291674728629175e-05,
+          -3.291674502211303e-05
+        ],
+        "upper_absolute_error": 1.1320893912147273e-12,
+        "upper_relative_error_to_exact_signed_value": 3.439250723162952e-08,
+        "sign_from_bound": -1
+      },
+      "charge_gross_inverse": {
+        "estimate": -9.133461143323764e-08,
+        "azimuth_only_interval": [
+          -9.1334616544792e-08,
+          -9.133460632168348e-08
+        ],
+        "upper_absolute_error": 5.111554355321582e-15,
+        "upper_relative_error_to_exact_signed_value": 5.5965143565830014e-08,
+        "sign_from_bound": -1
+      },
+      "charge_slope": {
+        "estimate": -3.282541154276911e-05,
+        "azimuth_only_interval": [
+          -3.282541267997006e-05,
+          -3.282541040556823e-05
+        ],
+        "upper_absolute_error": 1.1372009453642692e-12,
+        "upper_relative_error_to_exact_signed_value": 3.4643921623943005e-08,
+        "sign_from_bound": -1
+      },
+      "charge_held_net": {
+        "estimate": 9.133428317912221e-08,
+        "azimuth_only_interval": [
+          9.133427806755668e-08,
+          9.133428829068796e-08
+        ],
+        "upper_absolute_error": 5.111565727330296e-15,
+        "upper_relative_error_to_exact_signed_value": 5.596546921353508e-08,
+        "sign_from_bound": 1
+      }
+    },
+    {
+      "charge_gross_forward": {
+        "estimate": -3.291674615338285e-05,
+        "azimuth_only_interval": [
+          -3.2916747285472246e-05,
+          -3.2916745021293527e-05
+        ],
+        "upper_absolute_error": 1.1320893911871969e-12,
+        "upper_relative_error_to_exact_signed_value": 3.439250723164939e-08,
+        "sign_from_bound": -1
+      },
+      "charge_gross_inverse": {
+        "estimate": -9.13346114354705e-08,
+        "azimuth_only_interval": [
+          -9.133461654702486e-08,
+          -9.133460632391633e-08
+        ],
+        "upper_absolute_error": 5.111554355397076e-15,
+        "upper_relative_error_to_exact_signed_value": 5.59651435652884e-08,
+        "sign_from_bound": -1
+      },
+      "charge_slope": {
+        "estimate": -3.2825411541947376e-05,
+        "azimuth_only_interval": [
+          -3.282541267914833e-05,
+          -3.28254104047465e-05
+        ],
+        "upper_absolute_error": 1.1372009453368143e-12,
+        "upper_relative_error_to_exact_signed_value": 3.464392162397387e-08,
+        "sign_from_bound": -1
+      },
+      "charge_held_net": {
+        "estimate": 9.133428318135507e-08,
+        "azimuth_only_interval": [
+          9.133427806978954e-08,
+          9.133428829292082e-08
+        ],
+        "upper_absolute_error": 5.11156572740579e-15,
+        "upper_relative_error_to_exact_signed_value": 5.596546921299345e-08,
+        "sign_from_bound": 1
+      }
+    }
+  ]
+}
