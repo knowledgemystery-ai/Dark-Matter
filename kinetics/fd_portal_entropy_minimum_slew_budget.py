@@ -15,7 +15,7 @@ from fd_portal_entropy_finite_rank_threshold import (
 
 from fd_portal_entropy_minimum_slew_certificate import solve,AREA_MULTIPLIER
 
-def integrate(eos,root):
+def integrate(eos,root,settings=None):
     names=('direct-expansion-096-120','entropy-short-tangent-windows','entropy-finite-gain-budget',
            'entropy-finite-rank-threshold','entropy-finite-sided-threshold','entropy-sided-clock-budget')
     sources=[(root/f'fd-portal-{k}-{DATE}.json').read_bytes() for k in names]
@@ -39,7 +39,12 @@ def integrate(eos,root):
     path=local_path(P,init)
     Q=np.asarray(T['rebased_fractional_columns'])
     out=[]
-    for (n,e,k),old,old_sides,previous,unrestricted in zip(((4,4e-5,3),(6,2e-5,6)),C['rows'],S['rows'],W['rows'],free['rows'],strict=True):
+    if settings is None:
+        settings=[(0,4,4e-5,3),(1,6,2e-5,6)]
+    for i0,n,e,k in settings:
+        old=C['rows'][i0]
+        old_sides=S['rows'][i0]
+        unrestricted=free['rows'][i0]
         F=dense(P,path,K,Q,n,e)
         M=F(a)
         X=sym(M.T@matrix(P,path(a))[0]@M)
