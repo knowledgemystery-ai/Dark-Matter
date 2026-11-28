@@ -1,0 +1,97 @@
+{
+  "q": [
+    3e-06,
+    5e-06
+  ],
+  "checked_mesh": [
+    [
+      4,
+      6,
+      10,
+      18
+    ],
+    [
+      8,
+      10,
+      16,
+      24
+    ]
+  ],
+  "panels": 34,
+  "coefficient_fields": [
+    "forward",
+    "inverse",
+    "slope"
+  ],
+  "row_fields": [
+    "number",
+    "energy",
+    "centered_energy"
+  ],
+  "d8_ledger": [
+    [
+      6.170126828538639e-09,
+      1.2349507827887426e-17,
+      6.170126816189131e-09
+    ],
+    [
+      5.3106553064636394e-12,
+      1.0629276176053904e-20,
+      5.310655295834363e-12
+    ],
+    [
+      6.061722613714685e-17,
+      1.2178296520366038e-25,
+      6.061722601536387e-17
+    ]
+  ],
+  "d8_max_mesh_relative_difference": 6.206146707654625e-14,
+  "d8_number_neutral": 2.0014998387853038e-09,
+  "d8_over_d4_forward": [
+    0.19854990538929174,
+    0.21177000445888974
+  ],
+  "d8_over_d4_inverse": [
+    0.17245597148850564,
+    0.18366691204796828
+  ],
+  "held_photon_occupation": 2.586253803697513e-09,
+  "d8_conditional_net_relative_to_inverse": 0.2921578875904842,
+  "observed_two_mesh_d8_over_d4_forward": [
+    0.19854990538928405,
+    0.21177000445888974
+  ],
+  "observed_two_mesh_d8_over_d4_inverse": [
+    0.17245597148849512,
+    0.18366691204796828
+  ],
+  "observed_two_mesh_gross_order_vs_d4": [
+    -1,
+    -1
+  ],
+  "d8_number_neutral_both_meshes": [
+    2.001499838785259e-09,
+    2.0014998387853038e-09
+  ],
+  "d8_conditional_net_both_meshes": [
+    3.6080061197778755e-18,
+    3.60800611977774e-18
+  ],
+  "d8_conditional_net_box_from_observed_coefficients": [
+    3.6080061197771205e-18,
+    3.608006119778495e-18
+  ],
+  "d8_conditional_net_sign_from_observed_coefficients": 1,
+  "d4_conditional_net_interval": [
+    3.743414332493514e-18,
+    1.3131682577549424e-17
+  ],
+  "d4_conditional_net_sign": 1,
+  "state_digest_uncompressed": "3fdf9924e6bce5ddbc382eb86ec5a7f1b87820af21519edacae7ea530112d2ed",
+  "subband_sha256": "6a5b61404351598840849795d1c9df36a5a8f14b6ec9264d7bc6c4fe223855c1",
+  "raw_uncompressed_sha256": [
+    "edebb18b2b7285928a75891c33a40ebbe7c4369699aa00fc608c0ea2c52d8e02",
+    "b9c6b2aa940d0dbbf8fcf4bae102245e37f74d88ec8b7e3b9494483ebf236c6c"
+  ],
+  "scope": "Held native D8 band [3e-6,5e-6] and D4 panel enclosure, paired-mesh variation and coefficient boxes describe observed numerical variation, not an error bound on the continuum or complete D8 area."
+}
