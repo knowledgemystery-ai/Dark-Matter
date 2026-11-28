@@ -33,7 +33,7 @@ def bits(series):
                      zip(s[:-1],s[1:],strict=True)) if a!=b])
 
 
-def analyze(A,n):
+def analyze(A,n,profile_fn=profile):
     q,T,W=map(list,zip(*sorted(A),strict=True))
     if min(W)<=0 or any(a>=b or c>=d for a,b,c,d in zip(q[:-1],q[1:],T[:-1],T[1:],strict=True)):
         raise ArithmeticError('Expected strictly ordered original observed threshold and positive kernels')
@@ -45,7 +45,7 @@ def analyze(A,n):
     L=[max(0,1-a/n) for a in T]
     R=[max(0,a/n-1) for a in T]
     amp,i,j=min((max(L[i],R[j]),i,j) for i in range(len(T)) for j in range(i+1,len(T)))
-    d=[profile(q0) for q0 in q]
+    d=[profile_fn(q0) for q0 in q]
     sw=bits([n*(1+x)-t for x,t in zip(d,T,strict=True)])
     if max(map(abs,d))>TUBE or len(sw['changes'])!=3:
         raise ArithmeticError('The common bounded smooth sample counterexample did not replay')
@@ -62,7 +62,7 @@ def analyze(A,n):
                 smallest_exact_threshold_secant=str(slope),smallest_threshold_secant_display=float(slope))
 
 
-def run(root,signed):
+def run(root,signed,profile_fn=profile):
     a=signed.read_bytes()
     if digest(a)!=SIGNED_SHA:
         raise ArithmeticError('Require the originally published complete sign receipt')
@@ -89,7 +89,7 @@ def run(root,signed):
                 a,d,s=map(F,y['angle']); h=F(f[address(edges,[c['bounds']])[0]])
                 q=F(c['q']); W=F(c['weight'])*q*q*(a+h*s)/F(hypot(c['q'],C['scalar_mass']))
                 rows.append((q,h*d/(a+h*s),W))
-            x=analyze(rows,n)
+            x=analyze(rows,n,profile_fn)
             z0=z['meshes'][m-1]
             if x['original']['counts']!=z0['counts'] or abs(x['old_net']/z0['observed_number_sum']-1)>4e-13:
                 raise ArithmeticError('Independent algebra must close the original archived signed number')

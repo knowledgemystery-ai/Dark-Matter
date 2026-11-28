@@ -1,0 +1,47 @@
+{
+  "scope": "Exact geometric q^2 dq occupation balance of a common held smooth perturbation over the previously accepted upper aperture only; no evolution, physical or continuum inference.",
+  "original_profile_sha256": "68f9963572b7aa2bc65fe1c0968c759e2636f6ceee160a67fba6362725241234",
+  "shared_bump_knots": [
+    [
+      "33/2500000",
+      "0"
+    ],
+    [
+      "27/2000000",
+      "1"
+    ],
+    [
+      "69/5000000",
+      "0"
+    ]
+  ],
+  "fractional_bump_height": "-17647420305893911915841158114795993041146678924560546875/23834939926980150195379971913597410340242656417060497049780224",
+  "fractional_bump_height_display": -7.404012915475307e-07,
+  "relative_amplitude_cap": "1/1000",
+  "original_geometric_q2_change_per_n0": "8327097627602856561479276195121145439601039/205688069665150755269371147819668813122841983204197482918576128000",
+  "balanced_net_geometric_q2_change_per_n0": "0",
+  "by_mesh": [
+    {
+      "mesh": 1,
+      "original_net": -5.69007352964835e-24,
+      "unconstrained_witness_net": -5.6900170064086585e-24,
+      "conserved_witness_net": -5.690036820716622e-24,
+      "switches": [
+        76,
+        77,
+        78
+      ]
+    },
+    {
+      "mesh": 2,
+      "original_net": -5.690073529648575e-24,
+      "unconstrained_witness_net": -5.69003337034591e-24,
+      "conserved_witness_net": -5.6900531331072155e-24,
+      "switches": [
+        154,
+        155,
+        156
+      ]
+    }
+  ]
+}
