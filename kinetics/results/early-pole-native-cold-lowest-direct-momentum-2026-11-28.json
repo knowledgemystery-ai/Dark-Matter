@@ -1,0 +1,152 @@
+{
+  "q": [
+    1e-06,
+    3e-06
+  ],
+  "by_mesh": [
+    {
+      "D2_then_D4": [
+        [
+          {
+            "prior": [
+              2.6705183130572356e-06,
+              2.6815604029256694e-06
+            ],
+            "refined": [
+              2.6777226347265823e-06,
+              2.6780224297372494e-06
+            ],
+            "old_total_interval_width": 1.1042089868433135e-08,
+            "chosen_panel_width_share": 0.9728497947593211
+          },
+          {
+            "prior": [
+              2.671098518383704e-06,
+              2.682147209840845e-06
+            ],
+            "refined": [
+              2.6783086890685626e-06,
+              2.6786072375248563e-06
+            ],
+            "old_total_interval_width": 1.1048691457141512e-08,
+            "chosen_panel_width_share": 0.9729788407076089
+          }
+        ],
+        [
+          {
+            "prior": [
+              2.67864213062306e-06,
+              2.680359841953015e-06
+            ],
+            "refined": [
+              2.67864213062306e-06,
+              2.680359841953015e-06
+            ],
+            "old_total_interval_width": 1.7177113299549794e-09,
+            "chosen_panel_width_share": null
+          },
+          {
+            "prior": [
+              2.6794392373915745e-06,
+              2.681156886939783e-06
+            ],
+            "refined": [
+              2.6794392373915745e-06,
+              2.681156886939783e-06
+            ],
+            "old_total_interval_width": 1.7176495482082588e-09,
+            "chosen_panel_width_share": null
+          }
+        ]
+      ],
+      "D4_minus_D2_forward_then_inverse": [
+        [
+          6.197008858104715e-10,
+          2.6372072264328267e-09
+        ],
+        [
+          8.319998667181916e-10,
+          2.848197871220423e-09
+        ]
+      ]
+    },
+    {
+      "D2_then_D4": [
+        [
+          {
+            "prior": [
+              2.6705183130572212e-06,
+              2.681560402925655e-06
+            ],
+            "refined": [
+              2.677722634726567e-06,
+              2.678022429737234e-06
+            ],
+            "old_total_interval_width": 1.1042089868433269e-08,
+            "chosen_panel_width_share": 0.9728497947593189
+          },
+          {
+            "prior": [
+              2.671098518384042e-06,
+              2.6821472098411797e-06
+            ],
+            "refined": [
+              2.678308689068599e-06,
+              2.6786072375248923e-06
+            ],
+            "old_total_interval_width": 1.1048691457137902e-08,
+            "chosen_panel_width_share": 0.972978840707598
+          }
+        ],
+        [
+          {
+            "prior": [
+              2.678642130623053e-06,
+              2.6803598419530083e-06
+            ],
+            "refined": [
+              2.678642130623053e-06,
+              2.6803598419530083e-06
+            ],
+            "old_total_interval_width": 1.7177113299549859e-09,
+            "chosen_panel_width_share": null
+          },
+          {
+            "prior": [
+              2.6794392373915664e-06,
+              2.6811568869397745e-06
+            ],
+            "refined": [
+              2.6794392373915664e-06,
+              2.6811568869397745e-06
+            ],
+            "old_total_interval_width": 1.7176495482083055e-09,
+            "chosen_panel_width_share": null
+          }
+        ]
+      ],
+      "D4_minus_D2_forward_then_inverse": [
+        [
+          6.197008858189418e-10,
+          2.637207226441297e-09
+        ],
+        [
+          8.319998666741459e-10,
+          2.8481978711755303e-09
+        ]
+      ]
+    }
+  ],
+  "D4_minus_D2_forward_then_inverse": [
+    [
+      6.197008858104715e-10,
+      2.637207226441297e-09
+    ],
+    [
+      8.319998666741459e-10,
+      2.848197871220423e-09
+    ]
+  ],
+  "max_relative_replay_spread": 3.262945469373335e-13,
+  "scope": "Exact node q moment only for the largest-width D2 child; all other means stay bounded by their archived moments. Two held quadratures, not a continuum error or physical spectrum."
+}
