@@ -1,0 +1,117 @@
+{
+  "normalized_adjacent_variation_caps": [
+    11.21,
+    12.0,
+    14.0,
+    16.0
+  ],
+  "shared_cases": [
+    {
+      "shared_margin_interval": [
+        3.3911849512095554e-08,
+        3.391695903454812e-08
+      ],
+      "both_strict_determinants": [
+        3.004343117622858e-12,
+        1.5207012520074067e-10
+      ],
+      "observed_form_pair_distance_spectral": 1.6527662892162498e-10,
+      "same_suppression": [
+        0.0,
+        0.0005877217491338323,
+        0.8221745345357419,
+        0.4110872672687837,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "view_count": 2,
+      "common_area_ceiling": 1.5485083831599013e-05,
+      "actual_area": 1.5485083830917284e-05,
+      "adjacent_variation_cap": 11.21,
+      "necessary_directions": 3
+    },
+    {
+      "shared_margin_interval": [
+        4.800990969877333e-07,
+        4.80104208262952e-07
+      ],
+      "both_strict_determinants": [
+        3.0043522366269382e-12,
+        1.5207010647582763e-10
+      ],
+      "observed_form_pair_distance_spectral": 1.6527667004277883e-10,
+      "same_suppression": [
+        0.0,
+        0.0,
+        0.7987489716618881,
+        0.44005773481047317,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "view_count": 2,
+      "common_area_ceiling": 1.5485083831599013e-05,
+      "actual_area": 1.5485083830917284e-05,
+      "adjacent_variation_cap": 12.0,
+      "necessary_directions": 3
+    },
+    {
+      "shared_margin_interval": [
+        1.0452858244624755e-06,
+        1.045290935695569e-06
+      ],
+      "both_strict_determinants": [
+        3.0043481700136975e-12,
+        1.52070428998394e-10
+      ],
+      "observed_form_pair_distance_spectral": 1.6527702445677064e-10,
+      "same_suppression": [
+        0.0,
+        0.0,
+        0.7254060158594912,
+        0.5134006906122187,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "view_count": 2,
+      "common_area_ceiling": 1.5485083831599013e-05,
+      "actual_area": 1.5485083830917284e-05,
+      "adjacent_variation_cap": 14.0,
+      "necessary_directions": 3
+    },
+    {
+      "shared_margin_interval": [
+        1.6104725318213645e-06,
+        1.6104776430507542e-06
+      ],
+      "both_strict_determinants": [
+        3.004336890966033e-12,
+        1.520707443080832e-10
+      ],
+      "observed_form_pair_distance_spectral": 1.6527734394866632e-10,
+      "same_suppression": [
+        0.0,
+        0.0,
+        0.6520630600570942,
+        0.5867436464139643,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "view_count": 2,
+      "common_area_ceiling": 1.5485083831599013e-05,
+      "actual_area": 1.5485083830917284e-05,
+      "adjacent_variation_cap": 16.0,
+      "necessary_directions": 3
+    }
+  ],
+  "minimum_reference_sha256": "1408afa26e81f878732a027533910788719b852a4a3d713e17409fc36fb73bca",
+  "matrix_archive_sha256": "828b154cae96ce58bf9d855be8682d002ffc3cd60606d31a6eb5be76e9912342",
+  "scope": "Four exact-input finite held contraction margin tests; no arbitrary waveform, physical control, or continuum-error claim."
+}
