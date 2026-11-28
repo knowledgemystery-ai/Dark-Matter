@@ -1,0 +1,23 @@
+{
+  "scope": "Independent recovery audit of already published fine N34 pair. No repair of missing historical admission modules and no authorization of third production.",
+  "confirmed_fine_pair_sha256": "0d4668518eec195dc1b2990e1a6e58245be26c5c6ab5560d076ba6be9fa07277",
+  "exact_234_panels_and_154_80_sign_partition": true,
+  "archived_meshes": [
+    {
+      "mesh": 1,
+      "records": 234,
+      "archive_sha256": "19cac2721a58c2649a9af23b2690795ff7ce2bb5ce697f4543bb1ce4bdfd6f67"
+    },
+    {
+      "mesh": 2,
+      "records": 234,
+      "archive_sha256": "190421acf926388dbbdbfe1ed05689ca9f40df8d94b150f1399f9b407d4bb66f"
+    }
+  ],
+  "original_gate": 3e-05,
+  "paired_reproduced_maxima": {
+    "max_relative_number_scalar_centered": 2.910488878725181e-11,
+    "max_relative_total_charged": 2.5033567492271488e-11,
+    "max_relative_independent_charged_signs": 2.4761713908443748e-11
+  }
+}
