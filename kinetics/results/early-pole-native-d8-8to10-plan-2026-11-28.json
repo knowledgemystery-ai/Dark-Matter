@@ -1,0 +1,97 @@
+{
+  "q": [
+    8e-06,
+    1e-05
+  ],
+  "state_sha256": "3fdf9924e6bce5ddbc382eb86ec5a7f1b87820af21519edacae7ea530112d2ed",
+  "original_topology_sha256": "e949a131feb96f126d7650491bf15db6dd37e878d8afea55aeb34be319ccca73",
+  "split_topology_sha256": "fd602ee9ee4721df9e3f17120704d66bc4f083c9b896fe6d4e89673df84f43cb",
+  "stock_host_panels": [
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148
+  ],
+  "additional_exact_cuts": [
+    [
+      7.980412783759429e-06,
+      8e-06,
+      8.136109558966325e-06
+    ]
+  ],
+  "exact_clipped_panel_ids": [
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149
+  ],
+  "coarse_stock_canary_original_id": 133,
+  "coarse_canary_original_bounds": [
+    8.916850172118e-06,
+    9.035754010721089e-06
+  ],
+  "held_occupation": 2.586253803697513e-09,
+  "older_held_number_boxes": [
+    [
+      -6.170893020568326e-20,
+      -6.170893020562468e-20
+    ],
+    [
+      -5.172296948129023e-22,
+      -5.172296948102638e-22
+    ]
+  ],
+  "scope": "Geometry only, no new D8 rates. The interval [1e-5, upper aperture lower edge] stays unclaimed."
+}
