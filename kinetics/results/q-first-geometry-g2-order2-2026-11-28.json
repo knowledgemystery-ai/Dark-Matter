@@ -1,0 +1,30 @@
+{
+  "scope": "Positive independent q-first static fixture around original G180 receiving shells; no time integration.",
+  "order_per_q_and_E_piece": 2,
+  "events": 45598,
+  "q_direct_min": 9.671090322445085e-05,
+  "q_direct_max": 25.569556325195062,
+  "seeded_and_empty_reference": [
+    3.911581915452877e-07,
+    3.8212214007435924e-07
+  ],
+  "empty_then_seeded_cold_sources": [
+    3.9115625216487515e-07,
+    3.821204015341878e-07
+  ],
+  "relative_errors": [
+    -4.958046269987193e-06,
+    -4.549697568134725e-06
+  ],
+  "all_quantum_thermodynamic_static_gates": {
+    "common_T_all_events_max_relative_gross_residual": 2.7105705019219268e-15,
+    "physical_boundary_min_scalar_empty": 0.0,
+    "physical_boundary_min_fermion_empty": 0.0,
+    "physical_boundary_max_fermion_full": 0.0,
+    "random_fixture_paired_checks": {
+      "relative_gross_energy_defect": 1.9590805344686076e-16,
+      "relative_gross_paired_count_defect": 2.152955463166995e-16,
+      "blocked_mixed_fermion_stencils": 15036
+    }
+  }
+}
