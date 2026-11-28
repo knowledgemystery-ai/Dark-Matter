@@ -1,0 +1,41 @@
+{
+  "grid": "third",
+  "w": 0.002305223782122649,
+  "k": 0.0015,
+  "m": 0.0008672414471781534,
+  "residue": 202.89259034000696,
+  "geometry_panels": 336,
+  "two_sign_panel_counts": [
+    223,
+    113
+  ],
+  "azimuth_denominator_ratio_bound": 0.6672809863518421,
+  "exact_envelope_N34_upper": 3.3563606378682704e-08,
+  "archive_sha256": "be5992171dd5d7c106ba409b9b12eece877db8d57985eb3bfc7ac3a97681ac70",
+  "panel": 329,
+  "limits": [
+    0.0034989949858613423,
+    0.0036223460291770625
+  ],
+  "q": 0.003560670507519202,
+  "scalar_transfer_sign": 1,
+  "independent_reflected_stock": [
+    5404.171882665307,
+    94.08832393992682,
+    5310.083558725377
+  ],
+  "three_heavy_node": [
+    5404.171882665306,
+    94.0883239399271,
+    5310.08355872538
+  ],
+  "max_gross_relative_difference": 2.8697103772539375e-15,
+  "max_normalized_difference": 5.048847750514389e-16,
+  "support_counts": [
+    88,
+    88,
+    0
+  ],
+  "cosine_panels": 11,
+  "scope": "Third fixed-q azimuth canary only; no paired third q integration, fine-versus-third rate, or physical result."
+}

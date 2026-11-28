@@ -1,0 +1,28 @@
+{
+  "scope": "Third fixed-q azimuth controls only, not paired fine/third transfer or any third full integral.",
+  "derived_azimuth_only_upper_rounded_up": 3.356360637868271e-08,
+  "coarse_archive_scope": [
+    0.0015,
+    0.004
+  ],
+  "complete_unpaired_coarse_rows": 336,
+  "raw_archive_sha256": "be5992171dd5d7c106ba409b9b12eece877db8d57985eb3bfc7ac3a97681ac70",
+  "both_sign_canaries": [
+    {
+      "panel": 3,
+      "q": 0.0016417063065505152,
+      "scalar_transfer_sign": -1,
+      "maximum_gross_relative": 1.894973080297399e-16,
+      "maximum_gross_normalized": 3.789946160594798e-16,
+      "receipt_sha256": "71adda0d52de8044c1d71feb06abd6127811b167cef77330c7d4966831a36e56"
+    },
+    {
+      "panel": 329,
+      "q": 0.003560670507519202,
+      "scalar_transfer_sign": 1,
+      "maximum_gross_relative": 2.8697103772539375e-15,
+      "maximum_gross_normalized": 5.048847750514389e-16,
+      "receipt_sha256": "6e52a295a024c4c98131cd04b610f0e7dc0fec1d12f8acee459c2d90ce649e3e"
+    }
+  ]
+}
