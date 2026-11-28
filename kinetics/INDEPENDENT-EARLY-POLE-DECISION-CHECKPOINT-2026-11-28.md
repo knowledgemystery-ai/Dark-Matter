@@ -2,6 +2,18 @@
 
 **Do not use these cold spectra as converged physical outputs or pass them to a cosmological transfer solver.** This checkpoint summarizes the limited numerical evidence from the open independent work. It does not verify the production model, supply a live photon occupation, or treat a CI state that requires action as a passing check.
 
+## Current review guide: 2026-11-28, after the complete 8–10 check
+
+| Control | What is accepted | What it does not establish |
+|---|---|---|
+| Contiguous held lower range | [Complete weighted 8–10 aperture and exact 3–10 join](EARLY_POLE_NATIVE_D8_8TO10_COMPLETE.md). All 360 newly accepted D8 nodes give number gain there. On the joined 3–10 range, D2 loses number and D4/D8 gain number and both stored energy moments. | No assertion about q below 3e−6, the separate final gap, or a spatial-limit spectrum. |
+| Upper D8 sign is local, not uniform | [Exact panel and sampled-node ledger](EARLY_POLE_NATIVE_D8_PANEL_SIGN_LEDGER.md) finds 20 gaining and 18 losing panels but a loss overall. [Four new actual angular evaluations](EARLY_POLE_NATIVE_D8_UPPER_INNER_Q_CANARY.md) retain opposite signs at two new q values in the same scalar bin. [D4 older chart](EARLY_POLE_NATIVE_D4_ADJACENT_EIGHT_CHANGE.md) has a different observed change between exact panels. | Not a continuum zero or proof of pointwise signs between sampled values. |
+| Conservation does not pin the sampled switch count | [Five exact balance constraints](EARLY_POLE_NATIVE_D8_UPPER_FIVE_BALANCE.md) leave three sampled switches with one common smooth ±0.1% target profile; the integrated loss changes by under two parts per million. [Fixed-donor half-lines](EARLY_POLE_NATIVE_D8_UPPER_DONOR_SIGN_REGIME.md) are a different conditional operation; they do not vary the target profile. | The balances are geometric and the two stored numerical quadrature measures, not physical evolution or a continuum sign diagram. |
+| Rechecked held finite FD clock | [Uniform two-view certificate](FD_PORTAL_ENTROPY_HELD_CAP_ENVELOPE.md) covers every cap in the archived range. [An actual finer third integration](FD_PORTAL_ENTROPY_THIRD_HELD_VIEW.md) keeps the same exact bracket [13.839731068335166, 13.839749157932555] for the prescribed finite margin and budget, without retuning. | This is a finite common-vector test on one carried two-bath reference, not an EOS, general clock, or continuum convergence result. |
+| Remaining high aperture | The [stock arithmetic control](EARLY_POLE_NATIVE_D8_LAST_UPPER_GAP_CANARY_RESULT.md) passed on one coarse panel inside [1.0e−5,1.0689130895889085e−5]. | Do not admit the whole band or a 3–15 join without both original expected complete meshes and their exact independent replay. |
+
+The table below retains earlier independent numerical decisions and links. No open PR or action-required check is a certification of the production model.
+
 | Question | Evidence | Decision |
 |---|---|---|
 | Does the retained cold band integrate reliably on a fixed D4 state? | [Complete native D1/D2/D4 ladder](INDEPENDENT-EARLY-POLE-ENDPOINT-FINE-D4-COLD-CONTINUUM-LADDER-2026-11-28.md): both D4 integrations have all 108 exact panels and agree to 6.93e−14 on the nine integrated coefficients. | Accept that fixed-state numerical integration; it is not a spatial error estimate. |
