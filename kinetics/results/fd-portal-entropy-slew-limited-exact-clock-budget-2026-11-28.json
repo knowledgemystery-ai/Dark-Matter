@@ -1,0 +1,330 @@
+{
+  "edges": [
+    0.99,
+    0.9901179321821136,
+    0.9902358643642273,
+    0.9902483643642273,
+    0.9902608643642273,
+    0.9902733643642274,
+    0.9902858643642274,
+    0.9903133643642273,
+    0.9903408643642273
+  ],
+  "rows": [
+    {
+      "cases": [
+        {
+          "normalized_midpoint_slew_cap": 0.0,
+          "exact_binary_input_clock_interval": [
+            1.6034726894726207e-05,
+            1.6034726960488506e-05
+          ],
+          "normalized_interval_width": 1.9292803398211438e-10,
+          "rational_primal_determinant": 4.975383170255477e-11,
+          "rational_max_first_diagonal": -0.9382128023948848,
+          "strict_feasible_suppression": [
+            0.047041370830408866,
+            0.047041370830408866,
+            0.047041370830408866,
+            0.047041370830408866,
+            0.047041370830408866,
+            0.047041370830408866,
+            0.047041370830408866,
+            0.047041370830408866
+          ],
+          "clock_area_interval": [
+            1.6034726894726183e-05,
+            1.6034726960488506e-05
+          ],
+          "normalized_certification_gap": 1.9292813180360469e-10,
+          "contraction_eigenvalue": -4.9680509706107046e-11,
+          "active_necessary_directions": 2
+        },
+        {
+          "normalized_midpoint_slew_cap": 0.25,
+          "exact_binary_input_clock_interval": [
+            1.551559820986268e-05,
+            1.5515598275734343e-05
+          ],
+          "normalized_interval_width": 1.9324887677254797e-10,
+          "rational_primal_determinant": 4.975572902686266e-11,
+          "rational_max_first_diagonal": -0.9382127919828299,
+          "strict_feasible_suppression": [
+            0.062481392879623364,
+            0.06616714797923297,
+            0.0183357391493315,
+            0.009167869675918516,
+            2.0246481745476234e-10,
+            2.0246481745476234e-10,
+            2.0246481745476234e-10,
+            2.0246481745476234e-10
+          ],
+          "clock_area_interval": [
+            1.551559820986266e-05,
+            1.5515598275734336e-05
+          ],
+          "normalized_certification_gap": 1.9324893768546403e-10,
+          "contraction_eigenvalue": -4.968239708524891e-11,
+          "active_necessary_directions": 2
+        },
+        {
+          "normalized_midpoint_slew_cap": 1.0,
+          "exact_binary_input_clock_interval": [
+            1.5500603163969333e-05,
+            1.5500603229838728e-05
+          ],
+          "normalized_interval_width": 1.9324222481372971e-10,
+          "rational_primal_determinant": 4.9753335222184185e-11,
+          "rational_max_first_diagonal": -0.9382128064451257,
+          "strict_feasible_suppression": [
+            2.0244851633501883e-10,
+            0.11977581106807329,
+            0.07334295598991644,
+            0.03667147809626391,
+            2.0244851633501883e-10,
+            2.0244851633501883e-10,
+            2.0244851633501883e-10,
+            2.0244851633501883e-10
+          ],
+          "clock_area_interval": [
+            1.5500603163969312e-05,
+            1.5500603229838724e-05
+          ],
+          "normalized_certification_gap": 1.93242297163998e-10,
+          "contraction_eigenvalue": -4.9679996227958156e-11,
+          "active_necessary_directions": 2
+        },
+        {
+          "normalized_midpoint_slew_cap": 4.0,
+          "exact_binary_input_clock_interval": [
+            1.5496039889813483e-05,
+            1.5496039955682967e-05
+          ],
+          "normalized_interval_width": 1.932424848040433e-10,
+          "rational_primal_determinant": 4.97529929015516e-11,
+          "rational_max_first_diagonal": -0.9382128108567505,
+          "strict_feasible_suppression": [
+            2.0244594247400668e-10,
+            0.08475479760776125,
+            0.29337182335231843,
+            0.1466859117777079,
+            2.0244594247400668e-10,
+            2.0244594247400668e-10,
+            2.0244594247400668e-10,
+            2.0244594247400668e-10
+          ],
+          "clock_area_interval": [
+            1.5496039889813463e-05,
+            1.5496039955682963e-05
+          ],
+          "normalized_certification_gap": 1.9324255390307243e-10,
+          "contraction_eigenvalue": -4.967967009994467e-11,
+          "active_necessary_directions": 2
+        },
+        {
+          "normalized_midpoint_slew_cap": 16.0,
+          "exact_binary_input_clock_interval": [
+            1.548456376171076e-05,
+            1.5484563827579023e-05
+          ],
+          "normalized_interval_width": 1.9323890836231319e-10,
+          "rational_primal_determinant": 4.9751366199139166e-11,
+          "rational_max_first_diagonal": -0.9382128219520596,
+          "strict_feasible_suppression": [
+            2.0243507506084434e-10,
+            2.0243507506084434e-10,
+            0.6520214545851459,
+            0.5867436465034892,
+            2.0243507506084434e-10,
+            2.0243507506084434e-10,
+            2.0243507506084434e-10,
+            2.0243507506084434e-10
+          ],
+          "clock_area_interval": [
+            1.5484563761710735e-05,
+            1.5484563827579023e-05
+          ],
+          "normalized_certification_gap": 1.9323899425049973e-10,
+          "contraction_eigenvalue": -4.9678039459877255e-11,
+          "active_necessary_directions": 2
+        }
+      ],
+      "independent_reference_closure": [
+        1.0906148887179043e-13,
+        3.880413033904506e-20,
+        1.2928812290822531e-20
+      ],
+      "unrestricted_reference_area_interval": [
+        1.5483535460246977e-05,
+        1.548353552611528e-05
+      ],
+      "measured_hot_cool_side_costs": [
+        1.55136172345668e-05,
+        1.800707909686781e-05
+      ]
+    },
+    {
+      "cases": [
+        {
+          "normalized_midpoint_slew_cap": 0.0,
+          "exact_binary_input_clock_interval": [
+            1.6034726844961818e-05,
+            1.6034726910724104e-05
+          ],
+          "normalized_interval_width": 1.929279942500188e-10,
+          "rational_primal_determinant": 4.975378193937873e-11,
+          "rational_max_first_diagonal": -0.9382128024273458,
+          "strict_feasible_suppression": [
+            0.04704137068441413,
+            0.04704137068441413,
+            0.04704137068441413,
+            0.04704137068441413,
+            0.04704137068441413,
+            0.04704137068441413,
+            0.04704137068441413,
+            0.04704137068441413
+          ],
+          "clock_area_interval": [
+            1.6034726844961788e-05,
+            1.60347269107241e-05
+          ],
+          "normalized_certification_gap": 1.9292809710913517e-10,
+          "contraction_eigenvalue": -4.968050276721314e-11,
+          "active_necessary_directions": 2
+        },
+        {
+          "normalized_midpoint_slew_cap": 0.25,
+          "exact_binary_input_clock_interval": [
+            1.5515598161660475e-05,
+            1.551559822753213e-05
+          ],
+          "normalized_interval_width": 1.9324885312851366e-10,
+          "rational_primal_determinant": 4.97557013976211e-11,
+          "rational_max_first_diagonal": -0.938212792015291,
+          "strict_feasible_suppression": [
+            0.06248139247089511,
+            0.06616714797923297,
+            0.01833573914933151,
+            0.009167869675918525,
+            2.024648258865715e-10,
+            2.024648258865715e-10,
+            2.024648258865715e-10,
+            2.024648258865715e-10
+          ],
+          "clock_area_interval": [
+            1.5515598161660448e-05,
+            1.5515598227532127e-05
+          ],
+          "normalized_certification_gap": 1.9324894462435793e-10,
+          "contraction_eigenvalue": -4.9682390146355004e-11,
+          "active_necessary_directions": 2
+        },
+        {
+          "normalized_midpoint_slew_cap": 1.0,
+          "exact_binary_input_clock_interval": [
+            1.5500603115857722e-05,
+            1.5500603181727114e-05
+          ],
+          "normalized_interval_width": 1.9324221456023495e-10,
+          "rational_primal_determinant": 4.975332677003478e-11,
+          "rational_max_first_diagonal": -0.9382128064775866,
+          "strict_feasible_suppression": [
+            2.0244855000075784e-10,
+            0.11977581066011322,
+            0.07334295598991647,
+            0.03667147809626394,
+            2.0244855000075784e-10,
+            2.0244855000075784e-10,
+            2.0244855000075784e-10,
+            2.0244855000075784e-10
+          ],
+          "clock_area_interval": [
+            1.550060311585769e-05,
+            1.5500603181727107e-05
+          ],
+          "normalized_certification_gap": 1.932423179806797e-10,
+          "contraction_eigenvalue": -4.9680044800215484e-11,
+          "active_necessary_directions": 2
+        },
+        {
+          "normalized_midpoint_slew_cap": 4.0,
+          "exact_binary_input_clock_interval": [
+            1.5496039841701697e-05,
+            1.5496039907571163e-05
+          ],
+          "normalized_interval_width": 1.9324243168868115e-10,
+          "rational_primal_determinant": 4.9752946453285945e-11,
+          "rational_max_first_diagonal": -0.9382128108892114,
+          "strict_feasible_suppression": [
+            2.0244593408319294e-10,
+            0.08475479719979964,
+            0.29337182335231843,
+            0.14668591177770787,
+            2.0244593408319294e-10,
+            2.0244593408319294e-10,
+            2.0244593408319294e-10,
+            2.0244593408319294e-10
+          ],
+          "clock_area_interval": [
+            1.5496039841701666e-05,
+            1.549603990757116e-05
+          ],
+          "normalized_certification_gap": 1.9324254002528463e-10,
+          "contraction_eigenvalue": -4.967964928326296e-11,
+          "active_necessary_directions": 2
+        },
+        {
+          "normalized_midpoint_slew_cap": 16.0,
+          "exact_binary_input_clock_interval": [
+            1.5484563713647968e-05,
+            1.548456377951623e-05
+          ],
+          "normalized_interval_width": 1.9323889400725147e-10,
+          "rational_primal_determinant": 4.975135321030876e-11,
+          "rational_max_first_diagonal": -0.9382128219845205,
+          "strict_feasible_suppression": [
+            2.024351003152715e-10,
+            2.024351003152715e-10,
+            0.6520214507401219,
+            0.5867436465034892,
+            2.024351003152715e-10,
+            2.024351003152715e-10,
+            2.024351003152715e-10,
+            2.024351003152715e-10
+          ],
+          "clock_area_interval": [
+            1.548456371364793e-05,
+            1.548456377951623e-05
+          ],
+          "normalized_certification_gap": 1.9323902200607534e-10,
+          "contraction_eigenvalue": -4.9678074154346774e-11,
+          "active_necessary_directions": 2
+        }
+      ],
+      "independent_reference_closure": [
+        7.265860227754068e-14,
+        2.7185351628326477e-19,
+        1.355964762510402e-21
+      ],
+      "unrestricted_reference_area_interval": [
+        1.5483535412182906e-05,
+        1.5483535478051207e-05
+      ],
+      "measured_hot_cool_side_costs": [
+        1.551361686607819e-05,
+        1.800707866915455e-05
+      ]
+    }
+  ],
+  "input_sha256": [
+    "e83a57a475ace1b1e361d5bcf822614c0e5da16e19b74dcf2791edc309e62cbf",
+    "1d65af235870b200c7f0c672d4460ed85efd098df51025b7308df849e863ad88",
+    "2c00fca683a9cb9133fc3ca449aff2bf0ef4c7a4400a345ee6a8941a61eae4ff",
+    "60e39dafb71f5a9fa84788c742f3a2f098df92b0791688b42eceb0d7078dc507",
+    "52aa9ffae19b3a82490f7adb35ac1b79962912006ef527d76565586f92d2bacc",
+    "571cf2285927d584b1b8386627e75bc7da8d3b1e93cadd0d701fca955de9488d",
+    "8c27879dbefcb5cccbe8fe4c74307dc0611803b03d4f3514228eb37b32092215"
+  ],
+  "table_input_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+  "scope": "Only finite differences between eight held rates on one tangent; not a continuous time control, EOS or physical stability result."
+}
