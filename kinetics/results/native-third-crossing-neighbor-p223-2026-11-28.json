@@ -1,0 +1,38 @@
+{
+  "grid": "third",
+  "panel": 223,
+  "q": 0.0021358723339438574,
+  "bracket": [
+    0.0021358719432494526,
+    0.002135872724638262
+  ],
+  "crossing_cut": 0.0021358719432494526,
+  "strict_binary_kinematic_sign": 1,
+  "stable_transfer_energy": 3.619922867453427e-10,
+  "subtraction_relative_difference": 2.623377071131472e-10,
+  "outer_orders": [
+    8,
+    8
+  ],
+  "independent_original_azimuth": 34,
+  "candidate_output_azimuth": 34,
+  "independent_gross_and_net": [
+    1428.2673345285295,
+    104.99496786743701,
+    1323.2723666610948
+  ],
+  "candidate_gross_and_net": [
+    1428.26733452853,
+    104.9949678674372,
+    1323.2723666610946
+  ],
+  "relative_gross": 1.7763568394002505e-15,
+  "gross_normalized": 3.1839092016802024e-16,
+  "support_counts": [
+    776,
+    776,
+    0
+  ],
+  "archive_sha256": "be5992171dd5d7c106ba409b9b12eece877db8d57985eb3bfc7ac3a97681ac70",
+  "scope": "Two boundary points only. Neither paired third integral nor physical rate is admitted."
+}
