@@ -1,0 +1,76 @@
+{
+  "held_photon_occupation": 2.586253803697513e-09,
+  "q": [
+    5e-06,
+    8e-06
+  ],
+  "moment_labels": [
+    "number",
+    "scalar_energy",
+    "centered_scalar_energy"
+  ],
+  "comparisons": [
+    {
+      "held_net_D4": [
+        1.4065781567228437e-19,
+        1.4065781567287946e-19
+      ],
+      "held_net_D8": [
+        9.385898445579424e-20,
+        9.385898445586536e-20
+      ],
+      "sign_D4": 1,
+      "sign_D8": 1,
+      "critical_inverse_over_forward_change_D8_relative_to_D4": [
+        1.0618712358653648,
+        1.0618712358656353
+      ],
+      "observed_inverse_over_forward_change_D8_relative_to_D4": [
+        0.8809928779553416,
+        0.8809928779556905
+      ]
+    },
+    {
+      "held_net_D4": [
+        1.216267383248066e-22,
+        1.2162673832532118e-22
+      ],
+      "held_net_D8": [
+        8.07859504840512e-23,
+        8.078595048411229e-23
+      ],
+      "sign_D4": 1,
+      "sign_D8": 1,
+      "critical_inverse_over_forward_change_D8_relative_to_D4": [
+        1.0618711653296915,
+        1.0618711653299617
+      ],
+      "observed_inverse_over_forward_change_D8_relative_to_D4": [
+        0.8809928902303226,
+        0.8809928902306712
+      ]
+    },
+    {
+      "held_net_D4": [
+        2.9357747356138265e-27,
+        2.9357747356261458e-27
+      ],
+      "held_net_D8": [
+        2.031734974037406e-27,
+        2.0317349740389913e-27
+      ],
+      "sign_D4": 1,
+      "sign_D8": 1,
+      "critical_inverse_over_forward_change_D8_relative_to_D4": [
+        1.0590807927920662,
+        1.0590807927923218
+      ],
+      "observed_inverse_over_forward_change_D8_relative_to_D4": [
+        0.8814423170579596,
+        0.8814423170582983
+      ]
+    }
+  ],
+  "accepted_middle_receipt_sha256": "98cdfcb03ab597b70dc7b5e80e7637406d322a9b29fe03b4c5df4bc11be05386",
+  "scope": "Same frozen middle aperture and held probe; observed paired quadrature boxes only, no continuum or physical model claims."
+}

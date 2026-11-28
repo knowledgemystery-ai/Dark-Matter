@@ -1,0 +1,81 @@
+{
+  "held_occupation": 2.586253803697513e-09,
+  "aperture": [
+    3e-06,
+    8e-06
+  ],
+  "exact_split": 5e-06,
+  "by_level": [
+    {
+      "level": 2,
+      "number_held_net_union_box": [
+        -1.7713262041516623e-16,
+        -1.7713262041471412e-16
+      ],
+      "observed_number_sign": -1
+    },
+    {
+      "level": 4,
+      "number_held_net_union_box": [
+        8.827086916126515e-18,
+        8.827086916138801e-18
+      ],
+      "observed_number_sign": 1,
+      "independent_gross_held_net_moment_unions": [
+        {
+          "box": [
+            8.827086916126498e-18,
+            8.827086916138809e-18
+          ],
+          "sign": 1
+        },
+        {
+          "box": [
+            7.632678436666126e-21,
+            7.632678436676776e-21
+          ],
+          "sign": 1
+        },
+        {
+          "box": [
+            8.531663214352702e-26,
+            8.531663214365118e-26
+          ],
+          "sign": 1
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "number_held_net_union_box": [
+        3.701865104232327e-18,
+        3.701865104234944e-18
+      ],
+      "observed_number_sign": 1,
+      "independent_gross_held_net_moment_unions": [
+        {
+          "box": [
+            3.7018651042323274e-18,
+            3.7018651042349475e-18
+          ],
+          "sign": 1
+        },
+        {
+          "box": [
+            3.186212233407072e-21,
+            3.1862122334093245e-21
+          ],
+          "sign": 1
+        },
+        {
+          "box": [
+            3.7020301122191245e-26,
+            3.702030112221913e-26
+          ],
+          "sign": 1
+        }
+      ]
+    }
+  ],
+  "scope": "Two contiguous retained bands, exact held native charts. Nothing above 8e-6/below 3e-6 or in full physical support is inferred."
+}
