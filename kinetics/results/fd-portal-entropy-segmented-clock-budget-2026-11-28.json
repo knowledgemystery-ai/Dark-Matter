@@ -1,0 +1,81 @@
+{
+  "edges": [
+    0.99,
+    0.9901179321821136,
+    0.9902358643642273,
+    0.9902483643642273,
+    0.9902608643642273,
+    0.9902733643642274,
+    0.9902858643642274,
+    0.9903133643642273,
+    0.9903408643642273
+  ],
+  "rows": [
+    {
+      "suppression": [
+        2.0243449468042005e-10,
+        2.0243449468042005e-10,
+        0.23868283696788037,
+        1.0,
+        2.0243449468042005e-10,
+        2.0243449468042005e-10,
+        2.0243449468042005e-10,
+        2.0243449468042005e-10
+      ],
+      "clock_area_interval": [
+        1.5483535460246977e-05,
+        1.548353552611528e-05
+      ],
+      "normalized_area_certification_gap": 1.9323904282275706e-10,
+      "certificate_eigenvalue": -4.9677970070938215e-11,
+      "active_cuts": 2,
+      "ratio_to_two_piece_hot_only_interval": [
+        0.998060943887877,
+        0.9980609481337149
+      ],
+      "independent_reference_closure": [
+        1.0906148887179043e-13,
+        3.880413033904506e-20,
+        1.2928812290822531e-20
+      ]
+    },
+    {
+      "suppression": [
+        2.0243449470091562e-10,
+        2.0243449470091562e-10,
+        0.23868283312275446,
+        1.0,
+        2.0243449470091562e-10,
+        2.0243449470091562e-10,
+        2.0243449470091562e-10,
+        2.0243449470091562e-10
+      ],
+      "clock_area_interval": [
+        1.5483535412182906e-05,
+        1.5483535478051207e-05
+      ],
+      "normalized_area_certification_gap": 1.9323903588386315e-10,
+      "certificate_eigenvalue": -4.967797700983212e-11,
+      "active_cuts": 2,
+      "ratio_to_two_piece_hot_only_interval": [
+        0.9980609644962254,
+        0.9980609687420632
+      ],
+      "independent_reference_closure": [
+        7.265860227754068e-14,
+        2.7185351628326477e-19,
+        1.355964762510402e-21
+      ]
+    }
+  ],
+  "input_sha256": [
+    "e83a57a475ace1b1e361d5bcf822614c0e5da16e19b74dcf2791edc309e62cbf",
+    "1d65af235870b200c7f0c672d4460ed85efd098df51025b7308df849e863ad88",
+    "2c00fca683a9cb9133fc3ca449aff2bf0ef4c7a4400a345ee6a8941a61eae4ff",
+    "60e39dafb71f5a9fa84788c742f3a2f098df92b0791688b42eceb0d7078dc507",
+    "52aa9ffae19b3a82490f7adb35ac1b79962912006ef527d76565586f92d2bacc",
+    "571cf2285927d584b1b8386627e75bc7da8d3b1e93cadd0d701fca955de9488d"
+  ],
+  "table_input_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+  "scope": "Finite eight intervals only; same numerical trajectory, no modified EOS, no continuum-optimal waveform, no physical stability claim."
+}
