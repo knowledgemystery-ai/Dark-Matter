@@ -1,0 +1,86 @@
+{
+  "scope": "Change one explicit held donor factor while keeping each exact sampled angular kernel and target occupation fixed. No redistribution, recomputed bath, bin-edge or unsampled continuum conclusion.",
+  "held_target": "781647249841617/302231454903657293676544",
+  "existing_meshes": [
+    {
+      "mesh": 1,
+      "node_count": 152,
+      "all_nonnegative_donor_gain_count": 78,
+      "nominal_loss_count": 74,
+      "conditional_gain_count": 0,
+      "negative_node_donor_cutoff_extrema": [
+        {
+          "q": 1.4993979583277858e-05,
+          "panel": 194,
+          "finite_scalar_bin": 27,
+          "cutoff_exact": "4760788165872938762742964915671/369956549352604140849668828657",
+          "cutoff_display": 12.868506245406268,
+          "exact_native_over_cutoff": "942345327667960473983568699835464940922842249/851976228150337303224655731953430953984"
+        },
+        {
+          "q": 1.2268316439426119e-05,
+          "panel": 176,
+          "finite_scalar_bin": 26,
+          "cutoff_exact": "97129483863986577339786242820/44706753139333044614615081",
+          "cutoff_display": 2172.5908737159434,
+          "exact_native_over_cutoff": "2379648303380404894467902751651925988119/6789843044810905954709579956748288"
+        }
+      ]
+    },
+    {
+      "mesh": 2,
+      "node_count": 304,
+      "all_nonnegative_donor_gain_count": 156,
+      "nominal_loss_count": 148,
+      "conditional_gain_count": 0,
+      "negative_node_donor_cutoff_extrema": [
+        {
+          "q": 1.499827837201557e-05,
+          "panel": 194,
+          "finite_scalar_bin": 27,
+          "cutoff_exact": "1588686392182644213684906148313/123657180170189780080441100711",
+          "cutoff_display": 12.84750622645713,
+          "exact_native_over_cutoff": "944930691211345642059923036851535017545548781/852919512253085869572538444479207571456"
+        },
+        {
+          "q": 1.2256539426087134e-05,
+          "panel": 176,
+          "finite_scalar_bin": 26,
+          "cutoff_exact": "516407034203946246820209885261/64922599794752883530668549",
+          "cutoff_display": 7954.195239200554,
+          "exact_native_over_cutoff": "17278480722043944598051418580700177321255/180497340765812379901916133549146112"
+        }
+      ]
+    }
+  ],
+  "refined_same_q": [
+    {
+      "side": "left",
+      "q": 1.2228939785131198e-05,
+      "all_nonnegative_donor_gain": true,
+      "exact_original_refined_donor_cutoffs": [
+        null,
+        null
+      ],
+      "original_refined_cutoff_display": [
+        null,
+        null
+      ]
+    },
+    {
+      "side": "right",
+      "q": 1.2256539426087134e-05,
+      "all_nonnegative_donor_gain": false,
+      "exact_original_refined_donor_cutoffs": [
+        "516407034203946246820209885261/64922599794752883530668549",
+        "4647663307836025855388785701633/584303398099755085615065193"
+      ],
+      "original_refined_cutoff_display": [
+        7954.195239200554,
+        7954.195239923206
+      ]
+    }
+  ],
+  "paired_same_q_sha256": "df37d0b723da9cefb2b1426895f615b3601df6e27de6ef666dc7cabea1ac6e8c",
+  "original_signed_sha256": "72cabde0e31582f42f82e5ba1bf91b3661c389df11ae1f6a7ecd85c08c3f8e5f"
+}
