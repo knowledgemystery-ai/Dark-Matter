@@ -1,0 +1,152 @@
+{
+  "scope": "Support geometry and verified older archive row addresses only. No D8 numerical result. Run neither mesh until the preceding 8\u201310 aperture is collected and accepted.",
+  "q": [
+    1e-05,
+    1.0689130895889085e-05
+  ],
+  "D8_state_sha256": "3fdf9924e6bce5ddbc382eb86ec5a7f1b87820af21519edacae7ea530112d2ed",
+  "exact_original_d8_topology_sha256": "e949a131feb96f126d7650491bf15db6dd37e878d8afea55aeb34be319ccca73",
+  "D8_native_panel_ids": [
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156
+  ],
+  "D8_native_edges": [
+    1e-05,
+    1.0112642892126466e-05,
+    1.019340026760183e-05,
+    1.0258066630394799e-05,
+    1.0346267858679919e-05,
+    1.0402617329843645e-05,
+    1.0489054045127576e-05,
+    1.0546302834816475e-05,
+    1.0689130895889085e-05
+  ],
+  "new_radial_counts": [
+    32,
+    64
+  ],
+  "older_complete_archive_paths": [
+    [
+      {
+        "level": 2,
+        "mesh": 1,
+        "intervals": [
+          [
+            1e-05,
+            1.0393476006460995e-05
+          ],
+          [
+            1.0393476006460995e-05,
+            1.0689130895889085e-05
+          ]
+        ],
+        "held_occupation": 2.586253803697513e-09,
+        "exact_uncompressed_old_rows_sha256": [
+          "faa1989a62c15a8ddbdbe0f8f8dce326207480bca0ad794b5684fe081b98ba43",
+          "6b670681f86ea9bf3bdd88ab268adeead3ad04ddf01650d6498c2d1de2b8a71e"
+        ]
+      },
+      {
+        "level": 2,
+        "mesh": 2,
+        "intervals": [
+          [
+            1e-05,
+            1.0393476006460995e-05
+          ],
+          [
+            1.0393476006460995e-05,
+            1.0689130895889085e-05
+          ]
+        ],
+        "held_occupation": 2.586253803697513e-09,
+        "exact_uncompressed_old_rows_sha256": [
+          "b4e75bfc0d4e9f0db4e0d59e55de7d2c4ba2a3df50fd794c718f4b0753e22b0a",
+          "65e9aa0391e581381066fdaf45dba4a0d4d551ee56762c85c05e57f4a0979a7e"
+        ]
+      }
+    ],
+    [
+      {
+        "level": 4,
+        "mesh": 1,
+        "intervals": [
+          [
+            1e-05,
+            1.0018849585902175e-05
+          ],
+          [
+            1.0018849585902175e-05,
+            1.0187804724067726e-05
+          ],
+          [
+            1.0187804724067726e-05,
+            1.0361770594174774e-05
+          ],
+          [
+            1.0361770594174774e-05,
+            1.0651689577634555e-05
+          ],
+          [
+            1.0651689577634555e-05,
+            1.0657759043444783e-05
+          ],
+          [
+            1.0657759043444783e-05,
+            1.0689130895889085e-05
+          ]
+        ],
+        "held_occupation": 2.586253803697513e-09,
+        "exact_uncompressed_old_rows_sha256": [
+          "4641eb20f85def05ff9310ad0f96390ea4822b675d7b186c23d961898c4d909d",
+          "3f615e740ef2910698b6d7d9c583617cd2b348b283a40936147ef9e46366032a"
+        ]
+      },
+      {
+        "level": 4,
+        "mesh": 2,
+        "intervals": [
+          [
+            1e-05,
+            1.0018849585902175e-05
+          ],
+          [
+            1.0018849585902175e-05,
+            1.0187804724067726e-05
+          ],
+          [
+            1.0187804724067726e-05,
+            1.0361770594174774e-05
+          ],
+          [
+            1.0361770594174774e-05,
+            1.0651689577634555e-05
+          ],
+          [
+            1.0651689577634555e-05,
+            1.0657759043444783e-05
+          ],
+          [
+            1.0657759043444783e-05,
+            1.0689130895889085e-05
+          ]
+        ],
+        "held_occupation": 2.586253803697513e-09,
+        "exact_uncompressed_old_rows_sha256": [
+          "c98dbd112dfe7d765c308b7d84e1a6759f090841f0f4a80b2e2300324ea4327b",
+          "b5bde37932c978a7a0169f937d769b895e66607f5c678e095209b36a3621dfff"
+        ]
+      }
+    ]
+  ],
+  "input_sha256": [
+    "7dfdb8f7589605966ac4037855fcc33d8a9c23e6c135423938d8c3c8b8c5f993",
+    "abdd5c4694538c08072b20d204e4d6e3ceb7749ef5a9aeb8852136a16cbc3fa3"
+  ]
+}
