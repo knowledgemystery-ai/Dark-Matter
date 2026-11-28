@@ -1,0 +1,65 @@
+{
+  "q_order": 4,
+  "azimuth_order": 34,
+  "scope": "Only two separate fully evaluated panels at opposite kinematic signs. Exact azimuth discretization only (frozen q/cos/radial rule); no signed guarantee for the full bridge.",
+  "panel_order": [
+    2,
+    227
+  ],
+  "source_sha256": [
+    "f9bdb493a806629ee4e4cf9714cb397ce0b8ba1ff5acc0e3be9dcec53543f00c",
+    "1b8b615d01281e4ddc1e87497f4fde5a227a3e5f63ad0befa9b8a6c32acad63b"
+  ],
+  "per_panel_net": [
+    {
+      "estimate": 6.41008994444741e-08,
+      "azimuth_only_interval": [
+        6.410044083927976e-08,
+        6.410135805415157e-08
+      ],
+      "upper_absolute_error": 4.586096774607271e-13,
+      "upper_relative_error_to_exact_signed_value": 7.1545479478153304e-06,
+      "sign_from_bound": 1
+    },
+    {
+      "estimate": -4.8489249878026725e-06,
+      "azimuth_only_interval": [
+        -4.848953897441572e-06,
+        -4.8488960785029e-06
+      ],
+      "upper_absolute_error": 2.8909638899711784e-11,
+      "upper_relative_error_to_exact_signed_value": 5.962107339829327e-06,
+      "sign_from_bound": -1
+    }
+  ],
+  "two_panel_forward": {
+    "estimate": -4.797999527635609e-06,
+    "azimuth_only_interval": [
+      -4.798028738420212e-06,
+      -4.797970317186572e-06
+    ],
+    "upper_absolute_error": 2.921078460246617e-11,
+    "upper_relative_error_to_exact_signed_value": 6.0881545052147695e-06,
+    "sign_from_bound": -1
+  },
+  "two_panel_inverse": {
+    "estimate": -1.317543927741058e-08,
+    "azimuth_only_interval": [
+      -1.3175596737823618e-08,
+      -1.3175281817919014e-08
+    ],
+    "upper_absolute_error": 1.574604130377172e-13,
+    "upper_relative_error_to_exact_signed_value": 1.1951198859637558e-05,
+    "sign_from_bound": -1
+  },
+  "two_panel_net": {
+    "estimate": -4.784824088358198e-06,
+    "azimuth_only_interval": [
+      -4.784853456602293e-06,
+      -4.7847947204487486e-06
+    ],
+    "upper_absolute_error": 2.936824409402869e-11,
+    "upper_relative_error_to_exact_signed_value": 6.137827390696155e-06,
+    "sign_from_bound": -1
+  }
+}
