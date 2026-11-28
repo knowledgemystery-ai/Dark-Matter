@@ -1,0 +1,58 @@
+{
+  "scope": "Two independent finite geometries at same .02 fixed-bath age, not later times or cosmological production.",
+  "stock_reference_sha256": "9f9c190c02737cedb24d6a2d008c3ec6b8fd0c4ef1da1f86be2ac4d19829158a",
+  "stock_old_generated_at_same_age": 0.011594514120238757,
+  "reference_q_sha256": "f76752758c1d66a9354657d6c8d37b3196655235a1d2e586d86b836ae7568d82",
+  "reference_angle_sha256": "59feec6674411a2d76c94ddbbd3b897205fe9e582c3b967bc4aa7b78f49d327e",
+  "results": [
+    {
+      "case": "qE2",
+      "earlier_matched_value": 0.00012510398930020282,
+      "ratio_to_earlier": 52.734328911724575,
+      "relative_clock_change": 1.2822504651399669e-06,
+      "records": [
+        {
+          "steps": 8000,
+          "n_generated": 0.006597266460566933,
+          "cold_mean_shell_fraction": 0.9681258699092191,
+          "mean_q": 0.03878442170696837,
+          "gross_energy_limited": 0.0,
+          "raw_sha256": "2b7bb962cac2719f21ce3a025932387932d496119092037128fb7b2f5bd831d4"
+        },
+        {
+          "steps": 16000,
+          "n_generated": 0.006597274919925768,
+          "cold_mean_shell_fraction": 0.9681259107839535,
+          "mean_q": 0.03878437313741331,
+          "gross_energy_limited": 0.0,
+          "raw_sha256": "b64aca07d61b38a08c937eba8a39256e1c4dd2588b14802faae89968cf4ae39d"
+        }
+      ]
+    },
+    {
+      "case": "split240",
+      "earlier_matched_value": 0.00012510465062330451,
+      "ratio_to_earlier": 52.755302598119464,
+      "relative_clock_change": 1.2823119867055865e-06,
+      "records": [
+        {
+          "steps": 8000,
+          "n_generated": 0.00659992523689035,
+          "cold_mean_shell_fraction": 0.9681391030510971,
+          "mean_q": 0.0387692841317767,
+          "gross_energy_limited": 2.5433895812831907e-11,
+          "raw_sha256": "ae51474078c3fcdc9c8d96d6a3ce3b3e3f1bdfc1f7f8e79bc71aa85cf18b561c"
+        },
+        {
+          "steps": 16000,
+          "n_generated": 0.0065999337000644445,
+          "cold_mean_shell_fraction": 0.9681391439025779,
+          "mean_q": 0.038769235447884416,
+          "gross_energy_limited": 1.974190767933778e-11,
+          "raw_sha256": "a62af91e8e3c222cdec2ee461cee050c5854250040a7b220b36594b1df1f21a1"
+        }
+      ]
+    }
+  ],
+  "between_geometry_ratio": 0.9995971504776403
+}
