@@ -1,0 +1,60 @@
+[
+  {
+    "node": 1.2228939785131198e-05,
+    "scale_state": "631a5ea2c17b1d381c9db0af51a509a2d6237cfed9fddc9bec2e3cc0376258ec",
+    "original_signed": "72cabde0e31582f42f82e5ba1bf91b3661c389df11ae1f6a7ecd85c08c3f8e5f",
+    "exact_upper_accepted": "cd1cc9e02949d2eaeb7b21a7babf776b2ce22614c7d8b09f33b31df094bf68df",
+    "side": "left",
+    "prior_angular_mesh": [
+      10,
+      16,
+      24
+    ],
+    "refined_angular_mesh": [
+      14,
+      22,
+      36
+    ],
+    "prior_angle": [
+      1.5257773229115143e-10,
+      3.943459124040041e-19,
+      1.5257773189680535e-10
+    ],
+    "prior_exact_node_sha256": "02aeefa1f2d093835dd5072cb663f1fac41346d37c30abfbbbb5ad0943d26e2e",
+    "positive_native_donor": 761431766.8990946,
+    "sources": {
+      "early_pole_native_d8_upper_same_q_angle.py": "a1cf5230545020bf553b5dcb98aaf477f10aa6f44e53c79c887c034bd4c06b89",
+      "finite_mass_qed_timelike_pole_angular_reference.py": "4312f9907aef588d77cf76c1d08a4127c57eb6c2ca5815a2931b77e0dad68e49",
+      "finite_mass_qed_transverse_real_pauli_reference.py": "daf3226603b21046f16139e9c6fa844cb90e33eae1afd9f6d1edb54d4668ca57"
+    }
+  },
+  {
+    "node": 1.2256539426087134e-05,
+    "scale_state": "631a5ea2c17b1d381c9db0af51a509a2d6237cfed9fddc9bec2e3cc0376258ec",
+    "original_signed": "72cabde0e31582f42f82e5ba1bf91b3661c389df11ae1f6a7ecd85c08c3f8e5f",
+    "exact_upper_accepted": "cd1cc9e02949d2eaeb7b21a7babf776b2ce22614c7d8b09f33b31df094bf68df",
+    "side": "right",
+    "prior_angular_mesh": [
+      10,
+      16,
+      24
+    ],
+    "refined_angular_mesh": [
+      14,
+      22,
+      36
+    ],
+    "prior_angle": [
+      1.5370012586778294e-10,
+      3.975575087022366e-19,
+      1.53700125470225e-10
+    ],
+    "prior_exact_node_sha256": "e09c8f2878f1c37a1eeda9a0479492ff6c1cdc5f548413dfd033a5a7aa5ed11c",
+    "positive_native_donor": 761431766.8990946,
+    "sources": {
+      "early_pole_native_d8_upper_same_q_angle.py": "a1cf5230545020bf553b5dcb98aaf477f10aa6f44e53c79c887c034bd4c06b89",
+      "finite_mass_qed_timelike_pole_angular_reference.py": "4312f9907aef588d77cf76c1d08a4127c57eb6c2ca5815a2931b77e0dad68e49",
+      "finite_mass_qed_transverse_real_pauli_reference.py": "daf3226603b21046f16139e9c6fa844cb90e33eae1afd9f6d1edb54d4668ca57"
+    }
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "accepted": true,
+  "angular_order": [
+    14,
+    22,
+    36
+  ],
+  "observed": [
+    {
+      "side": "left",
+      "q": 1.2228939785131198e-05,
+      "complete_archive_sha256": "0b591c606f046b29485c0bbb22eadcea9bcd1f1c515a5d19c03878c7b79c4931",
+      "observed_thresholds_original_refined": [
+        2.584557438255905e-09,
+        2.584557438255893e-09
+      ],
+      "gross_max_relative_angle_drift": 1.0829957956566342e-13,
+      "exact_conservative_signed_panel_factor": [
+        "1208094129855833178513574232065468260998967/6129982163463555433433388108601236734474956488734408704",
+        "1208094130246142230758346746085427624052585/6129982163463555433433388108601236734474956488734408704"
+      ],
+      "signed_factor_display": [
+        1.9707955058277646e-13,
+        1.970795506464486e-13
+      ],
+      "sign": 1,
+      "passes_fixed_angle_component_gate": true
+    },
+    {
+      "side": "right",
+      "q": 1.2256539426087134e-05,
+      "complete_archive_sha256": "d16715009721f4d6a92252bf2ebbd4d15e045eb48e7df5a749fe24fcc5d74263",
+      "observed_thresholds_original_refined": [
+        2.586578943666078e-09,
+        2.5865789436660486e-09
+      ],
+      "gross_max_relative_angle_drift": 1.0965381378584033e-13,
+      "exact_conservative_signed_panel_factor": [
+        "-466514106426561812712780631938743741784861/12259964326927110866866776217202473468949912977468817408",
+        "-466514105665076970188512799532683384185497/12259964326927110866866776217202473468949912977468817408"
+      ],
+      "signed_factor_display": [
+        -3.805183228811979e-14,
+        -3.805183222600828e-14
+      ],
+      "sign": -1,
+      "passes_fixed_angle_component_gate": true
+    }
+  ],
+  "scope": "Visited only two originally sampled q values, with separately refined angular quadrature. Not a continuum error bound or inference about an unsampled q."
+}
