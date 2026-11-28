@@ -36,7 +36,7 @@ def directional(M,u):
     return sum(M[i][j]*u[i]*u[j] for i in range(2) for j in range(2))
 
 
-def solve(H,R,width,area,ref,cap=CAP):
+def solve(H,R,width,area,ref,cap=CAP,certificate_sink=None):
     H,R=np.asarray(H),np.asarray(R)
     w=list(map(val,width)); W=sum(w)
     U=[x/W for x in w]
@@ -118,6 +118,11 @@ def solve(H,R,width,area,ref,cap=CAP):
     lo=val(r)
     if not 0<lo<=hi or hi-lo>F('0.00000005'):
         raise ArithmeticError(('Exact joint proof did not close',float(lo),float(hi)))
+    if certificate_sink is not None:
+        response=sum(a*b for a,b in zip(mu,p,strict=True))
+        certificate_sink(dict(cap=cap,lower=lo,upper=hi,upper_slope=response,anchor=x,
+                              normalized_area_ceiling=dlim,dual_directions=[(i,list(map(val,v))) for i,v in vectors],
+                              dual_direction_weights=lam,dual_slew_weights=mu,dual_area_weight=nu))
     data=[sym(f-np.tensordot(np.asarray(list(map(float,x))),R[i],axes=1)) for i,f in enumerate(EF)]
     discrepancy=float(max(np.linalg.norm(b-a,ord=2) for a in data for b in data))
     return dict(shared_margin_interval=[nextafter(float(lo),-inf),nextafter(float(hi),inf)],
