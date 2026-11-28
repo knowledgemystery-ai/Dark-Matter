@@ -1,0 +1,60 @@
+{
+  "scope": "Normalized shell shape comparison at fixed 180 receiving shells and fixed lab age. Not a spatial or cosmological convergence claim.",
+  "reference_manifest": [
+    "f76752758c1d66a9354657d6c8d37b3196655235a1d2e586d86b836ae7568d82",
+    "59feec6674411a2d76c94ddbbd3b897205fe9e582c3b967bc4aa7b78f49d327e",
+    "20e6b972dedeb4f20ad33043465a167cb62b8164fe3bf4ff5947f6fcde250fa9"
+  ],
+  "comparisons": [
+    {
+      "tGamma": 0.01,
+      "timestep_pair": [
+        4000,
+        8000
+      ],
+      "both_geometry_shape_at_finest": {
+        "total_variation": 0.0014029517248583853,
+        "max_cumulative_share_difference": 0.00016727673448438168,
+        "maximizing_shell_upper_q": 0.0010563903801010016,
+        "signed_mean_q_difference": -4.049736163867515e-06
+      },
+      "q_first_time_shape": {
+        "total_variation": 3.182268829717743e-07,
+        "max_cumulative_share_difference": 3.182267744073966e-07,
+        "maximizing_shell_upper_q": 0.002233993661787708,
+        "signed_mean_q_difference": 3.4634973716810674e-07
+      },
+      "angle_time_shape": {
+        "total_variation": 3.180584099275494e-07,
+        "max_cumulative_share_difference": 3.180357098489849e-07,
+        "maximizing_shell_upper_q": 0.002233993661787708,
+        "signed_mean_q_difference": 3.501174954338976e-07
+      }
+    },
+    {
+      "tGamma": 0.02,
+      "timestep_pair": [
+        8000,
+        16000
+      ],
+      "both_geometry_shape_at_finest": {
+        "total_variation": 0.010135518332257492,
+        "max_cumulative_share_difference": 0.0033427616215562462,
+        "maximizing_shell_upper_q": 0.0007572958018829299,
+        "signed_mean_q_difference": 1.5137689528900063e-05
+      },
+      "q_first_time_shape": {
+        "total_variation": 2.613433048942648e-07,
+        "max_cumulative_share_difference": 2.586392692885447e-07,
+        "maximizing_shell_upper_q": 0.0010563903801010016,
+        "signed_mean_q_difference": 4.8569555068265526e-08
+      },
+      "angle_time_shape": {
+        "total_variation": 2.6187336762749676e-07,
+        "max_cumulative_share_difference": 2.591722742661352e-07,
+        "maximizing_shell_upper_q": 0.0010563903801010016,
+        "signed_mean_q_difference": 4.868389230306519e-08
+      }
+    }
+  ]
+}
