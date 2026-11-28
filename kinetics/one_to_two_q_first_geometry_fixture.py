@@ -19,8 +19,12 @@ def tiles(edges,x,w):
     return ((a+b+(b-a)*x)/2).ravel(),((b-a)*w/2).ravel()
 
 
-def build(order,g=2):
+def build(order,g=2,receiving_n=None):
     k=model(g)
+    if receiving_n is not None:
+        if not 90<=receiving_n<=480:
+            raise ValueError('Bound this independent static receiving-grid fixture')
+        k=type(k)(receiving_n,240,120)
     m=k.M1_T
     if m!=M:
         raise ArithmeticError('Same original physical (not numerical) kinematics required')

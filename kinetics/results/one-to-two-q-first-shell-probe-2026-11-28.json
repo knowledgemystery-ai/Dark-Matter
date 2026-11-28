@@ -1,0 +1,187 @@
+{
+  "scope": "Fixed seed at \u03be=.99, no evolution. q/E subdivision follows receiving-shell boundaries; two point quadrature per piece. Compare a discrete shell peak to a continuous exact FD peak.",
+  "continuous_frozen_seed_reference": {
+    "xi": 0.99,
+    "q_peak": 0.0008637590310583944,
+    "rate_per_rest_decay": 1066.9728608920295,
+    "positive_to_negative_zero": 0.015097664866565818,
+    "peak_exact_E_quadrature_relative_error": 5.995204332975845e-15
+  },
+  "continuous_cold_source_under_q001": 3.8212214007435924e-07,
+  "receiving_shell_comparison": [
+    {
+      "receiving_shells": 100,
+      "positive_qE_samples": 14782,
+      "relative_peak_height_change": -0.3458556026463877,
+      "relative_peak_position_change": 0.1233288251550233,
+      "initial_cold_source_rel_error": -4.679968482079744e-05,
+      "passes_3e_minus_5_cold_source_screen": false,
+      "static_moment_gates": {
+        "common_T_all_events_max_relative_gross_residual": 2.6690618052608567e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 1.9060185584490313e-16,
+          "relative_gross_paired_count_defect": 0.0,
+          "blocked_mixed_fermion_stencils": 4854
+        }
+      },
+      "uniform_scalar_ray": {
+        "counts": 14782,
+        "peak_gain_per_occupation": 697.9543190808763,
+        "peak_q": 0.0009702854175758675,
+        "max_normalized_reclosure": 1.1391971242158227e-10,
+        "positive_scalar_slope_weight": 5.637230477412215e-07,
+        "negative_scalar_slope_weight": -0.3291365467162217,
+        "donor_reconstruction_max_abs_error": 0.00034821275207605473,
+        "angular_gross_positive_slope": 7.645546137204472e-07
+      }
+    },
+    {
+      "receiving_shells": 150,
+      "positive_qE_samples": 32204,
+      "relative_peak_height_change": -0.15863682101284138,
+      "relative_peak_position_change": 0.09168338472066573,
+      "initial_cold_source_rel_error": -9.305254033198374e-06,
+      "passes_3e_minus_5_cold_source_screen": true,
+      "static_moment_gates": {
+        "common_T_all_events_max_relative_gross_residual": 2.7303786592355656e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 1.93719267372212e-16,
+          "relative_gross_paired_count_defect": 0.0,
+          "blocked_mixed_fermion_stencils": 10846
+        }
+      },
+      "uniform_scalar_ray": {
+        "counts": 32204,
+        "peak_gain_per_occupation": 897.7116781331414,
+        "peak_q": 0.0009429513826088707,
+        "max_normalized_reclosure": 7.430541917107968e-11,
+        "positive_scalar_slope_weight": 7.432717774289239e-07,
+        "negative_scalar_slope_weight": -0.3287378288799961,
+        "donor_reconstruction_max_abs_error": 0.00015574940030894935,
+        "angular_gross_positive_slope": 1.1196769106568761e-06
+      }
+    },
+    {
+      "receiving_shells": 180,
+      "positive_qE_samples": 45598,
+      "relative_peak_height_change": -0.10958919047973814,
+      "relative_peak_position_change": -0.004689891239807453,
+      "initial_cold_source_rel_error": -4.549697568134725e-06,
+      "passes_3e_minus_5_cold_source_screen": true,
+      "static_moment_gates": {
+        "common_T_all_events_max_relative_gross_residual": 2.7105705019219268e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 1.9590805344686076e-16,
+          "relative_gross_paired_count_defect": 2.152955463166995e-16,
+          "blocked_mixed_fermion_stencils": 15036
+        }
+      },
+      "uniform_scalar_ray": {
+        "counts": 45598,
+        "peak_gain_per_occupation": 950.0441688030218,
+        "peak_q": 0.000859708095145329,
+        "max_normalized_reclosure": 1.022435128054473e-10,
+        "positive_scalar_slope_weight": 7.913637672565172e-07,
+        "negative_scalar_slope_weight": -0.32864191152859473,
+        "donor_reconstruction_max_abs_error": 0.00010825640827166749,
+        "angular_gross_positive_slope": 1.2235096863213419e-06
+      }
+    },
+    {
+      "receiving_shells": 240,
+      "positive_qE_samples": 81046,
+      "relative_peak_height_change": -0.06111745985795114,
+      "relative_peak_position_change": 0.004830922456126485,
+      "initial_cold_source_rel_error": -1.4544298573282433e-06,
+      "passes_3e_minus_5_cold_source_screen": true,
+      "static_moment_gates": {
+        "common_T_all_events_max_relative_gross_residual": 2.7489753887286047e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 0.0,
+          "relative_gross_paired_count_defect": 0.0,
+          "blocked_mixed_fermion_stencils": 26850
+        }
+      },
+      "uniform_scalar_ray": {
+        "counts": 81046,
+        "peak_gain_per_occupation": 1001.7621898969377,
+        "peak_q": 0.0008679317839582165,
+        "max_normalized_reclosure": 8.54562807308694e-11,
+        "positive_scalar_slope_weight": 8.393345642545917e-07,
+        "negative_scalar_slope_weight": -0.3285646772274556,
+        "donor_reconstruction_max_abs_error": 6.093476997000996e-05,
+        "angular_gross_positive_slope": 1.3334042036603093e-06
+      }
+    },
+    {
+      "receiving_shells": 360,
+      "positive_qE_samples": 180104,
+      "relative_peak_height_change": -0.027236253900849272,
+      "relative_peak_position_change": 0.014697684537292366,
+      "initial_cold_source_rel_error": -2.8862967016429764e-07,
+      "passes_3e_minus_5_cold_source_screen": true,
+      "static_moment_gates": {
+        "common_T_all_events_max_relative_gross_residual": 2.708553419070087e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 0.0,
+          "relative_gross_paired_count_defect": 0.0,
+          "blocked_mixed_fermion_stencils": 60284
+        }
+      },
+      "uniform_scalar_ray": {
+        "counts": 180104,
+        "peak_gain_per_occupation": 1037.9125171474586,
+        "peak_q": 0.000876454288813128,
+        "max_normalized_reclosure": 1.05873712054889e-10,
+        "positive_scalar_slope_weight": 8.741322404189009e-07,
+        "negative_scalar_slope_weight": -0.3285082888073202,
+        "donor_reconstruction_max_abs_error": 2.7102970513753766e-05,
+        "angular_gross_positive_slope": 1.4159761322457477e-06
+      }
+    },
+    {
+      "receiving_shells": 480,
+      "positive_qE_samples": 318056,
+      "relative_peak_height_change": -0.015588787045382801,
+      "relative_peak_position_change": -0.011567259628600168,
+      "initial_cold_source_rel_error": -9.199367512202627e-08,
+      "passes_3e_minus_5_cold_source_screen": true,
+      "static_moment_gates": {
+        "common_T_all_events_max_relative_gross_residual": 2.9016562886150712e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 1.9940730496117852e-16,
+          "relative_gross_paired_count_defect": 2.1801098361284957e-16,
+          "blocked_mixed_fermion_stencils": 106040
+        }
+      },
+      "uniform_scalar_ray": {
+        "counts": 318056,
+        "peak_gain_per_occupation": 1050.3400481803808,
+        "peak_q": 0.0008537677060895939,
+        "max_normalized_reclosure": 1.1475552163661465e-10,
+        "positive_scalar_slope_weight": 8.867495764759948e-07,
+        "negative_scalar_slope_weight": -0.3284884103582181,
+        "donor_reconstruction_max_abs_error": 1.5248713579427142e-05,
+        "angular_gross_positive_slope": 1.445679709724578e-06
+      }
+    }
+  ]
+}
