@@ -34,7 +34,7 @@ def exact_path(candidates):
     return end[0]
 
 
-def older(root,k,m,work,receipt):
+def older(root,k,m,work,receipt,selected_rows_sink=None):
     work=work/f"mesh{m}"
     work.mkdir()
     # Rebuild a chart with old lower cuts via its accepted merge. The separate
@@ -62,7 +62,10 @@ def older(root,k,m,work,receipt):
                 if (a,b) in pool:
                     raise ArithmeticError('Unexpected duplicate accepted interval')
                 pool[(a,b)]=t
-    return dict(level=k,mesh=m,intervals=[u['bounds'] for u in exact_path(pool)],held_occupation=n,
+    matches=exact_path(pool)
+    if selected_rows_sink is not None:
+        selected_rows_sink(matches)
+    return dict(level=k,mesh=m,intervals=[u['bounds'] for u in matches],held_occupation=n,
                 exact_uncompressed_old_rows_sha256=[unpacked_hash(f) for f in (base,upper)])
 
 
