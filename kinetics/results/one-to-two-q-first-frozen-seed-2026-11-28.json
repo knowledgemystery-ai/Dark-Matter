@@ -1,0 +1,95 @@
+{
+  "scope": "Frozen initial FD daughter, original T=1 massless daughter benchmark with exact p<=26, no time evolution or source correction.",
+  "support": [
+    9.615349055793284e-05,
+    26.00009615349056
+  ],
+  "peaks": [
+    {
+      "xi": 0.0,
+      "q_peak": 0.0011809758464127415,
+      "rate_per_rest_decay": 32569.91285794389,
+      "positive_to_negative_zero": null,
+      "peak_exact_E_quadrature_relative_error": 0.0
+    },
+    {
+      "xi": 0.8,
+      "q_peak": 0.0009631196455653798,
+      "rate_per_rest_decay": 17801.103960924404,
+      "positive_to_negative_zero": 0.3010706213044379,
+      "peak_exact_E_quadrature_relative_error": 2.220446049250313e-16
+    },
+    {
+      "xi": 0.95,
+      "q_peak": 0.0008906792003083779,
+      "rate_per_rest_decay": 5214.330321092613,
+      "positive_to_negative_zero": 0.07183761519486757,
+      "peak_exact_E_quadrature_relative_error": 1.7763568394002505e-15
+    },
+    {
+      "xi": 0.99,
+      "q_peak": 0.0008637590310583944,
+      "rate_per_rest_decay": 1066.9728608920295,
+      "positive_to_negative_zero": 0.015097664866565818,
+      "peak_exact_E_quadrature_relative_error": 5.995204332975845e-15
+    },
+    {
+      "xi": 0.999,
+      "q_peak": 0.0007691433418668729,
+      "rate_per_rest_decay": 88.1920575017259,
+      "positive_to_negative_zero": 0.002258132632830561,
+      "peak_exact_E_quadrature_relative_error": 1.1524114995609125e-13
+    },
+    {
+      "xi": 1.0,
+      "positive_peak": null
+    }
+  ],
+  "angular_direct_event_coverage": [
+    {
+      "global_angle_nodes": 72,
+      "min_direct_q": 0.0016581831337104855,
+      "covers_peak": false
+    },
+    {
+      "global_angle_nodes": 96,
+      "min_direct_q": 0.0012458890657879415,
+      "covers_peak": false
+    },
+    {
+      "global_angle_nodes": 120,
+      "min_direct_q": 0.000997783828787898,
+      "covers_peak": false
+    },
+    {
+      "global_angle_nodes": 138,
+      "min_direct_q": 0.0008681225630389148,
+      "covers_peak": false
+    },
+    {
+      "global_angle_nodes": 139,
+      "min_direct_q": 0.0008619001076659917,
+      "covers_peak": true
+    },
+    {
+      "global_angle_nodes": 192,
+      "min_direct_q": 0.0006246130656659445,
+      "covers_peak": true
+    },
+    {
+      "global_angle_nodes": 240,
+      "min_direct_q": 0.0004999550417856189,
+      "covers_peak": true
+    }
+  ],
+  "spontaneous_under_q_001": [
+    {
+      "xi": 0.0,
+      "source_T3": 3.911581915452877e-07
+    },
+    {
+      "xi": 0.99,
+      "source_T3": 3.8212214007435924e-07
+    }
+  ]
+}
