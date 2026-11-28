@@ -1,0 +1,486 @@
+{
+  "scope": "Rate-weighted deposition covariance, finite stock operator. Not a correction or integrated energy claim.",
+  "raw_reference_sha256": "38834ca2ac1e126eb895c4eaca38d8e9fb7332e422daf47c26d97301b0632520",
+  "original_moment_covariances": [
+    {
+      "grid_index": 0,
+      "xi": 0.0,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            0.0
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            0.002323826745054092,
+            131.19039711127263
+          ],
+          "terminal_sum": 131.1927209380177,
+          "terminal_independent_relative_error": 8.448995187083927e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            0.0
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            4.617987616244966e-07,
+            2.83866721711048e-06
+          ],
+          "terminal_sum": 3.300465978734977e-06,
+          "terminal_independent_relative_error": 4.9509785003811605e-12
+        }
+      ]
+    },
+    {
+      "grid_index": 0,
+      "xi": 0.8,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            9.734807149833128e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            0.0022926591829429445,
+            75.26038914820666
+          ],
+          "terminal_sum": 75.2626818073896,
+          "terminal_independent_relative_error": 3.2098846912828755e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            9.734807149833128e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            1.9651120022610756e-06,
+            2.4161266382169982e-05
+          ],
+          "terminal_sum": 2.6126378384431057e-05,
+          "terminal_independent_relative_error": 6.445215920722488e-14
+        }
+      ]
+    },
+    {
+      "grid_index": 0,
+      "xi": 0.95,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            1.053561254051915e-05
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            0.0017773536678183579,
+            6.80975794772709
+          ],
+          "terminal_sum": 6.811535301394908,
+          "terminal_independent_relative_error": 2.8686521274287822e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            1.053561254051915e-05
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            2.1911811205292283e-06,
+            2.8205619220467482e-05
+          ],
+          "terminal_sum": 3.039680034099671e-05,
+          "terminal_independent_relative_error": 2.3262418953162224e-13
+        }
+      ]
+    },
+    {
+      "grid_index": 0,
+      "xi": 0.99,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            1.0693526220345697e-05
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            0.00028349772002068225,
+            1.5617969787393824
+          ],
+          "terminal_sum": 1.5620804764594032,
+          "terminal_independent_relative_error": 4.122254672448855e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            1.0693526220345697e-05
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            2.248851675906724e-06,
+            2.92448873376819e-05
+          ],
+          "terminal_sum": 3.1493739013588624e-05,
+          "terminal_independent_relative_error": 2.76698646597417e-13
+        }
+      ]
+    },
+    {
+      "grid_index": 0,
+      "xi": 1.0,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            1.0729776463780364e-05
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            1.3177611929643815e-06,
+            0.00013923167085615066
+          ],
+          "terminal_sum": 0.00014054943204911503,
+          "terminal_independent_relative_error": 2.1599276771880253e-14
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            1.0729776463780364e-05
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            2.2631127709655493e-06,
+            2.950241788563462e-05
+          ],
+          "terminal_sum": 3.176553065660017e-05,
+          "terminal_independent_relative_error": 1.7449680494100083e-13
+        }
+      ]
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.0,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            0.0
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            0.0029838480925826593,
+            52.80222349407617
+          ],
+          "terminal_sum": 52.80520734216876,
+          "terminal_independent_relative_error": 1.2110329537015426e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            0.0
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            2.022410142166917e-07,
+            1.2418521947668216e-06
+          ],
+          "terminal_sum": 1.4440932089835132e-06,
+          "terminal_independent_relative_error": 8.289858526658658e-12
+        }
+      ]
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.8,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            4.338917135924639e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            0.0033120863195811624,
+            21.962437510378507
+          ],
+          "terminal_sum": 21.96574959669809,
+          "terminal_independent_relative_error": 8.248678098655097e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            4.338917135924639e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            8.592113166287802e-07,
+            1.0698575398553994e-05
+          ],
+          "terminal_sum": 1.1557786715182774e-05,
+          "terminal_independent_relative_error": 1.1637940320120865e-13
+        }
+      ]
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.95,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            4.697421511701447e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            0.0008536743044831063,
+            8.06160103640812
+          ],
+          "terminal_sum": 8.062454710712604,
+          "terminal_independent_relative_error": 3.08454393158451e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            4.697421511701447e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            9.581240884420825e-07,
+            1.2485902228142108e-05
+          ],
+          "terminal_sum": 1.344402631658419e-05,
+          "terminal_independent_relative_error": 1.478083460612768e-13
+        }
+      ]
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.99,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            4.7680497845814e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            0.00013413496666444104,
+            1.8237318685277812
+          ],
+          "terminal_sum": 1.8238660034944456,
+          "terminal_independent_relative_error": 9.739513955503476e-16
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            4.7680497845814e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            9.834023898510276e-07,
+            1.2944633283404818e-05
+          ],
+          "terminal_sum": 1.3928035673255846e-05,
+          "terminal_independent_relative_error": 1.946078754248443e-15
+        }
+      ]
+    },
+    {
+      "grid_index": 1,
+      "xi": 1.0,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            4.78425854649105e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            5.74502885160219e-07,
+            7.239768639598025e-05
+          ],
+          "terminal_sum": 7.297218928114046e-05,
+          "terminal_independent_relative_error": 4.643045278474135e-14
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            4.78425854649105e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            9.896561584304893e-07,
+            1.3058284796169133e-05
+          ],
+          "terminal_sum": 1.4047940954599622e-05,
+          "terminal_independent_relative_error": 3.1751809853533603e-13
+        }
+      ]
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.0,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            0.0
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            0.0017725808290132686,
+            21.7499348166696
+          ],
+          "terminal_sum": 21.751707397498613,
+          "terminal_independent_relative_error": 2.6132853767306953e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            0.0
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            1.3894080252918664e-07,
+            8.429482872671247e-07
+          ],
+          "terminal_sum": 9.818890897963113e-07,
+          "terminal_independent_relative_error": 2.6405913646349525e-12
+        }
+      ]
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.8,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            3.0106224642812613e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            -0.0011436273526134386,
+            14.53910289784944
+          ],
+          "terminal_sum": 14.537959270496827,
+          "terminal_independent_relative_error": 6.841423412869658e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            3.0106224642812613e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            5.938379735468675e-07,
+            7.432465153980196e-06
+          ],
+          "terminal_sum": 8.026303127527064e-06,
+          "terminal_independent_relative_error": 3.3981349156933526e-13
+        }
+      ]
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.95,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            3.2591931386015716e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            -0.0012120007043978861,
+            6.226950222767818
+          ],
+          "terminal_sum": 6.22573822206342,
+          "terminal_independent_relative_error": 2.2817091471454026e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            3.2591931386015716e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            6.624205874853251e-07,
+            8.679938526321464e-06
+          ],
+          "terminal_sum": 9.34235911380679e-06,
+          "terminal_independent_relative_error": 4.072710064680785e-13
+        }
+      ]
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.99,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            3.308180563050437e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            -0.00028172870751741756,
+            1.8096996455648562
+          ],
+          "terminal_sum": 1.8094179168573388,
+          "terminal_independent_relative_error": 8.955482299393015e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            3.308180563050437e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            6.799504988378958e-07,
+            8.999547697773109e-06
+          ],
+          "terminal_sum": 9.679498196611005e-06,
+          "terminal_independent_relative_error": 1.925174679625336e-15
+        }
+      ]
+    },
+    {
+      "grid_index": 2,
+      "xi": 1.0,
+      "cases": [
+        {
+          "stimulated": true,
+          "initial_covariance": [
+            0.0,
+            3.319424080415951e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            3.959886039568338e-07,
+            5.332650509648722e-05
+          ],
+          "terminal_sum": 5.372249370044406e-05,
+          "terminal_independent_relative_error": 2.9010950825148127e-15
+        },
+        {
+          "stimulated": false,
+          "initial_covariance": [
+            0.0,
+            3.319424080415951e-06
+          ],
+          "terminal_scalar_and_fermion_covariance": [
+            6.842875114993505e-07,
+            9.078693132097396e-06
+          ],
+          "terminal_sum": 9.762980643596746e-06,
+          "terminal_independent_relative_error": 8.1380567423908e-14
+        }
+      ]
+    }
+  ]
+}

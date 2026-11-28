@@ -1,0 +1,239 @@
+{
+  "scope": "One-axis fixed-model probes around original G180; measures sensitivity, not convergence.",
+  "original_fine_raw_sha256": "9f9c190c02737cedb24d6a2d008c3ec6b8fd0c4ef1da1f86be2ac4d19829158a",
+  "original_fine_event_geometry": {
+    "min_direct_scalar_q": 0.0009977940998249224,
+    "count_q_lt_0p01": 547,
+    "spontaneous_gross_rate_q_lt_0p01": 8.02202953156752e-05
+  },
+  "probes": [
+    {
+      "arm": "daughter_coarse",
+      "axis": 0,
+      "grid": [
+        100,
+        240,
+        120
+      ],
+      "uncompressed_sha256": "75cad4e9350418ac3198e1db6d59e5b0af9d45409b02e9d87b7e1718bd78aa5b",
+      "comparisons": [
+        {
+          "age": 0.01,
+          "number": 0.0001154264688878258,
+          "number_ratio_to_baseline": 0.018966692035783436,
+          "cold_fraction": 0.07945552577055215,
+          "baseline_cold_fraction": 0.9825277628771643
+        },
+        {
+          "age": 0.03,
+          "number": 0.00038946680442543847,
+          "number_ratio_to_baseline": 0.031084364093936067,
+          "cold_fraction": 0.1947219549441703,
+          "baseline_cold_fraction": 0.9749497625089736
+        },
+        {
+          "age": 0.06,
+          "number": 0.010527297060332782,
+          "number_ratio_to_baseline": 0.6212582671088883,
+          "cold_fraction": 0.9414085372207317,
+          "baseline_cold_fraction": 0.963589902089388
+        }
+      ],
+      "event_geometry": {
+        "min_direct_scalar_q": 0.0009977940998249224,
+        "count_q_lt_0p01": 547,
+        "spontaneous_gross_rate_q_lt_0p01": 8.02202953156752e-05
+      }
+    },
+    {
+      "arm": "mother_coarse",
+      "axis": 1,
+      "grid": [
+        180,
+        140,
+        120
+      ],
+      "uncompressed_sha256": "be0eb6c6c893b888451b2b4e7cffa76be02ecc6756fd0db87f35ed55b75cf459",
+      "comparisons": [
+        {
+          "age": 0.01,
+          "number": 0.0055606388144126264,
+          "number_ratio_to_baseline": 0.9137152416720248,
+          "cold_fraction": 0.9808782511441789,
+          "baseline_cold_fraction": 0.9825277628771643
+        },
+        {
+          "age": 0.03,
+          "number": 0.013032121840807388,
+          "number_ratio_to_baseline": 1.0401277223454526,
+          "cold_fraction": 0.975920413923405,
+          "baseline_cold_fraction": 0.9749497625089736
+        },
+        {
+          "age": 0.06,
+          "number": 0.013827940444163401,
+          "number_ratio_to_baseline": 0.8160425481290924,
+          "cold_fraction": 0.955396622351568,
+          "baseline_cold_fraction": 0.963589902089388
+        }
+      ],
+      "event_geometry": {
+        "min_direct_scalar_q": 0.0009977945643093733,
+        "count_q_lt_0p01": 319,
+        "spontaneous_gross_rate_q_lt_0p01": 7.961547723917192e-05
+      }
+    },
+    {
+      "arm": "angle_coarse",
+      "axis": 2,
+      "grid": [
+        180,
+        240,
+        72
+      ],
+      "uncompressed_sha256": "1173aa477914435750f89692b258c535ac0340a21c694cd32026da92288587d9",
+      "comparisons": [
+        {
+          "age": 0.01,
+          "number": 0.006619920791285389,
+          "number_ratio_to_baseline": 1.0877747552999306,
+          "cold_fraction": 0.9839385810698588,
+          "baseline_cold_fraction": 0.9825277628771643
+        },
+        {
+          "age": 0.03,
+          "number": 0.008370662530717003,
+          "number_ratio_to_baseline": 0.6680844653657485,
+          "cold_fraction": 0.96250069221391,
+          "baseline_cold_fraction": 0.9749497625089736
+        },
+        {
+          "age": 0.06,
+          "number": 0.010386244790221013,
+          "number_ratio_to_baseline": 0.6129342036385409,
+          "cold_fraction": 0.9405778129940849,
+          "baseline_cold_fraction": 0.963589902089388
+        }
+      ],
+      "event_geometry": {
+        "min_direct_scalar_q": 0.0016583933850784494,
+        "count_q_lt_0p01": 341,
+        "spontaneous_gross_rate_q_lt_0p01": 7.973538280188253e-05
+      }
+    },
+    {
+      "arm": "daughter_fine",
+      "axis": 0,
+      "grid": [
+        240,
+        240,
+        120
+      ],
+      "uncompressed_sha256": "9f4346c7d0b982afce911babd68378ffee1c48eee276f06967020938106260c3",
+      "comparisons": [
+        {
+          "age": 0.01,
+          "number": 0.006951749080528105,
+          "number_ratio_to_baseline": 1.1423002469958068,
+          "cold_fraction": 0.984702615994275,
+          "baseline_cold_fraction": 0.9825277628771643
+        },
+        {
+          "age": 0.03,
+          "number": 0.011481616837162704,
+          "number_ratio_to_baseline": 0.916377863525359,
+          "cold_fraction": 0.9726696191715741,
+          "baseline_cold_fraction": 0.9749497625089736
+        },
+        {
+          "age": 0.06,
+          "number": 0.014833299786897246,
+          "number_ratio_to_baseline": 0.8753728586075559,
+          "cold_fraction": 0.9584264903053127,
+          "baseline_cold_fraction": 0.963589902089388
+        }
+      ],
+      "event_geometry": {
+        "min_direct_scalar_q": 0.0009977940998249224,
+        "count_q_lt_0p01": 547,
+        "spontaneous_gross_rate_q_lt_0p01": 8.02202953156752e-05
+      }
+    },
+    {
+      "arm": "mother_fine",
+      "axis": 1,
+      "grid": [
+        180,
+        300,
+        120
+      ],
+      "uncompressed_sha256": "d5d005358f8b5458ebbcf1f9f392d482865340da86e64b04476dafec408edf4d",
+      "comparisons": [
+        {
+          "age": 0.01,
+          "number": 0.005887975966377619,
+          "number_ratio_to_baseline": 0.9675027569015171,
+          "cold_fraction": 0.9819415789875119,
+          "baseline_cold_fraction": 0.9825277628771643
+        },
+        {
+          "age": 0.03,
+          "number": 0.012673298461813962,
+          "number_ratio_to_baseline": 1.0114890901659972,
+          "cold_fraction": 0.9752359005324547,
+          "baseline_cold_fraction": 0.9749497625089736
+        },
+        {
+          "age": 0.06,
+          "number": 0.016992156523192147,
+          "number_ratio_to_baseline": 1.002775703539199,
+          "cold_fraction": 0.9636949484583304,
+          "baseline_cold_fraction": 0.963589902089388
+        }
+      ],
+      "event_geometry": {
+        "min_direct_scalar_q": 0.0009977919997079532,
+        "count_q_lt_0p01": 686,
+        "spontaneous_gross_rate_q_lt_0p01": 8.074234375686564e-05
+      }
+    },
+    {
+      "arm": "angle_fine",
+      "axis": 2,
+      "grid": [
+        180,
+        240,
+        192
+      ],
+      "uncompressed_sha256": "3baab782394b4bbb8657431ccfff5a45d4d1bddd1068f0009554db6acefb3523",
+      "comparisons": [
+        {
+          "age": 0.01,
+          "number": 0.0009568952847670326,
+          "number_ratio_to_baseline": 0.15723549677593762,
+          "cold_fraction": 0.8888820822859227,
+          "baseline_cold_fraction": 0.9825277628771643
+        },
+        {
+          "age": 0.03,
+          "number": 0.008577911005076141,
+          "number_ratio_to_baseline": 0.6846255080468985,
+          "cold_fraction": 0.9634069358702744,
+          "baseline_cold_fraction": 0.9749497625089736
+        },
+        {
+          "age": 0.06,
+          "number": 0.010737178837113077,
+          "number_ratio_to_baseline": 0.6336442374289981,
+          "cold_fraction": 0.9425387632425273,
+          "baseline_cold_fraction": 0.963589902089388
+        }
+      ],
+      "event_geometry": {
+        "min_direct_scalar_q": 0.0006246242506180444,
+        "count_q_lt_0p01": 927,
+        "spontaneous_gross_rate_q_lt_0p01": 8.10760998446705e-05
+      }
+    }
+  ]
+}
