@@ -1,0 +1,102 @@
+{
+  "scope": "Held positive-measure comparison on matched finite five-band panels, and one unweighted counterexample. Neither continuum, other supports, nor physical population.",
+  "exact_bands": [
+    [
+      3e-06,
+      5e-06
+    ],
+    [
+      5e-06,
+      8e-06
+    ],
+    [
+      8e-06,
+      1e-05
+    ],
+    [
+      1e-05,
+      1.0689130895889085e-05
+    ],
+    [
+      1.0689130895889085e-05,
+      1.5e-05
+    ]
+  ],
+  "within_band_test_ratio": "11/10",
+  "weighted_orderings": [
+    {
+      "older": 2,
+      "newer": 4,
+      "comparisons": [
+        {
+          "moment": 0,
+          "constant_ratio_exact": "257327502842016837172725148121102864792814112/323637401677739002848098121680577228167135747",
+          "constant_ratio_display": 0.7951105203169625,
+          "constant_limiting_band": 0,
+          "within_band_multiplicative_sufficient_exact": "495485241490677045469715569934703181484159522310211141552671778845721160063486653204373674300951229952/393965528640326051749504014127799501590482002704748989100311274513614911986643746265400016670525085787",
+          "within_band_multiplicative_sufficient_display": 1.2576867910264156,
+          "lower_margin_at_1p10_if_newer_net_nonpositive": 0.12537842721796422
+        }
+      ]
+    },
+    {
+      "older": 4,
+      "newer": 8,
+      "comparisons": [
+        {
+          "moment": 0,
+          "constant_ratio_exact": "799296387274569718002246935221194788161/915800449886355603990435738255191897829",
+          "constant_ratio_display": 0.8727844448796206,
+          "constant_limiting_band": 0,
+          "within_band_multiplicative_sufficient_exact": "12655935521961605161784104943890581594054867331837563756308047858339460425040301140509705032872010/11045903665428586088412514390794039058415755808065842090976651660285664908069670042475780800391149",
+          "within_band_multiplicative_sufficient_display": 1.145758274315943,
+          "lower_margin_at_1p10_if_newer_net_nonpositive": 0.039937110239110916
+        },
+        {
+          "moment": 1,
+          "constant_ratio_exact": "33264187502488246681374273063606960522566171/38112714783269218563256286638259372452240387",
+          "constant_ratio_display": 0.872784520642193,
+          "constant_limiting_band": 0,
+          "within_band_multiplicative_sufficient_exact": "37983298075437946585863819906855951925165294529059183216808060918838179694506642041193779181851833259/33151234622571700669470027910331725064075401920853713030108330012449778579697277953647347362577019864",
+          "within_band_multiplicative_sufficient_display": 1.1457581748577241,
+          "lower_margin_at_1p10_if_newer_net_nonpositive": 0.03993702690028133
+        },
+        {
+          "moment": 2,
+          "constant_ratio_exact": "3207415705166257461127923439356467252872907/3650579207387132162453421778682434985331864",
+          "constant_ratio_display": 0.8786046057228094,
+          "constant_limiting_band": 0,
+          "within_band_multiplicative_sufficient_exact": "8574398189241280775453944863798195345430515886242595273579359501662711436304692415805510903486647/7533505744573881344463694708529863690782180603839341374404976153141210352914023552287470780961871",
+          "within_band_multiplicative_sufficient_display": 1.138168401267513,
+          "lower_margin_at_1p10_if_newer_net_nonpositive": 0.03353493330764991
+        }
+      ]
+    }
+  ],
+  "raw_central_only_target": "61705004813/100000000000000000",
+  "raw_central_test": [
+    {
+      "level": 4,
+      "exact_normalized_net": [
+        "55903462469096261069865151418161/463244407704845840803070068359375",
+        "559034624692195652197889862054909/4632444077047696730498504638671875"
+      ],
+      "observed_box": [
+        0.12067811621530661,
+        0.12067811621559263
+      ]
+    },
+    {
+      "level": 8,
+      "exact_normalized_net": [
+        "-56671607467153228571150503059759/582952861171340188161468505859375",
+        "-226686429868318594420531071545009/2331811444685234987302398681640625"
+      ],
+      "observed_box": [
+        -0.09721473422959398,
+        -0.097214734229473
+      ]
+    }
+  ],
+  "earlier_complete_corridor_sha256": "8a12a00603c8d68e2213d27d20e6aa5ba0e39f6e40aeeb431d41210949131708"
+}
