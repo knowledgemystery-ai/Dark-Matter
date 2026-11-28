@@ -1,0 +1,90 @@
+{
+  "grid": 2,
+  "scope": "Short positive time flow tGamma=1e-4, candidate only; no burst or saturated outcome.",
+  "cases": [
+    {
+      "xi": 0.0,
+      "scheduled_steps": 80,
+      "actual_steps": 80,
+      "rejections": 0,
+      "age": 0.0001,
+      "n_phi": 1.6938443865597e-06,
+      "cold_fraction": 0.10224878914411992,
+      "scalar_mean_q": 1.0752217578311918,
+      "number_increment_relative_defect": 2.5003269307833977e-16,
+      "gross_energy_tracking_relative_defect": 1.1129918081345296e-16,
+      "injected_event_energy": 3.805207109623677e-06,
+      "deposited_energy_change": 3.8052071096236766e-06
+    },
+    {
+      "xi": 0.0,
+      "scheduled_steps": 160,
+      "actual_steps": 160,
+      "rejections": 0,
+      "age": 0.0001,
+      "n_phi": 1.694082470062149e-06,
+      "cold_fraction": 0.10237495064578224,
+      "scalar_mean_q": 1.075070816167609,
+      "number_increment_relative_defect": 1.2499877695199015e-16,
+      "gross_energy_tracking_relative_defect": 3.3381188778954913e-16,
+      "injected_event_energy": 3.8061835075198157e-06,
+      "deposited_energy_change": 3.806183507519817e-06
+    },
+    {
+      "xi": 0.99,
+      "scheduled_steps": 80,
+      "actual_steps": 80,
+      "rejections": 0,
+      "age": 0.0001,
+      "n_phi": 1.1721402407864547e-06,
+      "cold_fraction": 0.08023759134093815,
+      "scalar_mean_q": 1.0920906338542011,
+      "number_increment_relative_defect": 2.1155404811005113e-11,
+      "gross_energy_tracking_relative_defect": 9.503156160940494e-11,
+      "injected_event_energy": 2.8029004117231817e-06,
+      "deposited_energy_change": 2.8029004119911605e-06
+    },
+    {
+      "xi": 0.99,
+      "scheduled_steps": 160,
+      "actual_steps": 160,
+      "rejections": 0,
+      "age": 0.0001,
+      "n_phi": 1.1721402471269575e-06,
+      "cold_fraction": 0.08023759127660574,
+      "scalar_mean_q": 1.0920906386574154,
+      "number_increment_relative_defect": 3.3566529684822545e-11,
+      "gross_energy_tracking_relative_defect": 1.5920050400043955e-10,
+      "injected_event_energy": 2.8029004259751315e-06,
+      "deposited_energy_change": 2.8029004264240598e-06
+    },
+    {
+      "xi": 1.0,
+      "scheduled_steps": 80,
+      "actual_steps": 80,
+      "rejections": 0,
+      "age": 0.0001,
+      "n_phi": 1.1698008568477624e-06,
+      "cold_fraction": 0.08016462828901075,
+      "scalar_mean_q": 1.0921951655404303,
+      "number_increment_relative_defect": 5.20197539595405e-11,
+      "gross_energy_tracking_relative_defect": 6.299701256343708e-11,
+      "injected_event_energy": 2.7973288945663185e-06,
+      "deposited_energy_change": 2.7973288947436004e-06
+    },
+    {
+      "xi": 1.0,
+      "scheduled_steps": 160,
+      "actual_steps": 160,
+      "rejections": 0,
+      "age": 0.0001,
+      "n_phi": 1.1698008627493325e-06,
+      "cold_fraction": 0.080164627879871,
+      "scalar_mean_q": 1.0921951707618167,
+      "number_increment_relative_defect": 8.348785889788612e-11,
+      "gross_energy_tracking_relative_defect": 2.5968262460878905e-10,
+      "injected_event_energy": 2.797328907113451e-06,
+      "deposited_energy_change": 2.797328907844232e-06
+    }
+  ]
+}
