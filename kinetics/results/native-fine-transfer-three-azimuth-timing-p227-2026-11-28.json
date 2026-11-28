@@ -1,0 +1,20 @@
+{
+  "panel": 227,
+  "q": 0.003496616613543191,
+  "pauli_standard_azimuth": 34,
+  "candidate_heavy_azimuth": 6,
+  "elapsed_seconds": {
+    "stock_pauli": [
+      1.278564013002324,
+      1.4781575439992594,
+      1.3562672240077518
+    ],
+    "three_node_pauli": [
+      0.3764088959869696,
+      0.36455693100288045,
+      0.3726249100000132
+    ]
+  },
+  "normalized_moment_max": 7.974699737743568e-15,
+  "observation_only": "Three interleaved consecutive observations each on this one cloud host. Timing is not predictive of total runtime."
+}

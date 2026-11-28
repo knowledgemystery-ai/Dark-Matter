@@ -1,0 +1,42 @@
+{
+  "panel": 233,
+  "q": 0.003946814525861302,
+  "CUT": [
+    0.003893629051722604,
+    0.004
+  ],
+  "transfer_sign": 1,
+  "orders": [
+    8,
+    8
+  ],
+  "stock_azimuth": 34,
+  "heavy_candidate_azimuth": 6,
+  "stock": [
+    6840.776658536899,
+    94.0721389982613,
+    6746.704519538641
+  ],
+  "candidate": [
+    6840.776658536893,
+    94.07213899826046,
+    6746.7045195386345
+  ],
+  "maximum_gross_relative_defect": 8.912739065202024e-15,
+  "maximum_gross_normalized_defect": 9.306637579616804e-16,
+  "archive_sha256": [
+    "78ec6d29b51e7a6acc5a941349d1192a2236878eeb0dbe2116e74fce51a10d90",
+    "2aabd21da569656ff9768ff0fdae728d6181e93de451333d7428cc5934088790"
+  ],
+  "support_counts": [
+    48,
+    48,
+    0
+  ],
+  "angle_panels": 6,
+  "local_wall_seconds_once": [
+    3.6269230420002714,
+    0.2127239510009531
+  ],
+  "scope": "Fixed-q numerical canary only; no integrated or all-node equivalence claim."
+}

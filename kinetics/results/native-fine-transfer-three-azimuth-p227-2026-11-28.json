@@ -1,0 +1,38 @@
+{
+  "panel": 227,
+  "q": 0.003496616613543191,
+  "ambient": [
+    8,
+    8
+  ],
+  "full_stock_azimuth": 34,
+  "full_heavy_equivalent": 6,
+  "three_node_output_stencil": 34,
+  "stock": [
+    5191.496216335388,
+    96.22759224261895,
+    5095.268624092769
+  ],
+  "candidate": [
+    5191.496216335388,
+    96.22759224261816,
+    5095.268624092771
+  ],
+  "normalized_max_defect": 3.503786437948823e-16,
+  "inverse_relative_defect": 8.215650382226158e-15,
+  "support": [
+    72,
+    72,
+    0
+  ],
+  "angular_subpanels": 9,
+  "native_archives_sha256": [
+    "78ec6d29b51e7a6acc5a941349d1192a2236878eeb0dbe2116e74fce51a10d90",
+    "2aabd21da569656ff9768ff0fdae728d6181e93de451333d7428cc5934088790"
+  ],
+  "scope": "Fixed-q pointwise numerical equivalence only. No integrated rate or guaranteed wall-time.",
+  "local_wall_seconds_once": [
+    4.942406421992928,
+    0.31853860001137946
+  ]
+}
