@@ -1,0 +1,37 @@
+{
+  "panel": 2,
+  "limits": [
+    0.0016314750444362837,
+    0.0017038809443140233
+  ],
+  "q": 0.0016676779943751536,
+  "k": 0.0015,
+  "omega": 0.0023041975951177784,
+  "mass": 0.0008720559389048312,
+  "residue": 202.97469605902313,
+  "transfer_sign": -1,
+  "archive_sha256": [
+    "78ec6d29b51e7a6acc5a941349d1192a2236878eeb0dbe2116e74fce51a10d90",
+    "2aabd21da569656ff9768ff0fdae728d6181e93de451333d7428cc5934088790"
+  ],
+  "scope": "A single exact midpoint per sign. No q quadrature, integrated rate, or error bound.",
+  "config": "coarse",
+  "orders": [
+    4,
+    5,
+    12
+  ],
+  "mirror": true,
+  "coefficients": [
+    636.0001965996336,
+    101.51691674323686,
+    534.4832798563967
+  ],
+  "support_counts": [
+    828,
+    808,
+    20
+  ],
+  "angular_panels": 209,
+  "angular_defect": 2.5757174171303632e-14
+}

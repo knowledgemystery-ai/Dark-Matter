@@ -1,0 +1,68 @@
+[
+  {
+    "panel": 2,
+    "q": 0.0016676779943751536,
+    "medium_supported_radial_cosine_nodes": 1377792,
+    "maximum_direct_harmonic_identity_defect": 5.634234986018603e-16,
+    "analytic_real_axis_denominator_margins": [
+      0.00017796863326646805,
+      7.435231845200737e-06
+    ],
+    "first_propagator": {
+      "max_amplitude_over_center": 0.6241638691251881,
+      "cosine_at_worst_grid_node": 0.649593516842268,
+      "parent_energy_at_worst_grid_node": 31.920618886269388,
+      "decay_factor": 0.35039923770143233,
+      "simple_denominator_decay_at_azimuth_orders": {
+        "12": 3.42576708404396e-06,
+        "18": 6.340693321493726e-09,
+        "24": 1.1735880114119057e-11
+      }
+    },
+    "second_propagator": {
+      "max_amplitude_over_center": 0.6241886167083354,
+      "cosine_at_worst_grid_node": 0.649593516842268,
+      "parent_energy_at_worst_grid_node": 31.920618886269388,
+      "decay_factor": 0.3504170201285787,
+      "simple_denominator_decay_at_azimuth_orders": {
+        "12": 3.4278539194062557e-06,
+        "18": 6.346487935200456e-09,
+        "24": 1.1750182492788829e-11
+      }
+    },
+    "scope": "Unweighted denominator geometry on observed retained nodes, not a certified error for the full spin sum, off-node samples, or bridge integration."
+  },
+  {
+    "panel": 227,
+    "q": 0.003496616613543191,
+    "medium_supported_radial_cosine_nodes": 123264,
+    "maximum_direct_harmonic_identity_defect": 6.067429283417758e-16,
+    "analytic_real_axis_denominator_margins": [
+      0.00017796863326646805,
+      7.435231845200737e-06
+    ],
+    "first_propagator": {
+      "max_amplitude_over_center": 0.6496797880072112,
+      "cosine_at_worst_grid_node": 0.43771660201760354,
+      "parent_energy_at_worst_grid_node": 0.9896419953889687,
+      "decay_factor": 0.36909262731489706,
+      "simple_denominator_decay_at_azimuth_orders": {
+        "12": 6.391818614191437e-06,
+        "18": 1.6159825367795226e-08,
+        "24": 4.085534519672415e-11
+      }
+    },
+    "second_propagator": {
+      "max_amplitude_over_center": 0.6514087345268496,
+      "cosine_at_worst_grid_node": 0.43771660201760354,
+      "parent_energy_at_worst_grid_node": 0.9751308696820599,
+      "decay_factor": 0.3703864980260619,
+      "simple_denominator_decay_at_azimuth_orders": {
+        "12": 6.665945516493114e-06,
+        "18": 1.7210466389398022e-08,
+        "24": 4.443482962885465e-11
+      }
+    },
+    "scope": "Unweighted denominator geometry on observed retained nodes, not a certified error for the full spin sum, off-node samples, or bridge integration."
+  }
+]

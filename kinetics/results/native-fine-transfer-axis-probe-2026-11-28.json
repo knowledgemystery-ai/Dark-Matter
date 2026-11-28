@@ -1,0 +1,150 @@
+{
+  "kind": "fixed-q local quadrature axis diagnostic",
+  "results": [
+    {
+      "panel": 2,
+      "q": 0.0016676779943751536,
+      "transfer_sign": -1,
+      "max_stock_mirror_difference": 3.575147518948488e-16,
+      "coarse_vs_medium": [
+        2.5407730907197978e-05,
+        2.981358412772529e-05,
+        2.064897482583813e-05
+      ],
+      "axis_order": [
+        "cosine",
+        "radial_energy",
+        "azimuth"
+      ],
+      "by_single_axis": [
+        [
+          -1.7875737594742444e-16,
+          -1.3998926334276547e-15,
+          4.290177022738186e-15
+        ],
+        [
+          -1.4300590075793955e-15,
+          -2.659796003512544e-15,
+          -1.4300590075793955e-15
+        ],
+        [
+          -5.242486403875594e-08,
+          -3.440028584567703e-08,
+          -4.693399320633288e-08
+        ]
+      ],
+      "jointly_refined": [
+        -5.242486832893296e-08,
+        -3.440028920541935e-08,
+        -4.6933991240001745e-08
+      ],
+      "nonadditivity": [
+        -2.6813606421552963e-15,
+        6.999463178557464e-16,
+        -8.937868763068022e-16
+      ],
+      "largest_local_inverse_axis": "azimuth"
+    },
+    {
+      "panel": 227,
+      "q": 0.003496616613543191,
+      "transfer_sign": 1,
+      "max_stock_mirror_difference": 1.7518910359327987e-16,
+      "coarse_vs_medium": [
+        0.0002335121222695859,
+        0.0010786194829982526,
+        0.00021351911511986144
+      ],
+      "axis_order": [
+        "cosine",
+        "radial_energy",
+        "azimuth"
+      ],
+      "by_single_axis": [
+        [
+          7.007564143731194e-16,
+          1.0337494602601334e-15,
+          1.7518910359327985e-16
+        ],
+        [
+          8.759455179663992e-16,
+          5.907139772915047e-16,
+          8.759455179663992e-16
+        ],
+        [
+          -1.2407587211063047e-06,
+          -7.61512606360874e-06,
+          -1.0996067472102315e-06
+        ]
+      ],
+      "jointly_refined": [
+        -1.240758718653657e-06,
+        -7.6151260631657046e-06,
+        -1.0996067445823948e-06
+      ],
+      "nonadditivity": [
+        8.759457816341154e-16,
+        -1.181428002303142e-15,
+        1.5767020681282289e-15
+      ],
+      "largest_local_inverse_axis": "azimuth"
+    }
+  ],
+  "coarse_azimuth_counterfactual": [
+    {
+      "panel": 2,
+      "all_coarse_minus_medium": [
+        2.5407730907197978e-05,
+        2.981358412772529e-05,
+        2.064897482583813e-05
+      ],
+      "azimuth_coarse_minus_medium_with_other_axes_fixed": [
+        2.5407732235007765e-05,
+        2.981358490298583e-05,
+        2.0648976032450418e-05
+      ],
+      "residual_other_axis_change_at_coarse_azimuth": [
+        -1.3278097885374687e-12,
+        -7.752605403922352e-13,
+        -1.206612287645115e-12
+      ]
+    },
+    {
+      "panel": 227,
+      "all_coarse_minus_medium": [
+        0.0002335121222695859,
+        0.0010786194829982526,
+        0.00021351911511986144
+      ],
+      "azimuth_coarse_minus_medium_with_other_axes_fixed": [
+        0.00023351203615398054,
+        0.001078583346118392,
+        0.0002135196988273552
+      ],
+      "residual_other_axis_change_at_coarse_azimuth": [
+        8.611560538410545e-11,
+        3.6136879860654136e-08,
+        -5.83707493778445e-10
+      ]
+    }
+  ],
+  "receipt_hashes": {
+    "axis-probe-2-0.json": "a3eeb0f4b664cda91903154d6f691ed02dda8a27145249a471f58c82081cbde4",
+    "axis-probe-2-1.json": "0e17fa3a209df1fab5daf9c1880395ec040b3452344936e68fdd505cb45e02ed",
+    "axis-probe-2-2.json": "c1a9f26ea99dee4b8602bed106166a805d2dbd9ffd4792f018a819e612e79a94",
+    "axis-probe-2-3.json": "4aa70c091e5b8a329a74c91fc0ddc465527e226901b0bfa3e1e9762b6f456818",
+    "axis-probe-2-4.json": "886380e7b2bc3f2a1a70945cd1f1e1b768c0f0f337ce138ff16a20152e8b5821",
+    "axis-probe-2-5.json": "76a389c80a9a12c0578c06ca8681e4c0c97b568f7dba54fc244b11e660eb60b9",
+    "axis-probe-2-6.json": "21700c714f3e6049b36da12726637feb4585466e82ff25ad8f587f1191ab5ee7",
+    "coarse-azimuth-2.json": "916a09ff4e26fa92a332550303d6d51cd72200b744a2c208b215803f6bc1d5a9",
+    "axis-probe-227-0.json": "7c02ff3339294766d7238dcfb761999d1bcccca71af70f84bb0d96abf37880ca",
+    "axis-probe-227-1.json": "4f00a254683179ac2fa94cdabfaff888f7f29b65405233ebb24eb67e55cb432f",
+    "axis-probe-227-2.json": "86d8d6fc02c2866f11ce5cd67f1d81723161bd0c02f65a31a59d8aeed908dc1c",
+    "axis-probe-227-3.json": "e827697065b44ab8101034a1760fc954dd1f1f350bf51b5040f9209bd6de715a",
+    "axis-probe-227-4.json": "d9577323cd8dce29c106dfe81b4bcaf5d342b24b0399a8230f62c73f7453ca34",
+    "axis-probe-227-5.json": "7b8bbb3f1416ca9724adc196eee899a1bd4ee8a73d5f2fa2317c8fd2c64de5c7",
+    "axis-probe-227-6.json": "698d5d9abcc052bc414f5955c9c41a5302ab1822fb3eae9a6e2a07778b7b5d2a",
+    "coarse-azimuth-227.json": "c0e33e12d201cbb0d81966d9897026c2d98c1a5aff57723ac65bf14bdf4abd80"
+  },
+  "scope": "Two complete point checks only. Cannot certify any integrated rate, identify the global failure cause, or replace a complete independent q refinement."
+}
