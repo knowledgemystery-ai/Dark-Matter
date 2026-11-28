@@ -51,8 +51,8 @@ class Stage:
         return y1,float(np.dot(k.parentE,q)),float(np.dot(k.parentE,g)),float(np.dot(k.parentE,abs(z-q)))
 
 
-def run(g,xi,steps,age=.001):
-    k=model(g);gate=k.gate()
+def run(g,xi,steps,age=.001,kernel_override=None):
+    k=model(g) if kernel_override is None else kernel_override;k.gate()
     n=k.nq;t=age;h=t/steps
     seed=daughter_seed(k,xi)
     y=np.r_[np.zeros(n),seed]

@@ -1,0 +1,174 @@
+{
+  "scope": "Only rest-frame decay angle quadrature rule changes on the same finite conservative model. Not a convergence or physical result.",
+  "original_geometry": {
+    "total_event_nodes": 28800,
+    "minimum_scalar_q": 0.0009977940998249224,
+    "hot_cold_descriptors": [
+      {
+        "cut": 0.001,
+        "events": 5,
+        "positive_parent_gross_weight": 1.1392691702775754e-07
+      },
+      {
+        "cut": 0.003,
+        "events": 249,
+        "positive_parent_gross_weight": 1.0735265514498085e-05
+      },
+      {
+        "cut": 0.01,
+        "events": 547,
+        "positive_parent_gross_weight": 8.02202953156752e-05
+      },
+      {
+        "cut": 0.1,
+        "events": 3586,
+        "positive_parent_gross_weight": 0.0012334500172303333
+      }
+    ],
+    "max_kinematic_parent_error": 3.552713678800501e-15
+  },
+  "curves": [
+    {
+      "angular": "original_global_120",
+      "points": 120,
+      "clocks": [
+        {
+          "steps": 4000,
+          "generated": 0.0060914559441645234,
+          "cold_mean_shell_fraction": 0.9825854297317441,
+          "gross_energy_limited": 8.54547786381618e-12,
+          "raw_sha256": "35553db072113ea0e74d47159695e0b8d3100631e6643de1caf4c58a6fe74746"
+        },
+        {
+          "steps": 8000,
+          "generated": 0.0060914589630732124,
+          "cold_mean_shell_fraction": 0.9825854383088654,
+          "gross_energy_limited": 6.840849260573942e-12,
+          "raw_sha256": "4743fd7dd88e04456e711222e8058cb6688aa566189fd56832d9b00206dbb6e7"
+        }
+      ],
+      "relative_clock_spread": 4.95596983784985e-07,
+      "finest_over_global": 1.0
+    },
+    {
+      "angular": "split_refinement_1",
+      "points": 120,
+      "clocks": [
+        {
+          "steps": 4000,
+          "generated": 0.0001251276753526621,
+          "cold_mean_shell_fraction": 0.15228479932614802,
+          "gross_energy_limited": 7.709856680952266e-08,
+          "raw_sha256": "8a59a04ca7f39c1c8cb053bf98c0beecf6701ed016ab356d7b344bb8bdc762a6"
+        },
+        {
+          "steps": 8000,
+          "generated": 0.00012512772107373544,
+          "cold_mean_shell_fraction": 0.15228508930749585,
+          "gross_energy_limited": 4.392888885519916e-08,
+          "raw_sha256": "851430ca0fa10043fc7d6130b7df6157427435b985cb9ba85ddd59c2d9110525"
+        }
+      ],
+      "event_geometry": {
+        "total_event_nodes": 28800,
+        "minimum_scalar_q": 0.00015467780884215188,
+        "hot_cold_descriptors": [
+          {
+            "cut": 0.001,
+            "events": 708,
+            "positive_parent_gross_weight": 3.865613350610515e-07
+          },
+          {
+            "cut": 0.003,
+            "events": 2301,
+            "positive_parent_gross_weight": 1.0128738009497868e-05
+          },
+          {
+            "cut": 0.01,
+            "events": 5183,
+            "positive_parent_gross_weight": 8.151042331751758e-05
+          },
+          {
+            "cut": 0.1,
+            "events": 11836,
+            "positive_parent_gross_weight": 0.0012413691352889142
+          }
+        ],
+        "max_kinematic_parent_error": 3.552713678800501e-15
+      },
+      "static_gate": {
+        "common_T_all_events_max_relative_gross_residual": 2.8432722242116453e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 3.8214148662364694e-16,
+          "relative_gross_paired_count_defect": 2.1073213374251757e-16,
+          "blocked_mixed_fermion_stencils": 8515
+        }
+      },
+      "relative_clock_spread": 3.6539523728951195e-07,
+      "finest_over_global": 0.020541502755295104
+    },
+    {
+      "angular": "split_refinement_2",
+      "points": 240,
+      "clocks": [
+        {
+          "steps": 4000,
+          "generated": 0.00012510460705918852,
+          "cold_mean_shell_fraction": 0.15208814820634914,
+          "gross_energy_limited": 3.304959225538387e-08,
+          "raw_sha256": "f675d81761f888950efab664ee527b6b81a8a1f121fa0481f2179c2528b5e9a6"
+        },
+        {
+          "steps": 8000,
+          "generated": 0.00012510465062330451,
+          "cold_mean_shell_fraction": 0.15208844003862404,
+          "gross_energy_limited": 2.565323966116709e-08,
+          "raw_sha256": "b2224f0fa2cd859ae5afd7635aff48292dac77af9dd21234445392ee6b118b21"
+        }
+      ],
+      "event_geometry": {
+        "total_event_nodes": 57600,
+        "minimum_scalar_q": 0.00011143044878281216,
+        "hot_cold_descriptors": [
+          {
+            "cut": 0.001,
+            "events": 1440,
+            "positive_parent_gross_weight": 3.9267710259953465e-07
+          },
+          {
+            "cut": 0.003,
+            "events": 4579,
+            "positive_parent_gross_weight": 1.0116002879595963e-05
+          },
+          {
+            "cut": 0.01,
+            "events": 10391,
+            "positive_parent_gross_weight": 8.112982367836219e-05
+          },
+          {
+            "cut": 0.1,
+            "events": 23688,
+            "positive_parent_gross_weight": 0.0012408531344418072
+          }
+        ],
+        "max_kinematic_parent_error": 3.552713678800501e-15
+      },
+      "static_gate": {
+        "common_T_all_events_max_relative_gross_residual": 2.8734748892453197e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 4.1272008889920926e-16,
+          "relative_gross_paired_count_defect": 0.0,
+          "blocked_mixed_fermion_stencils": 17192
+        }
+      },
+      "relative_clock_spread": 3.482213952743507e-07,
+      "finest_over_global": 0.020537715411315476
+    }
+  ]
+}

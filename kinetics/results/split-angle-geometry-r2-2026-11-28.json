@@ -1,0 +1,87 @@
+{
+  "scope": "Only angle quadrature rule varied at fixed 180 daughter/240 parent.",
+  "z_angle_cuts": [
+    0.0,
+    0.000244140625,
+    0.0009765625,
+    0.00390625,
+    0.015625,
+    0.0625,
+    0.25,
+    1.0
+  ],
+  "orders": [
+    24,
+    24,
+    24,
+    24,
+    32,
+    40,
+    72
+  ],
+  "baseline": {
+    "total_event_nodes": 28800,
+    "minimum_scalar_q": 0.0009977940998249224,
+    "hot_cold_descriptors": [
+      {
+        "cut": 0.001,
+        "events": 5,
+        "positive_parent_gross_weight": 1.1392691702775754e-07
+      },
+      {
+        "cut": 0.003,
+        "events": 249,
+        "positive_parent_gross_weight": 1.0735265514498085e-05
+      },
+      {
+        "cut": 0.01,
+        "events": 547,
+        "positive_parent_gross_weight": 8.02202953156752e-05
+      },
+      {
+        "cut": 0.1,
+        "events": 3586,
+        "positive_parent_gross_weight": 0.0012334500172303333
+      }
+    ],
+    "max_kinematic_parent_error": 3.552713678800501e-15
+  },
+  "split": {
+    "total_event_nodes": 57600,
+    "minimum_scalar_q": 0.00011143044878281216,
+    "hot_cold_descriptors": [
+      {
+        "cut": 0.001,
+        "events": 1440,
+        "positive_parent_gross_weight": 3.9267710259953465e-07
+      },
+      {
+        "cut": 0.003,
+        "events": 4579,
+        "positive_parent_gross_weight": 1.0116002879595963e-05
+      },
+      {
+        "cut": 0.01,
+        "events": 10391,
+        "positive_parent_gross_weight": 8.112982367836219e-05
+      },
+      {
+        "cut": 0.1,
+        "events": 23688,
+        "positive_parent_gross_weight": 0.0012408531344418072
+      }
+    ],
+    "max_kinematic_parent_error": 3.552713678800501e-15
+  },
+  "static_gate": {
+    "common_T_all_events_max_relative_gross_residual": 2.8734748892453197e-15,
+    "physical_boundary_min_scalar_empty": 0.0,
+    "physical_boundary_min_fermion_empty": 0.0,
+    "physical_boundary_max_fermion_full": 0.0,
+    "random_fixture_paired_checks": {
+      "relative_gross_energy_defect": 4.1272008889920926e-16,
+      "relative_gross_paired_count_defect": 0.0,
+      "blocked_mixed_fermion_stencils": 17192
+    }
+  }
+}

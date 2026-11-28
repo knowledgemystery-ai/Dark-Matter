@@ -1,0 +1,35 @@
+{
+  "scope": "Derivative only along a uniform scalar ray at zero scalar and fixed \u03be=.99 FD daughter. No differentiability or live-evolution claim.",
+  "grids": [
+    {
+      "counts": 28800,
+      "peak_gain_per_occupation": 4933.71130762726,
+      "peak_q": 0.0010153843382055318,
+      "max_normalized_reclosure": 3.980737676860591e-11,
+      "positive_scalar_slope_weight": 7.916919397886367e-07,
+      "negative_scalar_slope_weight": -0.32864301774293697,
+      "donor_reconstruction_max_abs_error": 0.00010825643298041643,
+      "angular_gross_positive_slope": 1.2293082926783436e-06
+    },
+    {
+      "counts": 28800,
+      "peak_gain_per_occupation": 1091.0974039180767,
+      "peak_q": 0.0007278997528803763,
+      "max_normalized_reclosure": 5.1333204262967296e-11,
+      "positive_scalar_slope_weight": 7.916962457348079e-07,
+      "negative_scalar_slope_weight": -0.32864301882188524,
+      "donor_reconstruction_max_abs_error": 0.0001082564343938136,
+      "angular_gross_positive_slope": 1.2219607586779517e-06
+    },
+    {
+      "counts": 57600,
+      "peak_gain_per_occupation": 954.9836531223822,
+      "peak_q": 0.000859708095145329,
+      "max_normalized_reclosure": 1.0318834482738497e-10,
+      "positive_scalar_slope_weight": 7.912119697238073e-07,
+      "negative_scalar_slope_weight": -0.32864301723961153,
+      "donor_reconstruction_max_abs_error": 0.00010825643444210831,
+      "angular_gross_positive_slope": 1.2237078892451334e-06
+    }
+  ]
+}

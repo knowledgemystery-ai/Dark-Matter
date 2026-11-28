@@ -1,0 +1,66 @@
+{
+  "scope": "Angular measure of one spontaneous positive parent contribution, not a sign or an evolving spectrum.",
+  "measured_angle_count_global_split_ladder": [
+    120,
+    120,
+    240
+  ],
+  "rows": [
+    {
+      "cut": 0.001,
+      "exact_angular_at_fixed_240_radial": 3.914143924485372e-07,
+      "values_global_split_ladder": [
+        1.1392691702775754e-07,
+        3.865613350610515e-07,
+        3.9267710259953465e-07
+      ],
+      "relative_error_global_split_ladder": [
+        -0.7089352889783261,
+        -0.012398770921853153,
+        0.0032260187038559707
+      ]
+    },
+    {
+      "cut": 0.003,
+      "exact_angular_at_fixed_240_radial": 1.0126236211525867e-05,
+      "values_global_split_ladder": [
+        1.0735265514498085e-05,
+        1.0128738009497868e-05,
+        1.0116002879595963e-05
+      ],
+      "relative_error_global_split_ladder": [
+        0.06014369902600225,
+        0.00024706099282512106,
+        -0.0010105760636173189
+      ]
+    },
+    {
+      "cut": 0.01,
+      "exact_angular_at_fixed_240_radial": 8.119941195192084e-05,
+      "values_global_split_ladder": [
+        8.02202953156752e-05,
+        8.151042331751758e-05,
+        8.112982367836219e-05
+      ],
+      "relative_error_global_split_ladder": [
+        -0.01205817397822273,
+        0.0038302169698087862,
+        -0.0008570046492437644
+      ]
+    },
+    {
+      "cut": 0.1,
+      "exact_angular_at_fixed_240_radial": 0.0012402357065784458,
+      "values_global_split_ladder": [
+        0.0012334500172303333,
+        0.0012413691352889142,
+        0.0012408531344418072
+      ],
+      "relative_error_global_split_ladder": [
+        -0.00547129010406644,
+        0.0009138816955973628,
+        0.0004978310655678886
+      ]
+    }
+  ]
+}
