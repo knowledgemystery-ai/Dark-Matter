@@ -1,0 +1,53 @@
+{
+  "accepted_input_sha256": "e53f1794fe699864644d45ce639a0735ae41ff916c8b3622fe9aaac73ec4caff",
+  "aperture": [
+    8e-06,
+    1e-05
+  ],
+  "held_n": 2.586253803697513e-09,
+  "nodes": [
+    {
+      "mesh": 1,
+      "observed_signed_sum": 4.814270718149951e-22,
+      "signed_mesh_reclosure_relative": 2.0404391214410715e-16,
+      "sampled_number_factors": {
+        "counts": [
+          0,
+          0,
+          120
+        ],
+        "adjacent_sample_sign_changes": []
+      },
+      "whole_panel_sign_groups": [
+        {
+          "sign": 1,
+          "endpoint_panel_id_low": 120,
+          "endpoint_panel_id_high": 149
+        }
+      ],
+      "gross_absolute_panel_net_over_absolute_total": 1.0
+    },
+    {
+      "mesh": 2,
+      "observed_signed_sum": 4.8142707181498395e-22,
+      "signed_mesh_reclosure_relative": 1.6635429881662736e-16,
+      "sampled_number_factors": {
+        "counts": [
+          0,
+          0,
+          240
+        ],
+        "adjacent_sample_sign_changes": []
+      },
+      "whole_panel_sign_groups": [
+        {
+          "sign": 1,
+          "endpoint_panel_id_low": 120,
+          "endpoint_panel_id_high": 149
+        }
+      ],
+      "gross_absolute_panel_net_over_absolute_total": 1.0
+    }
+  ],
+  "scope": "Archived D8 8\u201310 weighted only, two exact finite mesh sample paths. No assertion about the continuum or unsampled gaps."
+}
