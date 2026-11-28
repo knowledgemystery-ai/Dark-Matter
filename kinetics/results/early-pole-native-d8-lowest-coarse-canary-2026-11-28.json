@@ -1,0 +1,79 @@
+{
+  "scope": "One exact independent coarse panel only. No accepted lowest full mesh, sign, or extended continuum claim.",
+  "original_panel": 18,
+  "bounds": [
+    1.9241123025061313e-06,
+    2.020124027897063e-06
+  ],
+  "paired_stock_real_relative_difference": 3.3306690738754696e-15,
+  "static_original_stock_sha256": "68b827babe2a48a2707428e168be9a38b1e03addc15904211b71c7af45e06126",
+  "matching_real_sha256": {
+    "upper-018-00.json": "f40906d17920bc149d5319a9fdf2fe390bd3318ee375b7cf92b54f6285ba6c28",
+    "upper-018-01.json": "f44efedfc4b057c85f96bf2e43c1dd2d0a624302e1c673c3cc2cdf33fd0290fe",
+    "upper-018-02.json": "ee54e1fa0ef0cba160f4d8c0c96a23b1ed1a0583b23a2740338693b4b268613c",
+    "upper-018-03.json": "98960c0f9c4ef0ee6bbb44f07231bde7fb382813bcd3e8daeee55a58096d2825"
+  },
+  "by_coefficient_original_stock": [
+    [
+      1.143443630002306e-13,
+      2.1466596301237337e-22,
+      1.1434436278556463e-13
+    ],
+    [
+      9.841583155604156e-17,
+      1.847623153733092e-25,
+      9.841583137127927e-17
+    ],
+    [
+      2.586241168679756e-22,
+      4.855417548098783e-31,
+      2.5862411638243385e-22
+    ]
+  ],
+  "by_coefficient_candidate_real": [
+    [
+      1.1434436300023095e-13,
+      2.1466596301237408e-22,
+      1.1434436278556496e-13
+    ],
+    [
+      9.841583155604188e-17,
+      1.8476231537330974e-25,
+      9.841583137127954e-17
+    ],
+    [
+      2.5862411686797635e-22,
+      4.855417548098799e-31,
+      2.5862411638243465e-22
+    ]
+  ],
+  "exact_contract": {
+    "grid": "fine",
+    "time_x": 0.05,
+    "scalar_mass": 0.0008606945751381399,
+    "omega": 0.002304225220983558,
+    "residue": 202.97248593622592,
+    "mesh": [
+      4,
+      6,
+      10,
+      18
+    ],
+    "total": 195,
+    "exact_scope": "D8-lowest-coarse-single-canary",
+    "held_prior_join_sha256": "5716987fcea786b92fcbb72b434a482603b9c1212fafa9d30cf911fa7a2dfaeb",
+    "external_lowest_plan_sha256": "171123e1e75731d425a773bad078c3fc0ea062d55d0c5e3703bff6b54d7d4b22",
+    "state_sha256": "3fdf9924e6bce5ddbc382eb86ec5a7f1b87820af21519edacae7ea530112d2ed",
+    "topology_sha256": "e949a131feb96f126d7650491bf15db6dd37e878d8afea55aeb34be319ccca73",
+    "source_sha256_by_module": {
+      "early_pole_native_d8_lowest_coarse_canary.py": "76e70bfb7f900c3a8c962e42bc4c8e37b3632bee2d5b9dc21095d75f5a148e9b",
+      "early_pole_endpoint_continuum_cold_band_pilot.py": "d71783992ec10157b9ab27507c27b05ebce9bbca77f97dfb88d02d9b2cb610de",
+      "early_pole_native_d8_lowest_geometry_plan.py": "fca9aac3583fbe6e6acb8f70b187f76eb953802bce45d8eae390b307b50addaa",
+      "early_pole_native_cold_cross_factors.py": "af92247be91be5a17102ab532a5627fc74a9189af0af0ea3c81feeff729ea505",
+      "finite_mass_qed_timelike_pole_angular_reference.py": "4312f9907aef588d77cf76c1d08a4127c57eb6c2ca5815a2931b77e0dad68e49",
+      "finite_mass_qed_transverse_real_pauli_reference.py": "daf3226603b21046f16139e9c6fa844cb90e33eae1afd9f6d1edb54d4668ca57",
+      "finite_mass_qed_timelike_pole_batched_absorption_reference.py": "eac568859a0bfbe9406cf8c6879366e35bd636cc9343db650d5639acf10d3b8b",
+      "early_pole_native_d8_planned_upper_real.py": "1610a79c37a0cb420367a4760719bbd44eeeb9dcf4d5866805adb815c7211cf6"
+    }
+  }
+}
