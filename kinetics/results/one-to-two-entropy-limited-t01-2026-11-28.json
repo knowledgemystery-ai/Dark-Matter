@@ -1,0 +1,100 @@
+{
+  "scope": "Same fixed-bath initial seed and geometry. Finite age only, no converged or saturated spectrum.",
+  "original_source_sha256": "66f40d60fbfcc545ad45f2f783fa190154798dde9832556884ad837db45eb912",
+  "time": 0.01,
+  "seed": 0.99,
+  "old_max_over_min": 52.70601693355068,
+  "new_max_over_min": 7.806483364804415,
+  "by_grid": [
+    {
+      "grid": 0,
+      "untouched_stock_case_name": "grid0-seed3.json",
+      "stock_sha256": "92d653466eff96cfc4345064f7488966352ead688078c4a5df9def38a6852ce9",
+      "old_n_generated": 0.00011546586681017349,
+      "old_cold_fraction": 0.07978055790310011,
+      "old_mean_q": 1.0890432735856073,
+      "new_ladder": [
+        {
+          "steps": 4000,
+          "generated": 0.0008155365733203197,
+          "cold_fraction": 0.8696720387761108,
+          "mean_q": 0.15568531039219433,
+          "gross_energy_limited": 6.82734961752519e-10,
+          "gross_energy_reclosure": 5.553063421134326e-15,
+          "raw_sha256": "e999b3906a9fecc078f633f93965f518b245e764c5b54c1eaafe5c6ce7a8e064"
+        },
+        {
+          "steps": 8000,
+          "generated": 0.0008155430411851075,
+          "cold_fraction": 0.8696730707329169,
+          "mean_q": 0.15568409012523776,
+          "gross_energy_limited": 4.499505910289251e-10,
+          "gross_energy_reclosure": 1.128013527398153e-15,
+          "raw_sha256": "fd65ae76bcbf52c3935979a784e2cab9d0ef1252c332f191247b17312e70f98b"
+        }
+      ],
+      "relative_time_step_number_change": 7.930746093287588e-06,
+      "new_over_old_generated": 7.063066027346979
+    },
+    {
+      "grid": 1,
+      "untouched_stock_case_name": "grid1-seed3.json",
+      "stock_sha256": "5ee104b55916959a5a5373d5f233cdde1de1e8f2fa1e1797cf4298237721acb3",
+      "old_n_generated": 0.004820110134753118,
+      "old_cold_fraction": 0.977942440458384,
+      "old_mean_q": 0.02735934772268911,
+      "new_ladder": [
+        {
+          "steps": 4000,
+          "generated": 0.0063665181760717456,
+          "cold_fraction": 0.9832998329695568,
+          "mean_q": 0.021031612980214127,
+          "gross_energy_limited": 4.19104981182744e-12,
+          "gross_energy_reclosure": 3.4296057189964436e-16,
+          "raw_sha256": "05f603d11993fb2c59af28223e530c775dde4c5d4ac769badf8d739468eb334c"
+        },
+        {
+          "steps": 8000,
+          "generated": 0.006366523184293544,
+          "cold_fraction": 0.9832998460741036,
+          "mean_q": 0.021031597677297207,
+          "gross_energy_limited": 2.7059348914542157e-12,
+          "gross_energy_reclosure": 7.165163777170363e-17,
+          "raw_sha256": "5f50f8df85e80100477fe831edbb0b1601fa0f5e6b2ec0f50da67e11cc5db15e"
+        }
+      ],
+      "relative_time_step_number_change": 7.866494243780053e-07,
+      "new_over_old_generated": 1.3208252521847472
+    },
+    {
+      "grid": 2,
+      "untouched_stock_case_name": "grid2-seed3.json",
+      "stock_sha256": "9f9c190c02737cedb24d6a2d008c3ec6b8fd0c4ef1da1f86be2ac4d19829158a",
+      "old_n_generated": 0.006085745931344111,
+      "old_cold_fraction": 0.9825277628771643,
+      "old_mean_q": 0.021780794366673878,
+      "new_ladder": [
+        {
+          "steps": 4000,
+          "generated": 0.0060914559441645234,
+          "cold_fraction": 0.9825430008848708,
+          "mean_q": 0.021671271595953393,
+          "gross_energy_limited": 8.54547786381618e-12,
+          "gross_energy_reclosure": 3.1255716979257e-16,
+          "raw_sha256": "35553db072113ea0e74d47159695e0b8d3100631e6643de1caf4c58a6fe74746"
+        },
+        {
+          "steps": 8000,
+          "generated": 0.0060914589630732124,
+          "cold_fraction": 0.9825430094830752,
+          "mean_q": 0.02167126152477678,
+          "gross_energy_limited": 6.840849260573942e-12,
+          "gross_energy_reclosure": 9.776446831260422e-17,
+          "raw_sha256": "4743fd7dd88e04456e711222e8058cb6688aa566189fd56832d9b00206dbb6e7"
+        }
+      ],
+      "relative_time_step_number_change": 4.95596983784985e-07,
+      "new_over_old_generated": 1.0009387562007275
+    }
+  ]
+}
