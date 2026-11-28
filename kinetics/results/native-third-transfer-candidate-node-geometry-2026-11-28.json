@@ -1,0 +1,61 @@
+{
+  "grid": "third",
+  "scope": [
+    0.0015,
+    0.004
+  ],
+  "checked_outer_scalar_rules": [
+    {
+      "q_order": 4,
+      "counts": [
+        892,
+        452
+      ],
+      "nearest_to_crossing_before_after": [
+        {
+          "absolute_distance": 9.203081252654623e-09,
+          "panel": 222,
+          "node": 3,
+          "q": 0.0021358620104588557
+        },
+        {
+          "absolute_distance": 5.0267583415470086e-11,
+          "panel": 223,
+          "node": 0,
+          "q": 0.0021358719975027186
+        }
+      ],
+      "max_naive_relative_subtraction_difference_before_after": [
+        1.6056489471338864e-11,
+        1.6510524059043519e-09
+      ]
+    },
+    {
+      "q_order": 6,
+      "counts": [
+        1338,
+        678
+      ],
+      "nearest_to_crossing_before_after": [
+        {
+          "absolute_distance": 4.47553035668467e-09,
+          "panel": 222,
+          "node": 5,
+          "q": 0.002135867112856554
+        },
+        {
+          "absolute_distance": 2.4445514489315727e-11,
+          "panel": 223,
+          "node": 0,
+          "q": 0.0021358719696332354
+        }
+      ],
+      "max_naive_relative_subtraction_difference_before_after": [
+        4.6998294145339514e-11,
+        5.467320152163779e-09
+      ]
+    }
+  ],
+  "archived_336_scalar_panel_sha256": "be5992171dd5d7c106ba409b9b12eece877db8d57985eb3bfc7ac3a97681ac70",
+  "status": "Geometry-only; no spin sum, integrated rate, approved third candidate or physical result."
+}
