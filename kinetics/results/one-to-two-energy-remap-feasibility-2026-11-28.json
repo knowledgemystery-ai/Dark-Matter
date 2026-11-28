@@ -1,0 +1,1146 @@
+{
+  "scope": "Feasibility of same-stencil convex correction of separate positive gross directions on saved states. No revised dynamics or equilibrium claim.",
+  "stock_seeded_summary_sha256": "38834ca2ac1e126eb895c4eaca38d8e9fb7332e422daf47c26d97301b0632520",
+  "rows": [
+    {
+      "grid_index": 0,
+      "xi": 0.0,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": -1.4865041319114342e-18,
+        "remaining_relative_defect": -1.4865041319114342e-18
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.07271391990459328,
+        "remaining_relative_defect": -1.3389887831069933e-16
+      }
+    },
+    {
+      "grid_index": 0,
+      "xi": 0.0,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": -1.4865041319114342e-18,
+        "remaining_relative_defect": -1.4865041319114342e-18
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 9.49845589172032e-05,
+        "remaining_relative_defect": 0.0
+      }
+    },
+    {
+      "grid_index": 0,
+      "xi": 0.8,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00033415112498607556,
+        "remaining_relative_defect": -1.8607835269473827e-18
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.06828753740552804,
+        "remaining_relative_defect": -2.739939011542638e-16
+      }
+    },
+    {
+      "grid_index": 0,
+      "xi": 0.8,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00033415112498607556,
+        "remaining_relative_defect": -1.8607835269473827e-18
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0009883439308548858,
+        "remaining_relative_defect": -8.202932846094638e-18
+      }
+    },
+    {
+      "grid_index": 0,
+      "xi": 0.95,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0003730453054896095,
+        "remaining_relative_defect": 3.838946516795756e-18
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.07310109380528199,
+        "remaining_relative_defect": -1.9063782569263003e-17
+      }
+    },
+    {
+      "grid_index": 0,
+      "xi": 0.95,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0003730453054896095,
+        "remaining_relative_defect": 3.838946516795756e-18
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0012114469807268998,
+        "remaining_relative_defect": 4.321025350104482e-18
+      }
+    },
+    {
+      "grid_index": 0,
+      "xi": 0.99,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0003815742953614345,
+        "remaining_relative_defect": 0.0
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.07580381385323517,
+        "remaining_relative_defect": -5.279878850500394e-16
+      }
+    },
+    {
+      "grid_index": 0,
+      "xi": 0.99,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0003815742953614345,
+        "remaining_relative_defect": 0.0
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.001271024840268868,
+        "remaining_relative_defect": -2.1878124609274937e-18
+      }
+    },
+    {
+      "grid_index": 0,
+      "xi": 1.0,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00038359499352971603,
+        "remaining_relative_defect": 0.0
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.005113492339200493,
+        "remaining_relative_defect": 9.861405027257227e-18
+      }
+    },
+    {
+      "grid_index": 0,
+      "xi": 1.0,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00038359499352971603,
+        "remaining_relative_defect": 0.0
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 10080,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0012858443775493153,
+        "remaining_relative_defect": 2.1943837216010366e-18
+      }
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.0,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 2.9730082638229863e-18,
+        "remaining_relative_defect": 2.9730082638229863e-18
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.04484626219110777,
+        "remaining_relative_defect": -4.103444991929366e-16
+      }
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.0,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 2.9730082638229863e-18,
+        "remaining_relative_defect": 2.9730082638229863e-18
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 4.155000700293721e-05,
+        "remaining_relative_defect": -1.5597541619588928e-18
+      }
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.8,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00014888485705749044,
+        "remaining_relative_defect": 9.300781762770792e-19
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.04821581898624016,
+        "remaining_relative_defect": 3.587249298765449e-16
+      }
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.8,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00014888485705749044,
+        "remaining_relative_defect": 9.300781762770792e-19
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00043666798396473127,
+        "remaining_relative_defect": 4.096254659618393e-18
+      }
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.95,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00016627249415573317,
+        "remaining_relative_defect": 4.797126437854324e-18
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.048905812265776026,
+        "remaining_relative_defect": -1.276855498826276e-15
+      }
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.95,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00016627249415573317,
+        "remaining_relative_defect": 4.797126437854324e-18
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.000535536037209769,
+        "remaining_relative_defect": 0.0
+      }
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.99,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00017008266329567807,
+        "remaining_relative_defect": 0.0
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.048991498737589324,
+        "remaining_relative_defect": 1.2704208893085191e-15
+      }
+    },
+    {
+      "grid_index": 1,
+      "xi": 0.99,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00017008266329567807,
+        "remaining_relative_defect": 0.0
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0005620597805269117,
+        "remaining_relative_defect": 1.0938125975009657e-18
+      }
+    },
+    {
+      "grid_index": 1,
+      "xi": 1.0,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00017098519917278142,
+        "remaining_relative_defect": -1.9374216778267945e-18
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00267298580202516,
+        "remaining_relative_defect": -8.935771757415354e-18
+      }
+    },
+    {
+      "grid_index": 1,
+      "xi": 1.0,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00017098519917278142,
+        "remaining_relative_defect": -1.9374216778267945e-18
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 17280,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0005686558993423616,
+        "remaining_relative_defect": -7.680424028321265e-18
+      }
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.0,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0,
+        "remaining_relative_defect": 0.0
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0380274957203824,
+        "remaining_relative_defect": -1.086932639622422e-16
+      }
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.0,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0,
+        "remaining_relative_defect": 0.0
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 2.8249895515616584e-05,
+        "remaining_relative_defect": 3.899192689990224e-18
+      }
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.8,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00010329737256600547,
+        "remaining_relative_defect": -1.8600013299051127e-18
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.036117078210545425,
+        "remaining_relative_defect": 4.0820761963136063e-16
+      }
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.8,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00010329737256600547,
+        "remaining_relative_defect": -1.8600013299051127e-18
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00030314768103322393,
+        "remaining_relative_defect": -1.0237383548128843e-18
+      }
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.95,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00011535493031150723,
+        "remaining_relative_defect": 3.837393512196489e-18
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.03524033500842032,
+        "remaining_relative_defect": 1.6565509901927855e-15
+      }
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.95,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00011535493031150723,
+        "remaining_relative_defect": 3.837393512196489e-18
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00037209852147040187,
+        "remaining_relative_defect": 2.1591442827360126e-18
+      }
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.99,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00011799786748250631,
+        "remaining_relative_defect": -9.66796867907532e-19
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.036926757729326576,
+        "remaining_relative_defect": -4.418217910529125e-17
+      }
+    },
+    {
+      "grid_index": 2,
+      "xi": 0.99,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00011799786748250631,
+        "remaining_relative_defect": -9.66796867907532e-19
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00039061676267661066,
+        "remaining_relative_defect": 2.1876523663773877e-18
+      }
+    },
+    {
+      "grid_index": 2,
+      "xi": 1.0,
+      "initial": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00011862396490623708,
+        "remaining_relative_defect": 0.0
+      },
+      "terminal": {
+        "stimulated": true,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.001974276762182375,
+        "remaining_relative_defect": 6.972687346788496e-18
+      }
+    },
+    {
+      "grid_index": 2,
+      "xi": 1.0,
+      "initial": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 0,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.00011862396490623708,
+        "remaining_relative_defect": 0.0
+      },
+      "terminal": {
+        "stimulated": false,
+        "forward_inverse": [
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          },
+          {
+            "positive_events": 28800,
+            "impossible_events": 0,
+            "fraction_gross_number_impossible": 0.0
+          }
+        ],
+        "old_relative_defect": 0.0003952168989956903,
+        "remaining_relative_defect": 2.1944887331879973e-18
+      }
+    }
+  ]
+}
