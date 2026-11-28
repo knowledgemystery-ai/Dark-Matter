@@ -12,7 +12,7 @@ from early_pole_native_cold_bose_reweight import address,strip
 from early_pole_native_cold_cross_factors import CellChart, DATE, SPECS, load, read
 from early_pole_native_cold_mean_from_centered_energy import conditional_q
 from early_pole_native_d8_last_upper_gap_canary import PLAN_SHA
-from early_pole_native_d8_last_upper_gap_plan import SPAN,run as geometry,older
+from early_pole_native_d8_last_upper_gap_older_plan import SPAN,run as geometry,older
 from early_pole_native_d8_planned_upper_real import digest,wire
 
 
