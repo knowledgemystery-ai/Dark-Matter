@@ -1,0 +1,195 @@
+{
+  "q": [
+    5e-06,
+    1e-05
+  ],
+  "exact_partition_boundary": 8e-06,
+  "common_held_n": 2.586253803697513e-09,
+  "old_chart_levels": [
+    {
+      "level": 2,
+      "by_half_signs": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "inside_joined_band_panel_counts": [
+        [
+          17,
+          0,
+          0
+        ],
+        [
+          17,
+          0,
+          0
+        ],
+        [
+          17,
+          0,
+          0
+        ]
+      ],
+      "ordered_local_sign_blocks_by_moment": [
+        [
+          {
+            "q": [
+              5e-06,
+              1e-05
+            ],
+            "count": 17,
+            "sign": -1
+          }
+        ],
+        [
+          {
+            "q": [
+              5e-06,
+              1e-05
+            ],
+            "count": 17,
+            "sign": -1
+          }
+        ],
+        [
+          {
+            "q": [
+              5e-06,
+              1e-05
+            ],
+            "count": 17,
+            "sign": -1
+          }
+        ]
+      ],
+      "adjacent_shared_windows": []
+    },
+    {
+      "level": 4,
+      "by_half_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "inside_joined_band_panel_counts": [
+        [
+          14,
+          0,
+          27
+        ],
+        [
+          14,
+          0,
+          27
+        ],
+        [
+          14,
+          0,
+          27
+        ]
+      ],
+      "ordered_local_sign_blocks_by_moment": [
+        [
+          {
+            "q": [
+              5e-06,
+              8.234523918584622e-06
+            ],
+            "count": 27,
+            "sign": 1
+          },
+          {
+            "q": [
+              8.234523918584622e-06,
+              1e-05
+            ],
+            "count": 14,
+            "sign": -1
+          }
+        ],
+        [
+          {
+            "q": [
+              5e-06,
+              8.234523918584622e-06
+            ],
+            "count": 27,
+            "sign": 1
+          },
+          {
+            "q": [
+              8.234523918584622e-06,
+              1e-05
+            ],
+            "count": 14,
+            "sign": -1
+          }
+        ],
+        [
+          {
+            "q": [
+              5e-06,
+              8.234523918584622e-06
+            ],
+            "count": 27,
+            "sign": 1
+          },
+          {
+            "q": [
+              8.234523918584622e-06,
+              1e-05
+            ],
+            "count": 14,
+            "sign": -1
+          }
+        ]
+      ],
+      "adjacent_shared_windows": [
+        {
+          "q_edges": [
+            8.067874903602253e-06,
+            8.234523918584622e-06,
+            8.59774084003611e-06
+          ],
+          "moment_signs_in_left_right": [
+            1,
+            -1
+          ],
+          "finite_scalar_bins": [
+            24,
+            24
+          ],
+          "exact_occupation_interval": [
+            "8116055828250739/3150743902151253256306688",
+            "3913622274347839/1507980728336730147520512"
+          ],
+          "approximate_occupation_limits": [
+            2.5759173326366794e-09,
+            2.5952734015801905e-09
+          ],
+          "approximate_relative_hold_change_limits": [
+            -0.0039966963203903845,
+            0.0034875145934179525
+          ]
+        }
+      ]
+    }
+  ],
+  "sampled_scope": "Exact paired finite panels only, no within-panel pointwise transition or continuum root.",
+  "middle_sha256": "cbabe97ba1e68457d285fac9831c7eb3920ce5b141a21dab93c0878ef1256e51",
+  "higher_sha256": "42bd6214d346c40ae2a2643a8b366658d5e5dad2d6464824f4bd2639ee59ace1"
+}
