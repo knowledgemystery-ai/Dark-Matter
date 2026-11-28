@@ -1,0 +1,52 @@
+{
+  "scope": "First sampled crossings in a fixed finite laboratory path; not a physical onset or a continuous bound.",
+  "sampling_spacing": 0.000125,
+  "ages": [
+    0.01,
+    0.02
+  ],
+  "comparisons": [
+    {
+      "family": "qE2",
+      "source_continuation_sha256": "60db7a0052b7f6feb1050e8f8e2cd00fe43594aca07ca0b5f4abbd777d25d3f2",
+      "live_late_reference_sha256": "b64aca07d61b38a08c937eba8a39256e1c4dd2588b14802faae89968cf4ae39d",
+      "exact_terminal_restart_matches_direct": true,
+      "zero_point_zero_one_cold_absolute_number": 1.9024747581717674e-05,
+      "zero_point_zero_two_cold_absolute_number": 0.0063869927905452675,
+      "relative_energy_reclosure": 1.096174408858173e-15,
+      "cold_share_half_bracket": [
+        0.013125000000000001,
+        0.013250000000000001
+      ],
+      "cold_share_point9_bracket": [
+        0.01625,
+        0.016375
+      ],
+      "cold_mass_point001_bracket": [
+        0.015625,
+        0.01575
+      ]
+    },
+    {
+      "family": "split240",
+      "source_continuation_sha256": "566ae9ea8e73dbbe42cb0e2ee1f9cb9272b9c7f261e02fdf9a173113f8f1b392",
+      "live_late_reference_sha256": "a62af91e8e3c222cdec2ee461cee050c5854250040a7b220b36594b1df1f21a1",
+      "exact_terminal_restart_matches_direct": true,
+      "zero_point_zero_one_cold_absolute_number": 1.9026971154875458e-05,
+      "zero_point_zero_two_cold_absolute_number": 0.006389654162194165,
+      "relative_energy_reclosure": 8.762047327702221e-16,
+      "cold_share_half_bracket": [
+        0.013125000000000001,
+        0.013250000000000001
+      ],
+      "cold_share_point9_bracket": [
+        0.01625,
+        0.016375
+      ],
+      "cold_mass_point001_bracket": [
+        0.015625,
+        0.01575
+      ]
+    }
+  ]
+}
