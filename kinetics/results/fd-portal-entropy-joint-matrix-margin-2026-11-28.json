@@ -1,0 +1,29 @@
+{
+  "shared_margin_interval": [
+    1.6104725318213645e-06,
+    1.6104776430507542e-06
+  ],
+  "both_strict_determinants": [
+    3.004336890966033e-12,
+    1.520707443080832e-10
+  ],
+  "observed_form_pair_distance_spectral": 1.6527734394866632e-10,
+  "same_suppression": [
+    0.0,
+    0.0,
+    0.6520630600570942,
+    0.5867436464139643,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "view_count": 2,
+  "common_area_ceiling": 1.5485083831599013e-05,
+  "actual_area": 1.5485083830917284e-05,
+  "adjacent_variation_cap": 16.0,
+  "necessary_directions": 3,
+  "same_matrix_archive_sha256": "828b154cae96ce58bf9d855be8682d002ffc3cd60606d31a6eb5be76e9912342",
+  "previous_witness_sha256": "3a47c9f4b63c83406265145e8973e450c4cbffe81e946d997b8c5fc8b6a54c06",
+  "scope": "Shared finite 2x2 symmetric-form margin for exact held numerical inputs only. No physical EOS, continuum error, or arbitrary waveform conclusion."
+}
