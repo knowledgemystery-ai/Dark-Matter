@@ -1,0 +1,84 @@
+{
+  "scope": "Matched two-by-two finite geometry-by-parent experiment, not continuum convergence or physical abundance.",
+  "receipts": [
+    "148cdfe4d4ce86338812da720d138c2bd078a4b0bef7622e3700acb86d677b13",
+    "ab74dc29c55c1b656473c298f0dc788fc0016484d7f95bfaace7e195f736017b"
+  ],
+  "cases": [
+    {
+      "steps": 8000,
+      "raw_sha256": "ee708d4b6a8683517be9a6d01f73aec534af826fb54e1312c88f5563aeb912ae",
+      "late_taper_closed_N": 0.004565195675789185,
+      "baseline_taper_held_N": 0.008802012146530761,
+      "baseline_uniform180_closed_N": 0.003586139171480072,
+      "baseline_uniform180_held_N": 0.006597274919925768,
+      "closed_over_held_taper": 0.5186536441657285,
+      "closed_over_held_uniform180": 0.5435788586964666,
+      "taper_over_uniform_closed": 1.2730112964090674,
+      "taper_over_uniform_held": 1.3341890785763708,
+      "interaction_ratio": 0.9541460928217292,
+      "closed_clocks_with_ledgers": [
+        {
+          "tGamma": 0.01,
+          "scalar_N": 0.00013682135554004553,
+          "donor_increase_N": 0.0001368213555413698,
+          "parent_decrease_N": 0.00013682135554150246,
+          "parent_net_number_fraction": 0.00037541748507252356,
+          "parent_net_energy_fraction": 0.00031298125545466896,
+          "cold_shell_mean_fraction": 0.2248324604437268,
+          "closed_energy_difference": -2.820196197883193e-16,
+          "entropy_increase": 0.0007207012246679412
+        },
+        {
+          "tGamma": 0.02,
+          "scalar_N": 0.004565195675789185,
+          "donor_increase_N": 0.004565195675790603,
+          "parent_decrease_N": 0.004565195675791124,
+          "parent_net_number_fraction": 0.01252621911752361,
+          "parent_net_energy_fraction": 0.016874407765745364,
+          "cold_shell_mean_fraction": 0.9540424095489866,
+          "closed_energy_difference": -1.1887870245488874e-15,
+          "entropy_increase": 0.0013700683317026119
+        }
+      ]
+    },
+    {
+      "steps": 16000,
+      "raw_sha256": "7b0cba2d419ef7287a1807dd4f7efb28c90664cf59a3a196b3edeff4b51e575c",
+      "late_taper_closed_N": 0.004565197004745382,
+      "baseline_taper_held_N": 0.008802012146530761,
+      "baseline_uniform180_closed_N": 0.003586139171480072,
+      "baseline_uniform180_held_N": 0.006597274919925768,
+      "closed_over_held_taper": 0.5186537951489554,
+      "closed_over_held_uniform180": 0.5435788586964666,
+      "taper_over_uniform_closed": 1.27301166699039,
+      "taper_over_uniform_held": 1.3341890785763708,
+      "interaction_ratio": 0.9541463705794538,
+      "closed_clocks_with_ledgers": [
+        {
+          "tGamma": 0.01,
+          "scalar_N": 0.00013682150317254497,
+          "donor_increase_N": 0.00013682150317150422,
+          "parent_decrease_N": 0.00013682150317066496,
+          "parent_net_number_fraction": 0.0003754178901450262,
+          "parent_net_energy_fraction": 0.00031298176116170554,
+          "cold_shell_mean_fraction": 0.22483329684110187,
+          "closed_energy_difference": 2.045556615531876e-15,
+          "entropy_increase": 0.0007207012302550275
+        },
+        {
+          "tGamma": 0.02,
+          "scalar_N": 0.004565197004745382,
+          "donor_increase_N": 0.004565197004745006,
+          "parent_decrease_N": 0.004565197004744397,
+          "parent_net_number_fraction": 0.012526222763974077,
+          "parent_net_energy_fraction": 0.01687441481474408,
+          "cold_shell_mean_fraction": 0.9540424231324852,
+          "closed_energy_difference": 1.1023219012931684e-15,
+          "entropy_increase": 0.0013700683389625823
+        }
+      ]
+    }
+  ],
+  "relative_timestep_change": 2.9110599075732324e-07
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "Exact G180 event nodes with G240 receiving, only two finite clocks. No continuum or physical claim.",
+  "exact_G180_reference": "05082329ee1e366934c50fcedc4083487166c6a3a7d31a646644e69cdf720df8",
+  "cases": [
+    {
+      "steps": 8000,
+      "raw_sha256": "d7605a7a504c00a5bb42e2b2073ad726672ebaf4e70983b1dfb8c0dbe5524398",
+      "exact_event_sha256": "fc6dc80ffd883020c8c612e0fe4500f9eeac6ac7a55bf91af33bc1d7297945cf",
+      "late_cold_rates_projected_and_direct": [
+        -0.0059294374779151225,
+        -0.005929449670919328
+      ],
+      "late_total_number": 0.010105307794611815,
+      "late_total_slope": 0.005354054274106102,
+      "relative_change_to_G180": 0.05752606486208034,
+      "relative_cold_number_change": -0.007020628494960879
+    },
+    {
+      "steps": 16000,
+      "raw_sha256": "dd55a37dddd8be49fea0b236e6499a663d56843c7f3ecd771370be1443f74a34",
+      "exact_event_sha256": "fc6dc80ffd883020c8c612e0fe4500f9eeac6ac7a55bf91af33bc1d7297945cf",
+      "late_cold_rates_projected_and_direct": [
+        -0.00592381725518327,
+        -0.005923829449238183
+      ],
+      "late_total_number": 0.010105335396999792,
+      "late_total_slope": 0.005359662354555804,
+      "relative_change_to_G180": 0.05752581093845266,
+      "relative_cold_number_change": -0.007017719551181356
+    }
+  ],
+  "temporal_late_change": 2.731466783978398e-06
+}
