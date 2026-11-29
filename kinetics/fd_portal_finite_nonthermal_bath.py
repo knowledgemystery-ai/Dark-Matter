@@ -62,7 +62,17 @@ def q_grid(n,limit):
     return np.r_[q,new,limit]
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both"):
+def resolve_rates(rate_one,rates):
+    if rates is None:
+        return (1,) if rate_one else (1,2,4)
+    if rate_one or not rates or not all(np.isfinite(x) and 0<x<=4 for x in rates):
+        raise ValueError("Choose either --rate-one or a finite rate ladder with 0 < rates <= 4")
+    if sorted(set(rates))!=list(rates):
+        raise ValueError("Rate multipliers must be distinct and strictly increasing")
+    return tuple(rates)
+
+
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None):
     if channels not in ("both","pair","elastic"):
         raise ValueError("Unrecognized channel selection")
     if interpolation not in ("occupation","logit"):
@@ -233,7 +243,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         return y[n+2:n+5],error.tolist(),T1/T-1,dict(
             min_grid_occupation=minimum,max_grid_occupation=maximum,**({"elastic_number_absolute":ndef} if channels=="elastic" else {"number_ledger_relative":ndef})),history
     base,_,_,_,base_history=trajectory(1.,False)
-    multipliers=(1,) if rate_one else (1,2,4)
+    multipliers=resolve_rates(rate_one,rates)
     all_=[trajectory(x,True) for x in multipliers]
     den=base.copy()
     if channels=="elastic":
@@ -265,6 +275,7 @@ if __name__=='__main__':
     p.add_argument('--segments',type=int,default=16)
     p.add_argument('--fine',action='store_true')
     p.add_argument('--rate-one',action='store_true')
+    p.add_argument('--rates',type=float,nargs='+')
     p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--pair-refine',action='store_true')
     p.add_argument('--elastic-refine',action='store_true')
