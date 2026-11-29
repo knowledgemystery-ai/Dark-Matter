@@ -1,14 +1,13 @@
 {
-  "id": "P0-CLAIM-INTAKE-08",
+  "id": "P0-CLAIM-INTAKE-09",
   "phase": 0,
   "status": "pending",
-  "action": "Continue remaining PR1/PR2 substantive claim-family and dependency audit, actual source/medium/collision and historic branch stages; reconcile PR4 round005 plus new upstream/fork proposals; resolve original Halpha folding/distance/score; preserve raw CLASS archives durably before expiry. No topic selection or dependent implementation until gates.",
+  "action": "Continue remaining PR2 finite mediator/live source and PR1 weak-kernel audit, delta tree/history/discussion accounting for new refs, resolve original Halpha aggregation and preserve historical CLASS ZIPs where authorized. Refresh source heads before selection.",
   "priority": [
-    "Reconcile new parallel evidence without duplication",
-    "Inspect remaining PR2 finite mediator, thermodynamics and actual live source families and PR1 weak kernels",
-    "Map historical branches and remaining claim dependencies",
-    "Resolve source Halpha protocol and adverse literature",
-    "Preserve five raw historical CLASS archives before expiration if transfer path available"
+    "Remaining PR2 finite mediator/live-source, transport and PR1 weak-kernel claim families with actual source/receipts",
+    "Delta trees, history and discussions for new branch/PR heads; integrate distinct claim evidence without duplicating continuous audit",
+    "Resolve Halpha folding/distance/aggregation and adverse prior art",
+    "Preserve historical raw CLASS archives before expiry if authorized transfer available"
   ],
   "gates": {
     "all_pr_coverage": "open",

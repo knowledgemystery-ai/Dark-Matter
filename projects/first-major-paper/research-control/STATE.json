@@ -2,10 +2,10 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "archive_replays_and_kinetic_failure_crosswalk_partial",
+  "phase_status": "shared_medium_screening_and_expanded_pr_reconciliation_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
-  "assignment_channel": "direct current chat continuation by user through Info/continue.md; original project owner assignment retained",
-  "assignment_evidence": "archive/CHRONOLOGY.md; user-provided https://github.com/IskanderAbdullin/Info/blob/main/continue.md (source blob b02847726a0587a5d545e1bbdddf7e7012b896da); chat URL/ID not verified",
+  "assignment_channel": "Direct current user continuation via Info/continue-first-major-paper.md",
+  "assignment_evidence": "User-provided https://github.com/IskanderAbdullin/Info/blob/main/continue-first-major-paper.md ; read blob 894a86a026b1b1fa9599d0e91d52cb6a0e871e64. Chat ID and identity not independently verified.",
   "chat_id": null,
   "branch": "research/first-major-paper-20261129",
   "proposed_changes_branch": "knowledgemystery-ai:paper-i/corpus-intake-20261129",
@@ -16,27 +16,16 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round007: recovered wider SPARC 46 cases; replayed 5 historical CLASS ZIP archives, 9 spectra and 34 transfer records (30 distinct); PR1 thermal near-rest/entropy, false equilibrium, susceptibility and affine boundary checks; primary literature and parallel patches screened. 77 scoped claims; no topic or gate PASS.",
-  "next_action": "Continue remaining PR1/PR2 substantive claim-family and dependency audit, actual source/medium/collision and historic branch stages; reconcile PR4 round005 plus new upstream/fork proposals; resolve original Halpha folding/distance/score; preserve raw CLASS archives durably before expiry. No topic selection or dependent implementation until gates.",
+  "last_verified_action": "Round008: 95 ledger rows; upstream 21 PRs/25 branches and 3 nested fork PRs refreshed; PR4 rounds005–009 result summaries and new PR10–21/fork3 patches screened; nine independent shared-medium weight-box corner replays agree; archived screening and transfer guard arithmetic checked. No solver evolution, novelty or selection PASS.",
+  "next_action": "Continue remaining PR2 finite mediator/live source and PR1 weak-kernel audit, delta tree/history/discussion accounting for new refs, resolve original Halpha aggregation and preserve historical CLASS ZIPs where authorized. Refresh source heads before selection.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-07-20261129",
-    "partial_clock_start_utc": "2026-11-29T09:55:51.305Z",
-    "partial_clock_end_utc": "2026-11-29T10:10:51.615Z",
-    "partial_elapsed_seconds": 900,
+    "run_id": "paper-i-phase0-claim-intake-08-20261129",
+    "target_active_minutes": 10,
     "active_seconds": null,
     "cumulative_active_seconds": null,
-    "previous_partial_elapsed_seconds": [
-      215,
-      349,
-      284,
-      284,
-      327,
-      450
-    ],
-    "method": "UTC tool clock at start and checkpoint preparation. Includes tool waits; excludes final save/readback. No reliable segmented active/idle clock.",
-    "target_minimum_active_minutes": 20,
-    "target_status": "not demonstrated",
-    "stop_reason": "Bounded interactive round; useful next tasks remain, not project HOLD or background execution."
+    "target_status": "not measured or demonstrated",
+    "method": "No reliable segmented clock available in this interaction; no fabricated active duration.",
+    "stop_reason": "Bounded interactive checkpoint; useful work remains."
   },
   "handoff_status": "NOT_REQUIRED",
   "handoff_note": "Intermediate Paper I audit; no selected method ticket ready, no transfer or Mayak notification.",
@@ -56,46 +45,106 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_partial; PR3_self_control; PR4_round004_screened_round005_pending; PR5_6_7_8_9_proposals_screened; nested_fork_1_2_patches_screened",
+    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_009_result_summary_screened; PR5_21_patch_level_screened; fork1_3_patch_level_screened; new_delta_trees_history_reviews_pending",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
       "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
-      "round_start_head": "4a0979b5bbc447537c1c68a8781bae31b6fe3ecf",
+      "round_start_head": "5c9f8796c161e014e842322f8b4f2b38c600a2a3",
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
     },
-    "latest_ref_refresh": "audit/source-refresh-round-007.json",
+    "latest_ref_refresh": "audit/source-refresh-round-008.json",
     "additional_audit_prs": [
       {
         "number": 4,
-        "head": "c9c6870a90cd31bd81291739bc8e9e7503ccc044",
-        "status": "round004 screened; later a22e5a42eacf374d53ba11de25b384519ae8a2bb full round005 pending"
+        "head": "5d77a380f2397034d9ac201aa91bd1ed9c10ecf4",
+        "status": "round005-009 results screened; full evidence intake pending"
       },
       {
         "number": 5,
         "head": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102",
-        "status": "documentation correction proposed"
+        "status": "patch-level screened, no independent acceptance"
       },
       {
         "number": 6,
         "head": "d21a6c412c133e1b17bd6afa9f08787965313efd",
-        "status": "CLASS guard correction proposed, mock interface tests only"
+        "status": "patch-level screened, no independent acceptance"
       },
       {
         "number": 7,
         "head": "faa8a13f58ad0d612474fd7549c2bceed0642102",
-        "status": "documentation-only geometry restriction, numerical repair pending independent review"
+        "status": "patch-level screened, no independent acceptance"
       },
       {
         "number": 8,
         "head": "d13157fd8fe066e61aed6e425e9e7743525e1999",
-        "status": "patch and reported local regressions screened, not accepted"
+        "status": "patch-level screened, no independent acceptance"
       },
       {
         "number": 9,
         "head": "eaf856ff4326ff5c0fdeb47058993c5f18e832d3",
-        "status": "patch and reported local regressions screened, not accepted"
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 10,
+        "head": "ff859487a17f30eb9dd17d68a3efe16dba7f6812",
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 11,
+        "head": "bce4a8faecb78560e709bd06e4084241f951168f",
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 12,
+        "head": "62e3fdc2e54c072d0e697c22f3a1404970fe468b",
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 13,
+        "head": "b85ef6afd347b817b72962059080de40c1e6c780",
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 14,
+        "head": "56fc7cae6ff930715590f809847418048691c6ee",
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 15,
+        "head": "2123e254cb96747c2d3ffab67b7fb27cb03e327e",
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 16,
+        "head": "1e1965a229eede204d8f50c828beb063acdac636",
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 17,
+        "head": "30424b2fc3f56563de5a9137310c2ddf9ab15e80",
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 18,
+        "head": "73cb4f1390d4ec2494ef21d17edfa446a67ab81a",
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 19,
+        "head": "aff1356fac31c6b850178f4ac36815d243ee563b",
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 20,
+        "head": "f2dd06226b5f1609c8ba54a481ec37d72fcd35f5",
+        "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 21,
+        "head": "62442d9d02e5633ce4ea11c9b8023b0766b9c46c",
+        "status": "patch-level screened, no independent acceptance"
       }
     ],
     "fork_audit_prs": [
@@ -103,13 +152,19 @@
         "repo": "knowledgemystery-ai/Dark-Matter",
         "number": 1,
         "head": "99d5e0ade3579d8b030432b95933e972d85bd104",
-        "status": "pressure patch screened"
+        "status": "patch-level screened; independent acceptance pending"
       },
       {
         "repo": "knowledgemystery-ai/Dark-Matter",
         "number": 2,
         "head": "b005b130b492f57b6e97cfd043f936d54d580614",
-        "status": "FD realizability documentation patch screened"
+        "status": "patch-level screened; independent acceptance pending"
+      },
+      {
+        "repo": "knowledgemystery-ai/Dark-Matter",
+        "number": 3,
+        "head": "c10f7f8a237fa5f8f5f942556f393d94ba8ef375",
+        "status": "patch-level screened; independent acceptance pending"
       }
     ]
   }

@@ -48,3 +48,7 @@ See [exact ref delta](source-refresh-2026-11-29.json), [document index](pr-docum
 ## Round 007
 
 77 claim rows after [new replay and literature](pr-coverage.md). Upstream PR8/9 and nested fork PR1/2 newly inventoried; [ref delta](source-refresh-round-007.json). Both main substantive PRs remain partial. No selection or independent approval.
+
+## Round 008
+
+[Ref refresh](source-refresh-round-008.json): 25 upstream branches, 21 upstream PRs, 3 nested fork PRs at observation. [New scientific intake](shared-medium-screening-and-pr-delta-008.md) includes PR4 rounds005–009 and patch-level reconciliation of PR10–21/fork3; nine independently enumerated weight-box controls and screening/transfer receipt arithmetic. 95 scoped ledger entries, not independent accepted results or full corpus coverage. PR1/2 remain PARTIAL. Delta trees/history/discussion, novelty and independent review remain open; no topic selected.

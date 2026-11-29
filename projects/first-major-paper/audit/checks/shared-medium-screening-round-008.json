@@ -1,0 +1,234 @@
+{
+  "scope": "Independent binary64 arithmetic and direct corner enumeration; not a rerun of kinetic/CLASS solvers or independent human review.",
+  "source_case_count": 9,
+  "cases": [
+    {
+      "step": 0.03,
+      "half_width": 0.00004,
+      "certified": true,
+      "excluded": false,
+      "map_margin": 7.795527921516943e-7,
+      "exclusion_margin": -7.795717721220674e-7,
+      "contraction_bound": 0.00000567305893054753,
+      "occupancy_margin": 0.008291765262378327,
+      "flags_agree": true,
+      "margin_abs_error": 3.140184069532186e-17,
+      "exclusion_abs_error": 3.086048076290796e-17,
+      "contraction_abs_error": 5.929230630780102e-21,
+      "occupancy_abs_error": 0
+    },
+    {
+      "step": 0.03,
+      "half_width": 0.00006,
+      "certified": true,
+      "excluded": false,
+      "map_margin": 0.000001615956150127773,
+      "exclusion_margin": -0.0000016159846201457828,
+      "contraction_bound": 0.000005673077709108195,
+      "occupancy_margin": 0.008291765262378327,
+      "flags_agree": true,
+      "margin_abs_error": 1.704929092057137e-17,
+      "exclusion_abs_error": 1.392712747699202e-17,
+      "contraction_abs_error": 7.623296525288703e-21,
+      "occupancy_abs_error": 0
+    },
+    {
+      "step": 0.03,
+      "half_width": null,
+      "certified": true,
+      "excluded": false,
+      "map_margin": 0.0140821874538095,
+      "exclusion_margin": -0.014082437924936755,
+      "contraction_bound": 0.000005989212134326025,
+      "occupancy_margin": 0.008291765262378327,
+      "flags_agree": true,
+      "margin_abs_error": 1.3877787807814457e-17,
+      "exclusion_abs_error": 2.7755575615628914e-17,
+      "contraction_abs_error": 1.3552527156068805e-20,
+      "occupancy_abs_error": 0
+    },
+    {
+      "step": 0.1,
+      "half_width": 0.00004,
+      "certified": false,
+      "excluded": true,
+      "map_margin": -9.753934337719539e-7,
+      "exclusion_margin": 9.753290381442348e-7,
+      "contraction_bound": 0.000019247754903353357,
+      "occupancy_margin": 0.0157398148382335,
+      "flags_agree": true,
+      "margin_abs_error": 2.0458810291506743e-17,
+      "exclusion_abs_error": 6.858849290391697e-19,
+      "contraction_abs_error": 1.6940658945086007e-20,
+      "occupancy_abs_error": 0
+    },
+    {
+      "step": 0.1,
+      "half_width": 0.00006,
+      "certified": false,
+      "excluded": true,
+      "map_margin": -1.3900538751998592e-7,
+      "exclusion_margin": 1.3890879378697374e-7,
+      "contraction_bound": 0.000019247818616782753,
+      "occupancy_margin": 0.0157398148382335,
+      "flags_agree": true,
+      "margin_abs_error": 1.0099306179011031e-17,
+      "exclusion_abs_error": 1.1457523509933302e-17,
+      "contraction_abs_error": 2.710505431213761e-20,
+      "occupancy_abs_error": 0
+    },
+    {
+      "step": 0.1,
+      "half_width": null,
+      "certified": true,
+      "excluded": false,
+      "map_margin": 0.014079981028429708,
+      "exclusion_margin": -0.014080830831704153,
+      "contraction_bound": 0.000020320439985797272,
+      "occupancy_margin": 0.0157398148382335,
+      "flags_agree": true,
+      "margin_abs_error": 2.6020852139652106e-17,
+      "exclusion_abs_error": 3.8163916471489756e-17,
+      "contraction_abs_error": 4.404571325722362e-20,
+      "occupancy_abs_error": 0
+    },
+    {
+      "step": 0.25,
+      "half_width": 0.00004,
+      "certified": false,
+      "excluded": true,
+      "map_margin": -0.0000036876038852079462,
+      "exclusion_margin": 0.0000036874392714408843,
+      "contraction_bound": 0.000049203175120922087,
+      "occupancy_margin": 0.03087516289432532,
+      "flags_agree": true,
+      "margin_abs_error": 7.246790380234167e-18,
+      "exclusion_abs_error": 8.617713205365252e-18,
+      "contraction_abs_error": 9.486769009248164e-20,
+      "occupancy_abs_error": 0
+    },
+    {
+      "step": 0.25,
+      "half_width": 0.00006,
+      "certified": false,
+      "excluded": true,
+      "map_margin": -0.0000028512469542607555,
+      "exclusion_margin": 0.0000028510000327774954,
+      "contraction_bound": 0.00004920333799690135,
+      "occupancy_margin": 0.03087516289432532,
+      "flags_agree": true,
+      "margin_abs_error": 2.6353736087923046e-17,
+      "exclusion_abs_error": 4.3742898978580205e-17,
+      "contraction_abs_error": 4.0657581468206416e-20,
+      "occupancy_abs_error": 0
+    },
+    {
+      "step": 0.25,
+      "half_width": null,
+      "certified": true,
+      "excluded": false,
+      "map_margin": 0.014076315338776083,
+      "exclusion_margin": -0.01407848768129387,
+      "contraction_bound": 0.00005194545355787689,
+      "occupancy_margin": 0.03087516289432532,
+      "flags_agree": true,
+      "margin_abs_error": 5.898059818321144e-17,
+      "exclusion_abs_error": 4.5102810375396984e-17,
+      "contraction_abs_error": 8.131516293641283e-20,
+      "occupancy_abs_error": 0
+    }
+  ],
+  "all_flags_agree": true,
+  "max_margin_error": 5.898059818321144e-17,
+  "max_contraction_error": 9.486769009248164e-20,
+  "max_occupancy_error": 0,
+  "mixed_energy_drift_max_absolute_mismatch": 2.3794050166923834e-16,
+  "parallel_orders": [
+    2.0167803748206086,
+    2.0040610321069883,
+    2.001000204978477
+  ],
+  "nonparallel_orders": [
+    2.016915354665996,
+    2.004104935437567,
+    2.0010126658912055
+  ],
+  "screening": {
+    "steps": {
+      "full_shift_ppm": -0.543098189642599,
+      "debye_shift_ppm": -0.5429427077929816,
+      "full_minus_debye_over_held": -1.5548187507901102e-10
+    },
+    "cell-conservative": {
+      "full_shift_ppm": -0.5844335219107322,
+      "debye_shift_ppm": -0.5844335219107322,
+      "full_minus_debye_over_held": 0
+    }
+  },
+  "class_partition": {
+    "early_minimum": 0.5295373611913559,
+    "early_max_drift": 0.00843366475122509,
+    "all_early_censored": true,
+    "late_max_recomputed_shift": 0.00430663605305992,
+    "late_max_drift": 0.004719779225432097
+  },
+  "quadratic_counterexample": {
+    "initial": [
+      3,
+      4
+    ],
+    "v": [
+      1,
+      -1
+    ],
+    "w": [
+      -3,
+      1
+    ],
+    "energy_initial": 12.5,
+    "energy_v": 12.5,
+    "energy_w": 12.5,
+    "energy_both": 8.5,
+    "mixed_term": -4,
+    "scope": "Synthetic Euclidean quadratic illustration, not a physical event or new theorem."
+  },
+  "inputs": [
+    {
+      "repo": "knowledgemystery-ai/Dark-Matter",
+      "commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "path": "kinetics/results/two-mass-shared-medium-event-weights-2026-11-27.json",
+      "blob": "056c02e29225a7d8d843d9ae483537ab88e2124e"
+    },
+    {
+      "repo": "knowledgemystery-ai/Dark-Matter",
+      "commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "path": "kinetics/results/two-mass-shared-medium-weight-certificate-2026-11-27.json",
+      "blob": "a3781fd0332dbfeb191fa48b67b9127e992a0f10"
+    },
+    {
+      "repo": "knowledgemystery-ai/Dark-Matter",
+      "commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "path": "kinetics/results/two-mass-parallel-medium-extent-2026-11-27.json",
+      "blob": "83677ffe756de322495a8fdb2176169093fd1363"
+    },
+    {
+      "repo": "knowledgemystery-ai/Dark-Matter",
+      "commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "path": "kinetics/results/two-mass-nonparallel-medium-extent-2026-11-27.json",
+      "blob": "b99b1e7257c827ab34d78b0f7f270819b113f4d2"
+    },
+    {
+      "repo": "knowledgemystery-ai/Dark-Matter",
+      "commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "path": "kinetics/results/early-pole-initial-screening-mode-2026-11-27.json",
+      "blob": "22d06b453c6518a5aecf90ac224f7bfb468d39ff"
+    },
+    {
+      "repo": "knowledgemystery-ai/Dark-Matter",
+      "commit": "62442d9d02e5633ce4ea11c9b8023b0766b9c46c",
+      "path": "cosmology/results/class-partition-guard-replay-2026-11-29.json",
+      "blob": "875e5e62de05762f07c9ebae86aa5ebd7549c5c1"
+    }
+  ],
+  "replay": "shared-medium-screening-round-008.js"
+}
