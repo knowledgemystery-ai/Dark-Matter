@@ -45,6 +45,11 @@ class ShellDomainTests(unittest.TestCase):
         # p3 ~ 1/(5m) is subnormal, so allow a few ulps rather than relative accuracy.
         self.assertLessEqual(abs(p-2e-309), 32*np.nextafter(0.0, 1.0))
 
+    def test_overflowing_shell_mean(self):
+        # Both returned weights can be normal while their ratio overflows.
+        with self.assertRaises(ValueError):
+            shell_weights([0.0, 1.0], np.finfo(float).max)
+
     def test_subnormal_number_must_not_return_zero_energy(self):
         # Actual N ~ 9e-324; actual E ~ 9e-224. A binary64 quadrature
         # using subnormal node number weights cannot certify this shell.

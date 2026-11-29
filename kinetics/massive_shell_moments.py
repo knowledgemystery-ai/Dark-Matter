@@ -13,7 +13,8 @@ def shell_weights(q_edges, mu):
     """Return number, energy, three times pressure, and trace weights.
 
     The binary64 reference requires normal positive number and energy
-    weights in every shell. Reject unresolved or overflowing weights rather
+    weights and a finite positive mean energy in every shell. Reject
+    unresolved or overflowing weights rather
     than provide a false zero or infinity to downstream shell means.
     Pressure and trace may legitimately underflow; no relative accuracy is
     promised for subnormal outputs or arbitrarily extreme scale ratios.
@@ -44,6 +45,7 @@ def _shell_weights(a, b, d, mu):
         # Divide before the final multiply; q^4 may overflow even when q^4/4 does not.
         energy = d * ((a+b) / 4) * (a*a+b*b)
         _require_normal_positive(energy, "energy")
+        _require_normal_positive(energy / number, "mean energy")
         return number, energy, energy.copy(), np.zeros_like(energy)
     # Subdivide broad cells across the relativistic transition; no independent
     # subdivisions of the pressure and energy moments (keep a common rule).
@@ -67,6 +69,7 @@ def _shell_weights(a, b, d, mu):
         left[live] = cut
         live = live[cut < hi]
     _require_normal_positive(energy, "energy")
+    _require_normal_positive(energy / number, "mean energy")
     if np.any(~np.isfinite(pressure3)) or np.any(~np.isfinite(trace)):
         raise ValueError("nonfinite pressure or trace weights")
     return number, energy, pressure3, trace
