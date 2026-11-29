@@ -3,7 +3,7 @@ import json
 import numpy as np
 from scipy.special import expit
 from massive_shell_moments import shell_weights
-from pair_projection_reference import bracket_energy
+from pair_projection_reference import bracket_weights
 
 
 def reconstruct(energy, shell_mean, node_affinity, statistics):
@@ -13,8 +13,8 @@ def reconstruct(energy, shell_mean, node_affinity, statistics):
         raise ValueError("finite nodal affinities are required")
     if statistics == "BE" and np.any(h >= 0):
         raise ValueError("BE node affinities must be negative")
-    i, j, w = bracket_energy(energy, shell_mean)
-    h = (1-w)*h[i]+w*h[j]
+    i, j, wl, wr = bracket_weights(energy, shell_mean)
+    h = wl*h[i]+wr*h[j]
     if statistics == "FD":
         return expit(h)
     if statistics == "BE":
@@ -45,9 +45,9 @@ def run():
             nn,ee,_,_ = shell_weights(q,mass)
             em = ee/nn
             h = mu-em
-            i,j,w = bracket_energy(part,em)
+            i,j,wl,wr = bracket_weights(part,em)
             fn = 1/np.expm1(-h) if typ == "BE" else expit(h)
-            values.append((reconstruct(part,em,h,typ), (1-w)*fn[i]+w*fn[j]))
+            values.append((reconstruct(part,em,h,typ), wl*fn[i]+wr*fn[j]))
         res=[]
         for col in (0,1):
             fb,ff=values[0][col],values[1][col]
