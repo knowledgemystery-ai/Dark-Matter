@@ -1,0 +1,134 @@
+{
+  "scope": "Both finite daughters at r=.9, one receiving chart and common prescribed rest width.",
+  "massless_scalar_reference_sha256": "b02683955fc92c3a2dad01edd9ae6a02eef8b4560d3b85f5e0cb8a432c00a32f",
+  "cases": [
+    {
+      "scalar_over_M": 0.001,
+      "time_pair_N_and_cold_max_relative_change": 2.776090079703586e-06,
+      "rows": [
+        {
+          "steps": 8000,
+          "raw_sha256": "7e5c97f90896812b9f438bae70a0ad7f1cd6a460e3cddafc641f35db99110ac5",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.010053619910887235,
+              "cold_N_q003": 0.009925186415408814,
+              "total_N_rate": 0.0037537969176018367,
+              "direct_cold_rate_q003": -0.008449651417513193,
+              "ledger_relative_over_gross": 2.7590983339481763e-19,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.010099579872895436,
+              "cold_N_q003": 0.009853954365554298,
+              "total_N_rate": 0.0052277456932933695,
+              "direct_cold_rate_q003": -0.00605788707483616,
+              "ledger_relative_over_gross": 5.07849259235126e-20,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "count_ratios_to_massless_scalar": [
+            0.9995768142324761,
+            0.9994377808347854
+          ],
+          "relative_cold_change": -0.007176897931501669
+        },
+        {
+          "steps": 16000,
+          "raw_sha256": "fb860c331d89e3e8694d93545cac2541038f560a6cac1a667c08b5e7b03c1eb5",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.01005362159553459,
+              "cold_N_q003": 0.009925188062756744,
+              "total_N_rate": 0.003753451643553383,
+              "direct_cold_rate_q003": -0.008449987748193288,
+              "ledger_relative_over_gross": 1.7742092710339933e-18,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.010099607183143986,
+              "cold_N_q003": 0.0098539817210952,
+              "total_N_rate": 0.005233130169930794,
+              "direct_cold_rate_q003": -0.006052491141123282,
+              "ledger_relative_over_gross": 1.3271450150313353e-18,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "count_ratios_to_massless_scalar": [
+            0.9995770769205414,
+            0.9994378549293038
+          ],
+          "relative_cold_change": -0.007174306543242026
+        }
+      ]
+    },
+    {
+      "scalar_over_M": 0.05,
+      "time_pair_N_and_cold_max_relative_change": 4.5145844840277505e-09,
+      "rows": [
+        {
+          "steps": 8000,
+          "raw_sha256": "620baaa014e8b2da6237c5c628668b1692f0b331038a32aa3e3358e31de102b7",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.00013293678187034964,
+              "cold_N_q003": 2.5681774661641435e-08,
+              "total_N_rate": 0.012892592082578588,
+              "direct_cold_rate_q003": 1.6746392472202152e-06,
+              "ledger_relative_over_gross": 4.041585311320632e-12,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.00025803309939455006,
+              "cold_N_q003": 3.502658016463247e-08,
+              "total_N_rate": 0.012139431266822914,
+              "direct_cold_rate_q003": 3.5583925623909796e-07,
+              "ledger_relative_over_gross": 2.3090000257894296e-12,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "count_ratios_to_massless_scalar": [
+            0.013217182079101986,
+            0.02553453029594954
+          ],
+          "relative_cold_change": 0.3638691494691968
+        },
+        {
+          "steps": 16000,
+          "raw_sha256": "80a41e33e9bb26bd58bb2559d80a26dfb9a5f2ab6cf9a39f3c00b1146da123e2",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.00013293678188157796,
+              "cold_N_q003": 2.5681774777583977e-08,
+              "total_N_rate": 0.012892592082277521,
+              "direct_cold_rate_q003": 1.6746392383203284e-06,
+              "ledger_relative_over_gross": 1.0612887690114982e-11,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.0002580330994131566,
+              "cold_N_q003": 3.502658028710464e-08,
+              "total_N_rate": 0.012139431266268833,
+              "direct_cold_rate_q003": 3.558392427580513e-07,
+              "ledger_relative_over_gross": 5.4160583868290924e-12,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "count_ratios_to_massless_scalar": [
+            0.013217183338930462,
+            0.02553446314314623
+          ],
+          "relative_cold_change": 0.3638691480807301
+        }
+      ]
+    }
+  ]
+}
