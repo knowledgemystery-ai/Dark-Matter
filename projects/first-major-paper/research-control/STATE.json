@@ -2,7 +2,7 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "original_distance_scaling_four_galaxies_and_table1_rounding_replayed_corpus_partial",
+  "phase_status": "weighted_D8_final_gap_and_exact_union_replayed_corpus_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
   "assignment_channel": "Direct current user continuation via Info/continue-first-major-paper.md",
   "assignment_evidence": "Direct user continuation via Info/continue-first-major-paper.md; read blob 9124cc2f6b0938df0dec8910c117d0e79f59b385.",
@@ -16,20 +16,20 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round019: four original fixed-nu/fixed-86 distance-scale fits and all Table I rounded mass algebra; PR32 actual patch and independent PR31 grid arithmetic.",
-  "next_action": "Finish original distance/source crosswalk and remaining galaxy fits, PR1 continuum/chemical and PR2 evidence, reconcile all delta trees/history/reviews; no topic lock before gates.",
+  "last_verified_action": "Round020: actual 96 D8 nodes and state donor, 18 weighted totals, canary and exact 14 union endpoints; conditional sign margin; PR33/34 patch/report and two benchmark callers screened.",
+  "next_action": "Continue original source-distance/galaxy fit provenance in parallel; audit PR1 continuum/chemical and PR2 unreviewed angular/physical rate and gap claims; reconcile all delta trees/history/discussions and changed refs. No topic lock.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-19-20261129",
+    "run_id": "paper-i-phase0-claim-intake-20-20261129",
     "target_active_minutes": 30,
-    "start_utc_platform_minute": "2026-11-29T16:15Z",
-    "first_exact_clock_utc": "2026-11-29T16:15:49.252Z",
-    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T16:19:34.425Z",
-    "end_of_measured_work_interval_utc": "2026-11-29T16:19:34.425Z",
-    "measured_interval_seconds": 225.173,
+    "start_utc_platform_minute": "2026-11-29T16:24Z",
+    "first_exact_clock_utc": "2026-11-29T16:25:24.777Z",
+    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T16:29:14.104Z",
+    "end_of_measured_work_interval_utc": "2026-11-29T16:29:14.104Z",
+    "measured_interval_seconds": 229.327,
     "active_seconds": null,
-    "method": "Platform minute and precise observed clock; elapsed only, commit/readback additional",
+    "method": "Platform minute and exact observed clock bounds; elapsed only, not active time; final commit/readback after checkpoint clock",
     "target_status": "30-minute target not demonstrated",
-    "stop_reason": "Bounded synchronous round; exact historical data/distances and full corpus remain unresolved; no background continuation."
+    "stop_reason": "Bounded synchronous session, completed scoped independent weighted archive/union audit and checkpoint; no continuous/background execution after reply."
   },
   "handoff_status": "NOT_REQUIRED",
   "handoff_note": "Intermediate Paper I audit; no selected method ticket ready, no transfer or Mayak notification.",
@@ -49,16 +49,16 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_014_summary_screened; PR5_32_patch_screened; fork1_6_patch_screened; delta_trees_history_reviews_pending",
+    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_summaries_screened; PR5_34_patch_or_report_screened_at_recorded_heads; nested fork1_6_screened; any new/changed refs metadata only; delta_trees_history_reviews_pending",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
       "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
-      "round_start_head": "26ec662b2c010decb3d6bbde773516436d10976f",
+      "round_start_head": "bc9b320fef7cba1696c3ddde6d9be94a086c69ab",
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
     },
-    "latest_ref_refresh": "audit/source-refresh-round-019.json",
+    "latest_ref_refresh": "audit/source-refresh-round-020.json",
     "additional_audit_prs": [
       {
         "number": 4,
@@ -204,6 +204,21 @@
         "number": 32,
         "head": "a55636422e8fe92d349b744870b2fbc099c8615f",
         "status": "Actual three-file patch and empty discussion screened; PR31 parallel isolated 7 failures/9 corrected passes reported, independently reproduced represented-grid predicate and ordinary-grid arithmetic only; no acceptance."
+      },
+      {
+        "number": 33,
+        "head": "4bac9c2d30a95b860262782985cd78cbc7b3c707",
+        "status": "Actual two-file patch, source/new tests and empty discussion screened, limited benchmark callers; parallel tests not rerun or independently accepted"
+      },
+      {
+        "number": 34,
+        "head": "7109eb0780bd96cb9ac9e8898cedca1b5c3edf53",
+        "status": "Actual eight-file patch/report and empty discussion screened; parallel rank/tests not rerun or independently accepted; same PR33 correction not double-counted"
+      },
+      {
+        "number": 35,
+        "head": "1aca8afed472f523539f31230493d0db87a925e8",
+        "status": "New/changed metadata only; substantive review pending"
       }
     ],
     "fork_audit_prs": [

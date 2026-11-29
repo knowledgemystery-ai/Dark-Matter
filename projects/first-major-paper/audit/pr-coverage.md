@@ -125,3 +125,8 @@ Round014: 132 scoped ledger rows; [audit](reservoir-live-witness-ris-014.md), [m
 
 ## Round019 delta
 154 scoped claims. [Original distance sensitivity](original-distance-normalization-019.md), [receipt](checks/original-distance-019/receipt.json), [refresh](source-refresh-round-019.json). Four original galaxy scenarios, Eq53 scaling and 19 rounded masses; no complete sample reproduction. PR32 actual patch/report/empty discussion screened, PR31 independent arithmetic only; no duplicate correction or reviewer PASS. 32 upstream/6 fork PRs and 36 upstream/10 fork branches observed; PR1/2 PARTIAL, no topic lock.
+
+## Round020 delta
+- PR2: final D8 actual weighted node reduction and exact seven-moment union replayed independently; see [report](d8-weighted-final-union-020.md). PR2 remains PARTIAL, no angular/gap-root/live convergence claim.
+- PR33: actual two-file patch/full source/tests, old gate and two benchmark callers inspected, empty discussion; parallel tests not rerun. PR34: actual eight-file patch/report with exact rank receipt and empty discussion; shared correction not double-counted, independent acceptance pending.
+- [Current exact refs](source-refresh-round-020.json): 35 upstream PRs and 6 nested fork PRs, metadata only for unscreened changes. All-PR substantive gate remains open.

@@ -1,12 +1,12 @@
 {
-  "id": "P0-CLAIM-INTAKE-20",
+  "id": "P0-CLAIM-INTAKE-21",
   "phase": 0,
   "status": "pending",
-  "action": "Finish original distance/source crosswalk and remaining galaxy fits, PR1 continuum/chemical and PR2 evidence, reconcile all delta trees/history/reviews; no topic lock before gates.",
+  "action": "Continue original source-distance/galaxy fit provenance in parallel; audit PR1 continuum/chemical and PR2 unreviewed angular/physical rate and gap claims; reconcile all delta trees/history/discussions and changed refs. No topic lock.",
   "priority": [
-    "Recover exact distances/point membership, continue complete 22-galaxy original Bose and comparator replay; distinguish scale nuisance and degrees of freedom. Retain source- and figure-scenario controls.",
-    "Continue unreviewed PR1 continuum/chemical and PR2 claims, independent caller/domain review of PR31 if useful.",
-    "Reconcile PR4, PR32, all changed trees/history/discussions and new PRs; material PRs remain PARTIAL."
+    "Recover original exact distances/point membership and remaining 22-galaxy fits (parallel work may already cover; check latest head first).",
+    "Continue unreviewed PR1 continuum/chemical and PR2 angular/gap root/physical rate dependencies; do not repeat completed D8 weighted/rational reduction or parallel rank check.",
+    "Reconcile PR4 and PR33/34, any new/changed PRs, all source trees/history/discussions; maintain material PRs PARTIAL."
   ],
   "gates": {
     "all_pr_coverage": "open",
