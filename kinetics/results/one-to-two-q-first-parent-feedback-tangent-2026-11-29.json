@@ -1,0 +1,65 @@
+{
+  "scope": "Parent-only directional derivative around the original fixed-parent archived scalar/donor state; never an extrapolated evolution.",
+  "cases": [
+    {
+      "parent_shells": 144,
+      "clock": 0.01,
+      "archived_state_sha256": "63f60b7f1172bde9fde6d88d8be3e102905c6969c6f2a817ea1d8904fbb5599f",
+      "actual_initial_instantaneous_number_slope": 0.019231919160526578,
+      "initial_cold_direct_event_slope": 0.007789843410212856,
+      "rhs_parent_only_number_slope_derivative": -0.01673784023832356,
+      "rhs_parent_only_cold_slope_derivative": -0.015586402250368631,
+      "parent_only_local_number_rate_timescale": 1.149008407697218,
+      "parent_only_local_cold_rate_timescale": 0.4997845740846718,
+      "centered_relative_residuals": [
+        2.636411089440571e-10,
+        3.6108791512390326e-09
+      ]
+    },
+    {
+      "parent_shells": 144,
+      "clock": 0.02,
+      "archived_state_sha256": "b64aca07d61b38a08c937eba8a39256e1c4dd2588b14802faae89968cf4ae39d",
+      "actual_initial_instantaneous_number_slope": 0.9043172553427742,
+      "initial_cold_direct_event_slope": 0.8930869316675025,
+      "rhs_parent_only_number_slope_derivative": -525.7098676278422,
+      "rhs_parent_only_cold_slope_derivative": -525.6725542227737,
+      "parent_only_local_number_rate_timescale": 0.001720183148593577,
+      "parent_only_local_cold_rate_timescale": 0.0016989415264184082,
+      "centered_relative_residuals": [
+        1.7383650074975776e-11,
+        4.2329140192975956e-11
+      ]
+    },
+    {
+      "parent_shells": 216,
+      "clock": 0.01,
+      "archived_state_sha256": "63f60b7f1172bde9fde6d88d8be3e102905c6969c6f2a817ea1d8904fbb5599f",
+      "actual_initial_instantaneous_number_slope": 0.0192319191605266,
+      "initial_cold_direct_event_slope": 0.007789843410212875,
+      "rhs_parent_only_number_slope_derivative": -0.01694503484984789,
+      "rhs_parent_only_cold_slope_derivative": -0.0157936671718763,
+      "parent_only_local_number_rate_timescale": 1.134958961781022,
+      "parent_only_local_cold_rate_timescale": 0.49322575469262825,
+      "centered_relative_residuals": [
+        5.131952640624604e-10,
+        1.0776396441869451e-09
+      ]
+    },
+    {
+      "parent_shells": 216,
+      "clock": 0.02,
+      "archived_state_sha256": "b64aca07d61b38a08c937eba8a39256e1c4dd2588b14802faae89968cf4ae39d",
+      "actual_initial_instantaneous_number_slope": 0.9043172553427876,
+      "initial_cold_direct_event_slope": 0.8930869316675158,
+      "rhs_parent_only_number_slope_derivative": -537.0771360300257,
+      "rhs_parent_only_cold_slope_derivative": -537.0394500782302,
+      "parent_only_local_number_rate_timescale": 0.0016837753735475178,
+      "parent_only_local_cold_rate_timescale": 0.0016629819867747526,
+      "centered_relative_residuals": [
+        1.0982992293406824e-11,
+        1.288669171373158e-11
+      ]
+    }
+  ]
+}
