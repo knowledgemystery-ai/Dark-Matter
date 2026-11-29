@@ -5,8 +5,10 @@ from scipy.special import roots_legendre,expit
 from timelike_chemical_heat_eigenmodes_reference import leptons
 from timelike_portal_onsager_coverage_reference import V,mchi,gprod
 
-def integrate(Ts,Td,eta,m,*,n=20,cut=29.,linear=False,return_eta_tangent=False):
+def integrate(Ts,Td,eta,m,*,n=20,cut=29.,linear=False,return_eta_tangent=False,return_event_moments=False):
     assert Ts>0 and Td>0 and (not linear or Ts==Td)
+    if return_event_moments and (linear or return_eta_tangent):
+        raise ValueError('Event moments use the finite rate with no tangent return')
     # Dimensionless momenta in powers of Ts; restore Ts^9 for Q.
     M,u0=mchi/Ts,m/Ts
     eps=Td/Ts
@@ -25,6 +27,7 @@ def integrate(Ts,Td,eta,m,*,n=20,cut=29.,linear=False,return_eta_tangent=False):
     polar_w=w[:,None]*w[None,:]
     result=0.
     eta_derivative=0.
+    moments=np.zeros(3) if return_event_moments else None
     for u,du in zip(M+u0+z*z,dz):
         s=u*u
         pcm2=((u-M-u0)*(u+M+u0)*(u-M+u0)*(u+M-u0))/(4*s)
@@ -47,6 +50,10 @@ def integrate(Ts,Td,eta,m,*,n=20,cut=29.,linear=False,return_eta_tangent=False):
             signed=(fwd+fwd.transpose(0,2,1))*d*np.tanh(d*(1/eps-1)/2)
         jac=P*pcm2/u
         result+=du*np.sum((dz*jac)*np.sum(signed*avg,axis=(1,2)))
+        if return_event_moments:
+            wgt=fwd*avg
+            phase=du*dz*jac
+            moments += np.array([phase@np.sum(wgt*d**k,axis=(1,2)) for k in range(3)])
         if return_eta_tangent:
             # Both forward and reverse occupations have one incoming
             # dark fermion and one outgoing dark vacancy.
@@ -57,6 +64,15 @@ def integrate(Ts,Td,eta,m,*,n=20,cut=29.,linear=False,return_eta_tangent=False):
     out=result*Ts**9*16/(512*np.pi**5)
     if return_eta_tangent:
         return out,eta_derivative*Ts**9*16/(512*np.pi**5)
+    if return_event_moments:
+        # The paired antisymmetric heat integrand uses half the directed
+        # event phase measure. Here the single forward orientation is
+        # integrated on its whole domain, not summed with its reverse.
+        moments*=np.array([Ts**8,Ts**9,Ts**10])*16/(256*np.pi**5)
+        scale=np.sqrt(moments[0]*moments[2])
+        if min(moments[0],moments[2])<=0. or abs(out-moments[1])>2e-12*scale:
+            raise ArithmeticError('Directed event heat and paired heat must agree')
+        return out,moments
     return out
 
 def test():

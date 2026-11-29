@@ -1,0 +1,570 @@
+{
+  "scope": "Finite charged-lepton vacuum elastic event rate; not a complete kinetic-thermalization calculation.",
+  "exact_history_core_sha256": "1f182c0ad4f5098ba32629f7635fd32aa2bebd7166ea5b14a292b9a70fee2324",
+  "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+  "rows": [
+    {
+      "x": 3.4560000000000004,
+      "T": 0.047669416024755995,
+      "dark_T": 0.030285225268024005,
+      "dark_eta": 0.032170811810274445,
+      "event_rate": 9.85613448904047e-30,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.0008480034310459959,
+      "directed_heat_into_dark": 2.91421407499725e-31,
+      "mean_energy_transfer_per_event": 0.029567515319902652,
+      "rms_energy_transfer_per_event": 0.0805147847458378,
+      "event_share_by_flavor": [
+        0.6636047132729447,
+        0.3363952867270478,
+        7.537025877829242e-15
+      ],
+      "order_error": 2.444939684837692e-09
+    },
+    {
+      "x": 3.505534027945421,
+      "T": 0.04555402505363254,
+      "dark_T": 0.028796514082011542,
+      "dark_eta": 0.04375203721226153,
+      "event_rate": 6.628691588402871e-30,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.0007290541409570075,
+      "directed_heat_into_dark": 1.885855558523748e-31,
+      "mean_energy_transfer_per_event": 0.028449891405765787,
+      "rms_energy_transfer_per_event": 0.07688121894827524,
+      "event_share_by_flavor": [
+        0.6759120085835422,
+        0.3240879914164564,
+        1.4538290692751496e-15
+      ],
+      "order_error": 3.2179444647954793e-09
+    },
+    {
+      "x": 3.5550680558908416,
+      "T": 0.04353598199272644,
+      "dark_T": 0.02737868757801866,
+      "dark_eta": 0.056442034975158165,
+      "event_rate": 4.457508715861102e-30,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.0006267103975461844,
+      "directed_heat_into_dark": 1.2206501611377468e-31,
+      "mean_energy_transfer_per_event": 0.02738413402971757,
+      "rms_energy_transfer_per_event": 0.07342370213039931,
+      "event_share_by_flavor": [
+        0.688821218478007,
+        0.31117878152199274,
+        2.5983194863865363e-16
+      ],
+      "order_error": 4.2375256580428365e-09
+    },
+    {
+      "x": 3.6046020838362622,
+      "T": 0.041610433896524114,
+      "dark_T": 0.026028351967504932,
+      "dark_eta": 0.07033851095925314,
+      "event_rate": 2.9972732181440668e-30,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.0005387014902171592,
+      "directed_heat_into_dark": 7.903158320655287e-32,
+      "mean_energy_transfer_per_event": 0.026367827506726196,
+      "rms_energy_transfer_per_event": 0.07013391969335882,
+      "event_share_by_flavor": [
+        0.7023075405378281,
+        0.29769245946217193,
+        4.2874527496181154e-17
+      ],
+      "order_error": 5.262055176836548e-09
+    },
+    {
+      "x": 3.654136111781683,
+      "T": 0.03977265907586082,
+      "dark_T": 0.024742274787107037,
+      "dark_eta": 0.08554731517239539,
+      "event_rate": 2.0153731542343275e-30,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.0004630544087787262,
+      "directed_heat_into_dark": 5.118731626965311e-32,
+      "mean_energy_transfer_per_event": 0.02539843113525048,
+      "rms_energy_transfer_per_event": 0.06700364360093532,
+      "event_share_by_flavor": [
+        0.7163361594311793,
+        0.28366384056882066,
+        6.506589636474716e-18
+      ],
+      "order_error": 6.282922755957282e-09
+    },
+    {
+      "x": 3.703670139727104,
+      "T": 0.038017831002162876,
+      "dark_T": 0.023517377988770446,
+      "dark_eta": 0.102183029790119,
+      "event_rate": 1.355160888271509e-30,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.00039804577361405425,
+      "directed_heat_into_dark": 3.3164697816331596e-32,
+      "mean_energy_transfer_per_event": 0.02447288591588026,
+      "rms_energy_transfer_per_event": 0.06402430190602469,
+      "event_share_by_flavor": [
+        0.7308633311858538,
+        0.26913666881414616,
+        9.040397152758521e-19
+      ],
+      "order_error": 7.292587270550614e-09
+    },
+    {
+      "x": 3.7532041676725245,
+      "T": 0.03634172777917444,
+      "dark_T": 0.02235073131248772,
+      "dark_eta": 0.12036959210775819,
+      "event_rate": 9.113037366098907e-31,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.00034220423701670236,
+      "directed_heat_into_dark": 2.1496566074195736e-32,
+      "mean_energy_transfer_per_event": 0.02358880492925922,
+      "rms_energy_transfer_per_event": 0.06118821654600169,
+      "event_share_by_flavor": [
+        0.7458308147083876,
+        0.25416918529161225,
+        1.144854390115274e-19
+      ],
+      "order_error": 8.287861442080903e-09
+    },
+    {
+      "x": 3.802738195617945,
+      "T": 0.03474004486174052,
+      "dark_T": 0.021239545811520613,
+      "dark_eta": 0.1402409659022483,
+      "event_rate": 6.128991463388468e-31,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.0002942453362294716,
+      "directed_heat_into_dark": 1.3939362348474567e-32,
+      "mean_energy_transfer_per_event": 0.02274332152645562,
+      "rms_energy_transfer_per_event": 0.0584873841109577,
+      "event_share_by_flavor": [
+        0.7611702370076673,
+        0.23882976299233272,
+        1.3145277963163883e-20
+      ],
+      "order_error": 9.268274600872315e-09
+    },
+    {
+      "x": 3.8522722235633657,
+      "T": 0.03320863644085244,
+      "dark_T": 0.020181167552553267,
+      "dark_eta": 0.16194186499677796,
+      "event_rate": 4.122694143438611e-31,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.0002530591499537547,
+      "directed_heat_into_dark": 9.042510827096054e-33,
+      "mean_energy_transfer_per_event": 0.021933499096670743,
+      "rms_energy_transfer_per_event": 0.05591389671618383,
+      "event_share_by_flavor": [
+        0.7768015661837189,
+        0.22319843381628118,
+        1.3605668225855465e-21
+      ],
+      "order_error": 1.0236733801283068e-08
+    },
+    {
+      "x": 3.9018062515087863,
+      "T": 0.03174378877361368,
+      "dark_T": 0.019173071557042065,
+      "dark_eta": 0.18562852752982614,
+      "event_rate": 2.773724884800916e-31,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.00021769595066296833,
+      "directed_heat_into_dark": 5.868311289835895e-33,
+      "mean_energy_transfer_per_event": 0.021156789276370835,
+      "rms_energy_transfer_per_event": 0.05346042621833296,
+      "event_share_by_flavor": [
+        0.7926308048381424,
+        0.20736919516185762,
+        1.2617677230539272e-22
+      ],
+      "order_error": 1.1199708313636321e-08
+    },
+    {
+      "x": 3.951340279454207,
+      "T": 0.030341828165333033,
+      "dark_T": 0.01821285593980401,
+      "dark_eta": 0.21146954964055512,
+      "event_rate": 1.8665893269241553e-31,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.00018733159833415251,
+      "directed_heat_into_dark": 3.8097815557733105e-33,
+      "mean_energy_transfer_per_event": 0.02041038969215167,
+      "rms_energy_transfer_per_event": 0.05111954151319701,
+      "event_share_by_flavor": [
+        0.8085541981400863,
+        0.19144580185991356,
+        1.0412870361232406e-23
+      ],
+      "order_error": 1.2163861599087341e-08
+    },
+    {
+      "x": 4.000874307399628,
+      "T": 0.028999449550104653,
+      "dark_T": 0.017298236236123286,
+      "dark_eta": 0.23964678569615294,
+      "event_rate": 1.2564871943995793e-31,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.0001612605496929163,
+      "directed_heat_into_dark": 2.4742497843642227e-33,
+      "mean_energy_transfer_per_event": 0.01969180263350443,
+      "rms_energy_transfer_per_event": 0.048884305881986764,
+      "event_share_by_flavor": [
+        0.8244563993825342,
+        0.17554360061746588,
+        7.592193193482157e-25
+      ],
+      "order_error": 1.3134604250873718e-08
+    },
+    {
+      "x": 4.050408335345049,
+      "T": 0.027713452348664874,
+      "dark_T": 0.016427039951360994,
+      "dark_eta": 0.2703563173716256,
+      "event_rate": 8.46064335403887e-32,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.00013887267077104391,
+      "directed_heat_into_dark": 1.607388414731057e-33,
+      "mean_energy_transfer_per_event": 0.018998418293612807,
+      "rms_energy_transfer_per_event": 0.046747835920716435,
+      "event_share_by_flavor": [
+        0.8402149874343914,
+        0.1597850125656086,
+        4.8516134943988275e-26
+      ],
+      "order_error": 1.4111675465520192e-08
+    },
+    {
+      "x": 4.099942363290469,
+      "T": 0.026480894684156635,
+      "dark_T": 0.015597201291948942,
+      "dark_eta": 0.3038095035093372,
+      "event_rate": 5.698982336377369e-32,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.00011964430098769588,
+      "directed_heat_into_dark": 1.0444978712469522e-33,
+      "mean_energy_transfer_per_event": 0.018327796255478493,
+      "rms_energy_transfer_per_event": 0.04470360880545069,
+      "event_share_by_flavor": [
+        0.855701433882918,
+        0.1442985661170821,
+        2.693951443578198e-27
+      ],
+      "order_error": 1.5086456085696977e-08
+    },
+    {
+      "x": 4.14947639123589,
+      "T": 0.02529907989118882,
+      "dark_T": 0.014806756114184944,
+      "dark_eta": 0.34023411366467093,
+      "event_rate": 3.840185063453634e-32,
+      "event_frequency_for_average_dark_particle_per_log_a": 0.00010312598457826356,
+      "directed_heat_into_dark": 6.788554774868529e-34,
+      "mean_energy_transfer_per_event": 0.017677676108565733,
+      "rms_energy_transfer_per_event": 0.04274548204773284,
+      "event_share_by_flavor": [
+        0.8707843177876683,
+        0.12921568221233168,
+        1.2878976959265151e-28
+      ],
+      "order_error": 1.6039364554697342e-08
+    },
+    {
+      "x": 4.1990104191813105,
+      "T": 0.024165476691753375,
+      "dark_T": 0.014053837054906492,
+      "dark_eta": 0.37987555883454016,
+      "event_rate": 2.5886545937171163e-32,
+      "event_frequency_for_average_dark_particle_per_log_a": 8.893087261276323e-05,
+      "directed_heat_into_dark": 4.412591019654463e-34,
+      "mean_energy_transfer_per_event": 0.01704588565181386,
+      "rms_energy_transfer_per_event": 0.04086760129797314,
+      "event_share_by_flavor": [
+        0.8853339263057002,
+        0.11466607369429986,
+        5.248301684387524e-30
+      ],
+      "order_error": 1.6938540545730953e-08
+    },
+    {
+      "x": 4.248544447126731,
+      "T": 0.023077836393883285,
+      "dark_T": 0.013336668857254598,
+      "dark_eta": 0.4229982272186206,
+      "event_rate": 1.745709916093368e-32,
+      "event_frequency_for_average_dark_particle_per_log_a": 7.672816767086515e-05,
+      "directed_heat_into_dark": 2.868302316798961e-34,
+      "mean_energy_transfer_per_event": 0.01643057812960004,
+      "rms_energy_transfer_per_event": 0.03906466481440581,
+      "event_share_by_flavor": [
+        0.8992249894198117,
+        0.10077501058018835,
+        1.8040840134184147e-31
+      ],
+      "order_error": 1.7741805329632442e-08
+    },
+    {
+      "x": 4.298078475072152,
+      "T": 0.02203416800003089,
+      "dark_T": 0.012653563885431872,
+      "dark_eta": 0.46988693666708886,
+      "event_rate": 1.1777611156403299e-32,
+      "event_frequency_for_average_dark_particle_per_log_a": 6.6234771883689e-05,
+      "directed_heat_into_dark": 1.864424034120058e-34,
+      "mean_energy_transfer_per_event": 0.015830239335982835,
+      "rms_energy_transfer_per_event": 0.03733193814750413,
+      "event_share_by_flavor": [
+        0.9123413140692992,
+        0.08765868593070072,
+        5.174536460572511e-33
+      ],
+      "order_error": 1.840070638500588e-08
+    },
+    {
+      "x": 4.347612503017572,
+      "T": 0.02103253274879706,
+      "dark_T": 0.01200291781154255,
+      "dark_eta": 0.5208485194549485,
+      "event_rate": 7.949255417249403e-33,
+      "event_frequency_for_average_dark_particle_per_log_a": 5.720610404294076e-05,
+      "directed_heat_into_dark": 1.2117366098487162e-34,
+      "mean_energy_transfer_per_event": 0.015243397604501689,
+      "rms_energy_transfer_per_event": 0.03566493773430118,
+      "event_share_by_flavor": [
+        0.9245825013207993,
+        0.0754174986792006,
+        1.2237350295049404e-34
+      ],
+      "order_error": 1.8866246132007435e-08
+    },
+    {
+      "x": 4.397146530962993,
+      "T": 0.02007121533835572,
+      "dark_T": 0.011383205482565727,
+      "dark_eta": 0.5762135519358903,
+      "event_rate": 5.367560445420771e-33,
+      "event_frequency_for_average_dark_particle_per_log_a": 4.9433264179657024e-05,
+      "directed_heat_into_dark": 7.873647884303141e-35,
+      "mean_energy_transfer_per_event": 0.014668950567702298,
+      "rms_energy_transfer_per_event": 0.034059786580554766,
+      "event_share_by_flavor": [
+        0.9358658623662436,
+        0.06413413763375647,
+        2.3568342290113732e-36
+      ],
+      "order_error": 1.9098176724343047e-08
+    },
+    {
+      "x": 4.4466805589084135,
+      "T": 0.01914880724829692,
+      "dark_T": 0.010792976963058948,
+      "dark_eta": 0.6363382458167504,
+      "event_rate": 3.625904619923762e-33,
+      "event_frequency_for_average_dark_particle_per_log_a": 4.273879101560411e-05,
+      "directed_heat_into_dark": 5.11482550051842e-35,
+      "mean_energy_transfer_per_event": 0.014106343207191051,
+      "rms_energy_transfer_per_event": 0.03251340876966456,
+      "event_share_by_flavor": [
+        0.9461289283665877,
+        0.0538710716334122,
+        3.651510037169762e-38
+      ],
+      "order_error": 1.9074181555813528e-08
+    },
+    {
+      "x": 4.496214586853834,
+      "T": 0.01826384915234023,
+      "dark_T": 0.010230853738159382,
+      "dark_eta": 0.7016065223487441,
+      "event_rate": 2.4503715516821134e-33,
+      "event_frequency_for_average_dark_particle_per_log_a": 3.6968809132553875e-05,
+      "directed_heat_into_dark": 3.321480193598531e-35,
+      "mean_energy_transfer_per_event": 0.01355500634717386,
+      "rms_energy_transfer_per_event": 0.031022898987901244,
+      "event_share_by_flavor": [
+        0.9553356189171132,
+        0.04466438108288682,
+        4.489988127478145e-40
+      ],
+      "order_error": 1.8795218181095767e-08
+    },
+    {
+      "x": 4.545748614799255,
+      "T": 0.017415135379570065,
+      "dark_T": 0.009695525081278732,
+      "dark_eta": 0.7724322894995053,
+      "event_rate": 1.6566113067076565e-33,
+      "event_frequency_for_average_dark_particle_per_log_a": 3.199280823861192e-05,
+      "directed_heat_into_dark": 2.1560595027843511e-35,
+      "mean_energy_transfer_per_event": 0.013014878590134076,
+      "rms_energy_transfer_per_event": 0.029586089158983975,
+      "event_share_by_flavor": [
+        0.9634740697500308,
+        0.036525930249969245,
+        4.323664089881863e-42
+      ],
+      "order_error": 1.8326115469239168e-08
+    },
+    {
+      "x": 4.595282642744676,
+      "T": 0.01660159946093131,
+      "dark_T": 0.0091857445809427,
+      "dark_eta": 0.8492619466766753,
+      "event_rate": 1.1204234934496648e-33,
+      "event_frequency_for_average_dark_particle_per_log_a": 2.76993000087835e-05,
+      "directed_heat_into_dark": 1.398985766629505e-35,
+      "mean_energy_transfer_per_event": 0.012486223064835749,
+      "rms_energy_transfer_per_event": 0.028201333164859246,
+      "event_share_by_flavor": [
+        0.9705577193298769,
+        0.02944228067012305,
+        3.2172426325966806e-44
+      ],
+      "order_error": 1.7717041499489015e-08
+    },
+    {
+      "x": 4.644816670690096,
+      "T": 0.015822135731896475,
+      "dark_T": 0.008700326819173184,
+      "dark_eta": 0.9325771459099678,
+      "event_rate": 7.580587547063903e-34,
+      "event_frequency_for_average_dark_particle_per_log_a": 2.399200993745503e-05,
+      "directed_heat_into_dark": 9.073448908621884e-36,
+      "mean_energy_transfer_per_event": 0.011969321444135544,
+      "rms_energy_transfer_per_event": 0.02686714740621418,
+      "event_share_by_flavor": [
+        0.9766250351954614,
+        0.023374964804538663,
+        1.8235721776314518e-46
+      ],
+      "order_error": 1.684646695628256e-08
+    },
+    {
+      "x": 4.6943506986355175,
+      "T": 0.015075810684841305,
+      "dark_T": 0.008238144201680675,
+      "dark_eta": 1.0228978398922275,
+      "event_rate": 5.1307485924177486e-34,
+      "event_frequency_for_average_dark_particle_per_log_a": 2.0789283086968106e-05,
+      "directed_heat_into_dark": 5.882304289780361e-36,
+      "mean_energy_transfer_per_event": 0.011464807101391142,
+      "rms_energy_transfer_per_event": 0.025582569186706268,
+      "event_share_by_flavor": [
+        0.981734707101301,
+        0.0182652928986991,
+        7.765349247334084e-49
+      ],
+      "order_error": 1.6064439617568256e-08
+    },
+    {
+      "x": 4.743884726580937,
+      "T": 0.014361649189696858,
+      "dark_T": 0.007798123935211568,
+      "dark_eta": 1.1207856526765119,
+      "event_rate": 3.47380299383128e-34,
+      "event_frequency_for_average_dark_particle_per_log_a": 1.8020725984830744e-05,
+      "directed_heat_into_dark": 3.8119010322446354e-36,
+      "mean_energy_transfer_per_event": 0.010973279253353584,
+      "rms_energy_transfer_per_event": 0.02434670667692007,
+      "event_share_by_flavor": [
+        0.9859631780517422,
+        0.014036821948257823,
+        2.448330203515645e-51
+      ],
+      "order_error": 1.5346170841936405e-08
+    },
+    {
+      "x": 4.793418754526359,
+      "T": 0.013678728246845497,
+      "dark_T": 0.007379245148772645,
+      "dark_eta": 1.2268476133691641,
+      "event_rate": 2.352718194107489e-34,
+      "event_frequency_for_average_dark_particle_per_log_a": 1.5626226961100856e-05,
+      "directed_heat_into_dark": 2.4692780064467125e-36,
+      "mean_energy_transfer_per_event": 0.01049542615274177,
+      "rms_energy_transfer_per_event": 0.023158863442735596,
+      "event_share_by_flavor": [
+        0.9893991000479788,
+        0.010600899952021129,
+        5.632682656411042e-54
+      ],
+      "order_error": 1.4747021189375902e-08
+    },
+    {
+      "x": 4.842952782471779,
+      "T": 0.013026165763612032,
+      "dark_T": 0.006980536156717964,
+      "dark_eta": 1.3417402977737085,
+      "event_rate": 1.593950455087615e-34,
+      "event_frequency_for_average_dark_particle_per_log_a": 1.3554413389001054e-05,
+      "directed_heat_into_dark": 1.5990465839387045e-36,
+      "mean_energy_transfer_per_event": 0.010031971689175304,
+      "rms_energy_transfer_per_event": 0.022018466663652883,
+      "event_share_by_flavor": [
+        0.9921384194468241,
+        0.00786158055317592,
+        9.319926294305279e-57
+      ],
+      "order_error": 1.4290230253848012e-08
+    },
+    {
+      "x": 4.8924868104172,
+      "T": 0.012402956465665022,
+      "dark_T": 0.006601071859600847,
+      "dark_eta": 1.466174429887854,
+      "event_rate": 1.0802030875205101e-34,
+      "event_frequency_for_average_dark_particle_per_log_a": 1.176071182214779e-05,
+      "directed_heat_into_dark": 1.0351982191907444e-36,
+      "mean_energy_transfer_per_event": 0.009583366601616836,
+      "rms_energy_transfer_per_event": 0.02092470228646641,
+      "event_share_by_flavor": [
+        0.9942800208183774,
+        0.005719979181622537,
+        1.091523190230924e-59
+      ],
+      "order_error": 1.3960795254709608e-08
+    },
+    {
+      "x": 4.9420208383626205,
+      "T": 0.011808143975700059,
+      "dark_T": 0.006239971280798841,
+      "dark_eta": 1.6009200010088322,
+      "event_rate": 7.322447063875997e-35,
+      "event_frequency_for_average_dark_particle_per_log_a": 1.0207127418794338e-05,
+      "directed_heat_into_dark": 6.700076406587418e-37,
+      "mean_energy_transfer_per_event": 0.009150050998171178,
+      "rms_energy_transfer_per_event": 0.01987680640556811,
+      "event_share_by_flavor": [
+        0.9959204566203077,
+        0.004079543379692228,
+        8.9056138087326e-63
+      ],
+      "order_error": 1.3707307043609971e-08
+    },
+    {
+      "x": 4.991554866308041,
+      "T": 0.011240809559324208,
+      "dark_T": 0.005896395235871723,
+      "dark_eta": 1.746811972186628,
+      "event_rate": 4.965142567528297e-35,
+      "event_frequency_for_average_dark_particle_per_log_a": 8.861182060915318e-06,
+      "directed_heat_into_dark": 4.335768705736253e-37,
+      "mean_energy_transfer_per_event": 0.008732415326987573,
+      "rms_energy_transfer_per_event": 0.018874015845751983,
+      "event_share_by_flavor": [
+        0.9971504989313129,
+        0.0028495010686871215,
+        4.982610380810152e-66
+      ],
+      "order_error": 1.3450420988815228e-08
+    },
+    {
+      "x": 5.041088894253462,
+      "T": 0.010699865848622668,
+      "dark_T": 0.005569544130138355,
+      "dark_eta": 1.904756635470702,
+      "event_rate": 3.367545537125508e-35,
+      "event_frequency_for_average_dark_particle_per_log_a": 7.694432611416807e-06,
+      "directed_heat_into_dark": 2.8053141921795333e-37,
+      "mean_energy_transfer_per_event": 0.008330441745337503,
+      "rms_energy_transfer_per_event": 0.017915145539721466,
+      "event_share_by_flavor": [
+        0.9980528166390209,
+        0.0019471833609791018,
+        1.876615634912856e-69
+      ],
+      "order_error": 1.3097038740935885e-08
+    }
+  ],
+  "integrated_events_per_instantaneous_mean_dark_particle": 0.0002769464494160489,
+  "time_panel_difference": 1.1279380522091157e-08
+}
