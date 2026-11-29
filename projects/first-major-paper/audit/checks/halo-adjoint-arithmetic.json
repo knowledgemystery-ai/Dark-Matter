@@ -1,0 +1,83 @@
+{
+  "source_commit": "90c141722376dab64e4cd10422d545474817787c",
+  "source_notes": "continuation-04 papers 34-40; reported rounded values",
+  "reported_rounded_rows": [
+    {
+      "variant": "full-f",
+      "ref": 0.00017479129,
+      "field": -7.45972417e-7,
+      "reported_total": 0.000174045318,
+      "recomputed_total": 0.000174045317583,
+      "rounding_difference": -4.170000119946976e-13,
+      "abs_residual_over_abs_field": 233.3133424690688
+    },
+    {
+      "variant": "delta-f",
+      "ref": 0.00000194032196,
+      "field": -0.00000113187704,
+      "reported_total": 8.08444914e-7,
+      "recomputed_total": 8.084449199999999e-7,
+      "rounding_difference": 5.9999998100067255e-15,
+      "abs_residual_over_abs_field": 0.7142515356615061
+    },
+    {
+      "variant": "limited",
+      "ref": 0.0000019263672,
+      "field": -0.0000011376708,
+      "reported_total": 7.8869641e-7,
+      "recomputed_total": 7.886963999999998e-7,
+      "rounding_difference": -1.0000000142154056e-14,
+      "abs_residual_over_abs_field": 0.693255386356053
+    },
+    {
+      "variant": "parity",
+      "ref": 8.9546539e-7,
+      "field": -0.0000011406115,
+      "reported_total": -2.4514608e-7,
+      "recomputed_total": -2.4514610999999997e-7,
+      "rounding_difference": -2.9999999950006134e-14,
+      "abs_residual_over_abs_field": 0.21492513445638592
+    },
+    {
+      "variant": "center-work",
+      "ref": 0.0000012724524,
+      "field": -0.0000011397383,
+      "reported_total": 1.3271419e-7,
+      "recomputed_total": 1.3271409999999992e-7,
+      "rounding_difference": -9.000000008824642e-14,
+      "abs_residual_over_abs_field": 0.11644268688698098
+    },
+    {
+      "variant": "adjoint",
+      "ref": 0.0000011279025059,
+      "field": -0.000001139840681,
+      "reported_total": -1.1938175133e-8,
+      "recomputed_total": -1.1938175100000005e-8,
+      "rounding_difference": 3.299999499780494e-17,
+      "abs_residual_over_abs_field": 0.010473547164965593
+    },
+    {
+      "variant": "adjoint dt/2",
+      "ref": 0.00000114687506753,
+      "field": -0.0000011371022655,
+      "reported_total": 9.77280202654e-9,
+      "recomputed_total": 9.772802029999909e-9,
+      "rounding_difference": 3.4599095594908778e-18,
+      "abs_residual_over_abs_field": 0.008594479426388935
+    }
+  ],
+  "adjoint_split": {
+    "streaming_field": -0.0000011596046717,
+    "C22_field": 1.9701674286e-8,
+    "force_field": 6.2316420563e-11,
+    "force_ref": 0.0000011279025059,
+    "no_C22_sum": -3.163984937943716e-8,
+    "total": -1.1938175093437161e-8,
+    "abs_C22_over_abs_total": 1.650308705627103,
+    "abs_uncancelled_over_abs_total": 2.6503087056271033,
+    "abs_residual_ratio_half_dt": 0.818617746654228,
+    "sign_reversal": true,
+    "naive_abs_order": 0.2887381518633596
+  },
+  "limits": "Arithmetic of reported rounded values, not raw run reproduction. Signed cancellation and joint errors mean naive absolute residual order is not physical time convergence."
+}

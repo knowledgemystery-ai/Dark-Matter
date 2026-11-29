@@ -2,10 +2,10 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "primary_full_text_accessed_prior_art_match_found_pr_claim_audit_partial",
-  "assigned_by": "owner",
-  "assignment_channel": "direct request; continuation requested by owner in current chat",
-  "assignment_evidence": "archive/CHRONOLOGY.md records initial owner assignment and scope; current-chat direct request not publicly linked; chat ID unverified",
+  "phase_status": "halo_projected_form_replayed_hf_resolution_limit_identified_all_pr_audit_partial",
+  "assigned_by": "owner (as recorded in original project; identity not independently verified)",
+  "assignment_channel": "direct current chat continuation by user through Info/continue.md; original project owner assignment retained",
+  "assignment_evidence": "archive/CHRONOLOGY.md; user-provided https://github.com/IskanderAbdullin/Info/blob/main/continue.md (source blob b02847726a0587a5d545e1bbdddf7e7012b896da); chat URL/ID not verified",
   "chat_id": null,
   "branch": "research/first-major-paper-20261129",
   "proposed_changes_branch": "knowledgemystery-ai:paper-i/corpus-intake-20261129",
@@ -16,22 +16,26 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Full original 2021 preprint and 2022 prior-art local cusp coefficients checked; independent existing PR2 four-moment witness arithmetic replay on both archived profiles; exact seven-case count inventory replay; PR1 two archived BEST job log triples matched and occupation-convergence limitation identified; full PR markdown path indexes and exact ref deltas recorded. Both scientific PRs still PARTIAL; no independent reviewer or topic selection.",
-  "next_action": "Continue substantive PR1 and PR2 claim-family audits (especially halo C22/locality, early pole, warm portal source/recycling, conservative shell convergence and transfer). Audit unlinked documents and history, record negative/superseded versions; expand primary literature and galaxy data crosswalk. No topic lock.",
+  "last_verified_action": "Round 003: reconciled 10 branch tips and PRs 1-5 at start; independent approximate critical Antonov projected form numerical replay on two lowered families and two resolutions each, source prior theorem checked, local HF crossover phase-volume diagnostic, historical common-L adjoint ledger and C22 limitations. New audit PR4 corroboration and proposed documentation PR5 included. 26 distinct ledger rows; source and scientific coverage still partial.",
+  "next_action": "Trace PR1 phase-space mixing and finite-mass halo formation evidence, including exact source distributions and excess-mass inequalities; trace PR2 early-pole/portal and transfer claim families not being actively audited by parallel project; compare relevant prior art. Refresh all PRs and changed heads; integrate verified parallel-audit findings without duplicate corrections. No topic lock.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-02-20261129",
-    "partial_clock_start_utc": "2026-11-29T09:17:03.069Z",
-    "partial_clock_end_utc": "2026-11-29T09:22:51.607Z",
-    "partial_elapsed_seconds": 349,
+    "run_id": "paper-i-phase0-claim-intake-03-20261129",
+    "partial_clock_start_utc": "2026-11-29T09:23:47.051Z",
+    "partial_clock_end_utc": "2026-11-29T09:28:30.762Z",
+    "partial_elapsed_seconds": 284,
     "active_seconds": null,
     "cumulative_active_seconds": null,
-    "method": "Runtime UTC clock sampled at round start and checkpoint preparation. No trustworthy active-vs-idle timer; elapsed is not measured active work. Previous round elapsed 215 s not added as active time.",
+    "previous_partial_elapsed_seconds": [
+      215,
+      349
+    ],
+    "method": "Tool runtime UTC sampled at start and checkpoint preparation; no reliable segmented active-vs-idle timer or verified cumulative active time; previous elapsed values not treated as active work.",
     "target_minimum_active_minutes": 20,
     "target_status": "not demonstrated",
-    "stop_reason": "Available chat execution round ending; next substantive tasks recorded; not a project HOLD."
+    "stop_reason": "Available interactive round ending with checkpoint; remaining authorized scientific audit tasks recorded, not a general HOLD."
   },
   "handoff_status": "NOT_REQUIRED",
-  "handoff_note": "No independent review ticket assigned or ready. PR checkpoint only, no evidence of other-agent receipt. No Mayak notice.",
+  "handoff_note": "No selected-method or result ready for independent review; no next agent assignment, direct transfer or Mayak notification. Intermediate round result saved in draft PR3 only. No evidence of handoff claimed.",
   "corpus_scope": {
     "all_branches": true,
     "all_pull_requests": true,
@@ -48,7 +52,7 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "partial_both_scientific_prs; administrative_PR3_accounted",
+    "all_pr_coverage": "partial_scientific_PRs_1_2; PR3_self_control; PR4_5_audit_and_provenance_proposals_reconciled_at_round_start",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
@@ -56,6 +60,19 @@
       "round_start_head": "960f6415cd9ba7c5cda8ee2e5418da88c82c599d",
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
-    }
+    },
+    "latest_ref_refresh": "audit/source-refresh-round-003.json",
+    "additional_audit_prs": [
+      {
+        "number": 4,
+        "head": "220a1afa0bfb44394b2fa68740068d2bc7caa014",
+        "status": "proposal; scoped evidence corroboration, not independent reviewer PASS"
+      },
+      {
+        "number": 5,
+        "head": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102",
+        "status": "documentation-only correction proposed; exact two-line comparison, not merged"
+      }
+    ]
   }
 }

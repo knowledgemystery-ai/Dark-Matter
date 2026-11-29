@@ -1,0 +1,261 @@
+{
+  "as_of_round_start": "2026-11-29T09:23:47.051Z",
+  "scope": "Exact recursive tree comparison to already inventoried base; preserve previous full manifest and ref refresh history. All-state PRs #1-5; PR1 and PR2 unchanged; PR4/5 open draft. Both new upstream branches equal their PR heads at round start. Seven other scientific/control branch tips plus prior continuous-audit tip unchanged. PR3 is self audit proposal, round-start head pinned; later changes are tracked in its own commit history.",
+  "new_branches": [
+    {
+      "name": "audit/full-audit-round-001-20261129",
+      "head": "220a1afa0bfb44394b2fa68740068d2bc7caa014"
+    },
+    {
+      "name": "audit/best-execution-status-20261129",
+      "head": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102"
+    }
+  ],
+  "deltas": [
+    {
+      "id": "p4",
+      "repo": "IskanderAbdullin/Dark-Matter",
+      "base": "60434c7482af26ce71e584e4218155e403672325",
+      "head": "220a1afa0bfb44394b2fa68740068d2bc7caa014",
+      "base_count": 243,
+      "head_count": 250,
+      "delta": [
+        {
+          "path": "projects/continuous-scientific-audit/research-control/BACKLOG.md",
+          "before": "a4c658f90f244bfdcdcf725d345de9b54e777065",
+          "after": "b2ce4c4c606888e41f32992e5c06bc2cdb8b9503"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/research-control/CLAIMS.md",
+          "before": "91b15708206a57fc25f30f2b572f79c62de9824d",
+          "after": "7a42d371e1c5eef05c4a00dfdf7e4d17a0b5d833"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/research-control/DEFECTS.md",
+          "before": "1f99fb7b898765f3f093b4d2cd27eeb1a43c43aa",
+          "after": "776c7a5cc1b9dfd83082100eb50a54a341f65998"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/research-control/EVIDENCE.md",
+          "before": "1fa1143028ff81d03a333ea9c05189d18fef47d1",
+          "after": "53fe563793bb2a8dc2483bcd87b4e6c4e9fc80ea"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/research-control/NEXT_ACTION.json",
+          "before": "7d4a7669e3b494502a205a6da8dc9e3cc4f1042a",
+          "after": "9fe27c37d520b507094eb986665c2658c993726d"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/research-control/STATE.json",
+          "before": "54ed4ced56985da30a955c189fc4e61f9086d286",
+          "after": "69d95355d3bd24b7cb433e233d8a62010607508c"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/rounds/001/BEST-PROVENANCE.json",
+          "before": null,
+          "after": "d2d51f7716f1c26c9553b419a8aab7376b50e6af"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/rounds/001/BEST-STATUS-SPEC.md",
+          "before": null,
+          "after": "8ee53feed0687a643b11fd90a9a42237c8038a5b"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/rounds/001/INTENT.md",
+          "before": null,
+          "after": "7559674b9544cf20ce9d5fdd0b0a953decfb9b05"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/rounds/001/REPLAY.json",
+          "before": null,
+          "after": "dc32fe19d2f0f38b1d5fb2ba787948627673900c"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/rounds/001/RESULT.md",
+          "before": null,
+          "after": "5deb5112878d45624f06d093488f5d4a6deb7c68"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/rounds/001/replay.js",
+          "before": null,
+          "after": "13c8fe6aeeabf6b26bcaf3703a7643ffd08703d2"
+        },
+        {
+          "path": "projects/continuous-scientific-audit/rounds/002/INTENT.md",
+          "before": null,
+          "after": "686ebe038e5cf94276031005307e06d1b2b87d6f"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "repo": "IskanderAbdullin/Dark-Matter",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "head": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102",
+      "base_count": 1096,
+      "head_count": 1096,
+      "delta": [
+        {
+          "path": "kinetics/BEST-INDEPENDENT-VALIDATION.md",
+          "before": "bd006356439d616d253201054b2266c0fff8b33d",
+          "after": "0ab2db14d6e094ff405885c4161c95f2777bba0c"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "repo": "knowledgemystery-ai/Dark-Matter",
+      "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
+      "head": "07c72535551c36a4966ae38f9d11d7664e0fd384",
+      "base_count": 240,
+      "head_count": 264,
+      "delta": [
+        {
+          "path": "projects/first-major-paper/archive/CHRONOLOGY.md",
+          "before": "e465d430dacf834155a5bdc7b3d4aecb088a5a4d",
+          "after": "eb5f092044b0bde7f8a83f276242e096cbf69db2"
+        },
+        {
+          "path": "projects/first-major-paper/audit/checks/best-archived-log-audit.json",
+          "before": null,
+          "after": "410c66ec2dc075e250a281b22ff4f7a23e186e4d"
+        },
+        {
+          "path": "projects/first-major-paper/audit/checks/closed-count-arithmetic.json",
+          "before": null,
+          "after": "6f84a9503aaf151e3d99f98a971faa1d67669500"
+        },
+        {
+          "path": "projects/first-major-paper/audit/checks/critical-prior-art-coefficients.json",
+          "before": null,
+          "after": "087f1713638bf4ccfa830d7da052045a0db6a0c0"
+        },
+        {
+          "path": "projects/first-major-paper/audit/checks/endpoint-witness-replay.cjs",
+          "before": null,
+          "after": "6c36b90641d0ab1fe39d0b5c6836a2ea73356af7"
+        },
+        {
+          "path": "projects/first-major-paper/audit/checks/endpoint-witness-replay.json",
+          "before": null,
+          "after": "fced16abbf92f8676caaaa08458792277e2a5c37"
+        },
+        {
+          "path": "projects/first-major-paper/audit/claim-ledger.jsonl",
+          "before": null,
+          "after": "50bf03da2d1ab539ecdeeedb2cf375d7e6c641ed"
+        },
+        {
+          "path": "projects/first-major-paper/audit/coverage.md",
+          "before": null,
+          "after": "8cfa057c8755503cbc931444c9f05eaa2ae4e343"
+        },
+        {
+          "path": "projects/first-major-paper/audit/history-and-artifact-gaps.md",
+          "before": null,
+          "after": "b6cf7212e8f40c5b0e4d22c92318074295cbe8b7"
+        },
+        {
+          "path": "projects/first-major-paper/audit/manifest-readback.json",
+          "before": null,
+          "after": "a6fbd582803ccb2a85abf4bd2c66d296f9c8dcdf"
+        },
+        {
+          "path": "projects/first-major-paper/audit/original-idea.md",
+          "before": null,
+          "after": "6d4fdc2176db95f83cc1471c4d7644dc0c834164"
+        },
+        {
+          "path": "projects/first-major-paper/audit/pr-coverage.md",
+          "before": null,
+          "after": "e4b8b63640e4257de82b63a09ce1ad02865c27bb"
+        },
+        {
+          "path": "projects/first-major-paper/audit/pr-document-index.json",
+          "before": null,
+          "after": "72e1b1be4bf7aa0a39d71b6abe65ee69ab38c188"
+        },
+        {
+          "path": "projects/first-major-paper/audit/pr1-markdown-index.jsonl",
+          "before": null,
+          "after": "ba887c7bb340235ad5b931b5d2c50d8f032d463e"
+        },
+        {
+          "path": "projects/first-major-paper/audit/pr2-markdown-index.jsonl",
+          "before": null,
+          "after": "d20aad4041f08fb4cae6b3d311daf05dfa5332ca"
+        },
+        {
+          "path": "projects/first-major-paper/audit/source-manifest-0.jsonl",
+          "before": null,
+          "after": "9a80efe965babc4ae24163ee6be794abf41ecc20"
+        },
+        {
+          "path": "projects/first-major-paper/audit/source-manifest-1.jsonl",
+          "before": null,
+          "after": "8898fa3084acd2f5a2ae86c1e3534d99646a0ea1"
+        },
+        {
+          "path": "projects/first-major-paper/audit/source-manifest-2.jsonl",
+          "before": null,
+          "after": "c865af290870f700316cb71f3f105dec51d7980e"
+        },
+        {
+          "path": "projects/first-major-paper/audit/source-manifest-3.jsonl",
+          "before": null,
+          "after": "6fa1dad3e7923a5b45108255dbbc3ebfb465feea"
+        },
+        {
+          "path": "projects/first-major-paper/audit/source-manifest-4.jsonl",
+          "before": null,
+          "after": "5627bd99633c9640301a747fb2c50120a6052c00"
+        },
+        {
+          "path": "projects/first-major-paper/audit/source-manifest-5.jsonl",
+          "before": null,
+          "after": "76d971dea0d3876f33638969f597fd6f95d7e11f"
+        },
+        {
+          "path": "projects/first-major-paper/audit/source-manifest-6.jsonl",
+          "before": null,
+          "after": "50d9f3594916dc09e5dc834f84458bbf05eed212"
+        },
+        {
+          "path": "projects/first-major-paper/audit/source-manifest-7.jsonl",
+          "before": null,
+          "after": "196e7c2bb4154b2cccfa6af4557ba08e496189ab"
+        },
+        {
+          "path": "projects/first-major-paper/audit/source-manifest-index.json",
+          "before": null,
+          "after": "ff251358eef16bb5de8f35162ef14e2dc3b22497"
+        },
+        {
+          "path": "projects/first-major-paper/audit/source-refresh-2026-11-29.json",
+          "before": null,
+          "after": "34dd475cd1e6b22f5bcf5c0cb5a2debd662ba5d8"
+        },
+        {
+          "path": "projects/first-major-paper/research-control/EVIDENCE.md",
+          "before": "0d626392e980a3688dfbc40b5a0cf4d8eb4d03f4",
+          "after": "010ba812f08e2e57c41fbae42039987d0d15e284"
+        },
+        {
+          "path": "projects/first-major-paper/research-control/NEXT_ACTION.json",
+          "before": "bac179d6901e56bdf3cb0056cf41abf5327098b4",
+          "after": "6588a65ba16fd323f483a0f220a6608d170b5201"
+        },
+        {
+          "path": "projects/first-major-paper/research-control/STATE.json",
+          "before": "f9a5a95ace99317c118003476d67dae5080f70e5",
+          "after": "636c69b568d99511dbbda9a9408e427acd8ae473"
+        }
+      ]
+    }
+  ],
+  "interpretation": {
+    "p4": "Independent arithmetic corroboration in another workstream of same preexisting claims, not new physical simulation or independent reviewer PASS; local documentation defect; future round intent separate",
+    "p5": "One-file proposed historical BEST status qualification; no source code or numerical change",
+    "p3": "Paper I control and replay records; no circular scientific source counting"
+  }
+}

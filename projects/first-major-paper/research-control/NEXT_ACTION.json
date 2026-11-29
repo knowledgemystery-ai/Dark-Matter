@@ -1,25 +1,25 @@
 {
   "phase": 0,
-  "id": "P0-CLAIM-INTAKE-03",
+  "id": "P0-CLAIM-INTAKE-04",
   "status": "pending",
-  "action": "Continue substantive PR1 and PR2 claim-family audits (especially halo C22/locality, early pole, warm portal source/recycling, conservative shell convergence and transfer). Audit unlinked documents and history, record negative/superseded versions; expand primary literature and galaxy data crosswalk. No topic lock.",
+  "action": "Trace PR1 phase-space mixing and finite-mass halo formation evidence, including exact source distributions and excess-mass inequalities; trace PR2 early-pole/portal and transfer claim families not being actively audited by parallel project; compare relevant prior art. Refresh all PRs and changed heads; integrate verified parallel-audit findings without duplicate corrections. No topic lock.",
   "outputs": [
-    "audit/claim-ledger.jsonl (incrementally expand distinct claims, assumptions, versions, sources, checks)",
+    "audit/claim-ledger.jsonl (source provenance, evidence scope and counterevidence)",
     "audit/pr-coverage.md",
-    "audit/history-and-artifact-gaps.md",
-    "domain evidence notes and reproducible targeted source rechecks",
-    "updated state and evidence"
+    "halo formation/mixing and cosmological claim-family crosswalks",
+    "updated STATE and evidence"
   ],
-  "acceptance": "Both substantive PRs must pass complete material coverage, including relevant history, full head trees and negative evidence. Source links and metadata alone do not count. Original 2021 full-text block resolved; prior art is negative novelty evidence. No main experiments or topic freeze without applicable gates.",
+  "acceptance": "All accessible material scientific sources and all PRs covered before final topic choice. Existing bounded theorem and ideal cusp not standalone novelty. Exact critical form support is not a nonlinear stability theorem. No main experiments before applicable methodology/risk gate.",
   "parallel_next": [
-    "PR1 halo C22/locality and dynamical reference chain",
-    "PR2 full portal map linked + unlinked claim families, starting early-pole and warm source-chain provenance",
-    "Main finite-mass and HF novelty/stability; related 2019/2025 full-text and adverse literature",
-    "CLASS, galaxy data and fit assumptions; identify actual data/receipts"
+    "Trace original and finite-mass phase-space mixing/excess-mass constraints with matched source distributions",
+    "Audit unreviewed PR2 early-pole source/rate and transfer families, respecting separate audit workstream",
+    "Review SPARC observational evidence and 2019/2025 primary sources; assess candidate relevance without ranking prematurely",
+    "Reconcile new audit PRs and resolved proof/provenance gaps"
   ],
   "blocked_by": [
-    "Risk/uncertainty agreement and independent methodology review pending before main paper-specific experiments.",
-    "2019 primary full text and 2025 original PDF unavailable in current retrieval; alternative authorized sources to pursue; partial crosswalk allowed.",
-    "BEST raw artifact lists empty; logs and retained JSON available; do not count as new execution."
+    "Independent method review and risk agreement pending for selected-paper main experiments; reversible source rechecks permitted.",
+    "2019 full text and 2025 original PDF access gaps remain.",
+    "Some original BEST raw ZIPs and halo late-run raw outputs unavailable/not located; retain source reports and scoped arithmetic, no fresh solver claim.",
+    "Critical singular dynamical domain and HF nonlocal quantum validity unresolved; do not assert physical stability or astrophysical tail."
   ]
 }

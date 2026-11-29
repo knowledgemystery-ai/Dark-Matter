@@ -28,3 +28,7 @@ Historical commits, PR discussion/review, run and artifact availability, origina
 ## Round 2 delta
 
 See [exact ref delta](source-refresh-2026-11-29.json), [document index](pr-document-index.json) and [claim-level coverage](pr-coverage.md). Original pinned manifest is not rewritten. PR #3 is this administrative audit proposal; 17 changed paths at round start, all in Paper I. One parallel audit branch changed five control-only blobs. Both scientific PR heads unchanged; neither is fully reviewed. Original primary 2021 full-text gap resolved; some related full texts and historical raw artifacts remain unavailable. New independent arithmetic checks are bounded to their stated evidence scope, not new physical runs or independent reviewer PASS.
+
+## Round 003 delta
+
+[New ref delta](source-refresh-round-003.json) reconciles PRs #4/#5, their matching upstream audit branches and updated PR3 at round start. Full previous manifest retained; no new scientific head for PR1/2. Source and scientific coverage remains incomplete; [halo audit](halo-stability-c22-audit.md) is claim-level progress, not metadata coverage or selection PASS.
