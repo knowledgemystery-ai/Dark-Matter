@@ -1,0 +1,56 @@
+{
+  "scope": "Active Gibbs reference at fixed parent and conserved pair count, no reached equilibrium or dark-matter claim.",
+  "exact_flow_sha256": "086632d423b42cb5f9f70b6466de938e02d199c0258db34a0cce8d85285b063b",
+  "cases": [
+    {
+      "scalar_over_M": 0.001,
+      "archived_sha256": "fb860c331d89e3e8694d93545cac2541038f560a6cac1a667c08b5e7b03c1eb5",
+      "discrete": {
+        "mu_scalar": -0.20689281143575583,
+        "mu_donor": 0.20689281143575583,
+        "stationary_N": 0.08518545090975875,
+        "archived_N": 0.01009960718314399,
+        "stationary_mean_q_T": 2.402152650264498,
+        "archived_mean_q_T": 0.006117857956110924,
+        "stationary_q003_cold_absolute": 1.9599822170116715e-09,
+        "archived_q003_cold_absolute": 0.0098539817210952,
+        "number_invariant_residual": -2.55351295663786e-15,
+        "maximum_event_balance_relative": 3.571622868681062e-15,
+        "initial_gap": 0.08849852191937518,
+        "late_gap": 0.08768818145500396,
+        "fraction_initial_gap_dissipated": 0.00915654235569574,
+        "independent_gap_residual": 6.399047958183246e-14
+      },
+      "untruncated_continuum_comparison": {
+        "mu_scalar": -0.22265869539526262,
+        "scalar_N": 0.09231648241685302,
+        "number_residual": 5.551115123125783e-17
+      }
+    },
+    {
+      "scalar_over_M": 0.05,
+      "archived_sha256": "80a41e33e9bb26bd58bb2559d80a26dfb9a5f2ab6cf9a39f3c00b1146da123e2",
+      "discrete": {
+        "mu_scalar": -0.20264586158621603,
+        "mu_donor": 0.20264586158621603,
+        "stationary_N": 0.0835120183065114,
+        "archived_N": 0.00025803309941315665,
+        "stationary_mean_q_T": 2.3332972281451148,
+        "archived_mean_q_T": 0.23825632005390027,
+        "stationary_q003_cold_absolute": 1.970319819183223e-09,
+        "archived_q003_cold_absolute": 3.502658028710464e-08,
+        "number_invariant_residual": -1.3877787807814457e-15,
+        "maximum_event_balance_relative": 2.816291815231283e-15,
+        "initial_gap": 0.08639774381200593,
+        "late_gap": 0.08576848515490149,
+        "fraction_initial_gap_dissipated": 0.007283276499368552,
+        "independent_gap_residual": 6.684930387024224e-14
+      },
+      "untruncated_continuum_comparison": {
+        "mu_scalar": -0.2226566945139756,
+        "scalar_N": 0.0923156807908872,
+        "number_residual": -1.1102230246251565e-16
+      }
+    }
+  ]
+}
