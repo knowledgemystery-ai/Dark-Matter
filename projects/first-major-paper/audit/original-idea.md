@@ -34,3 +34,7 @@ Candidate A must exclude already-published ideal-cusp and minimum-radius claims 
 ## Round 006 primary-text access update
 
 Both 2019 and 2025 original journal PDFs now accessible as extracted full text, superseding the earlier retrieval failures above. [Equation and priority crosswalk](published-2019-2025-crosswalk.md). Page screenshots timed out; visual verification and further adverse literature remain pending. No candidate selection.
+
+## Round 007 priority update
+
+[Adverse and competing literature](prior-art-crosswalk-007.md): Yin (2023) already covers relativistic decay Bose ignition/burst, number-difference invariance and degeneracy cooling; finite-mass rest-band bounds are different regimes. Slepian–Goodman (2012) constrains its repulsion-supported condensed core and envelope, not automatically the original thermal noncondensed core. [Closure audit](kinetic-closure-failure-crosswalk.md) and [IR bound](thermal-ir-critical-audit.md) are preliminary scoped arguments, not novelty certifications. No final topic lock.

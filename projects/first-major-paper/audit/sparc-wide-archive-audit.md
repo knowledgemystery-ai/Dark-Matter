@@ -1,0 +1,14 @@
+# Wider SPARC archive: replay and sensitivity
+
+Round 007. Original archived fit JSON (1,812,713 bytes), Git blob `e725794312d5fe9c11f3ecf122390b5842fff1be`, recovered by direct Git blob fetch after file/range/raw URL failures. This resolves the raw-artifact gap in TW-C01, not the underlying modelling assumptions. Inputs are the same SPARC mirror blobs whose normalized hashes were reconciled with the earlier official-download receipt in round 006. No new source-site download claim.
+
+[Receipt](checks/sparc-wide-archive-replay.json) and [replay](checks/sparc-wide-archive-replay.cjs), committed in 5b245808c34452fd5b06d753ab1903db5baca9da. Parsed 175 objects/3391 velocities; retained quality sample 153 and pilot 20. All 46 archived model cases, 2383 galaxy fit rows, 51788 stored velocity predictions, 9240 analytic PIS/Burkert evaluations. Row chi-square absolute discrepancy <=6.83e-13; aggregate <=1.82e-12; prior penalties exact, analytic velocities <=6.26e-12 km/s; 24 paired differences <=3.26e-13, win counts exact. Earlier parser skipped CamB (no digit in its identifier); corrected before commit. Function executed in JS tool environment; standalone Node entry point not separately tested.
+
+## Dependence on galaxy and nuisance choices
+
+- Quality sample at fixed 86 eV: two-component minus one-component chi-square = -192.683, 76 vs 77 wins, UGC01281 contribution -142.36. After removing the five largest absolute differences, total -1.11955. This is a descriptive influence diagnostic, not a prespecified exclusion or new fit.
+- One-component 200 eV minus PIS = +835.884 (81 vs 72 wins); after removing five = +189.99; descriptive galaxy bootstrap per-point interval [.1576,1.9948]. Two-component 200 eV minus PIS +842.433, after removing five +194.747. Two-minus-one at 200 eV +6.5492; bootstrap crosses zero. One-component minus classical -75.624, after five -6.414; interval [-.2856,.01935].
+- On the smaller prior-including pilot, one/two-component 200 eV minus PIS +40.918/+50.913, descriptive intervals [-.08346,.71009]/[-.02839,.80255]. Choice of nuisance treatment changes the strength of conclusions; intervals are not calibrated confidence or a likelihood-ratio test.
+- The quality-sample training-objective scan retains 200 eV (upper scanned mass) under each of 153 delete-one-galaxy arithmetic recalculations. Pilot selections 19/20, prior pilot 19/20. These are cached fits, not retrained models, independent prediction, or evidence for a preferred physical particle mass.
+
+The 2021 Halpha data and its exact folding, distance convention and score aggregation remain a separate unresolved replication. These SPARC results neither certify 86 eV nor rule it out generally. Need common likelihood/covariance, nuisance and optimizer checks, and held-out galaxies before a publication inference.

@@ -1,0 +1,38 @@
+{
+  "round": 7,
+  "at_utc": "2026-11-29T10:09:11.836Z",
+  "round_start": {
+    "upstream_pr_heads": {
+      "1": "90c141722376dab64e4cd10422d545474817787c",
+      "2": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "3": "4a0979b5bbc447537c1c68a8781bae31b6fe3ecf",
+      "4": "c9c6870a90cd31bd81291739bc8e9e7503ccc044",
+      "5": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102",
+      "6": "d21a6c412c133e1b17bd6afa9f08787965313efd",
+      "7": "faa8a13f58ad0d612474fd7549c2bceed0642102"
+    },
+    "fork_pr_heads": {
+      "1": "99d5e0ade3579d8b030432b95933e972d85bd104",
+      "2": "b005b130b492f57b6e97cfd043f936d54d580614"
+    }
+  },
+  "last_observed": {
+    "upstream_pr_heads": {
+      "1": "90c141722376dab64e4cd10422d545474817787c",
+      "2": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "3": "de98c3864700b0571e9cfa6e57aecbbf0ec27bf8",
+      "4": "a22e5a42eacf374d53ba11de25b384519ae8a2bb",
+      "5": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102",
+      "6": "d21a6c412c133e1b17bd6afa9f08787965313efd",
+      "7": "faa8a13f58ad0d612474fd7549c2bceed0642102",
+      "8": "d13157fd8fe066e61aed6e425e9e7743525e1999",
+      "9": "eaf856ff4326ff5c0fdeb47058993c5f18e832d3"
+    },
+    "upstream_branches": 14,
+    "fork_pr_heads": {
+      "1": "99d5e0ade3579d8b030432b95933e972d85bd104",
+      "2": "b005b130b492f57b6e97cfd043f936d54d580614"
+    }
+  },
+  "status": "PR4 round004 and new patches screened; subsequent round005 full evidence pending. Root and fork numbers distinct. Refresh before selection."
+}

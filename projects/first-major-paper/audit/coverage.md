@@ -44,3 +44,7 @@ See [exact ref delta](source-refresh-2026-11-29.json), [document index](pr-docum
 ## Round 006
 
 [Ref refresh](source-refresh-round-006.json), [production audit](production-spectrum-bridge-audit.md), [older branch intake](older-branch-science-audit.md), [related primary texts](published-2019-2025-crosswalk.md). Both substantive PRs remain PARTIAL, historic branch audits partial; selection and independent review gates open. PR7 proposed doc-only correction, PR4 advanced again after start.
+
+## Round 007
+
+77 claim rows after [new replay and literature](pr-coverage.md). Upstream PR8/9 and nested fork PR1/2 newly inventoried; [ref delta](source-refresh-round-007.json). Both main substantive PRs remain partial. No selection or independent approval.

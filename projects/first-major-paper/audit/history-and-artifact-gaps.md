@@ -21,3 +21,7 @@ Exact SPARC source algorithm replay with pinned full mirror text, official origi
 ## Round 006
 
 2019/2025 original full extracted PDFs retrieved; screenshots timed out, not visually verified. Original Halpha folding/distance and score aggregation unresolved. SPARC mirror hashes match earlier official-download report after line-ending reconciliation, not fresh origin bytes. Earlier two-state SPARC raw JSON e725794312d5fe9c11f3ecf122390b5842fff1be (1,812,713 bytes): empty file/range reads and raw URL HTTP 400, report accessible. Low-reheat EOS prefix transcribed, full raw EOS hash not verified; retained stream moments replayed, no collision/CLASS solver. Early-pole exact-rational receipt replay not raw angular reintegration. PR4 later advanced head pending. No global HOLD or method/risk PASS.
+
+## Round 007
+
+Large SPARC artifact recovered directly by Git blob, old access gap resolved; stored predictions rescored, no new fit. Five historical Actions ZIPs downloaded and checked; raw ZIPs expire 2026-12-16 and could not be durably transferred from container to GitHub via current connector; compact receipt, hashes and replay source committed. Historical failed CLASS run lacks full power array. Four diagnostic duplicates counted separately; 30 distinct transfer arrays. Slepian screenshot 401, extracted text only; Yin relevant pages rendered. Halpha folding/distance/score unresolved. One Bernstein coefficient row incomplete, source dynamics not rerun; other raw artifacts and parallel round005 receipt still pending. No selection or independent review.

@@ -2,7 +2,7 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "production_bridge_and_older_branch_claim_intake_partial",
+  "phase_status": "archive_replays_and_kinetic_failure_crosswalk_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
   "assignment_channel": "direct current chat continuation by user through Info/continue.md; original project owner assignment retained",
   "assignment_evidence": "archive/CHRONOLOGY.md; user-provided https://github.com/IskanderAbdullin/Info/blob/main/continue.md (source blob b02847726a0587a5d545e1bbdddf7e7012b896da); chat URL/ID not verified",
@@ -16,13 +16,13 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round006: independently replayed two retained low-reheat spectra and streaming moments, late vacuum-decay kinematics/root sensitivity, exact held sums/local signs; matched SPARC mirror hashes to older official download report; read earlier branch reports and 2019/2025 full extracted primary texts; reconciled PR7 and PR4 round003. 56 scoped claim rows; all scientific gates remain open.",
-  "next_action": "Continue claim-family and dependency audit across remaining PR1/PR2 and historical branches; resolve actual source channels and negative/superseded runs, wider SPARC raw artifact, original Halpha protocol and adverse literature; reconcile latest PR4 advances. Prioritize substantive missing evidence, not duplicate parallel tests. No topic ranking before all-PR gate.",
+  "last_verified_action": "Round007: recovered wider SPARC 46 cases; replayed 5 historical CLASS ZIP archives, 9 spectra and 34 transfer records (30 distinct); PR1 thermal near-rest/entropy, false equilibrium, susceptibility and affine boundary checks; primary literature and parallel patches screened. 77 scoped claims; no topic or gate PASS.",
+  "next_action": "Continue remaining PR1/PR2 substantive claim-family and dependency audit, actual source/medium/collision and historic branch stages; reconcile PR4 round005 plus new upstream/fork proposals; resolve original Halpha folding/distance/score; preserve raw CLASS archives durably before expiry. No topic selection or dependent implementation until gates.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-06-20261129",
-    "partial_clock_start_utc": "2026-11-29T09:43:28.691Z",
-    "partial_clock_end_utc": "2026-11-29T09:50:59.428Z",
-    "partial_elapsed_seconds": 450,
+    "run_id": "paper-i-phase0-claim-intake-07-20261129",
+    "partial_clock_start_utc": "2026-11-29T09:55:51.305Z",
+    "partial_clock_end_utc": "2026-11-29T10:10:51.615Z",
+    "partial_elapsed_seconds": 900,
     "active_seconds": null,
     "cumulative_active_seconds": null,
     "previous_partial_elapsed_seconds": [
@@ -30,15 +30,16 @@
       349,
       284,
       284,
-      327
+      327,
+      450
     ],
-    "method": "UTC tool clock at start and checkpoint preparation. Elapsed includes tool waits, excludes final save/readback. No reliable segmented active/idle clock.",
+    "method": "UTC tool clock at start and checkpoint preparation. Includes tool waits; excludes final save/readback. No reliable segmented active/idle clock.",
     "target_minimum_active_minutes": 20,
     "target_status": "not demonstrated",
-    "stop_reason": "Bounded interactive round; useful remaining tasks saved, not a project HOLD or background promise."
+    "stop_reason": "Bounded interactive round; useful next tasks remain, not project HOLD or background execution."
   },
   "handoff_status": "NOT_REQUIRED",
-  "handoff_note": "Intermediate Paper I audit, no selected method ticket ready for review, no transfer or Mayak notice. GitHub save only.",
+  "handoff_note": "Intermediate Paper I audit; no selected method ticket ready, no transfer or Mayak notification.",
   "corpus_scope": {
     "all_branches": true,
     "all_pull_requests": true,
@@ -55,21 +56,21 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_partial; PR3_self_control; PR4_round003_and_PR5_6_7_proposals_reconciled; PR4_later_head_pending",
+    "all_pr_coverage": "PR1_2_partial; PR3_self_control; PR4_round004_screened_round005_pending; PR5_6_7_8_9_proposals_screened; nested_fork_1_2_patches_screened",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
       "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
-      "round_start_head": "32d689bb84867c8f2ee9f3116916c0d7ca3ed1aa",
+      "round_start_head": "4a0979b5bbc447537c1c68a8781bae31b6fe3ecf",
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
     },
-    "latest_ref_refresh": "audit/source-refresh-round-006.json",
+    "latest_ref_refresh": "audit/source-refresh-round-007.json",
     "additional_audit_prs": [
       {
         "number": 4,
-        "head": "dfd0a4a79582821643f9d1aebc9e1afacaa1cafd",
-        "status": "round003 evidence screened, later head pending"
+        "head": "c9c6870a90cd31bd81291739bc8e9e7503ccc044",
+        "status": "round004 screened; later a22e5a42eacf374d53ba11de25b384519ae8a2bb full round005 pending"
       },
       {
         "number": 5,
@@ -85,6 +86,30 @@
         "number": 7,
         "head": "faa8a13f58ad0d612474fd7549c2bceed0642102",
         "status": "documentation-only geometry restriction, numerical repair pending independent review"
+      },
+      {
+        "number": 8,
+        "head": "d13157fd8fe066e61aed6e425e9e7743525e1999",
+        "status": "patch and reported local regressions screened, not accepted"
+      },
+      {
+        "number": 9,
+        "head": "eaf856ff4326ff5c0fdeb47058993c5f18e832d3",
+        "status": "patch and reported local regressions screened, not accepted"
+      }
+    ],
+    "fork_audit_prs": [
+      {
+        "repo": "knowledgemystery-ai/Dark-Matter",
+        "number": 1,
+        "head": "99d5e0ade3579d8b030432b95933e972d85bd104",
+        "status": "pressure patch screened"
+      },
+      {
+        "repo": "knowledgemystery-ai/Dark-Matter",
+        "number": 2,
+        "head": "b005b130b492f57b6e97cfd043f936d54d580614",
+        "status": "FD realizability documentation patch screened"
       }
     ]
   }
