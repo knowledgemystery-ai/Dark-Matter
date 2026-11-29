@@ -1,7 +1,5 @@
 # Evidence
 
-**Initialization only (2026-11-29).** The source snapshot records pinned refs, tree counts and selected summaries actually read. This establishes the breadth and provenance of the corpus, not proof of any scientific claim. No calculation was rerun; no full-text literature priority audit was performed; no independent review was conducted. See [source snapshot](../docs/SOURCE-SNAPSHOT.md) and [methodology](../docs/SPEC.md).
-
-The project intentionally preserves existing research in place; phase 0 will produce the corpus manifest and explicit coverage. No claim of article readiness.
-
-2026-11-29 — Owner clarified that all branches and all PRs, including the large PR #2 and draft PR #1, form one candidate scientific corpus. Rechecked both open PR heads; unchanged from the source snapshot. The scope clarification and coverage gate are now recorded; no substantive PR audit or scientific validation is claimed.
+- 2026-11-29 — Initial pinned-source snapshot and owner all-PR gate recorded; no independent scientific audit or topic selection.
+- 2026-11-29 — [Manifest coverage](../audit/coverage.md), [index](../audit/source-manifest-index.json), [readback receipt](../audit/manifest-readback.json). Exact SHA grouping across all eight branch tips and both PR heads/bases; ten distinct complete tree responses, 8,308 unique blob SHAs, 12,311 logical occurrences. Readback passed at 8f830a5cf3493df45521327ca0171771654a68ba; no source scientifically certified merely by metadata. First overlarge connector operation exceeded its call cap and did not move the branch; recovered with consolidated tree write, no loss of tracked files.
+- 2026-11-29 — [PR coverage](../audit/pr-coverage.md) initial contribution register includes both PRs, discussion inventory, original source links, corrections and limitations. Both PARTIAL; no physical simulation rerun. [Original idea](../audit/original-idea.md) is abstract-level and records primary full-text access gap. No ranking or claim upgraded. See STATE for partial time accounting and assignment.

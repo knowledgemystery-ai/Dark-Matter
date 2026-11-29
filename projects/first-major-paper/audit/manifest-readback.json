@@ -1,0 +1,29 @@
+{
+  "status": "PASS_METADATA_READBACK_ONLY",
+  "commit": "8f830a5cf3493df45521327ca0171771654a68ba",
+  "index_blob": "ff251358eef16bb5de8f35162ef14e2dc3b22497",
+  "shard_blobs": [
+    "9a80efe965babc4ae24163ee6be794abf41ecc20",
+    "8898fa3084acd2f5a2ae86c1e3534d99646a0ea1",
+    "c865af290870f700316cb71f3f105dec51d7980e",
+    "6fa1dad3e7923a5b45108255dbbc3ebfb465feea",
+    "5627bd99633c9640301a747fb2c50120a6052c00",
+    "76d971dea0d3876f33638969f597fd6f95d7e11f",
+    "50d9f3594916dc09e5dc834f84458bbf05eed212",
+    "196e7c2bb4154b2cccfa6af4557ba08e496189ab"
+  ],
+  "readback_utc": "2026-11-29T09:14:49.371Z",
+  "checks": [
+    "all eight JSONL shards and index read from immutable commit",
+    "shard counts, SHA uniqueness and bucket placement",
+    "all unique path-SHA pairs and source-path pairs",
+    "source-by-source path counts, totals and distinct paths match index"
+  ],
+  "counts": {
+    "unique_blob_sha": 8308,
+    "occurrences": 12311,
+    "distinct_paths": 8277,
+    "path_sha_pairs": 8308
+  },
+  "limits": "Structural readback only, no scientific PASS."
+}

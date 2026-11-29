@@ -1,22 +1,24 @@
 {
   "phase": 0,
-  "id": "P0-CORPUS-MANIFEST-01",
+  "id": "P0-CLAIM-INTAKE-02",
   "status": "pending",
-  "action": "Refresh all branches and PRs, construct the unified pinned deduplicated corpus manifest and PR-by-PR contribution matrix. Begin mandatory substantive intake of the large PR #2 and draft PR #1, locating their actual checkpoints and tracing code/results/reviews. Include all other PRs and relevant history, original and related publications.",
+  "action": "Read intake PR checkpoint if not merged; refresh branch/PR heads including intake PR, preserve delta manifests; expand source-level claim map for PR #2 from portal map and history, PR #1 from kinetic state and halo checkpoints. Trace unique substantive claims, superseded versions, code/tests/results and counterevidence. Start PR #2 endpoint moment witness and low-reheat source chain; in parallel PR #1 corrected BEST and halo C22 provenance; obtain original and related full texts through authorized sources.",
   "outputs": [
-    "audit/source-manifest.json or csv",
-    "audit/coverage.md",
-    "audit/original-idea.md",
-    "updated source snapshot and checkpoint",
-    "audit/pr-coverage.md or csv (each PR, exact head/base and contribution IDs, limitations, candidate relevance)"
+    "audit/pr-coverage.md (expand partial register)",
+    "audit/claim-ledger.jsonl or csv",
+    "audit/history-and-artifact-gaps.md",
+    "audit/original-idea.md (full-text crosswalk)",
+    "updated state and evidence"
   ],
-  "acceptance": "All accessible relevant refs and every PR accounted for with exact provenance; all material accessible PR contributions substantively assessed before topic selection. Blobs deduplicated with origin mapping; excluded/generated/missing artifacts reported; inaccessible material that could alter the decision blocks final topic selection. No topic locked or claim upgraded.",
+  "acceptance": "No final topic lock until all material accessible PRs substantively assessed and novelty/independent methodology gates met; explicitly separate metadata checks, source-reported results and rerun evidence.",
   "parallel_next": [
-    "Audit PR #2 scientific contributions and verify branch-specific evidence",
-    "Audit PR #1 scientific contributions and verify branch-specific evidence",
-    "Audit finite-mass and near-critical halo claims",
-    "Audit cosmology/CLASS and kinetic PR claims",
-    "Audit SPARC and related publications"
+    "Audit main near-critical/finite halo and adverse prior literature",
+    "Map cosmology CLASS benchmark dependencies/negative results",
+    "Audit SPARC and original LSB sample; compare prior publications",
+    "Reconcile reviewed findings from separate continuous-audit branch without duplicating its corrections"
   ],
-  "blocked_by": []
+  "blocked_by": [
+    "Full-text original HTML/PDF access attempts unsuccessful; pursue other authorized source or existing original LaTeX. This blocks full original-claim/novelty gate, not other intake.",
+    "Risk agreement and independent methodology review pending before main paper-specific experiments; reversible corpus audit permitted."
+  ]
 }
