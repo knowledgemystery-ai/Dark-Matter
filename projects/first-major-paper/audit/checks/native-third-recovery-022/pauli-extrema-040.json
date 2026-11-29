@@ -1,0 +1,182 @@
+{
+  "source": "https://github.com/IskanderAbdullin/Dark-Matter/pull/40",
+  "head": "4150c5a2ca754c49c4a1c4bd0273944f1dad6e4d",
+  "method": "Exact antiderivative of q^2 sqrt(q^2+x^2), x=scale; analytic normalized shell weights and costs. Enumerate all feasible LP vertices (two bounds active, one free) independently; compare old and new stopping rule in JS. Ordinary binary64 arithmetic; not original SciPy code or test execution.",
+  "weights": [
+    0.037037037037037035,
+    0.25925925925925924,
+    0.7037037037037037
+  ],
+  "costs": [
+    1.2604751625374035,
+    1.8988029117705891,
+    2.755772211523977
+  ],
+  "results": [
+    {
+      "scale": 1,
+      "fraction": 0.37,
+      "original_max_relative_energy_error": 0,
+      "revised_max_relative_energy_error": 0,
+      "original_remaining_fraction": [
+        0,
+        0
+      ],
+      "revised_remaining_fraction": [
+        0,
+        0
+      ],
+      "reference_normalized": [
+        0.7420771202171941,
+        1.0196357182638713
+      ]
+    },
+    {
+      "scale": 1,
+      "fraction": 0.9,
+      "original_max_relative_energy_error": 2.2109791476780625e-16,
+      "revised_max_relative_energy_error": 2.2109791476780625e-16,
+      "original_remaining_fraction": [
+        0,
+        0
+      ],
+      "revised_remaining_fraction": [
+        0,
+        0
+      ],
+      "reference_normalized": [
+        2.2026363923249015,
+        2.3119750907903587
+      ]
+    },
+    {
+      "scale": 1,
+      "fraction": 1,
+      "original_max_relative_energy_error": 1.9651183848166697e-16,
+      "revised_max_relative_energy_error": 1.9651183848166697e-16,
+      "original_remaining_fraction": [
+        0,
+        0
+      ],
+      "revised_remaining_fraction": [
+        0,
+        0
+      ],
+      "reference_normalized": [
+        2.4782136134772994,
+        2.4782136134772994
+      ]
+    },
+    {
+      "scale": 0.00001,
+      "fraction": 0.37,
+      "original_max_relative_energy_error": 0.9370897390482821,
+      "revised_max_relative_energy_error": 1.618239178023886e-16,
+      "original_remaining_fraction": [
+        0.8998998998998998,
+        0
+      ],
+      "revised_remaining_fraction": [
+        0,
+        0
+      ],
+      "reference_normalized": [
+        0.7420771202171941,
+        1.0196357182638713
+      ]
+    },
+    {
+      "scale": 0.00001,
+      "fraction": 0.9,
+      "original_max_relative_energy_error": 0.9788052783283547,
+      "revised_max_relative_energy_error": 2.9964354940408794e-16,
+      "original_remaining_fraction": [
+        0.9588477366255144,
+        0.21810699588477364
+      ],
+      "revised_remaining_fraction": [
+        0,
+        0
+      ],
+      "reference_normalized": [
+        2.2026363923249015,
+        2.3119750907903587
+      ]
+    },
+    {
+      "scale": 0.00001,
+      "fraction": 1,
+      "original_max_relative_energy_error": 0.981162130243624,
+      "revised_max_relative_energy_error": 0,
+      "original_remaining_fraction": [
+        0.9629629629629629,
+        0.2962962962962963
+      ],
+      "revised_remaining_fraction": [
+        0,
+        0
+      ],
+      "reference_normalized": [
+        2.4782136134772994,
+        2.4782136134772994
+      ]
+    },
+    {
+      "scale": 1e-8,
+      "fraction": 0.37,
+      "original_max_relative_energy_error": 0.937089739048282,
+      "revised_max_relative_energy_error": 2.022268810536345e-16,
+      "original_remaining_fraction": [
+        0.8998998998998999,
+        0
+      ],
+      "revised_remaining_fraction": [
+        0,
+        0
+      ],
+      "reference_normalized": [
+        0.7420771202171941,
+        1.0196357182638713
+      ]
+    },
+    {
+      "scale": 1e-8,
+      "fraction": 0.9,
+      "original_max_relative_energy_error": 0.9788052783283547,
+      "revised_max_relative_energy_error": 2.7252422060345263e-16,
+      "original_remaining_fraction": [
+        0.9588477366255145,
+        0.21810699588477367
+      ],
+      "revised_remaining_fraction": [
+        0,
+        0
+      ],
+      "reference_normalized": [
+        2.2026363923249015,
+        2.3119750907903587
+      ]
+    },
+    {
+      "scale": 1e-8,
+      "fraction": 1,
+      "original_max_relative_energy_error": 0.9811621302436241,
+      "revised_max_relative_energy_error": 0,
+      "original_remaining_fraction": [
+        0.962962962962963,
+        0.2962962962962963
+      ],
+      "revised_remaining_fraction": [
+        0,
+        0
+      ],
+      "reference_normalized": [
+        2.4782136134772994,
+        2.4782136134772994
+      ]
+    }
+  ],
+  "maximum_old": 0.9811621302436241,
+  "maximum_new": 2.9964354940408794e-16,
+  "limits": "Strictly increasing finite means and representable positive total. Does not audit separate bounded-transfer correction with absolute tolerances or extreme under/overflow; not a physical remap or solver run."
+}
