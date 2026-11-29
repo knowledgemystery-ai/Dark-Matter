@@ -1,0 +1,59 @@
+{
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "cases": [
+    {
+      "name": "fully_collapsed",
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "valid": false
+    },
+    {
+      "name": "partly_collapsed",
+      "grid": [
+        1,
+        1,
+        1.004987562112089
+      ],
+      "valid": false
+    },
+    {
+      "name": "overflow",
+      "grid": [
+        1.5e+308,
+        "inf",
+        "inf"
+      ],
+      "valid": false
+    },
+    {
+      "name": "near_rest_resolved",
+      "grid": [
+        1,
+        1.0000000000000002,
+        1.0000000000000009
+      ],
+      "valid": true
+    },
+    {
+      "name": "finite_grid_overflow_query",
+      "grid": [
+        1.5e+308,
+        1.5033296378372908e+308,
+        1.5297058540778354e+308
+      ],
+      "valid": true
+    }
+  ],
+  "query_overflow": true,
+  "FD_max_relative": 7.216449660063518e-15,
+  "projection": {
+    "number_residual": 2.7755575615628914e-17,
+    "grid_energy": -0.621,
+    "event_energy": -0.621,
+    "defect": 0
+  }
+}

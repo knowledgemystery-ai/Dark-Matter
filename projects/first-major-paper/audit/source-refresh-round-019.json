@@ -1,0 +1,31 @@
+{
+  "scope": "Ref count and new PR32 actual patch and empty discussion screened; full delta trees remain pending",
+  "previous": "source-refresh-round-018.json",
+  "observed_at_utc": "2026-11-29T16:18:36.626Z",
+  "upstream_pr_count": 32,
+  "upstream_branch_count": 36,
+  "fork_pr_count": 6,
+  "fork_branch_count": 10,
+  "major_prs": [
+    {
+      "number": 1,
+      "head": "90c141722376dab64e4cd10422d545474817787c",
+      "snapshot_files": 1096
+    },
+    {
+      "number": 2,
+      "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "snapshot_files": 7142
+    }
+  ],
+  "new_upstream_prs": [
+    {
+      "number": 32,
+      "head": "a55636422e8fe92d349b744870b2fbc099c8615f",
+      "base": "0e73862ac673c4a04eb147be9b00243e7a161d00",
+      "status": "Actual three-file patch and empty discussion screened; PR31 parallel isolated 7 failures/9 corrected passes reported, independently reproduced represented-grid predicate and ordinary-grid arithmetic only; no acceptance."
+    }
+  ],
+  "pr3_self_checkpoint": "26ec662b2c010decb3d6bbde773516436d10976f",
+  "all_coverage": "partial"
+}

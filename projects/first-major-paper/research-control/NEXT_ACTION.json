@@ -1,12 +1,12 @@
 {
-  "id": "P0-CLAIM-INTAKE-19",
+  "id": "P0-CLAIM-INTAKE-20",
   "phase": 0,
   "status": "pending",
-  "action": "Continue exact original multi-galaxy source/denominator and Bose fits; remaining PR1 continuum/chemical evidence, PR2 and delta-tree/history/reviews; reconcile parallel CLASS archive reports without duplicate counting; no topic lock before gates.",
+  "action": "Finish original distance/source crosswalk and remaining galaxy fits, PR1 continuum/chemical and PR2 evidence, reconcile all delta trees/history/reviews; no topic lock before gates.",
   "priority": [
-    "Complete exact original multi-galaxy source crosswalk and Bose halo fits, retain NFW/denominator limitations.",
-    "Remaining PR1 continuum/chemical and PR2 evidence; audit PR31 regression if not already independently executed.",
-    "Reconcile parallel CLASS archives and all changed trees/history/discussions; material PRs PARTIAL until covered."
+    "Recover exact distances/point membership, continue complete 22-galaxy original Bose and comparator replay; distinguish scale nuisance and degrees of freedom. Retain source- and figure-scenario controls.",
+    "Continue unreviewed PR1 continuum/chemical and PR2 claims, independent caller/domain review of PR31 if useful.",
+    "Reconcile PR4, PR32, all changed trees/history/discussions and new PRs; material PRs remain PARTIAL."
   ],
   "gates": {
     "all_pr_coverage": "open",

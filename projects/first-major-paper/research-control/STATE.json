@@ -2,7 +2,7 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "original_ugc5750_source_and_bose_replayed_pis_20_of_22_corpus_partial",
+  "phase_status": "original_distance_scaling_four_galaxies_and_table1_rounding_replayed_corpus_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
   "assignment_channel": "Direct current user continuation via Info/continue-first-major-paper.md",
   "assignment_evidence": "Direct user continuation via Info/continue-first-major-paper.md; read blob 9124cc2f6b0938df0dec8910c117d0e79f59b385.",
@@ -16,20 +16,20 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round018: DensePak UGC-5750 source strongly inferred; three comparator scores and original critical/86-eV Bose fits reproduced at printed precision; NFW limit negative; PR29–31 patches screened.",
-  "next_action": "Continue exact original multi-galaxy source/denominator and Bose fits; remaining PR1 continuum/chemical evidence, PR2 and delta-tree/history/reviews; reconcile parallel CLASS archive reports without duplicate counting; no topic lock before gates.",
+  "last_verified_action": "Round019: four original fixed-nu/fixed-86 distance-scale fits and all Table I rounded mass algebra; PR32 actual patch and independent PR31 grid arithmetic.",
+  "next_action": "Finish original distance/source crosswalk and remaining galaxy fits, PR1 continuum/chemical and PR2 evidence, reconcile all delta trees/history/reviews; no topic lock before gates.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-18-20261129",
+    "run_id": "paper-i-phase0-claim-intake-19-20261129",
     "target_active_minutes": 30,
-    "start_utc_platform_minute": "2026-11-29T16:04Z",
-    "first_exact_clock_utc": "2026-11-29T16:05:03.048Z",
-    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T16:09:50.343Z",
-    "end_of_measured_work_interval_utc": "2026-11-29T16:09:50.343Z",
-    "measured_interval_seconds": 287.295,
+    "start_utc_platform_minute": "2026-11-29T16:15Z",
+    "first_exact_clock_utc": "2026-11-29T16:15:49.252Z",
+    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T16:19:34.425Z",
+    "end_of_measured_work_interval_utc": "2026-11-29T16:19:34.425Z",
+    "measured_interval_seconds": 225.173,
     "active_seconds": null,
-    "method": "Platform start minute; precise observed clocks; elapsed only, write/readback additional",
+    "method": "Platform minute and precise observed clock; elapsed only, commit/readback additional",
     "target_status": "30-minute target not demonstrated",
-    "stop_reason": "Bounded synchronous round completed; further work remains; no background continuation."
+    "stop_reason": "Bounded synchronous round; exact historical data/distances and full corpus remain unresolved; no background continuation."
   },
   "handoff_status": "NOT_REQUIRED",
   "handoff_note": "Intermediate Paper I audit; no selected method ticket ready, no transfer or Mayak notification.",
@@ -49,16 +49,16 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_014_summary_screened; PR5_31_patch_screened; fork1_6_patch_screened; delta_trees_history_reviews_pending",
+    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_014_summary_screened; PR5_32_patch_screened; fork1_6_patch_screened; delta_trees_history_reviews_pending",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
       "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
-      "round_start_head": "1bb268c3feb4abdb6924290a6e16471413ebba1f",
+      "round_start_head": "26ec662b2c010decb3d6bbde773516436d10976f",
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
     },
-    "latest_ref_refresh": "audit/source-refresh-round-018.json",
+    "latest_ref_refresh": "audit/source-refresh-round-019.json",
     "additional_audit_prs": [
       {
         "number": 4,
@@ -199,6 +199,11 @@
         "number": 31,
         "head": "e662cd6b835fdbccdcabdde1c9896aa66e3c2558",
         "status": "Actual two-file patch and empty discussion screened; represented total-energy grid guard; new regression tests not rerun, no acceptance"
+      },
+      {
+        "number": 32,
+        "head": "a55636422e8fe92d349b744870b2fbc099c8615f",
+        "status": "Actual three-file patch and empty discussion screened; PR31 parallel isolated 7 failures/9 corrected passes reported, independently reproduced represented-grid predicate and ordinary-grid arithmetic only; no acceptance."
       }
     ],
     "fork_audit_prs": [

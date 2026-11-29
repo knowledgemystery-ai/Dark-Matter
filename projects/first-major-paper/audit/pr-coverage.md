@@ -122,3 +122,6 @@ Round014: 132 scoped ledger rows; [audit](reservoir-live-witness-ris-014.md), [m
 
 ## Round018 delta
 149 scoped claims. [UGC-5750 DensePak and Bose reproduction](original-lsb-densepak-018.md): three comparator scores and both fixed-critical/fixed-86 Bose fits at printed precision; NFW limit retained. 20/22 PIS mixed sources, no exact historical likelihood. PR29/30 actual patches and parallel archive report screened, PR31 actual energy guard patch screened; no independent regression replay or acceptance. [Refresh](source-refresh-round-018.json): 31 upstream/6 fork PRs and 36 upstream/10 fork branches at 16:08:27 UTC. PR1/2 PARTIAL; no topic lock.
+
+## Round019 delta
+154 scoped claims. [Original distance sensitivity](original-distance-normalization-019.md), [receipt](checks/original-distance-019/receipt.json), [refresh](source-refresh-round-019.json). Four original galaxy scenarios, Eq53 scaling and 19 rounded masses; no complete sample reproduction. PR32 actual patch/report/empty discussion screened, PR31 independent arithmetic only; no duplicate correction or reviewer PASS. 32 upstream/6 fork PRs and 36 upstream/10 fork branches observed; PR1/2 PARTIAL, no topic lock.
