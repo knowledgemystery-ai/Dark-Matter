@@ -1,0 +1,150 @@
+{
+  "scope": "Actual Python outputs, selected fields; run scripts for full receipt",
+  "data": {
+    "densepak": "https://astroweb.case.edu/ssm/data/KuzioDpak0608.dat",
+    "smooth": "https://astroweb.case.edu/ssm/data/RCsmooth.0701.dat",
+    "paper": "https://arxiv.org/pdf/2107.06237",
+    "rows": "Embedded in replay.py; manual transcription from displayed primary rows, no byte hash"
+  },
+  "comparator": {
+    "order": [
+      "PIS",
+      "IS",
+      "Burkert",
+      "NFW"
+    ],
+    "printed": [
+      1.25,
+      1.26,
+      1.24,
+      2.21
+    ],
+    "dense_chi2": [
+      10.020096588876749,
+      10.049381266558205,
+      9.904510306777546,
+      16.75552827254946
+    ],
+    "dense_reduced": [
+      1.2525120736095936,
+      1.2561726583197756,
+      1.2380637883471932,
+      2.0944410340686823
+    ],
+    "smooth_reduced": [
+      0.15564190632245278,
+      0.03113095856934674,
+      0.07862314292686694,
+      1.247903852868175
+    ],
+    "dense_R_arcsec": [
+      22.438051902454085,
+      10.027073384652978,
+      35.76245126874105,
+      null
+    ],
+    "dense_amplitude": [
+      114.72047332945898,
+      50.705546556759735,
+      138.15099758532062,
+      null
+    ],
+    "NFW_limit_B": 10.01310200687654,
+    "NFW_edge_chi2": 16.755538644852976,
+    "mesh_max_abs_chi2_delta": 1.5199930203380063e-9,
+    "N_dense": 10,
+    "N_smooth": 11,
+    "dof_dense": 8
+  },
+  "bose": {
+    "distance_Mpc": 56,
+    "arcsec_kpc": 0.27149566142134013,
+    "K": 2290370050.6137753,
+    "critical_nu": 2.612375348685488,
+    "levels": [
+      {
+        "n": 8193,
+        "rtol": 1e-9,
+        "polylog_control_relative_max": 7.048805983345119e-12,
+        "critical": {
+          "chi2": 9.844321259540981,
+          "R_kpc": 3.5045276376079877,
+          "V0_kms": 73.78505060341276,
+          "m_eV": 31.362500430289305
+        },
+        "rounded_nu": {
+          "nu": 2.61,
+          "chi2": 9.84433989515836,
+          "R_kpc": 3.506108621346088,
+          "V0_kms": 73.78486080625137,
+          "m_eV": 31.36258044424861
+        },
+        "fixed86": {
+          "nu": 0.10738788609045491,
+          "R_kpc": 2.7552075713384645,
+          "V0_kms": 51.362707791568006,
+          "chi2": 10.046895517722398,
+          "starts_chi2": [
+            10.046895517762641,
+            10.046895517722398,
+            10.046895517762039,
+            10.046895517764474,
+            10.046895517764245
+          ],
+          "all_success": true
+        }
+      },
+      {
+        "n": 16385,
+        "rtol": 1e-11,
+        "polylog_control_relative_max": 7.711609129046337e-13,
+        "critical": {
+          "chi2": 9.844321261730054,
+          "R_kpc": 3.5045278784964715,
+          "V0_kms": 73.7850544741342,
+          "m_eV": 31.362498941102583,
+          "reduced_dof_8": 1.2305401577162567,
+          "reduced_dof_7": 1.406331608818579
+        },
+        "rounded_nu": {
+          "nu": 2.61,
+          "chi2": 9.844339897331702,
+          "R_kpc": 3.5061087972472635,
+          "V0_kms": 73.78486363039129,
+          "m_eV": 31.362579357416358,
+          "reduced_dof_8": 1.2305424871664628
+        },
+        "fixed86": {
+          "nu": 0.10738790189867972,
+          "R_kpc": 2.7552074251909775,
+          "V0_kms": 51.362705679606485,
+          "chi2": 10.046895517596072,
+          "reduced_dof_8": 1.255861939699509,
+          "starts_chi2": [
+            10.046895517637266,
+            10.046895517596072,
+            10.046895517630622,
+            10.04689551763999,
+            10.046895517634981
+          ],
+          "all_success": true
+        }
+      }
+    ]
+  },
+  "aggregate": {
+    "PIS_printed_matches_previous": 19,
+    "PIS_printed_matches_mixed_source": 20,
+    "total_galaxies": 22,
+    "remaining_last_digit_mismatches": [
+      "UGC-11583",
+      "ESO-3020120"
+    ],
+    "conditional_retained_N": 233,
+    "conditional_dof": 193,
+    "rounded_pooled_86": 0.2668912,
+    "rounded_pooled_IS": 0.3198549,
+    "conditional_global_mass_dof_adjusted": 0.2682813,
+    "limits": "Other memberships and unrounded scores not verified; only one galaxy's Bose fit reproduced."
+  }
+}

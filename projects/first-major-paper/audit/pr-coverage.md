@@ -119,3 +119,6 @@ Round014: 132 scoped ledger rows; [audit](reservoir-live-witness-ris-014.md), [m
 
 ## Round017 delta
 143 scoped claims. [Original LSB provenance audit](original-lsb-provenance-017.md) and [receipt](checks/original-lsb-pis-replay-017.json): 22 independent comparator fits from displayed primary smoothed data rows; 19 within printed rounding, UGC-5750 unresolved; conditional aggregate reconstruction. [PR28](https://github.com/IskanderAbdullin/Dark-Matter/pull/28) actual patch/empty discussion and measured-row arithmetic checked, not independently accepted. 28 upstream/6 fork PRs, 32 upstream/10 fork branches observed. [Refresh](source-refresh-round-017.json). PR1/2 PARTIAL; no topic selection.
+
+## Round018 delta
+149 scoped claims. [UGC-5750 DensePak and Bose reproduction](original-lsb-densepak-018.md): three comparator scores and both fixed-critical/fixed-86 Bose fits at printed precision; NFW limit retained. 20/22 PIS mixed sources, no exact historical likelihood. PR29/30 actual patches and parallel archive report screened, PR31 actual energy guard patch screened; no independent regression replay or acceptance. [Refresh](source-refresh-round-018.json): 31 upstream/6 fork PRs and 36 upstream/10 fork branches at 16:08:27 UTC. PR1/2 PARTIAL; no topic lock.

@@ -1,12 +1,12 @@
 {
-  "id": "P0-CLAIM-INTAKE-18",
+  "id": "P0-CLAIM-INTAKE-19",
   "phase": 0,
   "status": "pending",
-  "action": "Recover exact UGC-5750 input variant, unrounded aggregate if available; audit raw CLASS inputs/outputs and remaining PR1 continuum/chemical evidence; reconcile delta trees/history/discussions.",
+  "action": "Continue exact original multi-galaxy source/denominator and Bose fits; remaining PR1 continuum/chemical evidence, PR2 and delta-tree/history/reviews; reconcile parallel CLASS archive reports without duplicate counting; no topic lock before gates.",
   "priority": [
-    "Recover UGC-5750 exact original source variant and aggregation if accessible; retain source discrepancy.",
-    "Raw CLASS inputs/outputs and remaining PR1 continuum/chemical evidence.",
-    "Reconcile changed trees/history/discussions; material PRs PARTIAL until covered."
+    "Complete exact original multi-galaxy source crosswalk and Bose halo fits, retain NFW/denominator limitations.",
+    "Remaining PR1 continuum/chemical and PR2 evidence; audit PR31 regression if not already independently executed.",
+    "Reconcile parallel CLASS archives and all changed trees/history/discussions; material PRs PARTIAL until covered."
   ],
   "gates": {
     "all_pr_coverage": "open",

@@ -1,0 +1,43 @@
+{
+  "scope": "Ref count refresh and new PR29–31 actual patches and empty discussions screened; full delta trees not yet audited",
+  "previous": "source-refresh-round-017.json",
+  "observed_at_utc": "2026-11-29T16:08:27.443Z",
+  "upstream_pr_count": 31,
+  "upstream_branch_count": 36,
+  "fork_pr_count": 6,
+  "fork_branch_count": 10,
+  "major_prs": [
+    {
+      "number": 1,
+      "head": "90c141722376dab64e4cd10422d545474817787c",
+      "snapshot_files": 1096
+    },
+    {
+      "number": 2,
+      "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "snapshot_files": 7142
+    }
+  ],
+  "new_upstream_prs": [
+    {
+      "number": 29,
+      "head": "0141d3c293dbcd3bd0cabc4b9fb50fc2e5bf92e6",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "status": "Actual two-file patch and empty discussion screened; omitted Newtonian uniform-cold negative control preserved; parallel raw archive replay not repeated"
+    },
+    {
+      "number": 30,
+      "head": "b09294313a30b553a3efeaf7aba096751083d4d9",
+      "base": "0e73862ac673c4a04eb147be9b00243e7a161d00",
+      "status": "Actual eight-file patch/report/replay screened, empty discussion; parallel archive receipt, no independent acceptance or duplicate counting"
+    },
+    {
+      "number": 31,
+      "head": "e662cd6b835fdbccdcabdde1c9896aa66e3c2558",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "status": "Actual two-file patch and empty discussion screened; represented total-energy grid guard; new regression tests not rerun, no acceptance"
+    }
+  ],
+  "pr3_self_checkpoint": "1bb268c3feb4abdb6924290a6e16471413ebba1f",
+  "all_coverage": "partial"
+}
