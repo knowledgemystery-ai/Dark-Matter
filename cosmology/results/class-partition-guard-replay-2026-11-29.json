@@ -1,0 +1,117 @@
+{
+  "description": "Replay of the nominal and alternate partitions in archived default-fluid CLASS output using energy_closed_class.partition_comparison. No new CLASS calculation, high-k extrapolation or observational validation.",
+  "half_power_wavenumber_units": "Mpc^-1",
+  "relative_drift_convention": "maximum of abs(alternate / nominal - 1) on the selected sampled grid",
+  "records": {
+    "early": {
+      "artifact_id": 15027508607,
+      "workflow_run": 45625981547,
+      "zip_sha256": "2956ac23c573c5f6d865ff1136c6c1bab4aaf95d7276f12eb55eaca5cd38033a",
+      "input_sha256": "73bd9955a1f1837df32adc5c57495217b722774d48ef9d1bb9f707b92b31533d",
+      "rows": [
+        {
+          "n": 320,
+          "z": 0.0,
+          "samples": 125,
+          "min_nominal": 0.5320950585665951,
+          "min_alternate": 0.5295898646906632,
+          "old_partial_grid_drift": 0.006871383133032483,
+          "new_full_grid_drift": 0.006871383133032483,
+          "half_nominal": null,
+          "half_alternate": null,
+          "relative_half_power_shift": null
+        },
+        {
+          "n": 320,
+          "z": 5.0,
+          "samples": 125,
+          "min_nominal": 0.5436468741940396,
+          "min_alternate": 0.5410903821229645,
+          "old_partial_grid_drift": 0.006871378049634003,
+          "new_full_grid_drift": 0.006871378049634003,
+          "half_nominal": null,
+          "half_alternate": null,
+          "relative_half_power_shift": null
+        },
+        {
+          "n": 480,
+          "z": 0.0,
+          "samples": 125,
+          "min_nominal": 0.5325204697641878,
+          "min_alternate": 0.5295373611913559,
+          "old_partial_grid_drift": 0.0084336490237914,
+          "new_full_grid_drift": 0.0084336490237914,
+          "half_nominal": null,
+          "half_alternate": null,
+          "relative_half_power_shift": null
+        },
+        {
+          "n": 480,
+          "z": 5.0,
+          "samples": 125,
+          "min_nominal": 0.5440962293030309,
+          "min_alternate": 0.5410463986239213,
+          "old_partial_grid_drift": 0.00843366475122509,
+          "new_full_grid_drift": 0.00843366475122509,
+          "half_nominal": null,
+          "half_alternate": null,
+          "relative_half_power_shift": null
+        }
+      ],
+      "k_range_Mpc_inverse": [
+        0.003,
+        20.0
+      ],
+      "workflow_url": "https://github.com/IskanderAbdullin/Dark-Matter/actions/runs/45625981547"
+    },
+    "late": {
+      "artifact_id": 15027668407,
+      "workflow_run": 45625224293,
+      "zip_sha256": "794a5c5ea6c7ceb51b83393265aaa16a48aa8fc81f4de3b1ca1f462cced85e29",
+      "input_sha256": "e831132e35a58ea8f7cb66b3c617829593f6b241ff65a5635e33e7ef6ac7e880",
+      "rows": [
+        {
+          "n": 320,
+          "z": 0.0,
+          "samples": 125,
+          "half_nominal": 0.6919497866783805,
+          "half_alternate": 0.6889835538560697,
+          "partition_drift": 0.004719779225432097,
+          "relative_half_power_shift": 0.004305230227498846
+        },
+        {
+          "n": 320,
+          "z": 5.0,
+          "samples": 125,
+          "half_nominal": 0.6921086973846301,
+          "half_alternate": 0.6891408186892278,
+          "partition_drift": 0.004719702230038703,
+          "relative_half_power_shift": 0.00430663605305992
+        },
+        {
+          "n": 480,
+          "z": 0.0,
+          "samples": 125,
+          "half_nominal": 0.6897248310395936,
+          "half_alternate": 0.6898161563634677,
+          "partition_drift": 0.0003543389117235396,
+          "relative_half_power_shift": 0.00013239081606264413
+        },
+        {
+          "n": 480,
+          "z": 5.0,
+          "samples": 125,
+          "half_nominal": 0.6898825790306721,
+          "half_alternate": 0.6899737877715616,
+          "partition_drift": 0.0003544401615747095,
+          "relative_half_power_shift": 0.00013219160279132058
+        }
+      ],
+      "k_range_Mpc_inverse": [
+        0.003,
+        20.0
+      ],
+      "workflow_url": "https://github.com/IskanderAbdullin/Dark-Matter/actions/runs/45625224293"
+    }
+  }
+}

@@ -15,6 +15,35 @@ def canonical(row):
                 frozen_cell_spectrum=dict(edges=(np.array(raw['edges'])/th).tolist(),f_phi=raw['f_phi']))
 
 
+
+def partition_comparison(ks, nominal, alternate):
+    """Compare the partition control without treating an absent crossing as one."""
+    h1 = nominal['half_power_k_per_Mpc']
+    h2 = alternate['half_power_k_per_Mpc']
+    r1 = np.asarray(nominal['power_ratio'])
+    r2 = np.asarray(alternate['power_ratio'])
+    if not (np.all(np.isfinite(r1)) and np.all(np.isfinite(r2))):
+        raise ValueError('Non-finite power ratio in partition comparison')
+    if (h1 is None) != (h2 is None):
+        raise ValueError(f'Partitions disagree on half-power crossing: {h1}, {h2}')
+    if h1 is None:
+        if np.any(r1 <= .5) or np.any(r2 <= .5):
+            raise ValueError('A spectrum without a crossing does not stay above half power')
+        domain = np.ones_like(ks, dtype=bool)
+    else:
+        # A shallow power curve can shift the crossing substantially even
+        # when all samples in the common pre-crossing range agree.
+        shift = abs(h1 / h2 - 1)
+        if not shift < .05:
+            raise ValueError(f'Partition half-power shift {shift:.6g} exceeds the 5% tolerance')
+        domain = ks <= min(h1, h2)
+    drift = float(np.max(np.abs(r2[domain] / r1[domain] - 1)))
+    if not drift < .05:
+        raise ValueError(f'Partition drift {drift:.6g} exceeds the 5% tolerance')
+    return dict(half1=h1, half2=h2, partition_drift_before_half=drift,
+                ratio_k1=nominal['P_ratio_k1'], ratio_k10=nominal['P_ratio_k10'])
+
+
 def main():
     p=argparse.ArgumentParser();p.add_argument('--input',nargs='+',required=True);p.add_argument('--output',required=True)
     p.add_argument('--analytic-only',action='store_true');p.add_argument('--diagnostic',action='store_true');a=p.parse_args()
@@ -28,10 +57,9 @@ def main():
             if not a.analytic_only:
                 r['CLASS']=transfer(row,exp,ks,zs);r['alternate_CLASS']=transfer(row,alt,ks,zs,240)
                 for z in zs:
-                    key=str(z);a1=r['CLASS']['ratios'][key];a2=r['alternate_CLASS']['ratios'][key];h=a1['half_power_k_per_Mpc']
-                    before=ks<=(h or 10.);drift=float(np.max(np.abs(np.asarray(a2['power_ratio'])[before]/np.asarray(a1['power_ratio'])[before]-1)))
-                    r.setdefault('comparisons',{})[key]=dict(half1=h,half2=a2['half_power_k_per_Mpc'],partition_drift_before_half=drift,ratio_k1=a1['P_ratio_k1'],ratio_k10=a1['P_ratio_k10'])
-                    assert drift<.05
+                    key = str(z)
+                    r.setdefault('comparisons', {})[key] = partition_comparison(
+                        ks, r['CLASS']['ratios'][key], r['alternate_CLASS']['ratios'][key])
                 if a.diagnostic and i==len(a.input)-1:
                     # Restrict expensive hierarchy to the suspicious enhancement region.
                     kd=np.array([.01,.05,.1,.2,.5,1.,1.5]);d={}
