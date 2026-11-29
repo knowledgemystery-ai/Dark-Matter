@@ -4,6 +4,9 @@ The result is a geometric dE dr area, not a rate. Energies/masses share units.
 Widths below float64 resolution require a different energy grid; zero-width
 cells return zero. No quasiparticle dispersion or off-shell physics is assumed.
 """
+from decimal import Decimal, localcontext
+from fractions import Fraction
+
 import numpy as np
 
 
@@ -39,15 +42,64 @@ def _integrals(lo, hi, b):
     return ir, inv, ip
 
 
-def _massless(e0,e1,r0,r1,K):
-    # E >= K/(2r). Partial region followed by a fully allowed region.
-    with np.errstate(divide='ignore'):
-        a = np.maximum(r0, K/(2*e1)); split = K/(2*e0)
-    c = np.maximum(a, np.minimum(r1, split)); a = np.minimum(a, r1)
-    c = np.minimum(c, r1)
-    dr = c-a
-    log = np.log1p(np.divide(dr,a,out=np.zeros_like(dr),where=a>0))
-    return np.clip(e1*dr-K/2*log+(e1-e0)*np.maximum(r1-np.maximum(r0,split),0),0,(e1-e0)*(r1-r0))
+def _massless_mixed_scalar(e0, e1, r0, r1, x):
+    # Inputs are represented binary64 values, not decimal approximations.
+    e0, e1, r0, r1, x = map(lambda v: Fraction(float(v)),
+                             (e0, e1, r0, r1, x))
+    cut = x*x/4
+    if e1*r1 <= cut:
+        return 0.
+    if e0*r0 >= cut:
+        area = (e1-e0)*(r1-r0)
+    else:
+        a = max(r0, cut/e1)
+        c = min(r1, cut/e0) if e0 else r1
+        full = (e1-e0)*max(0, r1-max(r0, cut/e0)) if e0 else 0
+        # Exact rational crossings; evaluate the same analytic integral
+        # with a nonnegative baseline and logarithmic remainder.
+        with localcontext() as ctx:
+            ctx.prec = 100
+            def dec(v):
+                return Decimal(v.numerator)/Decimal(v.denominator)
+            area = dec(Fraction(full))
+            if c > a:
+                t = dec((c-a)/a)
+                rem = t-(1+t).ln()
+                if rem <= 0:
+                    raise ArithmeticError('unresolved massless area remainder')
+                area += dec(e1*a-cut)*t + dec(cut)*rem
+    # Do not report positive underflow as a kinematically empty cell.
+    try:
+        result = float(area)
+    except OverflowError as exc:
+        raise ArithmeticError('massless area outside binary64 range') from exc
+    if not np.isfinite(result) or (area > 0 and result == 0):
+        raise ArithmeticError('massless area outside binary64 range')
+    return result
+
+
+def _massless(e0, e1, r0, r1, x):
+    # E*r >= x**2/4. Fast vectorized classification only away from
+    # rounded boundaries; mixed/ambiguous cells use exact rational cuts.
+    if not np.isfinite(x) or not all(np.all(np.isfinite(v)) for v in (e0,e1,r0,r1)):
+        raise ValueError('nonfinite massless daughter energy cell')
+    zero = (e0 == e1) | (r0 == r1)
+    with np.errstate(over='ignore', under='ignore', invalid='ignore'):
+        xx = np.longdouble(x)
+        cut = (xx/2)**2
+        low = e0.astype(np.longdouble)*r0.astype(np.longdouble)
+        high = e1.astype(np.longdouble)*r1.astype(np.longdouble)
+        rect = (e1-e0)*(r1-r0)
+        eps = 8*np.finfo(np.longdouble).eps
+        normal_cut = np.isfinite(cut) & (cut >= np.finfo(np.longdouble).tiny)
+        empty = normal_cut & np.isfinite(high) & (cut-high > eps*cut)
+        full = (normal_cut & np.isfinite(low) & (low-cut > eps*low)
+                & np.isfinite(rect) & (rect > 0) & ~zero)
+    out = np.where(full, rect, 0.)
+    for i in np.flatnonzero(~(zero | empty | full)):
+        out.flat[i] = _massless_mixed_scalar(e0.flat[i], e1.flat[i],
+                                             r0.flat[i], r1.flat[i], x)
+    return out
 
 
 def allowed_area(elo,ehi,rlo,rhi,x,m,b):
@@ -66,9 +118,9 @@ def allowed_area(elo,ehi,rlo,rhi,x,m,b):
     # Use the larger mass as the integration variable for numerical stability.
     if m>b:
         return allowed_area(r0,r1,e0,e1,x,b,m)
-    K=(x*x-m*m-b*b)/2
     if b==0:
-        return _massless(e0,e1,r0,r1,K)
+        return _massless(e0,e1,r0,r1,x)
+    K=(x*x-m*m-b*b)/2
     # Factorized K-m*b near threshold.
     D=np.sqrt(max((x-m-b)*(x+m+b)*(x-m+b)*(x+m-b),0))/2
     lo0,hi0=_bounds(r0,b,m,K,D); lo1,hi1=_bounds(r1,b,m,K,D)
