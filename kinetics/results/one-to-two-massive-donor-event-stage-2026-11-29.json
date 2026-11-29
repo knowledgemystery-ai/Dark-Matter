@@ -1,0 +1,74 @@
+{
+  "scope": "Static positive q/E massless scalar and massive daughter; fixed parent, no time evolution.",
+  "rows": [
+    {
+      "mass_over_parent": 0.0,
+      "event_order": 2,
+      "events": 45598,
+      "limited_step_fraction": 0.30672275811392785,
+      "limited_paired_and_energy_absolute_residual": [
+        4.055783486833775e-15,
+        3.4477282140343846e-13
+      ],
+      "common_beta_and_opposite_mu_relative_event_residual": 2.9760530088235482e-15,
+      "paired_number_and_energy_relative_residuals": [
+        0.0,
+        1.4686518971407042e-16
+      ],
+      "independent_seed_number_relative_error": 2.220446049250313e-16,
+      "direct_seeded_cold_source": 3.821204015341878e-07,
+      "receiver_seeded_cold_source": 3.8209145010112697e-07,
+      "exact_continuum_seeded_cold_source": 3.8212214007432213e-07,
+      "direct_cold_source_relative_error": -4.549697471101233e-06,
+      "receiver_cold_source_relative_error": -8.031456431489836e-05,
+      "min_energy_D": 9.798779280600911e-05,
+      "min_receiver_energy_D": 1.044589713260113e-05
+    },
+    {
+      "mass_over_parent": 0.5,
+      "event_order": 2,
+      "events": 29062,
+      "limited_step_fraction": 0.4174286282159174,
+      "limited_paired_and_energy_absolute_residual": [
+        7.840733270980671e-15,
+        1.9889298541464484e-13
+      ],
+      "common_beta_and_opposite_mu_relative_event_residual": 3.672557006905487e-15,
+      "paired_number_and_energy_relative_residuals": [
+        0.0,
+        1.4849147964851048e-16
+      ],
+      "independent_seed_number_relative_error": 2.220446049250313e-16,
+      "direct_seeded_cold_source": 1.090230692699042e-06,
+      "receiver_seeded_cold_source": 1.0901321574766242e-06,
+      "exact_continuum_seeded_cold_source": 1.0902335725646923e-06,
+      "direct_cold_source_relative_error": -2.6415125370382597e-06,
+      "receiver_cold_source_relative_error": -9.302143193912205e-05,
+      "min_energy_D": 0.05000158946866631,
+      "min_receiver_energy_D": 0.05000000109179399
+    },
+    {
+      "mass_over_parent": 0.9,
+      "event_order": 2,
+      "events": 25660,
+      "limited_step_fraction": 0.8465467621124029,
+      "limited_paired_and_energy_absolute_residual": [
+        6.615801656506548e-16,
+        2.495399720192637e-15
+      ],
+      "common_beta_and_opposite_mu_relative_event_residual": 3.2971995064738857e-15,
+      "paired_number_and_energy_relative_residuals": [
+        1.7792972394685264e-16,
+        0.0
+      ],
+      "independent_seed_number_relative_error": 2.220446049250313e-16,
+      "direct_seeded_cold_source": 2.498345964920792e-05,
+      "receiver_seeded_cold_source": 2.4981569088541916e-05,
+      "exact_continuum_seeded_cold_source": 2.4983472151045333e-05,
+      "direct_cold_source_relative_error": -5.004043207579301e-07,
+      "receiver_cold_source_relative_error": -7.617285907701721e-05,
+      "min_energy_D": 0.09000208751135882,
+      "min_receiver_energy_D": 0.09000000060655224
+    }
+  ]
+}
