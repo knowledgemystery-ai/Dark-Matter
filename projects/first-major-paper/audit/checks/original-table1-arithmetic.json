@@ -1,0 +1,271 @@
+{
+  "scope": "Derived arithmetic and identifier crosswalk from visually checked rounded Table I, not new fit. Source preprint arXiv:2107.06237v2 pp 18–25, equations 50–53, Tables I/II, Fig4.",
+  "source": "https://arxiv.org/pdf/2107.06237",
+  "sets": [
+    {
+      "name": "all22",
+      "n": 22,
+      "means": {
+        "free_bose": 0.4157727272727272,
+        "fixed86": 0.6952727272727274,
+        "IS": 0.7670909090909089,
+        "PIS": 0.41427272727272724,
+        "Burkert": 0.6073181818181816,
+        "NFW": 0.9772727272727274
+      }
+    },
+    {
+      "name": "selected20",
+      "n": 20,
+      "means": {
+        "free_bose": 0.19284999999999994,
+        "fixed86": 0.29279999999999995,
+        "IS": 0.3467999999999999,
+        "PIS": 0.18919999999999995,
+        "Burkert": 0.28354999999999997,
+        "NFW": 0.9514999999999999
+      }
+    }
+  ],
+  "critical_rounded_2p61_count": 12,
+  "near_critical_2p6_count": 13,
+  "undetermined_mass_count": 3,
+  "overlap": [
+    {
+      "paper": "F563-1",
+      "candidate_catalog_id": "F563-1",
+      "match": true,
+      "in_pilot": true
+    },
+    {
+      "paper": "F568-3",
+      "candidate_catalog_id": "F568-3",
+      "match": true,
+      "in_pilot": true
+    },
+    {
+      "paper": "F571-8",
+      "candidate_catalog_id": "F571-8",
+      "match": true,
+      "in_pilot": false
+    },
+    {
+      "paper": "F579-V1",
+      "candidate_catalog_id": "F579-V1",
+      "match": true,
+      "in_pilot": false
+    },
+    {
+      "paper": "F583-1",
+      "candidate_catalog_id": "F583-1",
+      "match": true,
+      "in_pilot": true
+    },
+    {
+      "paper": "F583-4",
+      "candidate_catalog_id": "F583-4",
+      "match": true,
+      "in_pilot": false
+    },
+    {
+      "paper": "F730-V1",
+      "candidate_catalog_id": "F730-V1",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "UGC-4115",
+      "candidate_catalog_id": "UGC04115",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "UGC-5750",
+      "candidate_catalog_id": "UGC05750",
+      "match": true,
+      "in_pilot": false
+    },
+    {
+      "paper": "UGC-11454",
+      "candidate_catalog_id": "UGC11454",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "UGC-11557",
+      "candidate_catalog_id": "UGC11557",
+      "match": true,
+      "in_pilot": false
+    },
+    {
+      "paper": "UGC-11583",
+      "candidate_catalog_id": "UGC11583",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "UGC-11616",
+      "candidate_catalog_id": "UGC11616",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "UGC-11648",
+      "candidate_catalog_id": "UGC11648",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "UGC-11819",
+      "candidate_catalog_id": "UGC11819",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "ESO-0840411",
+      "candidate_catalog_id": "ESO084-G411",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "ESO-1870510",
+      "candidate_catalog_id": "ESO187-G510",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "ESO-2060140",
+      "candidate_catalog_id": "ESO206-G140",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "ESO-3020120",
+      "candidate_catalog_id": "ESO302-G120",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "ESO-3050090",
+      "candidate_catalog_id": "ESO305-G090",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "ESO-4250180",
+      "candidate_catalog_id": "ESO425-G180",
+      "match": false,
+      "in_pilot": false
+    },
+    {
+      "paper": "ESO-4880049",
+      "candidate_catalog_id": "ESO488-G049",
+      "match": false,
+      "in_pilot": false
+    }
+  ],
+  "matched_original_names": 8,
+  "matched_original_in_pilot": [
+    "F563-1",
+    "F568-3",
+    "F583-1"
+  ],
+  "mass_normalization_arithmetic": [
+    {
+      "galaxy": "F563-1",
+      "reported_mass_eV": 57,
+      "mass_from_rounded_parameters": 56.04645005083677
+    },
+    {
+      "galaxy": "F571-8",
+      "reported_mass_eV": 51,
+      "mass_from_rounded_parameters": 50.32627226964503
+    },
+    {
+      "galaxy": "F579-V1",
+      "reported_mass_eV": 89,
+      "mass_from_rounded_parameters": 92.8115669646086
+    },
+    {
+      "galaxy": "F583-1",
+      "reported_mass_eV": 66,
+      "mass_from_rounded_parameters": 66.76426356812625
+    },
+    {
+      "galaxy": "F583-4",
+      "reported_mass_eV": 86,
+      "mass_from_rounded_parameters": 86.2245655147225
+    },
+    {
+      "galaxy": "F730-V1",
+      "reported_mass_eV": 62,
+      "mass_from_rounded_parameters": 61.866041919904504
+    },
+    {
+      "galaxy": "UGC-4115",
+      "reported_mass_eV": 61,
+      "mass_from_rounded_parameters": 60.043481777145836
+    },
+    {
+      "galaxy": "UGC-5750",
+      "reported_mass_eV": 31,
+      "mass_from_rounded_parameters": 31.388327446184764
+    },
+    {
+      "galaxy": "UGC-11454",
+      "reported_mass_eV": 54,
+      "mass_from_rounded_parameters": 54.319179486621046
+    },
+    {
+      "galaxy": "UGC-11557",
+      "reported_mass_eV": 29,
+      "mass_from_rounded_parameters": 29.308301015621172
+    },
+    {
+      "galaxy": "UGC-11616",
+      "reported_mass_eV": 67,
+      "mass_from_rounded_parameters": 67.86405076311016
+    },
+    {
+      "galaxy": "UGC-11648",
+      "reported_mass_eV": 53,
+      "mass_from_rounded_parameters": 53.488634884222094
+    },
+    {
+      "galaxy": "ESO-0840411",
+      "reported_mass_eV": 30,
+      "mass_from_rounded_parameters": 30.098520788179897
+    },
+    {
+      "galaxy": "ESO-1870510",
+      "reported_mass_eV": 111,
+      "mass_from_rounded_parameters": 116.28025563026115
+    },
+    {
+      "galaxy": "ESO-2060140",
+      "reported_mass_eV": 74,
+      "mass_from_rounded_parameters": 74.79219818740877
+    },
+    {
+      "galaxy": "ESO-3020120",
+      "reported_mass_eV": 152,
+      "mass_from_rounded_parameters": 148.6442181502469
+    },
+    {
+      "galaxy": "ESO-3050090",
+      "reported_mass_eV": 58,
+      "mass_from_rounded_parameters": 57.410011900045646
+    },
+    {
+      "galaxy": "ESO-4250180",
+      "reported_mass_eV": 37,
+      "mass_from_rounded_parameters": 36.46901054300934
+    },
+    {
+      "galaxy": "ESO-4880049",
+      "reported_mass_eV": 59,
+      "mass_from_rounded_parameters": 59.63159414326314
+    }
+  ],
+  "limits": "Mean of rounded per-galaxy reduced chi-square is not total ordinary chi-square or a population likelihood. Fig4 caption calls it total reduced residual sum, visual ordinate matches mean of rounded table values near 86 and IS baseline. Name matches are provisional, not identical data/epochs; source original long slit angular positions differ from SPARC circular speed. Rounded table R/V0/nu cannot reproduce all exact fit masses."
+}
