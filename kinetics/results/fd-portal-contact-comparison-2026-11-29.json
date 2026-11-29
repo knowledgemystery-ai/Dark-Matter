@@ -1,0 +1,242 @@
+{
+  "scope": "Zero-transfer propagators versus finite reference at held late benchmark; not physical uncertainty or scalar.",
+  "cases": {
+    "512": {
+      "reference_file": "fd-portal-nonthermal-endpoint-profile-512-32-2026-11-29.json.gz",
+      "experiments": {
+        "pair": {
+          "file": "fd-portal-contact-512-pair-2026-11-29.json.gz",
+          "raw_sha256": "7d8afe681cc236b784b6fba756796117dcf667a4176276e1a23835e9d2d7e8bd",
+          "moments": {
+            "original": {
+              "frozen_delta_over_frozen": [
+                -0.0016858896665088853,
+                -0.001927337936883435,
+                -0.0032199749020444136
+              ],
+              "live_delta_over_live": [
+                -0.0016857322118141106,
+                -0.0019270804916484369,
+                -0.003219055714859587
+              ],
+              "live_delta_over_abs_original_feedback": [
+                -21.301339913937365,
+                -14.492054480877307,
+                -10.94394418932795
+              ],
+              "feedback_delta_over_abs_original": [
+                0.003675527137355865,
+                0.003863380768308964,
+                0.006344969975553033
+              ]
+            },
+            "terminal": {
+              "frozen_delta_over_frozen": [
+                -0.0016833110876845392,
+                -0.0019241046996511322,
+                -0.0032137736953408206
+              ],
+              "live_delta_over_live": [
+                -0.001683153594248861,
+                -0.0019238470560782996,
+                -0.003212853270781881
+              ],
+              "live_delta_over_abs_original_feedback": [
+                -21.19871488898002,
+                -14.440016725426599,
+                -10.911642791198222
+              ],
+              "feedback_delta_over_abs_original": [
+                0.003666884334497504,
+                0.003857926564101489,
+                0.006339762701663732
+              ]
+            }
+          }
+        },
+        "elastic": {
+          "file": "fd-portal-contact-512-elastic-2026-11-29.json.gz",
+          "raw_sha256": "4e89b9b802929ec07cbda1ad791f5361414e964c7e13bbbecfd279ccf3c236c7",
+          "moments": {
+            "original": {
+              "frozen_delta_over_frozen": [
+                0.0,
+                6.79998319183277e-05,
+                0.00015294166664141899
+              ],
+              "live_delta_over_live": [
+                -4.74118462357932e-09,
+                6.79393827654566e-05,
+                0.00015260523225059706
+              ],
+              "live_delta_over_abs_original_feedback": [
+                -5.991081178481571e-05,
+                0.5109185842008896,
+                0.518817719445037
+              ],
+              "feedback_delta_over_abs_original": [
+                -5.991081178481571e-05,
+                -0.0005225902968870873,
+                -0.0012967302564224651
+              ]
+            },
+            "terminal": {
+              "frozen_delta_over_frozen": [
+                0.0,
+                6.789181717088584e-05,
+                0.000152662808247252
+              ],
+              "live_delta_over_live": [
+                -4.745749203848044e-09,
+                6.783142650146627e-05,
+                0.00015232691058815175
+              ],
+              "live_delta_over_abs_original_feedback": [
+                -5.977100643145699e-05,
+                0.5091293146698317,
+                0.5173397898187252
+              ],
+              "feedback_delta_over_abs_original": [
+                -5.977100643145699e-05,
+                -0.0005211722760946967,
+                -0.0012934541739263257
+              ]
+            }
+          }
+        },
+        "both": {
+          "file": "fd-portal-contact-512-both-2026-11-29.json.gz",
+          "raw_sha256": "d13c2c878dd4947bf9716dc4a9928c7ea5140d5958175171c4e179a732a81fa3",
+          "moments": {
+            "original": {
+              "frozen_delta_over_frozen": [
+                -0.0016858896665088853,
+                -0.001859338104964651,
+                -0.0030670332354033603
+              ],
+              "live_delta_over_live": [
+                -0.0016857369442211186,
+                -0.0018591408727920214,
+                -0.003066447982908406
+              ],
+              "live_delta_over_abs_original_feedback": [
+                -21.301399713832975,
+                -13.981134121222276,
+                -10.425117971557286
+              ],
+              "feedback_delta_over_abs_original": [
+                0.0036157272417483106,
+                0.003342565922129458,
+                0.005056738046003104
+              ]
+            },
+            "terminal": {
+              "frozen_delta_over_frozen": [
+                -0.0016833110876845392,
+                -0.0018562128824790314,
+                -0.0030611108870941773
+              ],
+              "live_delta_over_live": [
+                -0.0016831583312323895,
+                -0.0018560153938650549,
+                -0.003060523865213649
+              ],
+              "live_delta_over_abs_original_feedback": [
+                -21.198774549585924,
+                -13.930885641550626,
+                -10.394294527811264
+              ],
+              "feedback_delta_over_abs_original": [
+                0.00360722372859828,
+                0.003338523485025211,
+                0.0050547820980374235
+              ]
+            }
+          }
+        }
+      },
+      "mixed_check": {
+        "original": {
+          "frozen_additivity": [
+            0.0,
+            4.56500137746366e-16,
+            -3.6587900223165493e-16
+          ],
+          "live_interaction_over_abs_original_feedback": [
+            1.109161772613716e-07,
+            1.7754541410158126e-06,
+            8.49832562827784e-06
+          ]
+        },
+        "terminal": {
+          "frozen_additivity": [
+            0.0,
+            1.2151307393810013e-15,
+            -6.085219492379508e-16
+          ],
+          "live_interaction_over_abs_original_feedback": [
+            1.1040053223332848e-07,
+            1.7692061401658378e-06,
+            8.473568232717739e-06
+          ]
+        }
+      }
+    },
+    "1024": {
+      "reference_file": "fd-portal-nonthermal-endpoint-profile-1024-32-2026-11-29.json.gz",
+      "experiments": {
+        "both": {
+          "file": "fd-portal-contact-1024-both-2026-11-29.json.gz",
+          "raw_sha256": "6e29c87d23f52e822bdcb6427e90f49cec1bcc05aeaa2a3ea5c406cd3bad27ea",
+          "moments": {
+            "original": {
+              "frozen_delta_over_frozen": [
+                -0.0016858896665088853,
+                -0.001859338104964651,
+                -0.0030670332354033603
+              ],
+              "live_delta_over_live": [
+                -0.0016857369555478023,
+                -0.001859140506914685,
+                -0.0030664464279081603
+              ],
+              "live_delta_over_abs_original_feedback": [
+                -21.302280621337896,
+                -13.991983428021408,
+                -10.44037242815736
+              ],
+              "feedback_delta_over_abs_original": [
+                0.0036156639033702704,
+                0.0033464708043229054,
+                0.005064944804235961
+              ]
+            },
+            "terminal": {
+              "frozen_delta_over_frozen": [
+                -0.0016833110876845392,
+                -0.0018562128824790314,
+                -0.0030611108870941773
+              ],
+              "live_delta_over_live": [
+                -0.0016831583425447655,
+                -0.0018560150289900444,
+                -0.0030605223171647775
+              ],
+              "live_delta_over_abs_original_feedback": [
+                -21.199648827988597,
+                -13.941666302072889,
+                -10.409489811310978
+              ],
+              "feedback_delta_over_abs_original": [
+                0.0036071605803514846,
+                0.0033424116885619522,
+                0.00506296287456958
+              ]
+            }
+          }
+        }
+      },
+      "mixed_check": {}
+    }
+  }
+}

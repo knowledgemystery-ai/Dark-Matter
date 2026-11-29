@@ -1,0 +1,42 @@
+"""Same quadratures in a declared zero-transfer propagator control."""
+import numpy as np
+from scipy.special import expit,roots_legendre
+from positive_fd_portal_quadrature_reference import PositivePortal
+from timelike_portal_onsager_coverage_reference import V as mediator,mchi,gprod,width
+
+
+class ContactPortal(PositivePortal):
+    def geometry(self,T):
+        E,q,p,W,v=super().geometry(T)
+        ratio=((E**2-mediator**2)**2+(mediator*width)**2)/(mediator**4+(mediator*width)**2)
+        return E,q,p,W*ratio[:,None],v
+
+
+def elastic_rows_contact(T,D,flavor,n,cut):
+    """Same retained elastic quadrature with the t=0 propagator normalization."""
+    M,u0=mchi/T,flavor/T
+    r,w=roots_legendre(n)
+    z=(1+r)*np.sqrt(cut*max(1.,D/T))/2
+    dz=w*np.sqrt(cut*max(1.,D/T))*z
+    ss=np.sqrt(1-r*r)
+    phi=(np.arange(2*n)+.5)*np.pi/n
+    angle=r[:,None,None]*r[None,:,None]+ss[:,None,None]*ss[None,:,None]*np.cos(phi)
+    omega=w[:,None]*w[None,:]
+    g=gprod/mediator**2
+    pref=T**8*16/(256*np.pi**5)
+    for u,d_u in zip(M+u0+z*z,dz,strict=True):
+        s=u*u
+        p2=((u-M-u0)*(u+M+u0)*(u-M+u0)*(u+M-u0))/(4*s)
+        t=-2*p2*(1-angle)
+        t0=s-M*M-u0*u0
+        spin=2*g*g*(t0*t0+(t0+t)**2+2*(M*M+u0*u0)*t)
+        am=spin.mean(axis=2)*omega
+        L=u+z*z
+        P=np.sqrt((L-u)*(L+u))
+        E=(L[:,None]*(s+M*M-u0*u0)/(2*u)+P[:,None]*np.sqrt(p2)*r)/u
+        v=expit(E-L[:,None])
+        W=pref*(d_u*dz*P*p2/u)[:,None,None]*am*v[:,:,None]*(1-v)[:,None,:]
+        if np.any(W<0):
+            raise ArithmeticError('Visible-phase directed weights must stay positive')
+        yield E*T,W
+

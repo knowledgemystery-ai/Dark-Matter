@@ -21,6 +21,7 @@ from fd_portal_tabulated_entropy_split_expansion import hubble
 from sm_dark_entropy_exchange_reference import StandardModel
 from fd_portal_nonthermal_extended_eos import ExtendedEOS,recover_with_safe_bracket
 from fd_portal_elastic_reciprocal_box import load_witness,elastic_factors
+from fd_portal_contact_reference import ContactPortal,elastic_rows_contact
 
 
 def recover_visible_temperature(sm,T,entropy_shift_density):
@@ -74,7 +75,9 @@ def resolve_rates(rate_one,rates):
     return tuple(rates)
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False,elastic_witness=None,witness_strength=0.):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False,elastic_witness=None,witness_strength=0.,contact_mode="none"):
+    if contact_mode not in ("none","pair","elastic","both"):
+        raise ValueError("Unknown contact control")
     box=None
     if elastic_witness is not None:
         if q_max!=64. or channels=="pair":
@@ -110,7 +113,9 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             orders=(25,60,48)
         if elastic_refine:
             eo=36
-    portal=PositivePortal(orders,tail=pc)
+    kernel=ContactPortal if contact_mode in ("pair","both") else PositivePortal
+    eps_elastic=elastic_rows_contact if contact_mode in ("elastic","both") else elastic_rows
+    portal=kernel(orders,tail=pc)
     bg=CombinedExpansion(sm,portal,nodes)
     upper_bg=CombinedExpansion(sm.original,portal,nodes) if extend_eos else bg
     D0=np.exp(l0)
@@ -188,7 +193,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             obs=np.zeros(nobs)
             source=direct=0.
         for flavor,m in enumerate(leptons if channels!="pair" else ()):
-            for E,W in elastic_rows(T,D,m,eo,ec):
+            for E,W in eps_elastic(T,D,m,eo,ec):
                 h=actual(E)
                 keep=E<=piv[-1]
                 if box is not None:
@@ -303,6 +308,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
                 endpoint_visible_relative_temperature_change=[t for _,__,t,___,____ in all_],
                 energy_closure_relative_to_transferred_heat=[e for _,e,__,___,____ in all_],
                 final_and_accepted_state_checks=[v for _,__,___,v,____ in all_] )
+    if contact_mode!="none":
+        result.update(contact_mode=contact_mode)
     if box is not None:
         result.update(elastic_witness_sha256=box[2],witness_strength=witness_strength)
         if box[3]!="bins":
@@ -347,6 +354,7 @@ if __name__=='__main__':
     p.add_argument('--export-profile',action='store_true')
     p.add_argument('--elastic-witness',type=Path)
     p.add_argument('--witness-strength',type=float,default=0.)
+    p.add_argument('--contact-mode',choices=('none','pair','elastic','both'),default='none')
     p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--pair-refine',action='store_true')
     p.add_argument('--elastic-refine',action='store_true')
