@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "scope": "Pinned tips and PR bases; historical commit trees, full-text science, run artifacts and reviews remain pending.",
+  "repository": "IskanderAbdullin/Dark-Matter",
+  "canonical_base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
+  "created_utc": "2026-11-29T09:14:16.222Z",
+  "sources": [
+    {
+      "id": "B01",
+      "role": "branch",
+      "name": "archive/research-history-20261122",
+      "repository": "IskanderAbdullin/Dark-Matter",
+      "commit": "16f2228dc17220e5f4a2a90652d69ed184bd6e17",
+      "tree_response_sha": "16f2228dc17220e5f4a2a90652d69ed184bd6e17",
+      "blob_paths": 566,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 14,
+        "text_or_report": 203,
+        "data_config_or_metadata": 13,
+        "other_unclassified": 4,
+        "code_or_test": 261,
+        "result_or_run_artifact": 71
+      }
+    },
+    {
+      "id": "B02",
+      "role": "branch",
+      "name": "docs/living-research-plan-20261122",
+      "repository": "IskanderAbdullin/Dark-Matter",
+      "commit": "d1cea08159a5c1e622a2abbac5f48fcc70ae9fc4",
+      "tree_response_sha": "d1cea08159a5c1e622a2abbac5f48fcc70ae9fc4",
+      "blob_paths": 538,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 14,
+        "text_or_report": 190,
+        "code_or_test": 253,
+        "other_unclassified": 2,
+        "data_config_or_metadata": 12,
+        "result_or_run_artifact": 67
+      }
+    },
+    {
+      "id": "B03",
+      "role": "branch",
+      "name": "main",
+      "repository": "IskanderAbdullin/Dark-Matter",
+      "commit": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "tree_response_sha": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "blob_paths": 228,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 12,
+        "text_or_report": 106,
+        "code_or_test": 55,
+        "other_unclassified": 2,
+        "data_config_or_metadata": 10,
+        "result_or_run_artifact": 43
+      }
+    },
+    {
+      "id": "B04",
+      "role": "branch",
+      "name": "research/continuous-scientific-audit-20261129",
+      "repository": "IskanderAbdullin/Dark-Matter",
+      "commit": "57a788c9af4508017f98c5bbc778df0097b703a5",
+      "tree_response_sha": "57a788c9af4508017f98c5bbc778df0097b703a5",
+      "blob_paths": 243,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 12,
+        "text_or_report": 106,
+        "code_or_test": 55,
+        "other_unclassified": 2,
+        "data_config_or_metadata": 10,
+        "result_or_run_artifact": 43,
+        "project_control_or_evidence": 15
+      }
+    },
+    {
+      "id": "B05",
+      "role": "branch",
+      "name": "research/early-bootstrap-20261125",
+      "repository": "IskanderAbdullin/Dark-Matter",
+      "commit": "0da1f070547706bf860715f222ccef92438176d7",
+      "tree_response_sha": "0da1f070547706bf860715f222ccef92438176d7",
+      "blob_paths": 402,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 12,
+        "text_or_report": 132,
+        "code_or_test": 146,
+        "other_unclassified": 2,
+        "data_config_or_metadata": 11,
+        "result_or_run_artifact": 99
+      }
+    },
+    {
+      "id": "B06",
+      "role": "branch",
+      "name": "research/first-major-paper-20261129",
+      "repository": "IskanderAbdullin/Dark-Matter",
+      "commit": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
+      "tree_response_sha": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
+      "blob_paths": 240,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 12,
+        "text_or_report": 106,
+        "code_or_test": 55,
+        "other_unclassified": 2,
+        "data_config_or_metadata": 10,
+        "result_or_run_artifact": 43,
+        "project_control_or_evidence": 12
+      }
+    },
+    {
+      "id": "B07",
+      "role": "branch",
+      "name": "research/kinetic-equilibrium-audit-20261121",
+      "repository": "IskanderAbdullin/Dark-Matter",
+      "commit": "90c141722376dab64e4cd10422d545474817787c",
+      "tree_response_sha": "90c141722376dab64e4cd10422d545474817787c",
+      "blob_paths": 1096,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 15,
+        "text_or_report": 402,
+        "data_config_or_metadata": 13,
+        "other_unclassified": 4,
+        "code_or_test": 510,
+        "result_or_run_artifact": 152
+      }
+    },
+    {
+      "id": "B08",
+      "role": "branch",
+      "name": "research/two-mass-20261125",
+      "repository": "IskanderAbdullin/Dark-Matter",
+      "commit": "acb06cfa971a3cd26f025307a63e06b3c4feba2f",
+      "tree_response_sha": "acb06cfa971a3cd26f025307a63e06b3c4feba2f",
+      "blob_paths": 351,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 12,
+        "text_or_report": 127,
+        "code_or_test": 130,
+        "other_unclassified": 2,
+        "data_config_or_metadata": 11,
+        "result_or_run_artifact": 69
+      }
+    },
+    {
+      "id": "P1B",
+      "role": "pr_base",
+      "name": "main",
+      "repository": "IskanderAbdullin/Dark-Matter",
+      "commit": "ea6ec461997600d5f00bf244ea808607d40ef8dd",
+      "tree_response_sha": "ea6ec461997600d5f00bf244ea808607d40ef8dd",
+      "blob_paths": 181,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 7,
+        "text_or_report": 92,
+        "code_or_test": 42,
+        "other_unclassified": 2,
+        "data_config_or_metadata": 10,
+        "result_or_run_artifact": 28
+      }
+    },
+    {
+      "id": "P1H",
+      "role": "pr_head",
+      "name": "research/kinetic-equilibrium-audit-20261121",
+      "repository": "IskanderAbdullin/Dark-Matter",
+      "commit": "90c141722376dab64e4cd10422d545474817787c",
+      "tree_response_sha": "90c141722376dab64e4cd10422d545474817787c",
+      "blob_paths": 1096,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 15,
+        "text_or_report": 402,
+        "data_config_or_metadata": 13,
+        "other_unclassified": 4,
+        "code_or_test": 510,
+        "result_or_run_artifact": 152
+      }
+    },
+    {
+      "id": "P2B",
+      "role": "pr_base",
+      "name": "main",
+      "repository": "IskanderAbdullin/Dark-Matter",
+      "commit": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "tree_response_sha": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "blob_paths": 228,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 12,
+        "text_or_report": 106,
+        "code_or_test": 55,
+        "other_unclassified": 2,
+        "data_config_or_metadata": 10,
+        "result_or_run_artifact": 43
+      }
+    },
+    {
+      "id": "P2H",
+      "role": "pr_head",
+      "name": "dot/massive-shell-projection-2026-11-26",
+      "repository": "knowledgemystery-ai/Dark-Matter",
+      "commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "tree_response_sha": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "blob_paths": 7142,
+      "tree_truncated": false,
+      "type_hints": {
+        "infrastructure": 12,
+        "text_or_report": 1447,
+        "code_or_test": 2209,
+        "other_unclassified": 2,
+        "data_config_or_metadata": 13,
+        "result_or_run_artifact": 3459
+      }
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 1,
+      "state": "open",
+      "draft": true,
+      "head_source": "P1H",
+      "base_source": "P1B",
+      "scientific_status": "not_assessed",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/1"
+    },
+    {
+      "number": 2,
+      "state": "open",
+      "draft": false,
+      "head_source": "P2H",
+      "base_source": "P2B",
+      "scientific_status": "not_assessed",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/2"
+    }
+  ],
+  "missing_tree_sources": [],
+  "non_blob_non_tree_entries": [],
+  "counts": {
+    "source_refs": 12,
+    "successful_source_refs": 12,
+    "distinct_requested_commits": 10,
+    "complete_distinct_trees": 10,
+    "blob_occurrences": 12311,
+    "distinct_blob_sha": 8308,
+    "distinct_paths": 8277,
+    "distinct_path_blob_pairs": 8308,
+    "duplicate_occurrences_vs_unique_blobs": 4003,
+    "scientifically_reviewed_blobs": 0
+  },
+  "shard_schema": [
+    "blob_sha",
+    "byte_size",
+    [
+      "path",
+      [
+        "source_ids"
+      ],
+      "filename_type_hint"
+    ]
+  ],
+  "shards": [
+    {
+      "file": "source-manifest-0.jsonl",
+      "prefixes": [
+        "0",
+        "1"
+      ],
+      "records": 976
+    },
+    {
+      "file": "source-manifest-1.jsonl",
+      "prefixes": [
+        "2",
+        "3"
+      ],
+      "records": 1065
+    },
+    {
+      "file": "source-manifest-2.jsonl",
+      "prefixes": [
+        "4",
+        "5"
+      ],
+      "records": 1021
+    },
+    {
+      "file": "source-manifest-3.jsonl",
+      "prefixes": [
+        "6",
+        "7"
+      ],
+      "records": 1027
+    },
+    {
+      "file": "source-manifest-4.jsonl",
+      "prefixes": [
+        "8",
+        "9"
+      ],
+      "records": 1000
+    },
+    {
+      "file": "source-manifest-5.jsonl",
+      "prefixes": [
+        "a",
+        "b"
+      ],
+      "records": 1049
+    },
+    {
+      "file": "source-manifest-6.jsonl",
+      "prefixes": [
+        "c",
+        "d"
+      ],
+      "records": 1028
+    },
+    {
+      "file": "source-manifest-7.jsonl",
+      "prefixes": [
+        "e",
+        "f"
+      ],
+      "records": 1142
+    }
+  ],
+  "classification": "Filename hints only, not scientific status or exclusion. All records NOT_REVIEWED by default. Exact SHA dedup retains paths and source IDs."
+}

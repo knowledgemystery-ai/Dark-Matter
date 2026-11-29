@@ -1,0 +1,26 @@
+# Phase 0 — immutable tree intake (2026-11-29)
+
+**Metadata inventory, not scientific validation.** Refreshed all branches and all-state PR collection (each below requested 100-entry page). Both known PR heads match the original snapshot. Included the new continuous-scientific-audit branch, without editing that workstream, and the Paper I control branch. Both PR bases are recorded; PR #1's older base is distinct.
+
+| ID | Source | Immutable commit | Blob paths |
+|---|---|---|---:|
+| B01 | branch: archive/research-history-20261122 | [16f2228dc172](https://github.com/IskanderAbdullin/Dark-Matter/tree/16f2228dc17220e5f4a2a90652d69ed184bd6e17) | 566 |
+| B02 | branch: docs/living-research-plan-20261122 | [d1cea08159a5](https://github.com/IskanderAbdullin/Dark-Matter/tree/d1cea08159a5c1e622a2abbac5f48fcc70ae9fc4) | 538 |
+| B03 | branch: main | [f77e75a43e99](https://github.com/IskanderAbdullin/Dark-Matter/tree/f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca) | 228 |
+| B04 | branch: research/continuous-scientific-audit-20261129 | [57a788c9af45](https://github.com/IskanderAbdullin/Dark-Matter/tree/57a788c9af4508017f98c5bbc778df0097b703a5) | 243 |
+| B05 | branch: research/early-bootstrap-20261125 | [0da1f0705477](https://github.com/IskanderAbdullin/Dark-Matter/tree/0da1f070547706bf860715f222ccef92438176d7) | 402 |
+| B06 | branch: research/first-major-paper-20261129 | [5366fa1e4e17](https://github.com/IskanderAbdullin/Dark-Matter/tree/5366fa1e4e173c652b44ea06651023f7def9cbf4) | 240 |
+| B07 | branch: research/kinetic-equilibrium-audit-20261121 | [90c141722376](https://github.com/IskanderAbdullin/Dark-Matter/tree/90c141722376dab64e4cd10422d545474817787c) | 1096 |
+| B08 | branch: research/two-mass-20261125 | [acb06cfa971a](https://github.com/IskanderAbdullin/Dark-Matter/tree/acb06cfa971a3cd26f025307a63e06b3c4feba2f) | 351 |
+| P1B | pr_base: main | [ea6ec4619976](https://github.com/IskanderAbdullin/Dark-Matter/tree/ea6ec461997600d5f00bf244ea808607d40ef8dd) | 181 |
+| P1H | pr_head: research/kinetic-equilibrium-audit-20261121 | [90c141722376](https://github.com/IskanderAbdullin/Dark-Matter/tree/90c141722376dab64e4cd10422d545474817787c) | 1096 |
+| P2B | pr_base: main | [f77e75a43e99](https://github.com/IskanderAbdullin/Dark-Matter/tree/f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca) | 228 |
+| P2H | pr_head: dot/massive-shell-projection-2026-11-26 | [5c75413ce8f4](https://github.com/knowledgemystery-ai/Dark-Matter/tree/5c75413ce8f40073cf4951ae3dec48ec89d16db7) | 7142 |
+
+- 10 complete distinct recursive tree responses; 12 logical source references (repeated heads/bases retain provenance).
+- 12311 logical blob occurrences, 8308 distinct Git blob SHAs, 8308 distinct path–SHA pairs, 8277 distinct paths. **These are not counts of scientific results.** 4003 occurrences duplicate a previously counted SHA.
+- 0 unavailable/truncated tree groups; 0 non-blob/non-directory entries. Exact reverse mapping reproduced every accessible source's path count in memory. Changed versions are not automatically superseded, and deduplication by SHA is not scientific equivalence.
+- [Manifest index](source-manifest-index.json) records source and PR provenance, counts and gaps. Eight JSONL shards contain one row per unique SHA, with size, all paths, sources and filename hints. No file excluded for being generated or in an unmerged PR. All scientific reading statuses remain NOT_REVIEWED.
+
+## Open gates
+Historical commits, PR discussion/review, run and artifact availability, original/related publications, and substantive claim intake are pending. No scientific calculation was rerun, no originality or independent PASS established, no topic locked. Refresh again before selection, accounting for this intake PR as administrative (not independent scientific evidence). The separate continuous-audit workstream can contribute reviewed evidence when available; Paper I still owns its publication decision. No parallel research branches changed.
