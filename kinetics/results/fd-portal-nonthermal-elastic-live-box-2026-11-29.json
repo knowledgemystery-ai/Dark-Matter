@@ -1,0 +1,533 @@
+{
+  "scope": "Specified reciprocal elastic rate perturbation at fixed solver settings; not a physical uncertainty interval.",
+  "witness_name": "fd-portal-nonthermal-elastic-32-step-witness-2026-11-29.json",
+  "source_files": {
+    "m": "fd-portal-nonthermal-live-elastic-box-minus-2026-11-29.json.gz",
+    "o": "fd-portal-nonthermal-endpoint-profile-512-32-2026-11-29.json.gz",
+    "p": "fd-portal-nonthermal-live-elastic-box-plus-2026-11-29.json.gz"
+  },
+  "witness_sha256": "c41687cae4c8c5bb8f7d01d9ac50f0e012c6cbbd10026bae2beb24a34be541ae",
+  "predicted_frozen_warm_odd": 6.172075980653865e-16,
+  "frozen_odd_at_10p7": [
+    0.0,
+    7.651420666115506e-23,
+    6.172075980652453e-16
+  ],
+  "live_odd_at_10p7": [
+    -1.2250213999665319e-18,
+    -2.4533827794706727e-17,
+    6.156169117220992e-16
+  ],
+  "live_even_at_10p7": [
+    2.663521572420749e-22,
+    -2.283830161622424e-19,
+    -2.3250905000710338e-21
+  ],
+  "live_odd_vs_prior_finite_feedback_magnitude": [
+    -2.9155041954704543e-06,
+    -0.001086231647257237,
+    2.528654365489338
+  ],
+  "relative_terminal_retained_pressure_changes": [
+    1.7132634922522505e-06,
+    0.0,
+    -1.7156334278210455e-06
+  ],
+  "terminal_profiles_audit": {
+    "m": {
+      "raw_sha256": "3b6b28d9fc3448b4cd30d9af499c7bac3816df935ed074faa6d48a6836e420cf",
+      "radial": 512,
+      "terminal_expansion": 1.6732262724373363,
+      "reference_expansion": 1.6732262724373363,
+      "ratio_names": [
+        "rms_v",
+        "mean_v4",
+        "P_over_rho"
+      ],
+      "names": [
+        "comoving number",
+        "comoving energy",
+        "comoving pressure",
+        "number weighted v2",
+        "number weighted v4"
+      ],
+      "free": [
+        9.65874611534322e-06,
+        2.698857245061354e-07,
+        4.1507780522154016e-08,
+        3.967726155550238e-06,
+        2.089068406367621e-06
+      ],
+      "frozen_increment": [
+        5.318694169626087e-09,
+        2.571838341713931e-10,
+        6.957693552724036e-11,
+        4.118452429952396e-09,
+        3.2769734358617987e-09
+      ],
+      "finite_increment": [
+        5.318271906179746e-09,
+        2.571551808018239e-10,
+        6.956815085099254e-11,
+        4.118048442981993e-09,
+        3.2766069997334144e-09
+      ],
+      "increment_over_free": [
+        0.0005506172170455444,
+        0.0009528298737267147,
+        0.0016760267587389265,
+        0.001037886255638252,
+        0.0015684536656368434
+      ],
+      "piecewise_constant_minus_pivot_over_retained": [
+        0.0,
+        1.979711784019039e-05,
+        2.803016148544704e-05,
+        8.10036335156774e-06,
+        1.5579401815798405e-05
+      ],
+      "free_tail_bound_relative_to_free": [
+        4.0790232598837898e-25,
+        5.686781647852167e-24,
+        1.1692463972548289e-23,
+        9.929679751382313e-25,
+        1.8859243644539674e-24
+      ],
+      "finite_feedback_over_total": [
+        -4.3694188016591815e-08,
+        -1.060674617904861e-07,
+        -2.1128514751904795e-07,
+        -1.0171269306000838e-07,
+        -1.7513179042812387e-07
+      ],
+      "actual_speed_and_pressure": [
+        0.6410858555881132,
+        0.21650776831826152,
+        0.1539087342268214
+      ],
+      "free_speed_and_pressure": [
+        0.6409298078920017,
+        0.21628774391834057,
+        0.15379761414987478
+      ]
+    },
+    "o": {
+      "raw_sha256": "e4f8bbfe2d94e4da43dc57e6e88df64f83067e17c3009b264d1cbebe999b349d",
+      "radial": 512,
+      "terminal_expansion": 1.6732262724373363,
+      "reference_expansion": 1.6732262724373363,
+      "ratio_names": [
+        "rms_v",
+        "mean_v4",
+        "P_over_rho"
+      ],
+      "names": [
+        "comoving number",
+        "comoving energy",
+        "comoving pressure",
+        "number weighted v2",
+        "number weighted v4"
+      ],
+      "free": [
+        9.65874611534322e-06,
+        2.698857245061354e-07,
+        4.1507780522154016e-08,
+        3.967726155550238e-06,
+        2.089068406367621e-06
+      ],
+      "frozen_increment": [
+        5.318694169626091e-09,
+        2.5718389387553245e-10,
+        6.957682382246605e-11,
+        4.118528268272156e-09,
+        3.2768244136357072e-09
+      ],
+      "finite_increment": [
+        5.318271904950179e-09,
+        2.5715521816907364e-10,
+        6.956803166262366e-11,
+        4.118124314751965e-09,
+        3.276458047330133e-09
+      ],
+      "increment_over_free": [
+        0.0005506172169182434,
+        0.0009528300121825362,
+        0.0016760238872683881,
+        0.0010379053778677096,
+        0.001568382364762814
+      ],
+      "piecewise_constant_minus_pivot_over_retained": [
+        -3.1107120032095336e-16,
+        1.9797106771845387e-05,
+        2.8030449818615862e-05,
+        8.100857245760724e-06,
+        1.5584300201732632e-05
+      ],
+      "free_tail_bound_relative_to_free": [
+        4.0790232598837898e-25,
+        5.686781647852167e-24,
+        1.1692463972548289e-23,
+        9.929679751382313e-25,
+        1.8859243644539674e-24
+      ],
+      "finite_feedback_over_total": [
+        -4.3694315247922744e-08,
+        -1.0615014724089314e-07,
+        -2.1146514023150692e-07,
+        -1.0170426928355297e-07,
+        -1.7509843229245247e-07
+      ],
+      "actual_speed_and_pressure": [
+        0.6410858617112941,
+        0.2165077529052705,
+        0.15390873376432715
+      ],
+      "free_speed_and_pressure": [
+        0.6409298078920017,
+        0.21628774391834057,
+        0.15379761414987478
+      ]
+    },
+    "p": {
+      "raw_sha256": "c5055e8be4943f442edccb81bdaa165bb63bfae69f19f5a7fe6f9667e3e8c3f8",
+      "radial": 512,
+      "terminal_expansion": 1.6732262724373363,
+      "reference_expansion": 1.6732262724373363,
+      "ratio_names": [
+        "rms_v",
+        "mean_v4",
+        "P_over_rho"
+      ],
+      "names": [
+        "comoving number",
+        "comoving energy",
+        "comoving pressure",
+        "number weighted v2",
+        "number weighted v4"
+      ],
+      "free": [
+        9.65874611534322e-06,
+        2.698857245061354e-07,
+        4.1507780522154016e-08,
+        3.967726155550238e-06,
+        2.089068406367621e-06
+      ],
+      "frozen_increment": [
+        5.318694169626086e-09,
+        2.5718395357967167e-10,
+        6.957671211769165e-11,
+        4.1186041065919155e-09,
+        3.2766753914096153e-09
+      ],
+      "finite_increment": [
+        5.318271903721158e-09,
+        2.571552551234372e-10,
+        6.956791230938303e-11,
+        4.11820018238954e-09,
+        3.276309089313018e-09
+      ],
+      "increment_over_free": [
+        0.0005506172167909991,
+        0.0009528301491085023,
+        0.0016760210118257814,
+        0.001037924499055665,
+        0.0015683110612015418
+      ],
+      "piecewise_constant_minus_pivot_over_retained": [
+        0.0,
+        1.979709569668974e-05,
+        2.803073817350063e-05,
+        8.101351154991907e-06,
+        1.5589199080855204e-05
+      ],
+      "free_tail_bound_relative_to_free": [
+        4.0790232598837898e-25,
+        5.686781647852167e-24,
+        1.1692463972548289e-23,
+        9.929679751382313e-25,
+        1.8859243644539674e-24
+      ],
+      "finite_feedback_over_total": [
+        -4.369444242173488e-08,
+        -1.062343610900932e-07,
+        -2.1164909836646513e-07,
+        -1.0169688592971188e-07,
+        -1.7506775718710797e-07
+      ],
+      "actual_speed_and_pressure": [
+        0.6410858678341417,
+        0.21650773749169863,
+        0.15390873330145788
+      ],
+      "free_speed_and_pressure": [
+        0.6409298078920017,
+        0.21628774391834057,
+        0.15379761414987478
+      ]
+    }
+  },
+  "cases": {
+    "m": {
+      "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "segments": 32,
+      "radial": 512,
+      "original_radial": 512,
+      "q_max": 64.0,
+      "pair_orders": [
+        21,
+        52,
+        40
+      ],
+      "elastic_order": 28,
+      "interpolation": "occupation",
+      "multipliers": [
+        1
+      ],
+      "columns": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>32 endpoint kinetic"
+      ],
+      "frozen_increment": [
+        5.318694169625704e-09,
+        1.7018341267544336e-10,
+        8.290479646256165e-13
+      ],
+      "finite_increment": [
+        [
+          5.318271906179377e-09,
+          1.7016076648950827e-10,
+          8.288053394620035e-13
+        ]
+      ],
+      "relative_response_over_rate_squared": [
+        [
+          -7.939231564363073e-05,
+          -0.00013306929023849232,
+          -0.000292655158646468
+        ]
+      ],
+      "channels": "both",
+      "endpoint_visible_relative_temperature_change": [
+        -1.25745370833652e-05
+      ],
+      "energy_closure_relative_to_transferred_heat": [
+        [
+          -2.090740947854193e-05,
+          2.1022954854937936e-05
+        ]
+      ],
+      "final_and_accepted_state_checks": [
+        {
+          "min_grid_occupation": 8.298851200625996e-22,
+          "max_grid_occupation": 0.34791491678486375,
+          "number_ledger_relative": 7.127631818093505e-14
+        }
+      ],
+      "elastic_witness_sha256": "c41687cae4c8c5bb8f7d01d9ac50f0e012c6cbbd10026bae2beb24a34be541ae",
+      "witness_strength": -0.01,
+      "stop_visible_chart_temperature": 0.0098,
+      "appended_time_panels": 12,
+      "observable_terminal_redshift": 1.5850888942534611,
+      "original_end_redshift": 1.5850888942534611,
+      "frozen_at_original_checkpoint": {
+        "x": 1.5850888942534611,
+        "original_observables": [
+          5.309855583263294e-09,
+          1.6987548527290375e-10,
+          8.273138454473738e-13
+        ],
+        "visible_entropy_shift": -2.5341318360163283e-08,
+        "transferred_heat": 9.281165216148043e-10
+      },
+      "finite_at_original_checkpoint": [
+        {
+          "x": 1.5850888942534611,
+          "original_observables": [
+            5.309435409685929e-09,
+            1.6985292339447758e-10,
+            8.270719774786018e-13
+          ],
+          "visible_entropy_shift": -2.5338496759174836e-08,
+          "transferred_heat": 9.280204931479177e-10
+        }
+      ]
+    },
+    "o": {
+      "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "segments": 32,
+      "radial": 512,
+      "original_radial": 512,
+      "q_max": 64.0,
+      "pair_orders": [
+        21,
+        52,
+        40
+      ],
+      "elastic_order": 28,
+      "interpolation": "occupation",
+      "multipliers": [
+        1
+      ],
+      "columns": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>32 endpoint kinetic"
+      ],
+      "frozen_increment": [
+        5.318694169625704e-09,
+        1.7018345963628593e-10,
+        8.296676561522474e-13
+      ],
+      "finite_increment": [
+        [
+          5.318271904949808e-09,
+          1.701607890716086e-10,
+          8.294234384979277e-13
+        ]
+      ],
+      "relative_response_over_rate_squared": [
+        [
+          -7.939254682241253e-05,
+          -0.00013321250329363294,
+          -0.00029435600207960267
+        ]
+      ],
+      "channels": "both",
+      "endpoint_visible_relative_temperature_change": [
+        -1.2574595862346882e-05
+      ],
+      "energy_closure_relative_to_transferred_heat": [
+        [
+          -2.089783338022927e-05,
+          2.1012712249130766e-05
+        ]
+      ],
+      "final_and_accepted_state_checks": [
+        {
+          "min_grid_occupation": 8.301934465811139e-22,
+          "max_grid_occupation": 0.3479149167845346,
+          "number_ledger_relative": 7.571721027943568e-14
+        }
+      ],
+      "stop_visible_chart_temperature": 0.0098,
+      "appended_time_panels": 12,
+      "observable_terminal_redshift": 1.5850888942534611,
+      "original_end_redshift": 1.5850888942534611,
+      "frozen_at_original_checkpoint": {
+        "x": 1.5850888942534611,
+        "original_observables": [
+          5.309855583263294e-09,
+          1.6987548527298044e-10,
+          8.279310530454388e-13
+        ],
+        "visible_entropy_shift": -2.5341435079209603e-08,
+        "transferred_heat": 9.281165216150686e-10
+      },
+      "finite_at_original_checkpoint": [
+        {
+          "x": 1.5850888942534611,
+          "original_observables": [
+            5.309435408460641e-09,
+            1.698528990890328e-10,
+            8.276875967154144e-13
+          ],
+          "visible_entropy_shift": -2.5338611076739125e-08,
+          "transferred_heat": 9.280204159731976e-10
+        }
+      ]
+    },
+    "p": {
+      "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "segments": 32,
+      "radial": 512,
+      "original_radial": 512,
+      "q_max": 64.0,
+      "pair_orders": [
+        21,
+        52,
+        40
+      ],
+      "elastic_order": 28,
+      "interpolation": "occupation",
+      "multipliers": [
+        1
+      ],
+      "columns": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>32 endpoint kinetic"
+      ],
+      "frozen_increment": [
+        5.318694169625704e-09,
+        1.7018350659712795e-10,
+        8.302873476788791e-13
+      ],
+      "finite_increment": [
+        [
+          5.318271903720775e-09,
+          1.7016081119530318e-10,
+          8.300415328679148e-13
+        ]
+      ],
+      "relative_response_over_rate_squared": [
+        [
+          -7.939277790041528e-05,
+          -0.00013335840986342944,
+          -0.0002960599263031422
+        ]
+      ],
+      "channels": "both",
+      "endpoint_visible_relative_temperature_change": [
+        -1.2574654616903658e-05
+      ],
+      "energy_closure_relative_to_transferred_heat": [
+        [
+          -2.0888251724602565e-05,
+          2.1002469729055867e-05
+        ]
+      ],
+      "final_and_accepted_state_checks": [
+        {
+          "min_grid_occupation": 8.305017723818761e-22,
+          "max_grid_occupation": 0.34791491678420544,
+          "number_ledger_relative": 7.549516567451064e-14
+        }
+      ],
+      "elastic_witness_sha256": "c41687cae4c8c5bb8f7d01d9ac50f0e012c6cbbd10026bae2beb24a34be541ae",
+      "witness_strength": 0.01,
+      "stop_visible_chart_temperature": 0.0098,
+      "appended_time_panels": 12,
+      "observable_terminal_redshift": 1.5850888942534611,
+      "original_end_redshift": 1.5850888942534611,
+      "frozen_at_original_checkpoint": {
+        "x": 1.5850888942534611,
+        "original_observables": [
+          5.309855583263294e-09,
+          1.6987548527305678e-10,
+          8.285482606435043e-13
+        ],
+        "visible_entropy_shift": -2.5341551798255935e-08,
+        "transferred_heat": 9.281165216153343e-10
+      },
+      "finite_at_original_checkpoint": [
+        {
+          "x": 1.5850888942534611,
+          "original_observables": [
+            5.309435407235886e-09,
+            1.6985287432682199e-10,
+            8.28303211302046e-13
+          ],
+          "visible_entropy_shift": -2.533872534508808e-08,
+          "transferred_heat": 9.280203371934751e-10
+        }
+      ]
+    }
+  }
+}

@@ -20,6 +20,7 @@ from fd_portal_pair_projection_probe import event_arrays
 from fd_portal_tabulated_entropy_split_expansion import hubble
 from sm_dark_entropy_exchange_reference import StandardModel
 from fd_portal_nonthermal_extended_eos import ExtendedEOS,recover_with_safe_bracket
+from fd_portal_elastic_reciprocal_box import load_witness,elastic_factors
 
 
 def recover_visible_temperature(sm,T,entropy_shift_density):
@@ -73,7 +74,14 @@ def resolve_rates(rate_one,rates):
     return tuple(rates)
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False,elastic_witness=None,witness_strength=0.):
+    box=None
+    if elastic_witness is not None:
+        if q_max!=64. or channels=="pair":
+            raise ValueError("Box witness is for the retained elastic q<=64 calculation only")
+        box=load_witness(elastic_witness,witness_strength)
+    elif witness_strength!=0.:
+        raise ValueError("Witness strength requires a witness file")
     floor=.0085 if extend_eos else .0098
     if not floor<=stop_temperature<=.0107 or extra_panels<2:
         raise ValueError("Stop within the valid EOS interval and supply at least two appended panels")
@@ -183,6 +191,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             for E,W in elastic_rows(T,D,m,eo,ec):
                 h=actual(E)
                 keep=E<=piv[-1]
+                if box is not None:
+                    W=W*elastic_factors(mapq(E,x),box[0],box[1][flavor])
                 z=redistrib(W*h[:,:,None]*(1-h[:,None,:])*(keep[:,:,None]&keep[:,None,:]))
                 jout+=depo(E,z)
                 d_obs=np.einsum('ij,ijk->k',z,observ(E,x))
@@ -293,6 +303,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
                 endpoint_visible_relative_temperature_change=[t for _,__,t,___,____ in all_],
                 energy_closure_relative_to_transferred_heat=[e for _,e,__,___,____ in all_],
                 final_and_accepted_state_checks=[v for _,__,___,v,____ in all_] )
+    if box is not None:
+        result.update(elastic_witness_sha256=box[2],witness_strength=witness_strength)
     if export_profile:
         result.update(endpoint_profile=dict(comoving_pivots=q.tolist(),control_volume=volume.tolist(),
             reference_grid_occupation=base_occ.tolist(),dark_chart_D0=D0,fermion_mass=mchi,initial_eta=e0,
@@ -331,6 +343,8 @@ if __name__=='__main__':
     p.add_argument('--observe-at-stop',action='store_true')
     p.add_argument('--extend-eos',action='store_true')
     p.add_argument('--export-profile',action='store_true')
+    p.add_argument('--elastic-witness',type=Path)
+    p.add_argument('--witness-strength',type=float,default=0.)
     p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--pair-refine',action='store_true')
     p.add_argument('--elastic-refine',action='store_true')
