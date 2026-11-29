@@ -62,7 +62,9 @@ def q_grid(n,limit):
     return np.r_[q,new,limit]
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both"):
+    if channels not in ("both","pair","elastic"):
+        raise ValueError("Unrecognized channel selection")
     if interpolation not in ("occupation","logit"):
         raise ValueError("Unknown interpolation")
     if min(n,segments)<2:
@@ -122,22 +124,27 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             return ans
         def actual(E):
             return occupation_at_events(mapq(E,x),dark(E,x),q,profile,E.shape,interpolation)
-        events=event_arrays(portal,T,D,by_flavor=flavor_audit)
-        ea,eb,U,R=events[:4]
-        f,g=actual(ea),actual(eb)
         groups=np.zeros((6,3)) if flavor_audit else None
-        keep=(ea<=piv[-1])&(eb<=piv[-1])
-        w=(U*(1-f)*(1-g)-R*f*g)*keep
-        jout=depo(ea,w)+depo(eb,w)
-        measure=observ(ea,x)+observ(eb,x)
-        obs=w@measure
-        if flavor_audit:
-            for flavor,(UF,RF) in enumerate(events[4]):
-                contribution=(UF*(1-f)*(1-g)-RF*f*g)*keep
-                groups[flavor]=contribution@measure
-        source=abs(w@(ea+eb))
-        direct=w@(ea+eb)
-        for flavor,m in enumerate(leptons):
+        if channels!="elastic":
+            events=event_arrays(portal,T,D,by_flavor=flavor_audit)
+            ea,eb,U,R=events[:4]
+            f,g=actual(ea),actual(eb)
+            keep=(ea<=piv[-1])&(eb<=piv[-1])
+            w=(U*(1-f)*(1-g)-R*f*g)*keep
+            jout=depo(ea,w)+depo(eb,w)
+            measure=observ(ea,x)+observ(eb,x)
+            obs=w@measure
+            if flavor_audit:
+                for flavor,(UF,RF) in enumerate(events[4]):
+                    contribution=(UF*(1-f)*(1-g)-RF*f*g)*keep
+                    groups[flavor]=contribution@measure
+            source=abs(w@(ea+eb))
+            direct=w@(ea+eb)
+        else:
+            jout=np.zeros_like(q)
+            obs=np.zeros(3)
+            source=direct=0.
+        for flavor,m in enumerate(leptons if channels!="pair" else ()):
             for E,W in elastic_rows(T,D,m,eo,ec):
                 h=actual(E)
                 keep=E<=piv[-1]
@@ -209,7 +216,10 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
                     raise ArithmeticError('Accepted grid occupation outside [0,1]')
                 minimum=min(minimum,float(f.min()))
                 maximum=max(maximum,float(f.max()))
-                ndef=max(ndef,float(abs(y[:n+1].sum()/y[n+2]-1.)))
+                if channels=="elastic":
+                    ndef=max(ndef,float(max(abs(y[:n+1].sum()),abs(y[n+2]))))
+                else:
+                    ndef=max(ndef,float(abs(y[:n+1].sum()/y[n+2]-1.)))
         T,D,r,vis=bgat(end)
         if feedback:
             S=y[n+1]
@@ -221,16 +231,22 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             error=np.zeros(2)
             T1=T
         return y[n+2:n+5],error.tolist(),T1/T-1,dict(
-            min_grid_occupation=minimum,max_grid_occupation=maximum,number_ledger_relative=ndef),history
+            min_grid_occupation=minimum,max_grid_occupation=maximum,**({"elastic_number_absolute":ndef} if channels=="elastic" else {"number_ledger_relative":ndef})),history
     base,_,_,_,base_history=trajectory(1.,False)
     multipliers=(1,) if rate_one else (1,2,4)
     all_=[trajectory(x,True) for x in multipliers]
-    diff=np.stack([(z-x*base)/(x*x*base) for x,(z,_,__,___,____) in zip(multipliers,all_,strict=True)])
+    den=base.copy()
+    if channels=="elastic":
+        den[0]=1.
+    diff=np.stack([(z-x*base)/(x*x*den) for x,(z,_,__,___,____) in zip(multipliers,all_,strict=True)]).tolist()
+    if channels=="elastic":
+        for row in diff:
+            row[0]=None
     result=dict(scope='Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.',
                 eos_sha256=EOS,restart_sha256=PIN,segments=segments,radial=n,original_radial=original_n,q_max=q_max,pair_orders=list(orders),elastic_order=eo,
                 interpolation=interpolation,multipliers=list(multipliers),columns=['number','endpoint kinetic','smooth q>32 endpoint kinetic'],
                 frozen_increment=base.tolist(),finite_increment=[z.tolist() for z,_,__,___,____ in all_],
-                relative_response_over_rate_squared=diff.tolist(),
+                relative_response_over_rate_squared=diff,channels=channels,
                 endpoint_visible_relative_temperature_change=[t for _,__,t,___,____ in all_],
                 energy_closure_relative_to_transferred_heat=[e for _,e,__,___,____ in all_],
                 final_and_accepted_state_checks=[v for _,__,___,v,____ in all_] )
@@ -253,5 +269,6 @@ if __name__=='__main__':
     p.add_argument('--pair-refine',action='store_true')
     p.add_argument('--elastic-refine',action='store_true')
     p.add_argument('--flavor-audit',action='store_true')
+    p.add_argument('--channels',choices=('both','pair','elastic'),default='both')
     p.add_argument('--interpolation',choices=('occupation','logit'),default='occupation')
     print(json.dumps(run(**vars(p.parse_args())),indent=2,allow_nan=False))
