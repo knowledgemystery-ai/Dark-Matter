@@ -44,5 +44,6 @@
   },
   "next_action_file": "research-control/NEXT_ACTION.json",
   "handoff_status": "PENDING",
-  "handoff_note": "Project creation is not actual assignment or execution of another agent. Continue with a real active run; no service/schedule enabled."
+  "handoff_note": "Project creation is not actual assignment or execution of another agent. Continue with a real active run; no service/schedule enabled.",
+  "project_name": "Полный аудит"
 }

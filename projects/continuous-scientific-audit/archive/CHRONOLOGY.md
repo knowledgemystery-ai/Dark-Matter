@@ -1,3 +1,4 @@
 # Chronology
 
 - 2026-11-29 — Owner requested a separate continuous auditor-and-repair project covering all Dark-Matter research, prioritizing PRs but including main and other research, explicitly excluding the first-major-paper project. Selected a separate project branch based on current main; no research code changed in setup. Inspected two open PRs, main tree, other branches and article-project location. Initial triage, method, source snapshot and next action recorded. Scientific validation and correction work still pending. Conservative permission and scientific-risk boundaries: reversible isolated fixes, required independent gates, no assumed merge/fork authority. No actual agent launch or independent PASS asserted.
+- 2026-11-29 — По указанию владельца проект назван «Полный аудит». Канонический ID, ветка, путь, цели и область работы сохранены.

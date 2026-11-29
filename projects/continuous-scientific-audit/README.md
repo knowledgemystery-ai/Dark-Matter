@@ -1,4 +1,4 @@
-# Dark Matter — Continuous Scientific Audit & Repair
+# Полный аудит
 
 Independent long-term research-quality project (created 2026-11-29).
 
