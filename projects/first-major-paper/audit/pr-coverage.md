@@ -110,3 +110,6 @@ Round012 addendum: [PR25](https://github.com/IskanderAbdullin/Dark-Matter/pull/2
 
 ## Round014 delta
 Round014: 132 scoped ledger rows; [audit](reservoir-live-witness-ris-014.md), [machine receipt](checks/reservoir-live-witness-ris-014.json), [ref delta](source-refresh-round-014.json). 15 independently integrated ideal thermodynamic endpoints and positive convex remainders, eight archived paired response summaries, four separated-root finite-part summaries and an exact manufactured aperture/width control. PR4 round014 report screened; no duplicate local decay replay, independent acceptance, complete scientific audit or topic choice. PR1/2 PARTIAL.
+
+## Round015 delta
+136 scoped ledger rows. [Five-card raw profile audit](live-profile-conservative-reduction-015.md) extends Round014: ten states, 16/32-node integration, terminal affine negativity/fallback and nonconservative interpolation sign reversal. Exact original checkpoint odd replay for one bilinear 512 pair; seven other pairs pending. New [PR26](https://github.com/IskanderAbdullin/Dark-Matter/pull/26) and [fork PR6](https://github.com/knowledgemystery-ai/Dark-Matter/pull/6) actual patches and empty discussions screened. [Ref refresh](source-refresh-round-015.json) 26 upstream/6 fork PRs, 30 upstream/10 fork branches. No material PR complete or topic choice.

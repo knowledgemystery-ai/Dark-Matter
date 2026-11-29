@@ -2,7 +2,7 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "reservoir_thermodynamics_and_live_witness_RIS_scope_partial",
+  "phase_status": "raw_conservative_profile_and_checkpoint_readout_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
   "assignment_channel": "Direct current user continuation via Info/continue-first-major-paper.md",
   "assignment_evidence": "User-provided https://github.com/IskanderAbdullin/Info/blob/main/continue-first-major-paper.md ; read blob 894a86a026b1b1fa9599d0e91d52cb6a0e871e64. Chat ID and identity not independently verified.",
@@ -16,19 +16,21 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round014: 132 scoped ledger rows; 15 independently integrated ideal endpoints and positive convex gaps, eight archived live summaries and four RIS summaries checked, exact manufactured width/aperture control. Results commit cc2468566433c4e0915e253cf5700707769f19e7; no collision time solve or topic choice.",
-  "next_action": "Reduce actual raw alternate live profile states and reconcile conservative representations, then original Halpha aggregation, raw CLASS and outstanding delta-tree/history coverage. Do not repeat completed reservoir quadrature and summary controls.",
+  "last_verified_action": "Round015: 136 scoped ledger rows; five gzip cards, ten states at two quadratures; terminal fallback admissibility and number/energy defects; one paired readout and negative interpolation control; PR26/fork6 patch screening. Evidence 759fded2b282506b139a82548ef36f777841adfc",
+  "next_action": "Reduce seven remaining raw +/- witness pairs, distinguish original/terminal checkpoint; then original Halpha aggregation, raw CLASS and outstanding delta-tree/history coverage.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-14-20261129",
+    "run_id": "paper-i-phase0-claim-intake-15-20261129",
     "target_active_minutes": 30,
-    "start_utc_platform_minute": "2026-11-29T15:24Z",
-    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T15:28:25Z",
-    "end_of_measured_work_interval_utc": "2026-11-29T15:28:25Z",
-    "session_duration_seconds": "approximately 265 at checkpoint; start only minute precision; final write/readback additional",
+    "start_utc_platform_minute": "2026-11-29T15:35Z",
+    "first_exact_clock_utc": "2026-11-29T15:35:28.445Z",
+    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T15:40:41.231Z",
+    "end_of_measured_work_interval_utc": "2026-11-29T15:40:41.231Z",
+    "measured_interval_seconds": 312.786,
+    "session_duration_note": "Measured interval between first exact clock and checkpoint; start minute precision; write/readback additional",
     "active_seconds": null,
     "target_status": "30 minute target not demonstrated",
-    "method": "Platform start minute and UTC clock at checkpoint; exact active segments not instrumented",
-    "stop_reason": "Bounded interactive turn; no asynchronous continuation. Partial scientific work remains."
+    "method": "Platform start minute and exact UTC clock at beginning/checkpoint; active segments not instrumented",
+    "stop_reason": "Bounded synchronous turn; selected five-card audit loop completed; initial 19-card batch exceeded tool-call limit. No background continuation."
   },
   "handoff_status": "NOT_REQUIRED",
   "handoff_note": "Intermediate Paper I audit; no selected method ticket ready, no transfer or Mayak notification.",
@@ -48,16 +50,16 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_014_summary_screened; PR5_25_patch_screened; fork1_5_patch_screened; delta_trees_history_reviews_pending",
+    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_014_summary_screened; PR5_26_patch_screened; fork1_6_patch_screened; delta_trees_history_reviews_pending",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
       "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
-      "round_start_head": "558680476effe9074a4395a1fc20f724e5f87255",
+      "round_start_head": "3cbfcb2c3338936fa597eff54690ba785508d044",
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
     },
-    "latest_ref_refresh": "audit/source-refresh-round-014.json",
+    "latest_ref_refresh": "audit/source-refresh-round-015.json",
     "additional_audit_prs": [
       {
         "number": 4,
@@ -168,6 +170,11 @@
         "number": 25,
         "head": "92d30f594bea0e300e0158cb8ad99dd0ee6029d0",
         "status": "actual two-file patch and empty discussion screened; 11 independent finite-input JS scale-free ratio/guard controls, Python suite not rerun; no acceptance"
+      },
+      {
+        "number": 26,
+        "head": "87494317f236c24c773f17c01e6ea31ff1a52190",
+        "status": "actual patch/report screened; parallel findings not independently accepted"
       }
     ],
     "fork_audit_prs": [
@@ -200,6 +207,12 @@
         "number": 5,
         "head": "baf4634c80bff3756226585286b967462585be3c",
         "status": "actual two-file patch and empty discussion screened; nine finite directed-weight controls independently evaluated; no acceptance"
+      },
+      {
+        "repo": "knowledgemystery-ai/Dark-Matter",
+        "number": 6,
+        "head": "8952281f9b904bd1af807b273c236c5b6b4169a9",
+        "status": "actual two-file patch, ten complement arithmetic controls; no independent source replay"
       }
     ]
   }

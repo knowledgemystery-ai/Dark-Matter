@@ -1,12 +1,12 @@
 {
-  "id": "P0-CLAIM-INTAKE-15",
+  "id": "P0-CLAIM-INTAKE-16",
   "phase": 0,
   "status": "pending",
-  "action": "Reduce actual raw alternate live profile states and reconcile conservative representations, then original Halpha aggregation, raw CLASS and outstanding delta-tree/history coverage. Do not repeat completed reservoir quadrature and summary controls.",
+  "action": "Reduce seven remaining raw +/- witness pairs, distinguish original/terminal checkpoint; then original Halpha aggregation, raw CLASS and outstanding delta-tree/history coverage.",
   "priority": [
-    "Actual raw alternate live profile reductions and source-to-state conservative representation comparison",
-    "Original Halpha aggregation and raw CLASS; remaining PR1 continuum/chemical source evidence",
-    "Reconcile changed trees/history/discussions; keep all material PRs partial until covered"
+    "Remaining seven alternate raw witness pairs and original/terminal readout crosswalk; do not repeat five completed cards",
+    "Original Halpha aggregation and raw CLASS; remaining PR1 continuum/chemical evidence",
+    "Reconcile changed trees/history/discussions; keep material PRs partial until covered"
   ],
   "gates": {
     "all_pr_coverage": "open",
