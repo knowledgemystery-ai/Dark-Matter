@@ -1,0 +1,692 @@
+{
+  "scope": "Change only the diagnostic warm weighting, not the local state, kernel rates, quadrature, or scalar.",
+  "warm_thresholds": [
+    16,
+    24,
+    32,
+    40,
+    48
+  ],
+  "smearing_width_log_q": 0.18,
+  "total_correction_over_frozen": [
+    -0.00024588284208760966,
+    -0.000279963936662479,
+    -0.0002940538697408108,
+    -0.0002992408262239299,
+    -0.00030112054430215705
+  ],
+  "mixed_over_signed_total_correction": [
+    0.5591719742986887,
+    0.580154287159555,
+    0.5860498691639144,
+    0.5877065345680798,
+    0.5882068200877694
+  ],
+  "source_sha256": {
+    "both": "0935223732190c6c6907cad9f998b87f53c13b0fb98fb26c24b54abb0b622fc3",
+    "pair": "e26d6c0e93f562214c041e4b4e5ceec05c1b111353ede0e1ac516fda7b5de4bc",
+    "elastic": "df16edea46d5a6cb4e83ad4eb2f16407583ff5fdff910f56b198ee1b70f903ef"
+  },
+  "cases": {
+    "both": {
+      "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "segments": 32,
+      "radial": 512,
+      "original_radial": 512,
+      "q_max": 64.0,
+      "pair_orders": [
+        21,
+        52,
+        40
+      ],
+      "elastic_order": 28,
+      "interpolation": "occupation",
+      "multipliers": [
+        1
+      ],
+      "columns": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>16 endpoint kinetic",
+        "smooth q>24 endpoint kinetic",
+        "smooth q>32 endpoint kinetic",
+        "smooth q>40 endpoint kinetic",
+        "smooth q>48 endpoint kinetic"
+      ],
+      "frozen_increment": [
+        5.309855583263488e-09,
+        1.69875485272985e-10,
+        1.870661847967927e-11,
+        3.4854831740081055e-12,
+        8.279310530453743e-13,
+        2.513368888431797e-13,
+        9.268940158013937e-14
+      ],
+      "finite_increment": [
+        [
+          5.3094354084608214e-09,
+          1.6985289908903812e-10,
+          1.8702018843161638e-11,
+          3.4845073644175393e-12,
+          8.276875967153477e-13,
+          2.512616785849017e-13,
+          9.266149089708452e-14
+        ]
+      ],
+      "relative_response_over_rate_squared": [
+        [
+          -7.913111685953713e-05,
+          -0.00013295728874931779,
+          -0.00024588284208760966,
+          -0.000279963936662479,
+          -0.0002940538697408108,
+          -0.0002992408262239299,
+          -0.00030112054430215705
+        ]
+      ],
+      "channels": "both",
+      "endpoint_visible_relative_temperature_change": [
+        -1.2537933909206878e-05
+      ],
+      "energy_closure_relative_to_transferred_heat": [
+        [
+          -2.090319133517591e-05,
+          2.1023253835149113e-05
+        ]
+      ],
+      "final_and_accepted_state_checks": [
+        {
+          "min_grid_occupation": 8.301934465811139e-22,
+          "max_grid_occupation": 0.3479149167845346,
+          "number_ledger_relative": 3.9745984281580604e-14
+        }
+      ],
+      "warm_thresholds": [
+        16.0,
+        24.0,
+        32.0,
+        40.0,
+        48.0
+      ],
+      "warm_width": 0.18
+    },
+    "pair": {
+      "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "segments": 32,
+      "radial": 512,
+      "original_radial": 512,
+      "q_max": 64.0,
+      "pair_orders": [
+        21,
+        52,
+        40
+      ],
+      "elastic_order": 28,
+      "interpolation": "occupation",
+      "multipliers": [
+        1
+      ],
+      "columns": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>16 endpoint kinetic",
+        "smooth q>24 endpoint kinetic",
+        "smooth q>32 endpoint kinetic",
+        "smooth q>40 endpoint kinetic",
+        "smooth q>48 endpoint kinetic"
+      ],
+      "frozen_increment": [
+        5.309855583263488e-09,
+        1.5475942719312393e-10,
+        1.6738706944881852e-11,
+        3.1534479786792033e-12,
+        7.522951057846806e-13,
+        2.2871789261767855e-13,
+        8.439203805017396e-14
+      ],
+      "finite_increment": [
+        [
+          5.309460630568131e-09,
+          1.5474712762655533e-10,
+          1.673694176121672e-11,
+          3.153078507935991e-12,
+          7.522029364576782e-13,
+          2.2868939211645765e-13,
+          8.438145566973858e-14
+        ]
+      ],
+      "relative_response_over_rate_squared": [
+        [
+          -7.438106162463105e-05,
+          -7.947539475735256e-05,
+          -0.00010545519859717743,
+          -0.00011716405208213486,
+          -0.00012251751512626995,
+          -0.00012460984531956974,
+          -0.00012539548374323749
+        ]
+      ],
+      "channels": "pair",
+      "endpoint_visible_relative_temperature_change": [
+        -1.1675410646505568e-05
+      ],
+      "energy_closure_relative_to_transferred_heat": [
+        [
+          -2.0607995571793107e-05,
+          2.0611264196829063e-05
+        ]
+      ],
+      "final_and_accepted_state_checks": [
+        {
+          "min_grid_occupation": 7.993691245175913e-22,
+          "max_grid_occupation": 0.34791491681723435,
+          "number_ledger_relative": 4.39648317751562e-14
+        }
+      ],
+      "warm_thresholds": [
+        16.0,
+        24.0,
+        32.0,
+        40.0,
+        48.0
+      ],
+      "warm_width": 0.18
+    },
+    "elastic": {
+      "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "segments": 32,
+      "radial": 512,
+      "original_radial": 512,
+      "q_max": 64.0,
+      "pair_orders": [
+        21,
+        52,
+        40
+      ],
+      "elastic_order": 28,
+      "interpolation": "occupation",
+      "multipliers": [
+        1
+      ],
+      "columns": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>16 endpoint kinetic",
+        "smooth q>24 endpoint kinetic",
+        "smooth q>32 endpoint kinetic",
+        "smooth q>40 endpoint kinetic",
+        "smooth q>48 endpoint kinetic"
+      ],
+      "frozen_increment": [
+        -5.663008559774842e-27,
+        1.5116058079861035e-11,
+        1.9679115347974264e-12,
+        3.3203519532890444e-13,
+        7.563594726069275e-14,
+        2.2618996225501273e-14,
+        8.297363529965429e-15
+      ],
+      "finite_increment": [
+        [
+          4.109707022044059e-27,
+          1.5114398267526342e-11,
+          1.9676490697775474e-12,
+          3.3199497659896893e-13,
+          7.562733780802777e-14,
+          2.261648802870072e-14,
+          8.296452481472128e-15
+        ]
+      ],
+      "relative_response_over_rate_squared": [
+        [
+          null,
+          -0.00010980457510309383,
+          -0.0001333723672217712,
+          -0.00012112791204460064,
+          -0.00011382752483164164,
+          -0.00011088895261079523,
+          -0.00010979975627327576
+        ]
+      ],
+      "channels": "elastic",
+      "endpoint_visible_relative_temperature_change": [
+        -8.629711018004471e-07
+      ],
+      "energy_closure_relative_to_transferred_heat": [
+        [
+          -2.491773775236717e-05,
+          2.662791423076573e-05
+        ]
+      ],
+      "final_and_accepted_state_checks": [
+        {
+          "min_grid_occupation": 2.0436214361124376e-23,
+          "max_grid_occupation": 0.34791488987936015,
+          "elastic_number_absolute": 1.0339757656912846e-25
+        }
+      ],
+      "warm_thresholds": [
+        16.0,
+        24.0,
+        32.0,
+        40.0,
+        48.0
+      ],
+      "warm_width": 0.18
+    }
+  },
+  "q32_width_controls": {
+    ".12": {
+      "mixed_over_signed_total": 0.6069999600751671,
+      "total_correction_over_frozen": -0.00035971065054446786,
+      "source_sha256": {
+        "both": "4ffbb442904a0e2b1dd0aba8b1eef8b6dab84da18614c820a8ae57bbbc760da0",
+        "pair": "3d7d5ce93e5870ba058c04984147b84e3d5b7763a92d9ee38809001580b67635",
+        "elastic": "37c3a74dac279e80530ed1c799be6504e81ec13272aae041a412991adb6f4e18"
+      },
+      "cases": {
+        "both": {
+          "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+          "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+          "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+          "segments": 32,
+          "radial": 512,
+          "original_radial": 512,
+          "q_max": 64.0,
+          "pair_orders": [
+            21,
+            52,
+            40
+          ],
+          "elastic_order": 28,
+          "interpolation": "occupation",
+          "multipliers": [
+            1
+          ],
+          "columns": [
+            "number",
+            "endpoint kinetic",
+            "smooth q>32 endpoint kinetic"
+          ],
+          "frozen_increment": [
+            5.309855583263294e-09,
+            1.6987548527298044e-10,
+            1.8470955478277226e-13
+          ],
+          "finite_increment": [
+            [
+              5.309435408460641e-09,
+              1.698528990890328e-10,
+              1.8464311278865957e-13
+            ]
+          ],
+          "relative_response_over_rate_squared": [
+            [
+              -7.91311168570475e-05,
+              -0.00013295728875388637,
+              -0.00035971065054446786
+            ]
+          ],
+          "channels": "both",
+          "endpoint_visible_relative_temperature_change": [
+            -1.2537933909206878e-05
+          ],
+          "energy_closure_relative_to_transferred_heat": [
+            [
+              -2.090319133517591e-05,
+              2.1023253835149113e-05
+            ]
+          ],
+          "final_and_accepted_state_checks": [
+            {
+              "min_grid_occupation": 8.301934465811139e-22,
+              "max_grid_occupation": 0.3479149167845346,
+              "number_ledger_relative": 7.571721027943568e-14
+            }
+          ],
+          "warm_thresholds": [
+            32.0
+          ],
+          "warm_width": 0.12
+        },
+        "pair": {
+          "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+          "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+          "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+          "segments": 32,
+          "radial": 512,
+          "original_radial": 512,
+          "q_max": 64.0,
+          "pair_orders": [
+            21,
+            52,
+            40
+          ],
+          "elastic_order": 28,
+          "interpolation": "occupation",
+          "multipliers": [
+            1
+          ],
+          "columns": [
+            "number",
+            "endpoint kinetic",
+            "smooth q>32 endpoint kinetic"
+          ],
+          "frozen_increment": [
+            5.309855583263294e-09,
+            1.5475942719311928e-10,
+            1.7115341881101642e-13
+          ],
+          "finite_increment": [
+            [
+              5.309460630567984e-09,
+              1.5474712762655065e-10,
+              1.7112826459863497e-13
+            ]
+          ],
+          "relative_response_over_rate_squared": [
+            [
+              -7.438106161590996e-05,
+              -7.947539475752198e-05,
+              -0.0001469687988483987
+            ]
+          ],
+          "channels": "pair",
+          "endpoint_visible_relative_temperature_change": [
+            -1.1675410646505568e-05
+          ],
+          "energy_closure_relative_to_transferred_heat": [
+            [
+              -2.0607995571793107e-05,
+              2.0611264196829063e-05
+            ]
+          ],
+          "final_and_accepted_state_checks": [
+            {
+              "min_grid_occupation": 7.993691245175913e-22,
+              "max_grid_occupation": 0.34791491681723435,
+              "number_ledger_relative": 6.683542608243442e-14
+            }
+          ],
+          "warm_thresholds": [
+            32.0
+          ],
+          "warm_width": 0.12
+        },
+        "elastic": {
+          "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+          "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+          "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+          "segments": 32,
+          "radial": 512,
+          "original_radial": 512,
+          "q_max": 64.0,
+          "pair_orders": [
+            21,
+            52,
+            40
+          ],
+          "elastic_order": 28,
+          "interpolation": "occupation",
+          "multipliers": [
+            1
+          ],
+          "columns": [
+            "number",
+            "endpoint kinetic",
+            "smooth q>32 endpoint kinetic"
+          ],
+          "frozen_increment": [
+            -5.663008559774842e-27,
+            1.5116058079861035e-11,
+            1.3556135971755898e-14
+          ],
+          "finite_increment": [
+            [
+              4.109707022044059e-27,
+              1.5114398267526342e-11,
+              1.3555178477798377e-14
+            ]
+          ],
+          "relative_response_over_rate_squared": [
+            [
+              null,
+              -0.00010980457510309383,
+              -7.063177586265118e-05
+            ]
+          ],
+          "channels": "elastic",
+          "endpoint_visible_relative_temperature_change": [
+            -8.629711018004471e-07
+          ],
+          "energy_closure_relative_to_transferred_heat": [
+            [
+              -2.491773775236717e-05,
+              2.662791423076573e-05
+            ]
+          ],
+          "final_and_accepted_state_checks": [
+            {
+              "min_grid_occupation": 2.0436214361124376e-23,
+              "max_grid_occupation": 0.34791488987936015,
+              "elastic_number_absolute": 1.0339757656912846e-25
+            }
+          ],
+          "warm_thresholds": [
+            32.0
+          ],
+          "warm_width": 0.12
+        }
+      }
+    },
+    ".26": {
+      "mixed_over_signed_total": 0.5582490594019472,
+      "total_correction_over_frozen": -0.0002469785685272002,
+      "source_sha256": {
+        "both": "17a2f990cd871ae910aba89b11191e4a47b8fc809e6e61c8d93cee5040f00cd7",
+        "pair": "8e560ce0aa9599248fc47b8d4a1172781884ddf1a1da1e7997ed43563fece6ed",
+        "elastic": "11936c5c6bb225163db88d61d898b90a9901bc2f44cc162fcce2c0b86fa174b3"
+      },
+      "cases": {
+        "both": {
+          "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+          "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+          "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+          "segments": 32,
+          "radial": 512,
+          "original_radial": 512,
+          "q_max": 64.0,
+          "pair_orders": [
+            21,
+            52,
+            40
+          ],
+          "elastic_order": 28,
+          "interpolation": "occupation",
+          "multipliers": [
+            1
+          ],
+          "columns": [
+            "number",
+            "endpoint kinetic",
+            "smooth q>32 endpoint kinetic"
+          ],
+          "frozen_increment": [
+            5.309855583263294e-09,
+            1.6987548527298044e-10,
+            2.854230313476688e-12
+          ],
+          "finite_increment": [
+            [
+              5.309435408460641e-09,
+              1.698528990890328e-10,
+              2.8535253797596187e-12
+            ]
+          ],
+          "relative_response_over_rate_squared": [
+            [
+              -7.91311168570475e-05,
+              -0.00013295728875388637,
+              -0.0002469785685272002
+            ]
+          ],
+          "channels": "both",
+          "endpoint_visible_relative_temperature_change": [
+            -1.2537933909206878e-05
+          ],
+          "energy_closure_relative_to_transferred_heat": [
+            [
+              -2.090319133517591e-05,
+              2.1023253835149113e-05
+            ]
+          ],
+          "final_and_accepted_state_checks": [
+            {
+              "min_grid_occupation": 8.301934465811139e-22,
+              "max_grid_occupation": 0.3479149167845346,
+              "number_ledger_relative": 7.571721027943568e-14
+            }
+          ],
+          "warm_thresholds": [
+            32.0
+          ],
+          "warm_width": 0.26
+        },
+        "pair": {
+          "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+          "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+          "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+          "segments": 32,
+          "radial": 512,
+          "original_radial": 512,
+          "q_max": 64.0,
+          "pair_orders": [
+            21,
+            52,
+            40
+          ],
+          "elastic_order": 28,
+          "interpolation": "occupation",
+          "multipliers": [
+            1
+          ],
+          "columns": [
+            "number",
+            "endpoint kinetic",
+            "smooth q>32 endpoint kinetic"
+          ],
+          "frozen_increment": [
+            5.309855583263294e-09,
+            1.5475942719311928e-10,
+            2.5595051639440626e-12
+          ],
+          "finite_increment": [
+            [
+              5.309460630567984e-09,
+              1.5474712762655065e-10,
+              2.559231259385997e-12
+            ]
+          ],
+          "relative_response_over_rate_squared": [
+            [
+              -7.438106161590996e-05,
+              -7.947539475752198e-05,
+              -0.00010701465342753492
+            ]
+          ],
+          "channels": "pair",
+          "endpoint_visible_relative_temperature_change": [
+            -1.1675410646505568e-05
+          ],
+          "energy_closure_relative_to_transferred_heat": [
+            [
+              -2.0607995571793107e-05,
+              2.0611264196829063e-05
+            ]
+          ],
+          "final_and_accepted_state_checks": [
+            {
+              "min_grid_occupation": 7.993691245175913e-22,
+              "max_grid_occupation": 0.34791491681723435,
+              "number_ledger_relative": 6.683542608243442e-14
+            }
+          ],
+          "warm_thresholds": [
+            32.0
+          ],
+          "warm_width": 0.26
+        },
+        "elastic": {
+          "scope": "Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.",
+          "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+          "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+          "segments": 32,
+          "radial": 512,
+          "original_radial": 512,
+          "q_max": 64.0,
+          "pair_orders": [
+            21,
+            52,
+            40
+          ],
+          "elastic_order": 28,
+          "interpolation": "occupation",
+          "multipliers": [
+            1
+          ],
+          "columns": [
+            "number",
+            "endpoint kinetic",
+            "smooth q>32 endpoint kinetic"
+          ],
+          "frozen_increment": [
+            -5.663008559774842e-27,
+            1.5116058079861035e-11,
+            2.9472514953262556e-13
+          ],
+          "finite_increment": [
+            [
+              4.109707022044059e-27,
+              1.5114398267526342e-11,
+              2.946876489581163e-13
+            ]
+          ],
+          "relative_response_over_rate_squared": [
+            [
+              null,
+              -0.00010980457510309383,
+              -0.0001272391398179082
+            ]
+          ],
+          "channels": "elastic",
+          "endpoint_visible_relative_temperature_change": [
+            -8.629711018004471e-07
+          ],
+          "energy_closure_relative_to_transferred_heat": [
+            [
+              -2.491773775236717e-05,
+              2.662791423076573e-05
+            ]
+          ],
+          "final_and_accepted_state_checks": [
+            {
+              "min_grid_occupation": 2.0436214361124376e-23,
+              "max_grid_occupation": 0.34791488987936015,
+              "elastic_number_absolute": 1.0339757656912846e-25
+            }
+          ],
+          "warm_thresholds": [
+            32.0
+          ],
+          "warm_width": 0.26
+        }
+      }
+    }
+  }
+}

@@ -72,7 +72,12 @@ def resolve_rates(rate_one,rates):
     return tuple(rates)
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18):
+    thresholds=(32.,) if warm_thresholds is None else tuple(warm_thresholds)
+    if not thresholds or any(not 0<t<=q_max for t in thresholds):
+        raise ValueError("Require warm thresholds inside or at the edge of the retained support")
+    if list(thresholds)!=sorted(set(thresholds)) or not 0<warm_width<=1:
+        raise ValueError("Require unique increasing thresholds and 0 < warm width <= 1")
     if channels not in ("both","pair","elastic"):
         raise ValueError("Unrecognized channel selection")
     if interpolation not in ("occupation","logit"):
@@ -100,7 +105,10 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
     original_n=n
     q=q_grid(n,q_max)
     n=len(q)-1
-    budget_size=18 if flavor_audit else 0
+    nobs=2+len(thresholds)
+    end_obs=n+2+nobs
+    budget_size=6*nobs if flavor_audit else 0
+    columns=["number","endpoint kinetic",*[f"smooth q>{t:g} endpoint kinetic" for t in thresholds]]
     edge=np.r_[0.,(q[:-1]+q[1:])/2,q_max]
     volume=2*D0**3/(3*np.pi**2)*np.diff(edge**3)
     base_occ=expit(e0-np.hypot(mchi,D0*q)/D0)
@@ -117,7 +125,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         qq=mapq(E,x)
         p=D0*qq*np.exp(-end)
         K=p*p/(np.hypot(mchi,p)+mchi)
-        return np.stack((np.ones_like(E),K,K*expit(np.log(np.maximum(qq,1e-200)/32)/.18)),axis=-1)
+        return np.stack((np.ones_like(E),K,*(K*expit(np.log(np.maximum(qq,1e-200)/t)/warm_width)
+            for t in thresholds)),axis=-1)
 
     @lru_cache(maxsize=256)
     def bgat(x):
@@ -134,7 +143,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             return ans
         def actual(E):
             return occupation_at_events(mapq(E,x),dark(E,x),q,profile,E.shape,interpolation)
-        groups=np.zeros((6,3)) if flavor_audit else None
+        groups=np.zeros((6,nobs)) if flavor_audit else None
         if channels!="elastic":
             events=event_arrays(portal,T,D,by_flavor=flavor_audit)
             ea,eb,U,R=events[:4]
@@ -152,7 +161,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             direct=w@(ea+eb)
         else:
             jout=np.zeros_like(q)
-            obs=np.zeros(3)
+            obs=np.zeros(nobs)
             source=direct=0.
         for flavor,m in enumerate(leptons if channels!="pair" else ()):
             for E,W in elastic_rows(T,D,m,eo,ec):
@@ -208,7 +217,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         return np.r_[lam*j,-lam*Q/T,lam*o,lam*np.asarray(audit),Ws,Wd,lam*Q]
 
     def trajectory(lam,feedback):
-        y=np.zeros(n+8+budget_size)
+        y=np.zeros(end_obs+budget_size+3)
         history=[]
         minimum=1.; maximum=0.; ndef=0.
         x=np.linspace(0,end,segments+1)
@@ -218,8 +227,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             y2=.75*y+.25*(y1+h*rhs(b,y1,lam,feedback))
             y=y/3+2*(y2+h*rhs((a+b)/2,y2,lam,feedback))/3
             if flavor_audit and step in (segments//2,segments):
-                history.append(dict(x=b,total=y[n+2:n+5].tolist(),
-                       groups=y[n+5:-3].reshape(6,3).tolist()))
+                history.append(dict(x=b,total=y[n+2:end_obs].tolist(),
+                       groups=y[end_obs:-3].reshape(6,nobs).tolist()))
             if feedback:
                 f=base_occ+y[:n+1]/volume
                 if np.any((f<0.)|(f>1.)):
@@ -240,7 +249,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         else:
             error=np.zeros(2)
             T1=T
-        return y[n+2:n+5],error.tolist(),T1/T-1,dict(
+        return y[n+2:end_obs],error.tolist(),T1/T-1,dict(
             min_grid_occupation=minimum,max_grid_occupation=maximum,**({"elastic_number_absolute":ndef} if channels=="elastic" else {"number_ledger_relative":ndef})),history
     base,_,_,_,base_history=trajectory(1.,False)
     multipliers=resolve_rates(rate_one,rates)
@@ -254,12 +263,14 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             row[0]=None
     result=dict(scope='Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.',
                 eos_sha256=EOS,restart_sha256=PIN,segments=segments,radial=n,original_radial=original_n,q_max=q_max,pair_orders=list(orders),elastic_order=eo,
-                interpolation=interpolation,multipliers=list(multipliers),columns=['number','endpoint kinetic','smooth q>32 endpoint kinetic'],
+                interpolation=interpolation,multipliers=list(multipliers),columns=columns,
                 frozen_increment=base.tolist(),finite_increment=[z.tolist() for z,_,__,___,____ in all_],
                 relative_response_over_rate_squared=diff,channels=channels,
                 endpoint_visible_relative_temperature_change=[t for _,__,t,___,____ in all_],
                 energy_closure_relative_to_transferred_heat=[e for _,e,__,___,____ in all_],
                 final_and_accepted_state_checks=[v for _,__,___,v,____ in all_] )
+    if warm_thresholds is not None or warm_width!=.18:
+        result.update(warm_thresholds=list(thresholds),warm_width=warm_width)
     if flavor_audit:
         result.update(flavor_labels=['pair_e','pair_mu','pair_tau','elastic_e','elastic_mu','elastic_tau'],
                       frozen_flavor_history=base_history,
@@ -276,6 +287,8 @@ if __name__=='__main__':
     p.add_argument('--fine',action='store_true')
     p.add_argument('--rate-one',action='store_true')
     p.add_argument('--rates',type=float,nargs='+')
+    p.add_argument('--warm-thresholds',type=float,nargs='+')
+    p.add_argument('--warm-width',type=float,default=.18)
     p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--pair-refine',action='store_true')
     p.add_argument('--elastic-refine',action='store_true')
