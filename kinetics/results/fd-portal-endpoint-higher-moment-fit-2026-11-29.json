@@ -1,0 +1,317 @@
+{
+  "scope": "Test pressure and speed as independent constraints on the retained FD tail.",
+  "rows": [
+    {
+      "radial": 512,
+      "input_sha256": "758d275058506841f2552cc02da871bcdd43a8febc35bd5f864ce2cc684d91e8",
+      "state_order": [
+        "free",
+        "frozen",
+        "live"
+      ],
+      "actual_warm_increment": [
+        0.0,
+        8.297974970776261e-13,
+        8.295532432770195e-13
+      ],
+      "rows": {
+        "N_K": {
+          "states": [
+            {
+              "condition_raw_force_matrix": 161.50711770582743,
+              "orthonormality_residual": 1.0374276528995364e-15,
+              "maximum_relative_moment_residual": 3.45044237304723e-16,
+              "relative_entropy_per_particle": 0.020510728015467418,
+              "entropy_gap": 1.9811867810263903e-07,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 161.28399822652312,
+              "orthonormality_residual": 8.918298475287595e-16,
+              "maximum_relative_moment_residual": 1.4022868777400815e-15,
+              "relative_entropy_per_particle": 0.020783343075291155,
+              "entropy_gap": 2.0086248106181282e-07,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 161.2840329550525,
+              "orthonormality_residual": 6.976973335565239e-16,
+              "maximum_relative_moment_residual": 5.165510204246728e-16,
+              "relative_entropy_per_particle": 0.020783283884703917,
+              "entropy_gap": 2.0086190023352957e-07,
+              "monotone_on_retained_grid": true
+            }
+          ],
+          "fits_warm_increment": [
+            0.0,
+            4.978745361954865e-14,
+            4.9779946941969026e-14
+          ],
+          "live_over_actual": 0.06000813973714476,
+          "feedback_over_actual": 0.03073310450433335
+        },
+        "N_K_pressure": {
+          "states": [
+            {
+              "condition_raw_force_matrix": 2384.4925452122047,
+              "orthonormality_residual": 3.4424414324972517e-15,
+              "maximum_relative_moment_residual": 6.376783220727086e-16,
+              "relative_entropy_per_particle": 0.0018787721295634296,
+              "entropy_gap": 1.8147568942790627e-08,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 2380.8304414041468,
+              "orthonormality_residual": 1.611772541540977e-14,
+              "maximum_relative_moment_residual": 1.4022868777400815e-15,
+              "relative_entropy_per_particle": 0.00183435524004981,
+              "entropy_gap": 1.7728290552044735e-08,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 2380.831012784513,
+              "orthonormality_residual": 1.2025111415651295e-14,
+              "maximum_relative_moment_residual": 1.2052857143242364e-15,
+              "relative_entropy_per_particle": 0.0018343656642033164,
+              "entropy_gap": 1.7728390523163395e-08,
+              "monotone_on_retained_grid": true
+            }
+          ],
+          "fits_warm_increment": [
+            0.0,
+            3.4190219066230874e-13,
+            3.418361116144305e-13
+          ],
+          "live_over_actual": 0.4120725395082066,
+          "feedback_over_actual": 0.2705343692263082
+        },
+        "N_K_speed": {
+          "states": [
+            {
+              "condition_raw_force_matrix": 479.9789782661989,
+              "orthonormality_residual": 5.861124930261605e-15,
+              "maximum_relative_moment_residual": 1.0522942652938675e-15,
+              "relative_entropy_per_particle": 0.000947774948654636,
+              "entropy_gap": 9.154814973240997e-09,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 479.0347347765048,
+              "orthonormality_residual": 3.3200596021465207e-15,
+              "maximum_relative_moment_residual": 1.7528585971751018e-15,
+              "relative_entropy_per_particle": 0.0009227178896620115,
+              "entropy_gap": 8.917689708586371e-09,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 479.03488184528794,
+              "orthonormality_residual": 2.7242773058718063e-15,
+              "maximum_relative_moment_residual": 8.609183673744547e-16,
+              "relative_entropy_per_particle": 0.0009227226190074966,
+              "entropy_gap": 8.917735026498798e-09,
+              "monotone_on_retained_grid": true
+            }
+          ],
+          "fits_warm_increment": [
+            0.0,
+            2.460155801998863e-13,
+            2.459701330521628e-13
+          ],
+          "live_over_actual": 0.2965091572428751,
+          "feedback_over_actual": 0.18606526330664308
+        },
+        "N_K_pressure_speed": {
+          "states": [
+            {
+              "condition_raw_force_matrix": 24870.744511024594,
+              "orthonormality_residual": 2.5274158798964647e-14,
+              "maximum_relative_moment_residual": 2.1347109389860906e-16,
+              "relative_entropy_per_particle": 0.00035559200780792077,
+              "entropy_gap": 3.434759530117398e-09,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 24821.986968386995,
+              "orthonormality_residual": 1.4002061467572858e-13,
+              "maximum_relative_moment_residual": 4.2440750575151114e-16,
+              "relative_entropy_per_particle": 0.00038205192060009394,
+              "entropy_gap": 3.692375014358815e-09,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 24821.99457639477,
+              "orthonormality_residual": 8.89267408741592e-14,
+              "maximum_relative_moment_residual": 6.366113932424264e-16,
+              "relative_entropy_per_particle": 0.0003820434567958453,
+              "entropy_gap": 3.6922930544696047e-09,
+              "monotone_on_retained_grid": true
+            }
+          ],
+          "fits_warm_increment": [
+            0.0,
+            3.106972935320814e-13,
+            3.106299538029337e-13
+          ],
+          "live_over_actual": 0.37445451069040364,
+          "feedback_over_actual": 0.27569572706940426
+        }
+      }
+    },
+    {
+      "radial": 1024,
+      "input_sha256": "9c7f451f25ead5151f7378b9c8109e9c1e2b6fc2859044acad40df67c076103f",
+      "state_order": [
+        "free",
+        "frozen",
+        "live"
+      ],
+      "actual_warm_increment": [
+        0.0,
+        8.297001319348243e-13,
+        8.29456261816531e-13
+      ],
+      "rows": {
+        "N_K": {
+          "states": [
+            {
+              "condition_raw_force_matrix": 161.5067887099269,
+              "orthonormality_residual": 4.2604154910988617e-16,
+              "maximum_relative_moment_residual": 8.626389307705505e-16,
+              "relative_entropy_per_particle": 0.020510106962657006,
+              "entropy_gap": 1.9810460671984268e-07,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 161.28366204135656,
+              "orthonormality_residual": 1.155973575173158e-15,
+              "maximum_relative_moment_residual": 5.165678212255383e-16,
+              "relative_entropy_per_particle": 0.020782724458633203,
+              "entropy_gap": 2.0084832262227723e-07,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 161.2836967387913,
+              "orthonormality_residual": 4.546906764124563e-16,
+              "maximum_relative_moment_residual": 2.4541020851376403e-15,
+              "relative_entropy_per_particle": 0.020782665334308167,
+              "entropy_gap": 2.008477424577043e-07,
+              "monotone_on_retained_grid": true
+            }
+          ],
+          "fits_warm_increment": [
+            0.0,
+            4.978806571701945e-14,
+            4.978056565569081e-14
+          ],
+          "live_over_actual": 0.0600159019194937,
+          "feedback_over_actual": 0.03075432685696394
+        },
+        "N_K_pressure": {
+          "states": [
+            {
+              "condition_raw_force_matrix": 2384.496387453925,
+              "orthonormality_residual": 2.173676612325737e-14,
+              "maximum_relative_moment_residual": 1.0351667169246607e-15,
+              "relative_entropy_per_particle": 0.0018786466163902824,
+              "entropy_gap": 1.8145617171485628e-08,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 2380.834154293503,
+              "orthonormality_residual": 1.8818790070431763e-14,
+              "maximum_relative_moment_residual": 3.5058599684474524e-16,
+              "relative_entropy_per_particle": 0.0018342308894528812,
+              "entropy_gap": 1.772636682934247e-08,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 2380.8347251625582,
+              "orthonormality_residual": 8.775746390356717e-15,
+              "maximum_relative_moment_residual": 1.40234404865008e-15,
+              "relative_entropy_per_particle": 0.0018342413031569008,
+              "entropy_gap": 1.772646669485028e-08,
+              "monotone_on_retained_grid": true
+            }
+          ],
+          "fits_warm_increment": [
+            0.0,
+            3.4189559893771357e-13,
+            3.4182958999386486e-13
+          ],
+          "live_over_actual": 0.4121128572171474,
+          "feedback_over_actual": 0.2706725379502866
+        },
+        "N_K_speed": {
+          "states": [
+            {
+              "condition_raw_force_matrix": 479.9785009478573,
+              "orthonormality_residual": 3.068760618848433e-15,
+              "maximum_relative_moment_residual": 1.3802222892328808e-15,
+              "relative_entropy_per_particle": 0.000947694212195189,
+              "entropy_gap": 9.153662120451004e-09,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 479.0342260825039,
+              "orthonormality_residual": 4.512004402490176e-15,
+              "maximum_relative_moment_residual": 1.7529299842237262e-16,
+              "relative_entropy_per_particle": 0.0009226375682901594,
+              "entropy_gap": 8.91655029957353e-09,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 479.03437301960327,
+              "orthonormality_residual": 5.741296399443425e-15,
+              "maximum_relative_moment_residual": 2.80468809730016e-15,
+              "relative_entropy_per_particle": 0.0009226422937474056,
+              "entropy_gap": 8.91659557786961e-09,
+              "monotone_on_retained_grid": true
+            }
+          ],
+          "fits_warm_increment": [
+            0.0,
+            2.460127451092874e-13,
+            2.4596734497248337e-13
+          ],
+          "live_over_actual": 0.29654046427211056,
+          "feedback_over_actual": 0.18616523058155368
+        },
+        "N_K_pressure_speed": {
+          "states": [
+            {
+              "condition_raw_force_matrix": 24870.826568132125,
+              "orthonormality_residual": 3.4348332219388375e-13,
+              "maximum_relative_moment_residual": 4.2513294811447934e-16,
+              "relative_entropy_per_particle": 0.0003555565608349294,
+              "entropy_gap": 3.4342771965403777e-09,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 24822.06720631344,
+              "orthonormality_residual": 1.6971470690591806e-13,
+              "maximum_relative_moment_residual": 7.0117199368949e-16,
+              "relative_entropy_per_particle": 0.00038201407999146264,
+              "entropy_gap": 3.691858945803019e-09,
+              "monotone_on_retained_grid": true
+            },
+            {
+              "condition_raw_force_matrix": 24822.074807526024,
+              "orthonormality_residual": 1.873487665132556e-14,
+              "maximum_relative_moment_residual": 4.265139155271827e-16,
+              "relative_entropy_per_particle": 0.00038200562768467473,
+              "entropy_gap": 3.691777099733136e-09,
+              "monotone_on_retained_grid": true
+            }
+          ],
+          "fits_warm_increment": [
+            0.0,
+            3.1069211052017104e-13,
+            3.106248437550981e-13
+          ],
+          "live_over_actual": 0.37449213183926244,
+          "feedback_over_actual": 0.27583028844896457
+        }
+      }
+    }
+  ]
+}
