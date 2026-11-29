@@ -1,0 +1,50 @@
+{
+  "scope": "Ref snapshot at start and later observed before checkpoint; pinned evidence, not review of every path.",
+  "start_utc": "2026-11-29T09:43:28.691Z",
+  "latest_observed_utc": "2026-11-29T09:49:42.670Z",
+  "start_pr_heads": {
+    "1": "90c141722376dab64e4cd10422d545474817787c",
+    "2": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+    "3": "32d689bb84867c8f2ee9f3116916c0d7ca3ed1aa",
+    "4": "dfd0a4a79582821643f9d1aebc9e1afacaa1cafd",
+    "5": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102",
+    "6": "d21a6c412c133e1b17bd6afa9f08787965313efd",
+    "7": "faa8a13f58ad0d612474fd7549c2bceed0642102"
+  },
+  "latest_changes": {
+    "3": "f673233f1f26d60a6ce5376f769b2dfb9f8788a6",
+    "4": "91167fdd9365a54a1eec51aaa5bb190b70d8d5e3"
+  },
+  "upstream_branches_at_start": 12,
+  "pr4_delta": {
+    "from": "e36314042ac057d34b9d80be600313eff9fc2157",
+    "to": "dfd0a4a79582821643f9d1aebc9e1afacaa1cafd",
+    "commits": 5,
+    "changed_files": 15,
+    "scope": "Control, round003 receipts/spec/result, round004 intent/repair-scope/replay/probe. Round003 result read; later round004 material pending."
+  },
+  "pr7_delta": {
+    "from": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+    "to": "faa8a13f58ad0d612474fd7549c2bceed0642102",
+    "commits": 1,
+    "files": [
+      {
+        "path": "kinetics/TWO-MASS-AREA-2026-11-25.md",
+        "additions": 11,
+        "deletions": 0
+      }
+    ]
+  },
+  "all_prs_seen": 7,
+  "older_branches": [
+    {
+      "sha": "acb06cfa971a3cd26f025307a63e06b3c4feba2f",
+      "files": 351
+    },
+    {
+      "sha": "0da1f070547706bf860715f222ccef92438176d7",
+      "files": 402
+    }
+  ],
+  "review_status": "PARTIAL"
+}

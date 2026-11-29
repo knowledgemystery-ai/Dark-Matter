@@ -30,3 +30,7 @@ See [arithmetic receipt](checks/critical-prior-art-coefficients.json). Independe
 The repository's [draft critical-core paper](https://github.com/IskanderAbdullin/Dark-Matter/blob/f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca/papers/01-critical-core-asymptotics.md) cannot claim standalone novelty for the ideal cusp or these two coefficients. [HF regularization](https://github.com/IskanderAbdullin/Dark-Matter/blob/f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca/continuation-02/06-critical-mean-field-regularization.md) instead concerns positive b=2gn0/(kT), central analytic rounding x=1-xi^2/(6b)+..., and a crossover scale O(b); this is a possible distinct direction but not yet novelty-checked, and its domain/physical relevance and other regularizations must be assessed.
 
 Candidate A must exclude already-published ideal-cusp and minimum-radius claims as independent contributions. E may test exact mathematical/numerical limitations; B tests O4; C tests O3; D tests O2. No candidate ranked or selected; all-PR and independent review gates remain open.
+
+## Round 006 primary-text access update
+
+Both 2019 and 2025 original journal PDFs now accessible as extracted full text, superseding the earlier retrieval failures above. [Equation and priority crosswalk](published-2019-2025-crosswalk.md). Page screenshots timed out; visual verification and further adverse literature remain pending. No candidate selection.

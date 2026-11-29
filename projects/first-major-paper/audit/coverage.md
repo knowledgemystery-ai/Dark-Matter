@@ -40,3 +40,7 @@ See [exact ref delta](source-refresh-2026-11-29.json), [document index](pr-docum
 ## Round 005
 
 [Ref delta](source-refresh-round-005.json), [observational evidence](observational-sparc-audit.md) and [scalar transfer audit](scalar-count-transfer-audit.md) record further partial coverage; original material PRs remain partial. No final topic lock.
+
+## Round 006
+
+[Ref refresh](source-refresh-round-006.json), [production audit](production-spectrum-bridge-audit.md), [older branch intake](older-branch-science-audit.md), [related primary texts](published-2019-2025-crosswalk.md). Both substantive PRs remain PARTIAL, historic branch audits partial; selection and independent review gates open. PR7 proposed doc-only correction, PR4 advanced again after start.

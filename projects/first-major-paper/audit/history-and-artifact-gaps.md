@@ -17,3 +17,7 @@ PR1 original small-F ratio not reproduced to all digits (direct normalized defic
 ## Round 005
 
 Exact SPARC source algorithm replay with pinned full mirror text, official origin display checked but bytewise origin hash missing. Official original 2001 angular signed data and separate hybrid release located, original full fit not reproduced; exact Fig4 score aggregation unresolved. Versioned 2021 PDF URL failed, unversioned returned v2 and Table I/Fig4 inspected. Metadata parsing first attempt used wrong fixed-width positions, discarded before commit; corrected whitespace parse matches 175 and all archived counts. PR2 thermal shape replay in JS; no standalone Node wrapper run or real CLASS/production solver. Other historic primary/artifact gaps remain.
+
+## Round 006
+
+2019/2025 original full extracted PDFs retrieved; screenshots timed out, not visually verified. Original Halpha folding/distance and score aggregation unresolved. SPARC mirror hashes match earlier official-download report after line-ending reconciliation, not fresh origin bytes. Earlier two-state SPARC raw JSON e725794312d5fe9c11f3ecf122390b5842fff1be (1,812,713 bytes): empty file/range reads and raw URL HTTP 400, report accessible. Low-reheat EOS prefix transcribed, full raw EOS hash not verified; retained stream moments replayed, no collision/CLASS solver. Early-pole exact-rational receipt replay not raw angular reintegration. PR4 later advanced head pending. No global HOLD or method/risk PASS.

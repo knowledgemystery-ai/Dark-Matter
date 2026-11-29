@@ -1,24 +1,25 @@
 {
   "phase": 0,
-  "id": "P0-CLAIM-INTAKE-06",
+  "id": "P0-CLAIM-INTAKE-07",
   "status": "pending",
-  "action": "Trace remaining PR2 actual early-pole scalar production and anchor channel/rate dependencies, including retained source spectra and negative controls, distinguish original source count vs imposed transfer. Audit untouched two-mass/bootstrap and relevant history/PR material. Reconcile parallel audit changes. Recover exact original H-alpha folding/weighting and prior-art gaps as independent tasks; no final topic ranking before all-PR gate.",
+  "action": "Continue claim-family and dependency audit across remaining PR1/PR2 and historical branches; resolve actual source channels and negative/superseded runs, wider SPARC raw artifact, original Halpha protocol and adverse literature; reconcile latest PR4 advances. Prioritize substantive missing evidence, not duplicate parallel tests. No topic ranking before all-PR gate.",
   "outputs": [
-    "actual source/anchor dependency crosswalk with pinned spectrum/receipts and conditional claims",
-    "remaining branch and PR claim-family coverage, prior art and original Halpha protocol gaps",
-    "updated ledger, ref delta, checkpoint"
+    "Remaining claim-family and historic run evidence coverage; pinned dependency/source map",
+    "Raw artifact recovery or explicit access record, original Halpha protocol and adverse literature crosswalk",
+    "Ref refresh, ledger, checkpoint"
   ],
-  "acceptance": "Full accessible material evidence across branches and PRs before topic selection, no new primary fit or physical solver before applicable method/risk gate. Exact pilot replay does not establish global mass. Thermal and imposed transfer controls not physical source bridge.",
+  "acceptance": "Full accessible material evidence across branches and PRs before topic selection; distinguish conditional, failed, superseded and actual physical evidence. No new main fit/solver before risk and methodology gate.",
   "parallel_next": [
-    "PR2 early-pole scalar cold-band and real production count/rate evidence",
-    "Two-mass and early-bootstrap branch scientific contribution and supersession",
-    "Original Halpha data folding/distance/score aggregation and literature crosswalk, 2019/2025 primary texts",
-    "Reconcile parallel audit, avoid duplicate shell/geometry tests"
+    "PR1 remaining kernel/cosmology and historical run receipts",
+    "PR2 production rates and omitted/reverse channel and live pole convergence",
+    "Two-mass/bootstrap historic runs and wider SPARC artifact",
+    "Original Halpha protocol, visual primary and adverse literature",
+    "Latest parallel audit delta without duplicate work"
   ],
   "blocked_by": [
-    "Independent risk/methodology review pending for selected-paper main experiments",
-    "Raw full original Halpha fit inputs/aggregation not recovered; official SPARC bytewise comparison still open",
-    "No actual viable matched primordial scalar spectrum demonstrated; independent scientific PR coverage incomplete",
-    "Previous missing source artifacts, normalization and singular-domain limits remain"
+    "Risk and independent methodology review pending",
+    "Raw large SPARC result unavailable; original Halpha exact folding/score aggregation unresolved",
+    "No converged viable matched primordial scalar spectrum demonstrated",
+    "Substantive all-PR/historic coverage incomplete"
   ]
 }
