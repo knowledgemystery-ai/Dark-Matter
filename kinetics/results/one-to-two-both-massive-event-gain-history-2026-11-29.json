@@ -1,0 +1,164 @@
+{
+  "scope": "Frozen-state event decomposition at three snapshots, not an all-time monotonicity theorem or physical model.",
+  "exact_flow_sha256": "086632d423b42cb5f9f70b6466de938e02d199c0258db34a0cce8d85285b063b",
+  "cases": [
+    {
+      "scalar_over_M": 0.001,
+      "early_sha256": "fd5d8ccb7ff7e5132fa8f7b4a1416fcd43425d0a88fd07933dd72b94d2f2136f",
+      "terminal_sha256": "fb860c331d89e3e8694d93545cac2541038f560a6cac1a667c08b5e7b03c1eb5",
+      "snapshots": [
+        {
+          "tGamma": 0.0,
+          "event_count": 45860,
+          "initial_or_snapshot_positive_gain_events": 25093,
+          "positive_event_geometry_weight_fraction": 0.037954417240437084,
+          "minimum_donor_change_vs_seed": 0.0,
+          "min_and_max_gain_coefficient": [
+            -0.044434914272016124,
+            0.0021669422112096937
+          ],
+          "relative_event_decomposition_residual": 3.400437147445491e-16,
+          "all": {
+            "spontaneous": 0.013700369773602183,
+            "stimulated_forward_minus_inverse": 0.0,
+            "net": 0.013700369773602186,
+            "cancelled_fraction": -0.0
+          },
+          "cold_q003": {
+            "spontaneous": 0.00011712862583773474,
+            "stimulated_forward_minus_inverse": 0.0,
+            "net": 0.00011712862583773474,
+            "cancelled_fraction": -0.0
+          }
+        },
+        {
+          "tGamma": 0.01,
+          "event_count": 45860,
+          "initial_or_snapshot_positive_gain_events": 3868,
+          "positive_event_geometry_weight_fraction": 5.6888740246553557e-05,
+          "minimum_donor_change_vs_seed": 0.0,
+          "min_and_max_gain_coefficient": [
+            -0.04659266139582979,
+            0.000481323749574214
+          ],
+          "relative_event_decomposition_residual": 5.251927801861649e-16,
+          "all": {
+            "spontaneous": 0.013675095337456625,
+            "stimulated_forward_minus_inverse": -0.009921643694086471,
+            "net": 0.0037534516435531566,
+            "cancelled_fraction": 0.725526473436035
+          },
+          "cold_q003": {
+            "spontaneous": 0.00011690153595742378,
+            "stimulated_forward_minus_inverse": -0.00856688928433396,
+            "net": -0.00844998774819353,
+            "cancelled_fraction": 73.2829488866089
+          }
+        },
+        {
+          "tGamma": 0.02,
+          "event_count": 45860,
+          "initial_or_snapshot_positive_gain_events": 3024,
+          "positive_event_geometry_weight_fraction": 4.0629751309899446e-05,
+          "minimum_donor_change_vs_seed": 0.0,
+          "min_and_max_gain_coefficient": [
+            -0.0466704374237025,
+            9.968119085423943e-05
+          ],
+          "relative_event_decomposition_residual": 4.807293048161486e-16,
+          "all": {
+            "spontaneous": 0.013673409908919206,
+            "stimulated_forward_minus_inverse": -0.008440279738810055,
+            "net": 0.005233130169930804,
+            "cancelled_fraction": 0.6172768749735525
+          },
+          "cold_q003": {
+            "spontaneous": 0.0001168766777998448,
+            "stimulated_forward_minus_inverse": -0.006169367818744763,
+            "net": -0.006052491141123264,
+            "cancelled_fraction": 52.78527705339136
+          }
+        }
+      ]
+    },
+    {
+      "scalar_over_M": 0.05,
+      "early_sha256": "ef517dfeca9a7b5d2766ac735980bd0b09c3cc665e6ae67b43622b0e25d5f98e",
+      "terminal_sha256": "80a41e33e9bb26bd58bb2559d80a26dfb9a5f2ab6cf9a39f3c00b1146da123e2",
+      "snapshots": [
+        {
+          "tGamma": 0.0,
+          "event_count": 21012,
+          "initial_or_snapshot_positive_gain_events": 0,
+          "positive_event_geometry_weight_fraction": 0.0,
+          "minimum_donor_change_vs_seed": 0.0,
+          "min_and_max_gain_coefficient": [
+            -0.041445743146885844,
+            -1.653104962115113e-12
+          ],
+          "relative_event_decomposition_residual": 3.5462543570131237e-16,
+          "all": {
+            "spontaneous": 0.013698254493937936,
+            "stimulated_forward_minus_inverse": 0.0,
+            "net": 0.013698254493937936,
+            "cancelled_fraction": -0.0
+          },
+          "cold_q003": {
+            "spontaneous": 3.2719683929938795e-06,
+            "stimulated_forward_minus_inverse": 0.0,
+            "net": 3.2719683929938795e-06,
+            "cancelled_fraction": -0.0
+          }
+        },
+        {
+          "tGamma": 0.01,
+          "event_count": 21012,
+          "initial_or_snapshot_positive_gain_events": 0,
+          "positive_event_geometry_weight_fraction": 0.0,
+          "minimum_donor_change_vs_seed": 0.0,
+          "min_and_max_gain_coefficient": [
+            -0.0415741964764606,
+            -1.6531397080956443e-12
+          ],
+          "relative_event_decomposition_residual": 6.039248311471334e-16,
+          "all": {
+            "spontaneous": 0.013695572689362315,
+            "stimulated_forward_minus_inverse": -0.0008029806070847835,
+            "net": 0.01289259208227753,
+            "cancelled_fraction": 0.058630670312054795
+          },
+          "cold_q003": {
+            "spontaneous": 3.2643413076393932e-06,
+            "stimulated_forward_minus_inverse": -1.5897020693190697e-06,
+            "net": 1.6746392383203265e-06,
+            "cancelled_fraction": 0.4869901519178648
+          }
+        },
+        {
+          "tGamma": 0.02,
+          "event_count": 21012,
+          "initial_or_snapshot_positive_gain_events": 0,
+          "positive_event_geometry_weight_fraction": 0.0,
+          "minimum_donor_change_vs_seed": 0.0,
+          "min_and_max_gain_coefficient": [
+            -0.04169465662491165,
+            -1.653174408545145e-12
+          ],
+          "relative_event_decomposition_residual": 5.099318858968623e-16,
+          "all": {
+            "spontaneous": 0.013693371280720533,
+            "stimulated_forward_minus_inverse": -0.0015539400144516564,
+            "net": 0.012139431266268878,
+            "cancelled_fraction": 0.11348118608596505
+          },
+          "cold_q003": {
+            "spontaneous": 3.2600472200585904e-06,
+            "stimulated_forward_minus_inverse": -2.904207977300539e-06,
+            "net": 3.5583924275805133e-07,
+            "cancelled_fraction": 0.8908484390751689
+          }
+        }
+      ]
+    }
+  ]
+}
