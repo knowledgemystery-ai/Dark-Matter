@@ -1,0 +1,151 @@
+{
+  "scope": "Sharp nonnegative support-only CDF bounds at tGamma=.02. The two-moment constraints are intentionally not added because these archived scalar shell totals do not encode a within-shell distribution.",
+  "exact_receiving_receipt": "f56068612c53e1f2b30df7ca89a58f78e01c63f25bb49970cf7d35b0220f261a",
+  "cases": [
+    {
+      "receiving_shells": 150,
+      "cdf": [
+        {
+          "q": 0.001,
+          "lower": 0.513253342891892,
+          "upper": 0.7019564685905877,
+          "fractional_shell_estimate": 0.5325767141265905
+        },
+        {
+          "q": 0.003,
+          "lower": 0.9550629954224981,
+          "upper": 0.9551296639644629,
+          "fractional_shell_estimate": 0.9550699274202313
+        },
+        {
+          "q": 0.01,
+          "lower": 0.9554713899523397,
+          "upper": 0.9555072805620918,
+          "fractional_shell_estimate": 0.9554769518031813
+        },
+        {
+          "q": 0.1,
+          "lower": 0.9585854350532323,
+          "upper": 0.9589480866019574,
+          "fractional_shell_estimate": 0.9586610349817154
+        }
+      ]
+    },
+    {
+      "receiving_shells": 180,
+      "cdf": [
+        {
+          "q": 0.001,
+          "lower": 0.5036581622829803,
+          "upper": 0.6693013779630104,
+          "fractional_shell_estimate": 0.5555262707119362
+        },
+        {
+          "q": 0.003,
+          "lower": 0.9652468694118722,
+          "upper": 0.9652985240142524,
+          "fractional_shell_estimate": 0.9652733088602057
+        },
+        {
+          "q": 0.01,
+          "lower": 0.9655901891596268,
+          "upper": 0.9656134129797126,
+          "fractional_shell_estimate": 0.9655904175051563
+        },
+        {
+          "q": 0.1,
+          "lower": 0.9679016780962643,
+          "upper": 0.9681259107839537,
+          "fractional_shell_estimate": 0.9680483413652705
+        }
+      ]
+    },
+    {
+      "receiving_shells": 240,
+      "cdf": [
+        {
+          "q": 0.001,
+          "lower": 0.47710629962274487,
+          "upper": 0.6082672460291618,
+          "fractional_shell_estimate": 0.5783313966525027
+        },
+        {
+          "q": 0.003,
+          "lower": 0.9706273592627891,
+          "upper": 0.9706584375826066,
+          "fractional_shell_estimate": 0.9706388089760362
+        },
+        {
+          "q": 0.01,
+          "lower": 0.9708942067784726,
+          "upper": 0.9709082317890618,
+          "fractional_shell_estimate": 0.9709034773278509
+        },
+        {
+          "q": 0.1,
+          "lower": 0.9729011786759925,
+          "upper": 0.9730446188395839,
+          "fractional_shell_estimate": 0.9729804178500469
+        }
+      ]
+    }
+  ],
+  "pair_order_certified_without_subshell_assumption": [
+    {
+      "receivers": [
+        150,
+        180
+      ],
+      "cuts": [
+        {
+          "q": 0.001,
+          "increase_has_disjoint_bounds": false,
+          "decrease_has_disjoint_bounds": false
+        },
+        {
+          "q": 0.003,
+          "increase_has_disjoint_bounds": true,
+          "decrease_has_disjoint_bounds": false
+        },
+        {
+          "q": 0.01,
+          "increase_has_disjoint_bounds": true,
+          "decrease_has_disjoint_bounds": false
+        },
+        {
+          "q": 0.1,
+          "increase_has_disjoint_bounds": true,
+          "decrease_has_disjoint_bounds": false
+        }
+      ]
+    },
+    {
+      "receivers": [
+        180,
+        240
+      ],
+      "cuts": [
+        {
+          "q": 0.001,
+          "increase_has_disjoint_bounds": false,
+          "decrease_has_disjoint_bounds": false
+        },
+        {
+          "q": 0.003,
+          "increase_has_disjoint_bounds": true,
+          "decrease_has_disjoint_bounds": false
+        },
+        {
+          "q": 0.01,
+          "increase_has_disjoint_bounds": true,
+          "decrease_has_disjoint_bounds": false
+        },
+        {
+          "q": 0.1,
+          "increase_has_disjoint_bounds": true,
+          "decrease_has_disjoint_bounds": false
+        }
+      ]
+    }
+  ]
+}
