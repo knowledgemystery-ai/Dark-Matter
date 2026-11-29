@@ -1,0 +1,297 @@
+{
+  "scope": "Initial fixed-fermion local gain and spontaneous total only, no time integration. Exact threshold rows are formal per-width limits only.",
+  "cases": {
+    "0.001": {
+      "cases": [
+        {
+          "gap_to_threshold": 0.05,
+          "r": 0.949,
+          "scalar_over_M": 0.001,
+          "rest_scalar_momentum_over_T": 0.004968993861940263,
+          "q_of_max_gain_over_T": 1.417481978517773e-12,
+          "gain_per_prescribed_width": 1338953.4567459486,
+          "kinematic_bound_excludes_positive_gain": false,
+          "scalar_fixed_coupling_width_ratio": 0.37750440167932553,
+          "pseudoscalar_fixed_coupling_width_ratio": 0.0002583876808208941,
+          "scalar_fixed_coupling_gain_per_reference_width": 505460.82356534404,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 345.969078415705,
+          "number_slope_per_width": 0.01383615708879044,
+          "cold_q001_fraction": 0.0046562914515696965,
+          "independently_integrated_cold_source": 6.442517997510447e-05,
+          "number_check_relative_errors": [
+            9.170442183403793e-14,
+            1.312283615106935e-13
+          ]
+        },
+        {
+          "gap_to_threshold": 0.005,
+          "r": 0.994,
+          "scalar_over_M": 0.001,
+          "rest_scalar_momentum_over_T": 0.0005898330802015093,
+          "q_of_max_gain_over_T": 4.898493509743426e-12,
+          "gain_per_prescribed_width": 5435731.315035003,
+          "kinematic_bound_excludes_positive_gain": false,
+          "scalar_fixed_coupling_width_ratio": 0.04690393942078016,
+          "pseudoscalar_fixed_coupling_width_ratio": 4.1288315614105723e-07,
+          "scalar_fixed_coupling_gain_per_reference_width": 254957.21230803945,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 2.2443219012864315,
+          "number_slope_per_width": 0.013955888620156825,
+          "cold_q001_fraction": 0.04891894618665904,
+          "independently_integrated_cold_source": 0.000682707364396458,
+          "number_check_relative_errors": [
+            1.5543122344752192e-15,
+            4.3298697960381105e-14
+          ]
+        },
+        {
+          "gap_to_threshold": 1e-05,
+          "r": 0.99899,
+          "scalar_over_M": 0.001,
+          "rest_scalar_momentum_over_T": 1.4170285495007678e-05,
+          "q_of_max_gain_over_T": 2.6270095207459307e-12,
+          "gain_per_prescribed_width": 916820.3254843805,
+          "kinematic_bound_excludes_positive_gain": false,
+          "scalar_fixed_coupling_width_ratio": 0.0011324778862290723,
+          "pseudoscalar_fixed_coupling_width_ratio": 5.6964547689675285e-12,
+          "scalar_fixed_coupling_gain_per_reference_width": 1038.2787442564013,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 5.22262551539186e-06,
+          "number_slope_per_width": 0.013968889885710822,
+          "cold_q001_fraction": 0.15610246004854617,
+          "independently_integrated_cold_source": 0.002180578075306714,
+          "number_check_relative_errors": [
+            2.220446049250313e-16,
+            4.440892098500626e-16
+          ]
+        },
+        {
+          "gap_to_threshold": 1e-08,
+          "r": 0.99899999,
+          "scalar_over_M": 0.001,
+          "rest_scalar_momentum_over_T": 4.4699104800990144e-07,
+          "q_of_max_gain_over_T": 5.95865233742946e-11,
+          "gain_per_prescribed_width": 906811.3297238672,
+          "kinematic_bound_excludes_positive_gain": false,
+          "scalar_fixed_coupling_width_ratio": 3.5723524199537276e-05,
+          "pseudoscalar_fixed_coupling_width_ratio": 1.7879731410033659e-16,
+          "scalar_fixed_coupling_gain_per_reference_width": 32.39449648180515,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 1.6213543015038217e-10,
+          "number_slope_per_width": 0.013968915858031377,
+          "cold_q001_fraction": 0.15654203297589137,
+          "independently_integrated_cold_source": 0.0021867224868853986,
+          "number_check_relative_errors": [
+            4.440892098500626e-16,
+            4.440892098500626e-16
+          ]
+        }
+      ],
+      "threshold_limit": {
+        "r": 0.999,
+        "peak_q_over_T": 3.5211574598498453e-10,
+        "gain_per_width": 906801.309922863,
+        "zero_q_gain": 906801.3099222671,
+        "cold_q001_fraction": 0.156542472740361
+      }
+    },
+    "0.01": {
+      "cases": [
+        {
+          "gap_to_threshold": 0.05,
+          "r": 0.94,
+          "scalar_over_M": 0.01,
+          "rest_scalar_momentum_over_T": 0.005738521150958669,
+          "q_of_max_gain_over_T": 0.0,
+          "gain_per_prescribed_width": 4479.517097665476,
+          "kinematic_bound_excludes_positive_gain": false,
+          "scalar_fixed_coupling_width_ratio": 0.43193848703265897,
+          "pseudoscalar_fixed_coupling_width_ratio": 0.0004016964805671076,
+          "scalar_fixed_coupling_gain_per_reference_width": 1934.8758378025534,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 1.7994062527724062,
+          "number_slope_per_width": 0.013811610520552128,
+          "cold_q001_fraction": 0.000851006456876819,
+          "independently_integrated_cold_source": 1.1753769732857786e-05,
+          "number_check_relative_errors": [
+            1.0325074129013956e-14,
+            7.771561172376096e-16
+          ]
+        },
+        {
+          "gap_to_threshold": 0.005,
+          "r": 0.985,
+          "scalar_over_M": 0.01,
+          "rest_scalar_momentum_over_T": 0.0011096346527123243,
+          "q_of_max_gain_over_T": 0.0,
+          "gain_per_prescribed_width": 495.95638881405625,
+          "kinematic_bound_excludes_positive_gain": false,
+          "scalar_fixed_coupling_width_ratio": 0.08744198472036291,
+          "pseudoscalar_fixed_coupling_width_ratio": 2.7740866317808193e-06,
+          "scalar_fixed_coupling_gain_per_reference_width": 43.367410972645075,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 0.0013758259881553637,
+          "number_slope_per_width": 0.013932227587647984,
+          "cold_q001_fraction": 0.0009600024477106988,
+          "independently_integrated_cold_source": 1.3374972586204603e-05,
+          "number_check_relative_errors": [
+            9.992007221626409e-16,
+            3.552713678800501e-15
+          ]
+        },
+        {
+          "gap_to_threshold": 1e-05,
+          "r": 0.98999,
+          "scalar_over_M": 0.01,
+          "rest_scalar_momentum_over_T": 4.450809016459845e-05,
+          "q_of_max_gain_over_T": 1.3193702632524351e-08,
+          "gain_per_prescribed_width": 0.9974941621799636,
+          "kinematic_bound_excludes_positive_gain": false,
+          "scalar_fixed_coupling_width_ratio": 0.0035250053126854425,
+          "pseudoscalar_fixed_coupling_width_ratio": 1.7812137683807003e-10,
+          "scalar_fixed_coupling_gain_per_reference_width": 0.003516172221057086,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 1.7767503355543224e-10,
+          "number_slope_per_width": 0.013945330170953577,
+          "cold_q001_fraction": 0.0009640370048866885,
+          "independently_integrated_cold_source": 1.3443814330162052e-05,
+          "number_check_relative_errors": [
+            4.440892098500626e-16,
+            2.220446049250313e-16
+          ]
+        },
+        {
+          "gap_to_threshold": 1e-08,
+          "r": 0.9899999899999999,
+          "scalar_over_M": 0.01,
+          "rest_scalar_momentum_over_T": 1.4071250726570085e-06,
+          "q_of_max_gain_over_T": 7.180377506234225e-11,
+          "gain_per_prescribed_width": 0.0009975042940106374,
+          "kinematic_bound_excludes_positive_gain": false,
+          "scalar_fixed_coupling_width_ratio": 0.00011144430463436348,
+          "pseudoscalar_fixed_coupling_width_ratio": 5.62850313818782e-15,
+          "scalar_fixed_coupling_gain_per_reference_width": 1.1116617241580716e-07,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 5.614456049194698e-18,
+          "number_slope_per_width": 0.013945356346642995,
+          "cold_q001_fraction": 0.0009640430575496877,
+          "independently_integrated_cold_source": 1.3443923971037654e-05,
+          "number_check_relative_errors": [
+            2.220446049250313e-16,
+            0.0
+          ]
+        }
+      ],
+      "threshold_limit": {
+        "r": 0.99,
+        "peak_q_over_T": null,
+        "gain_per_width": 0.0,
+        "zero_q_gain": 0.0,
+        "cold_q001_fraction": 0.0009640430636043016
+      }
+    },
+    "0.05": {
+      "cases": [
+        {
+          "gap_to_threshold": 0.05,
+          "r": 0.8999999999999999,
+          "scalar_over_M": 0.05,
+          "rest_scalar_momentum_over_T": 0.008224392074797991,
+          "q_of_max_gain_over_T": null,
+          "gain_per_prescribed_width": 0.0,
+          "kinematic_bound_excludes_positive_gain": true,
+          "scalar_fixed_coupling_width_ratio": 0.593389888196675,
+          "pseudoscalar_fixed_coupling_width_ratio": 0.0012336588112197015,
+          "scalar_fixed_coupling_gain_per_reference_width": 0.0,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 0.0,
+          "number_slope_per_width": 0.013698823515223784,
+          "cold_q001_fraction": 9.639840156038238e-06,
+          "independently_integrated_cold_source": 1.320544690125346e-07,
+          "number_check_relative_errors": [
+            3.774758283725532e-15,
+            7.771561172376096e-15
+          ]
+        },
+        {
+          "gap_to_threshold": 0.005,
+          "r": 0.945,
+          "scalar_over_M": 0.05,
+          "rest_scalar_momentum_over_T": 0.002227541034975563,
+          "q_of_max_gain_over_T": null,
+          "gain_per_prescribed_width": 0.0,
+          "kinematic_bound_excludes_positive_gain": true,
+          "scalar_fixed_coupling_width_ratio": 0.16842549142501975,
+          "pseudoscalar_fixed_coupling_width_ratio": 2.3389180867243633e-05,
+          "scalar_fixed_coupling_gain_per_reference_width": 0.0,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 0.0,
+          "number_slope_per_width": 0.013823367616448366,
+          "cold_q001_fraction": 9.610348765750488e-06,
+          "independently_integrated_cold_source": 1.3284738391125036e-07,
+          "number_check_relative_errors": [
+            4.218847493575595e-15,
+            3.3306690738754696e-16
+          ]
+        },
+        {
+          "gap_to_threshold": 1e-05,
+          "r": 0.94999,
+          "scalar_over_M": 0.05,
+          "rest_scalar_momentum_over_T": 9.747231653397814e-05,
+          "q_of_max_gain_over_T": null,
+          "gain_per_prescribed_width": 0.0,
+          "kinematic_bound_excludes_positive_gain": true,
+          "scalar_fixed_coupling_width_ratio": 0.0074078200283703875,
+          "pseudoscalar_fixed_coupling_width_ratio": 1.949641275311265e-09,
+          "scalar_fixed_coupling_gain_per_reference_width": 0.0,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 0.0,
+          "number_slope_per_width": 0.013836922193794258,
+          "cold_q001_fraction": 9.605304775834075e-06,
+          "independently_integrated_cold_source": 1.3290785483089743e-07,
+          "number_check_relative_errors": [
+            6.994405055138486e-15,
+            0.0
+          ]
+        },
+        {
+          "gap_to_threshold": 1e-08,
+          "r": 0.9499999899999999,
+          "scalar_over_M": 0.05,
+          "rest_scalar_momentum_over_T": 3.0822071397782455e-06,
+          "q_of_max_gain_over_T": null,
+          "gain_per_prescribed_width": 0.0,
+          "kinematic_bound_excludes_positive_gain": true,
+          "scalar_fixed_coupling_width_ratio": 0.00023424774021902503,
+          "pseudoscalar_fixed_coupling_width_ratio": 6.164414952679116e-14,
+          "scalar_fixed_coupling_gain_per_reference_width": 0.0,
+          "pseudoscalar_fixed_coupling_gain_per_reference_width": 0.0,
+          "number_slope_per_width": 0.01383694927723192,
+          "cold_q001_fraction": 9.605294300576429e-06,
+          "independently_integrated_cold_source": 1.3290797002996147e-07,
+          "number_check_relative_errors": [
+            4.3298697960381105e-15,
+            2.220446049250313e-16
+          ]
+        }
+      ],
+      "threshold_limit": {
+        "r": 0.95,
+        "peak_q_over_T": null,
+        "gain_per_width": 0.0,
+        "zero_q_gain": -32.245769301539426,
+        "cold_q001_fraction": 9.605294290089934e-06
+      }
+    }
+  },
+  "tiny_scalar_ratio_anchor": {
+    "r": 0.9,
+    "scalar_over_M": 1e-09,
+    "rest_scalar_momentum_over_T": 0.009500000000000001,
+    "q_of_max_gain_over_T": 0.00016588456463337243,
+    "gain_per_prescribed_width": 158372.77649744405,
+    "kinematic_bound_excludes_positive_gain": false,
+    "scalar_fixed_coupling_width_ratio": 0.6859000000000001,
+    "pseudoscalar_fixed_coupling_width_ratio": 0.0018999999999999991,
+    "scalar_fixed_coupling_gain_per_reference_width": 108627.88739959689,
+    "pseudoscalar_fixed_coupling_gain_per_reference_width": 300.9082753451436,
+    "number_slope_per_width": 0.013700939627293678,
+    "cold_q001_fraction": 0.0018234860404227568,
+    "independently_integrated_cold_source": 2.4983472151045367e-05,
+    "number_check_relative_errors": [
+      1.5210055437364645e-14,
+      1.3722356584366935e-13
+    ]
+  }
+}
