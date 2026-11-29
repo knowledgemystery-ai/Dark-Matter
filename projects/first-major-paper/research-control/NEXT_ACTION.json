@@ -1,12 +1,12 @@
 {
-  "id": "P0-CLAIM-INTAKE-16",
+  "id": "P0-CLAIM-INTAKE-17",
   "phase": 0,
   "status": "pending",
-  "action": "Reduce seven remaining raw +/- witness pairs, distinguish original/terminal checkpoint; then original Halpha aggregation, raw CLASS and outstanding delta-tree/history coverage.",
+  "action": "Audit original H-alpha aggregation with exact sample and normalization, raw CLASS inputs/outputs, remaining PR1 continuum/chemical evidence; reconcile delta trees/history/discussions.",
   "priority": [
-    "Remaining seven alternate raw witness pairs and original/terminal readout crosswalk; do not repeat five completed cards",
-    "Original Halpha aggregation and raw CLASS; remaining PR1 continuum/chemical evidence",
-    "Reconcile changed trees/history/discussions; keep material PRs partial until covered"
+    "Original H-alpha aggregation and normalization from actual original-source data; distinguish source and pilot",
+    "Raw CLASS inputs/outputs; remaining PR1 continuum/chemical evidence",
+    "Reconcile changed trees/history/discussions; keep material PRs PARTIAL until covered"
   ],
   "gates": {
     "all_pr_coverage": "open",

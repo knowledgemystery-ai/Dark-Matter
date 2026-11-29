@@ -1,0 +1,41 @@
+{
+  "scope": "Round016 observation, state=all lists and actual PR27 patch; not full delta trees",
+  "previous": "source-refresh-round-015.json",
+  "observed_at_utc": "2026-11-29T15:48:25.767Z",
+  "upstream_pr_count": 27,
+  "upstream_branch_count": 31,
+  "fork_pr_count": 6,
+  "fork_branch_count": 10,
+  "major_prs": [
+    {
+      "number": 1,
+      "head": "90c141722376dab64e4cd10422d545474817787c",
+      "snapshot_files": 1096
+    },
+    {
+      "number": 2,
+      "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "snapshot_files": 7142
+    }
+  ],
+  "new_upstream_pr": {
+    "number": 27,
+    "head": "ff72bed8edbbb49def1f3a9170c97271ddc3a0a6",
+    "base": "90c141722376dab64e4cd10422d545474817787c",
+    "draft": true,
+    "discussion_count": 0,
+    "patch_files": [
+      "kinetics/best_source_comparison.py",
+      "tests/test_best_source_comparison.py"
+    ],
+    "synthetic_3x3_subsets": 512,
+    "complete": 178,
+    "oldPass": 382,
+    "oldFalse": 204,
+    "disagree": 0,
+    "duplicate_control": "Two distinct diagonal cells repeated to four rows pass old cardinality but fail crossed gate",
+    "status": "Patch-level plus independently enumerated combinatorial controls; no external BEST rerun, no acceptance"
+  },
+  "pr3_self_checkpoint": "d93748c0ad77c8c7639d332f9985c04f38d3cd2b",
+  "all_coverage": "partial"
+}

@@ -113,3 +113,6 @@ Round014: 132 scoped ledger rows; [audit](reservoir-live-witness-ris-014.md), [m
 
 ## Round015 delta
 136 scoped ledger rows. [Five-card raw profile audit](live-profile-conservative-reduction-015.md) extends Round014: ten states, 16/32-node integration, terminal affine negativity/fallback and nonconservative interpolation sign reversal. Exact original checkpoint odd replay for one bilinear 512 pair; seven other pairs pending. New [PR26](https://github.com/IskanderAbdullin/Dark-Matter/pull/26) and [fork PR6](https://github.com/knowledgemystery-ai/Dark-Matter/pull/6) actual patches and empty discussions screened. [Ref refresh](source-refresh-round-015.json) 26 upstream/6 fork PRs, 30 upstream/10 fork branches. No material PR complete or topic choice.
+
+## Round016 delta
+140 scoped ledger rows. [Seven remaining raw witness pairs](live-profile-reduction-016.md) complete the static reduction scope; all seven original warm contrasts exact, global-linear number sign/cancellation limitations and bounded fallback. [PR27](https://github.com/IskanderAbdullin/Dark-Matter/pull/27) actual patch and empty discussion screened; 512 synthetic subset controls, no BEST rerun or acceptance. 27 upstream/6 fork PRs, 31 upstream/10 fork branches observed. [Refresh](source-refresh-round-016.json). PR1/2 PARTIAL; no topic selection.
