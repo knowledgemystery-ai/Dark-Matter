@@ -1,0 +1,462 @@
+{
+  "scope": "Laboratory full-FD charged-lepton portal with or without direct elastic channels. Exact entropy at fixed finite force.",
+  "archived_nulls_sha256": "b01ec16d8e9f7d9d6b126ebee0d104f8679ca0ed96fe8cbdfc6a201ed60fe52a",
+  "components": [
+    "bulk_number",
+    "flavor_number_redistribution",
+    "within_flavor_heat",
+    "elastic_heat"
+  ],
+  "states": [
+    {
+      "T": 0.05,
+      "ratio": 0.8,
+      "roots": [
+        {
+          "kind": "number_eta",
+          "eta": 1.0062439736393367,
+          "total_number_rate": -3.415665027397211e-45,
+          "total_heat_rate": -9.60148398198135e-31,
+          "total_entropy": 4.800741990990667e-30,
+          "absolute_components": [
+            9.265838025955765e-61,
+            1.527335132927818e-31,
+            4.648008477697875e-30,
+            -0.0
+          ],
+          "fractions": [
+            1.9300845667908292e-31,
+            0.03181456399435958,
+            0.9681854360056382,
+            -0.0
+          ],
+          "lower_bound_flux_only": 1.527335132927818e-31,
+          "flux_lower_bound_fraction_of_entropy": 0.03181456399435958,
+          "partition_relative_residual": -2.220446049250313e-15,
+          "independent_portal_error": 1.459460294840433e-16
+        },
+        {
+          "kind": "heat_eta",
+          "eta": 1.099863869013681,
+          "total_number_rate": 2.5716670108478422e-30,
+          "total_heat_rate": -5.035916432595495e-45,
+          "total_entropy": 5.6569672567319374e-30,
+          "absolute_components": [
+            4.834011769933468e-31,
+            1.6249314304265086e-31,
+            5.011072936695941e-30,
+            -0.0
+          ],
+          "fractions": [
+            0.08545235548572194,
+            0.02872442700623374,
+            0.8858232175080445,
+            -0.0
+          ],
+          "lower_bound_flux_only": 6.458943200359977e-31,
+          "flux_lower_bound_fraction_of_entropy": 0.11417678249195569,
+          "partition_relative_residual": 2.220446049250313e-16,
+          "independent_portal_error": 2.539406157296008e-16
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": 1.2533081959230474,
+          "total_number_rate": 7.797334895277967e-30,
+          "total_heat_rate": -8.264616639756556e-45,
+          "total_entropy": 1.954492746121735e-29,
+          "absolute_components": [
+            3.861955443254529e-30,
+            1.7988465611362823e-31,
+            5.692084804993079e-30,
+            9.811002556856131e-30
+          ],
+          "fractions": [
+            0.197593746557399,
+            0.009203649206197881,
+            0.29123079716145184,
+            0.5019718070749523
+          ],
+          "lower_bound_flux_only": 4.041840099368157e-30,
+          "flux_lower_bound_fraction_of_entropy": 0.2067973957635969,
+          "partition_relative_residual": 8.881784197001252e-16,
+          "independent_portal_error": 4.318808121368312e-16
+        }
+      ]
+    },
+    {
+      "T": 0.05,
+      "ratio": 1.2,
+      "roots": [
+        {
+          "kind": "number_eta",
+          "eta": -0.7837728695972028,
+          "total_number_rate": -3.25626624792184e-42,
+          "total_heat_rate": 1.0319172065699083e-30,
+          "total_entropy": 3.4397240219047955e-30,
+          "absolute_components": [
+            7.85020552831173e-55,
+            5.105145358523811e-32,
+            3.388672568319554e-30,
+            0.0
+          ],
+          "fractions": [
+            2.2822195845713715e-25,
+            0.014841729528338048,
+            0.985158270471661,
+            0.0
+          ],
+          "lower_bound_flux_only": 5.105145358523811e-32,
+          "flux_lower_bound_fraction_of_entropy": 0.014841729528338048,
+          "partition_relative_residual": -7.771561172376096e-16,
+          "independent_portal_error": 2.0324758571297053e-16
+        },
+        {
+          "kind": "heat_eta",
+          "eta": -0.8626197007285156,
+          "total_number_rate": -2.0340223519045935e-30,
+          "total_heat_rate": -3.907323549781612e-46,
+          "total_entropy": 3.509175504950102e-30,
+          "absolute_components": [
+            3.298478005000921e-31,
+            4.8263485939879015e-32,
+            3.131064218510134e-30,
+            0.0
+          ],
+          "fractions": [
+            0.09399581184662985,
+            0.01375351157894432,
+            0.8922506765744267,
+            0.0
+          ],
+          "lower_bound_flux_only": 3.781112864399711e-31,
+          "flux_lower_bound_fraction_of_entropy": 0.10774932342557417,
+          "partition_relative_residual": 8.881784197001252e-16,
+          "independent_portal_error": 1.5952392183480055e-16
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": -0.9862473109745451,
+          "total_number_rate": -4.666005812327707e-30,
+          "total_heat_rate": 4.411661057450789e-46,
+          "total_entropy": 9.2036713707996e-30,
+          "absolute_components": [
+            1.9421931913871962e-30,
+            4.4287129425112456e-32,
+            2.776107574710107e-30,
+            4.441083475277184e-30
+          ],
+          "fractions": [
+            0.2110237440190633,
+            0.00481189816985663,
+            0.30163045407269073,
+            0.48253390373838934
+          ],
+          "lower_bound_flux_only": 1.9864803208123087e-30,
+          "flux_lower_bound_fraction_of_entropy": 0.21583564218891993,
+          "partition_relative_residual": 0.0,
+          "independent_portal_error": 2.0113485798846683e-16
+        }
+      ]
+    },
+    {
+      "T": 0.3,
+      "ratio": 0.8,
+      "roots": [
+        {
+          "kind": "number_eta",
+          "eta": 0.9858703881703959,
+          "total_number_rate": -5.080615153948548e-36,
+          "total_heat_rate": -1.451884615899485e-23,
+          "total_entropy": 1.2099038465819028e-23,
+          "absolute_components": [
+            9.700826804037701e-49,
+            6.91051245930759e-25,
+            1.1407987219888261e-23,
+            -0.0
+          ],
+          "fractions": [
+            8.017849378232402e-26,
+            0.05711621199346102,
+            0.9428837880065383,
+            -0.0
+          ],
+          "lower_bound_flux_only": 6.91051245930759e-25,
+          "flux_lower_bound_fraction_of_entropy": 0.05711621199346102,
+          "partition_relative_residual": -7.771561172376096e-16,
+          "independent_portal_error": 2.1616947252595608e-16
+        },
+        {
+          "kind": "heat_eta",
+          "eta": 1.0996566091116446,
+          "total_number_rate": 6.702371011479802e-24,
+          "total_heat_rate": -4.261167021730792e-38,
+          "total_entropy": 1.4740613158984167e-23,
+          "absolute_components": [
+            1.5286260816967208e-24,
+            7.467626657667363e-25,
+            1.2465224411520698e-23,
+            -0.0
+          ],
+          "fractions": [
+            0.10370166187863412,
+            0.050660217299820835,
+            0.8456381208215443,
+            -0.0
+          ],
+          "lower_bound_flux_only": 2.2753887474634573e-24,
+          "flux_lower_bound_fraction_of_entropy": 0.15436187917845495,
+          "partition_relative_residual": -7.771561172376096e-16,
+          "independent_portal_error": 2.1770409410304335e-16
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": 1.2582195910666565,
+          "total_number_rate": 1.847358304161852e-23,
+          "total_heat_rate": -4.5917748078995606e-38,
+          "total_entropy": 4.648764820032239e-23,
+          "absolute_components": [
+            1.0065012042054355e-23,
+            8.361335672099553e-25,
+            1.4166717014011215e-23,
+            2.1419785577046827e-23
+          ],
+          "fractions": [
+            0.21650938328139718,
+            0.01798614469819871,
+            0.30474152946960587,
+            0.4607629425507974
+          ],
+          "lower_bound_flux_only": 1.090114560926431e-23,
+          "flux_lower_bound_fraction_of_entropy": 0.23449552797959589,
+          "partition_relative_residual": -7.771561172376096e-16,
+          "independent_portal_error": 2.344624207671455e-16
+        }
+      ]
+    },
+    {
+      "T": 0.3,
+      "ratio": 1.2,
+      "roots": [
+        {
+          "kind": "number_eta",
+          "eta": -0.8089113046680037,
+          "total_number_rate": 0.0,
+          "total_heat_rate": 2.319075264779202e-23,
+          "total_entropy": 1.2883751470995565e-23,
+          "absolute_components": [
+            0.0,
+            1.5316707647952028e-24,
+            1.1352080706200365e-23,
+            0.0
+          ],
+          "fractions": [
+            0.0,
+            0.1188839111219557,
+            0.8811160888780446,
+            0.0
+          ],
+          "lower_bound_flux_only": 1.5316707647952028e-24,
+          "flux_lower_bound_fraction_of_entropy": 0.1188839111219557,
+          "partition_relative_residual": 2.220446049250313e-16,
+          "independent_portal_error": 2.414328060855931e-16
+        },
+        {
+          "kind": "heat_eta",
+          "eta": -0.9395384800147635,
+          "total_number_rate": -6.91675084255993e-24,
+          "total_heat_rate": 1.3224311446750734e-38,
+          "total_entropy": 1.2997107146519188e-23,
+          "absolute_components": [
+            1.88776981850287e-24,
+            1.3050952037298548e-24,
+            9.804242124286456e-24,
+            0.0
+          ],
+          "fractions": [
+            0.14524538400904402,
+            0.1004142836569119,
+            0.7543403323340435,
+            0.0
+          ],
+          "lower_bound_flux_only": 3.1928650222327247e-24,
+          "flux_lower_bound_fraction_of_entropy": 0.24565966766595593,
+          "partition_relative_residual": -5.551115123125783e-16,
+          "independent_portal_error": 2.2338020919425856e-16
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": -1.0512288646509365,
+          "total_number_rate": -1.1605564538999752e-23,
+          "total_heat_rate": 1.2195753889781233e-37,
+          "total_entropy": 2.4400208867931826e-23,
+          "absolute_components": [
+            5.8715754338692395e-24,
+            1.1423553848393032e-24,
+            8.685881951773003e-24,
+            8.700396097450282e-24
+          ],
+          "fractions": [
+            0.24063627756834516,
+            0.046817442876099846,
+            0.35597572130575056,
+            0.35657055824980455
+          ],
+          "lower_bound_flux_only": 7.013930818708542e-24,
+          "flux_lower_bound_fraction_of_entropy": 0.287453720444445,
+          "partition_relative_residual": 0.0,
+          "independent_portal_error": 2.739362905153382e-16
+        }
+      ]
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 0.8,
+      "roots": [
+        {
+          "kind": "number_eta",
+          "eta": 1.9689855009980228,
+          "total_number_rate": -1.2037062152420224e-35,
+          "total_heat_rate": -2.36343072699912e-18,
+          "total_entropy": 8.584944338554559e-19,
+          "absolute_components": [
+            2.3313448986205215e-53,
+            3.376056686575374e-22,
+            8.581568281867652e-19,
+            -0.0
+          ],
+          "fractions": [
+            2.7156202843978465e-35,
+            0.00039325318294885977,
+            0.9996067468170126,
+            -0.0
+          ],
+          "lower_bound_flux_only": 3.376056686575374e-22,
+          "flux_lower_bound_fraction_of_entropy": 0.00039325318294885977,
+          "partition_relative_residual": -3.863576125695545e-14,
+          "independent_portal_error": 2.7925739497003364e-16
+        },
+        {
+          "kind": "heat_eta",
+          "eta": 1.9863807718492403,
+          "total_number_rate": 2.216940054800525e-19,
+          "total_heat_rate": 9.918539213594265e-33,
+          "total_entropy": 8.807374194396291e-19,
+          "absolute_components": [
+            7.772496084265082e-21,
+            3.4260694767339664e-22,
+            8.726223164077208e-19,
+            -0.0
+          ],
+          "fractions": [
+            0.008824986781202448,
+            0.0003890001039031372,
+            0.9907860131149286,
+            -0.0
+          ],
+          "lower_bound_flux_only": 8.115103031938479e-21,
+          "flux_lower_bound_fraction_of_entropy": 0.009213986885105585,
+          "partition_relative_residual": 3.441691376337985e-14,
+          "independent_portal_error": 2.825446359809525e-16
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": 1.9869356395759674,
+          "total_number_rate": 2.2889197179986343e-19,
+          "total_heat_rate": 1.61296632842431e-33,
+          "total_entropy": 9.095872327639314e-19,
+          "absolute_components": [
+            8.280820705768329e-21,
+            3.427671823286163e-22,
+            8.730887109846384e-19,
+            2.7874933891205415e-20
+          ],
+          "fractions": [
+            0.0091039324294446,
+            0.00037683816348989583,
+            0.9598735333296333,
+            0.030645696077442528
+          ],
+          "lower_bound_flux_only": 8.623587888096945e-21,
+          "flux_lower_bound_fraction_of_entropy": 0.009480770592934496,
+          "partition_relative_residual": 1.0436096431476471e-14,
+          "independent_portal_error": 2.53551325144187e-16
+        }
+      ]
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 1.2,
+      "roots": [
+        {
+          "kind": "number_eta",
+          "eta": -1.346760880175991,
+          "total_number_rate": 4.822348024813352e-34,
+          "total_heat_rate": 1.5154011807845505e-18,
+          "total_entropy": 3.6697034354895004e-19,
+          "absolute_components": [
+            3.7013590434788035e-50,
+            6.645002662587051e-24,
+            3.669636985462806e-19,
+            0.0
+          ],
+          "fractions": [
+            1.008626203328357e-31,
+            1.810773753084131e-05,
+            0.9999818922624505,
+            0.0
+          ],
+          "lower_bound_flux_only": 6.645002662587051e-24,
+          "flux_lower_bound_fraction_of_entropy": 1.810773753084131e-05,
+          "partition_relative_residual": -1.865174681370263e-14,
+          "independent_portal_error": 1.7738548437363156e-16
+        },
+        {
+          "kind": "heat_eta",
+          "eta": -1.3575482394968812,
+          "total_number_rate": -1.34751270219427e-19,
+          "total_heat_rate": 1.3030119779994893e-32,
+          "total_entropy": 3.6586269931270646e-19,
+          "absolute_components": [
+            2.92130220609654e-21,
+            6.616250728585629e-24,
+            3.629347808558782e-19,
+            0.0
+          ],
+          "fractions": [
+            0.007984695383225372,
+            1.808397177688413e-05,
+            0.9919972206449892,
+            0.0
+          ],
+          "lower_bound_flux_only": 2.9279184568251256e-21,
+          "flux_lower_bound_fraction_of_entropy": 0.008002779355002257,
+          "partition_relative_residual": -8.548717289613705e-15,
+          "independent_portal_error": 1.3160196079056453e-16
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": -1.3576821904783505,
+          "total_number_rate": -1.3640636187849135e-19,
+          "total_heat_rate": 1.1618774242623621e-32,
+          "total_entropy": 3.703929763807482e-19,
+          "absolute_components": [
+            2.9939038251382257e-21,
+            6.615895293168572e-24,
+            3.6288511912185906e-19,
+            4.507337538447392e-21
+          ],
+          "fractions": [
+            0.0080830469691753,
+            1.786182707300506e-05,
+            0.9797300226039616,
+            0.01216906859976211
+          ],
+          "lower_bound_flux_only": 3.0005197204313944e-21,
+          "flux_lower_bound_fraction_of_entropy": 0.008100908796248307,
+          "partition_relative_residual": -2.7977620220553945e-14,
+          "independent_portal_error": 1.3159370988712986e-16
+        }
+      ]
+    }
+  ]
+}
