@@ -1,0 +1,709 @@
+{
+  "scope": "Hypothetical errors in two small increments with exact number and kinetic energy; no measured covariance.",
+  "input_sha256": [
+    "6d9a9d788547fa33e56126a020da59aa386aa567d4031e8398abfc58e7babbb9",
+    "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a"
+  ],
+  "choice": "Strength one uses the weakest nominal conditional direction, not a held-tail target.",
+  "rule_tail_ratio_maximum_difference": 9.002798506685394e-12,
+  "rules": [
+    {
+      "order": 152,
+      "normalized_conditional_gram_eigenvalues": [
+        13.565436465109087,
+        36712.77451303834
+      ],
+      "weak_direction": [
+        -0.9817394998754427,
+        0.19023026674090396
+      ],
+      "records": [
+        {
+          "strength": 0.0,
+          "nominal": 1.0586908834653965,
+          "box_corners": [
+            0.678297023285195,
+            1.437799821462015
+          ],
+          "worst_tested_absolute_error": 0.4377998214620149,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 1.0586908834653965,
+              "soft_relative_offset": [
+                3.9415029862979565e-12,
+                6.031144471925902e-12
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 1.3326816044078549,
+              "soft_relative_offset": [
+                1.4806805037855194e-12,
+                1.9985778855259e-12
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 1.437799821462015,
+              "soft_relative_offset": [
+                2.0349474987758273e-12,
+                2.9346179924410086e-12
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.678297023285195,
+              "soft_relative_offset": [
+                3.072331525849605e-12,
+                4.325879062928779e-12
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.784092896195236,
+              "soft_relative_offset": [
+                3.4507732009816567e-12,
+                5.045614550789211e-12
+              ]
+            }
+          ]
+        },
+        {
+          "strength": 0.1,
+          "nominal": 1.039269880730221,
+          "box_corners": [
+            0.6939363065473697,
+            1.38388670355228
+          ],
+          "worst_tested_absolute_error": 0.38388670355227994,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 1.039269880730221,
+              "soft_relative_offset": [
+                0.0005773767447723892,
+                -0.00010194661473108829
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 1.2899180570132265,
+              "soft_relative_offset": [
+                0.0012723227793667309,
+                -0.00023633023295042
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 1.38388670355228,
+              "soft_relative_offset": [
+                0.0016051390594513204,
+                -0.0003016536215653277
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.6939363065473697,
+              "soft_relative_offset": [
+                -0.00046063494562582506,
+                9.959429910734096e-05
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.7882854204421964,
+              "soft_relative_offset": [
+                -0.0001225393764682849,
+                3.332700102018469e-05
+              ]
+            }
+          ]
+        },
+        {
+          "strength": 0.3,
+          "nominal": 1.0092881861754948,
+          "box_corners": [
+            0.7180061981368914,
+            1.3004395827805237
+          ],
+          "worst_tested_absolute_error": 0.30043958278052374,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 1.0092881861754948,
+              "soft_relative_offset": [
+                0.0014692439962997843,
+                -0.00025485692983127976
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 1.2237818679175754,
+              "soft_relative_offset": [
+                0.0032398449002694844,
+                -0.0005970078423565647
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 1.3004395827805237,
+              "soft_relative_offset": [
+                0.0040887643530154606,
+                -0.0007639321391086756
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.7180061981368914,
+              "soft_relative_offset": [
+                -0.0011689563927432711,
+                0.0002575100579994159
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.794740079936389,
+              "soft_relative_offset": [
+                -0.00031051610294440977,
+                8.890980208421851e-05
+              ]
+            }
+          ]
+        },
+        {
+          "strength": 1.0,
+          "nominal": 0.9512423578684356,
+          "box_corners": [
+            0.764381856451115,
+            1.138358425861247
+          ],
+          "worst_tested_absolute_error": 0.235618143548885,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 0.9512423578684356,
+              "soft_relative_offset": [
+                0.003200185443817451,
+                -0.0005204013265406354
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 1.0954537999382536,
+              "soft_relative_offset": [
+                0.007059425802980805,
+                -0.0012644880528769288
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 1.138358425861247,
+              "soft_relative_offset": [
+                0.00891231597563694,
+                -0.001631246194126159
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.764381856451115,
+              "soft_relative_offset": [
+                -0.002529016351623402,
+                0.0005932899188220832
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.807167525178511,
+              "soft_relative_offset": [
+                -0.0006677543860984646,
+                0.00022513981939673505
+              ]
+            }
+          ]
+        },
+        {
+          "strength": 3.0,
+          "nominal": 0.8969116758423435,
+          "box_corners": [
+            0.8074299285571012,
+            0.9865247974883229
+          ],
+          "worst_tested_absolute_error": 0.19257007144289884,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 0.8969116758423435,
+              "soft_relative_offset": [
+                0.00484058972743039,
+                -0.0006384631736542491
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.9752845110260835,
+              "soft_relative_offset": [
+                0.010654295724296655,
+                -0.001752620269221945
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.9865247974883229,
+              "soft_relative_offset": [
+                0.013445173664418714,
+                -0.002315848202269983
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.8074299285571012,
+              "soft_relative_offset": [
+                -0.0037702354629881186,
+                0.0010397931678395444
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.8186168297052987,
+              "soft_relative_offset": [
+                -0.0009766610095367251,
+                0.000476194732062153
+              ]
+            }
+          ]
+        },
+        {
+          "strength": 10.0,
+          "nominal": 0.8616361051877252,
+          "box_corners": [
+            0.8253646611242056,
+            0.8979254315000151
+          ],
+          "worst_tested_absolute_error": 0.1746353388757944,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 0.8616361051877252,
+              "soft_relative_offset": [
+                0.005994049618607236,
+                -0.00016457174262095
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.8979254315000151,
+              "soft_relative_offset": [
+                0.013059427057810442,
+                -0.0014906754499478415
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.8889870869861216,
+              "soft_relative_offset": [
+                0.016440362784286965,
+                -0.0022194467120976668
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.8343052067325816,
+              "soft_relative_offset": [
+                -0.004453157552999569,
+                0.0018903421738277735
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.8253646611242056,
+              "soft_relative_offset": [
+                -0.0010720575966711924,
+                0.0011615715538748428
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 224,
+      "normalized_conditional_gram_eigenvalues": [
+        13.565436464388767,
+        36712.77451303793
+      ],
+      "weak_direction": [
+        -0.9817394998754455,
+        0.19023026674088955
+      ],
+      "records": [
+        {
+          "strength": 0.0,
+          "nominal": 1.0586908834693296,
+          "box_corners": [
+            0.6782970232889218,
+            1.437799821464848
+          ],
+          "worst_tested_absolute_error": 0.43779982146484797,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 1.0586908834693296,
+              "soft_relative_offset": [
+                2.0081564633602894e-12,
+                1.407686569173382e-12
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 1.3326816044110612,
+              "soft_relative_offset": [
+                4.091854862646358e-12,
+                4.53450422805252e-12
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 1.437799821464848,
+              "soft_relative_offset": [
+                3.592926727694702e-12,
+                4.001848770676261e-12
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.6782970232889218,
+              "soft_relative_offset": [
+                1.943448060881231e-12,
+                1.0710705052007199e-12
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.784092896198861,
+              "soft_relative_offset": [
+                1.731608562267661e-12,
+                8.195683889625903e-13
+              ]
+            }
+          ]
+        },
+        {
+          "strength": 0.1,
+          "nominal": 1.0392698807338814,
+          "box_corners": [
+            0.69393630654945,
+            1.383886703557631
+          ],
+          "worst_tested_absolute_error": 0.383886703557631,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 1.0392698807338814,
+              "soft_relative_offset": [
+                0.0005773767453850694,
+                -0.00010194661452736944
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 1.2899180570179514,
+              "soft_relative_offset": [
+                0.0012723227791348346,
+                -0.00023633023367932815
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 1.383886703557631,
+              "soft_relative_offset": [
+                0.0016051390589595657,
+                -0.0003016536227377244
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.69393630654945,
+              "soft_relative_offset": [
+                -0.0004606349455217353,
+                9.959429870758271e-05
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.7882854204448687,
+              "soft_relative_offset": [
+                -0.0001225393762076945,
+                3.3327000844197204e-05
+              ]
+            }
+          ]
+        },
+        {
+          "strength": 0.3,
+          "nominal": 1.0092881861776775,
+          "box_corners": [
+            0.718006198136314,
+            1.3004395827871496
+          ],
+          "worst_tested_absolute_error": 0.30043958278714955,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 1.0092881861776775,
+              "soft_relative_offset": [
+                0.001469243996601952,
+                -0.00025485692920519096
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 1.2237818679232033,
+              "soft_relative_offset": [
+                0.0032398449016014233,
+                -0.0005970078409808759
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 1.3004395827871496,
+              "soft_relative_offset": [
+                0.004088764354137902,
+                -0.000763932137861191
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.718006198136314,
+              "soft_relative_offset": [
+                -0.0011689563922114032,
+                0.000257510058274383
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.7947400799369094,
+              "soft_relative_offset": [
+                -0.00031051610309095525,
+                8.890980134272457e-05
+              ]
+            }
+          ]
+        },
+        {
+          "strength": 1.0,
+          "nominal": 0.951242357872029,
+          "box_corners": [
+            0.7643818564500844,
+            1.1383584258702497
+          ],
+          "worst_tested_absolute_error": 0.23561814354991562,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 0.951242357872029,
+              "soft_relative_offset": [
+                0.003200185437477345,
+                -0.000520401336292262
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 1.0954537999458678,
+              "soft_relative_offset": [
+                0.0070594257976709105,
+                -0.0012644880614698113
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 1.1383584258702497,
+              "soft_relative_offset": [
+                0.00891231596931001,
+                -0.0016312462040951566
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.7643818564500844,
+              "soft_relative_offset": [
+                -0.0025290163557638613,
+                0.000593289911896709
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.807167525178651,
+              "soft_relative_offset": [
+                -0.0006677543916708536,
+                0.00022513981050883373
+              ]
+            }
+          ]
+        },
+        {
+          "strength": 3.0,
+          "nominal": 0.8969116758438285,
+          "box_corners": [
+            0.8074299285549507,
+            0.9865247974935185
+          ],
+          "worst_tested_absolute_error": 0.19257007144504934,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 0.8969116758438285,
+              "soft_relative_offset": [
+                0.004840589726297261,
+                -0.0006384631746423388
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.975284511029899,
+              "soft_relative_offset": [
+                0.010654295723519568,
+                -0.0017526202692667418
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.9865247974935185,
+              "soft_relative_offset": [
+                0.013445173664025192,
+                -0.002315848201688691
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.8074299285549507,
+              "soft_relative_offset": [
+                -0.00377023546214852,
+                0.0010397931695413966
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.8186168297040362,
+              "soft_relative_offset": [
+                -0.000976661009540385,
+                0.00047619473277676883
+              ]
+            }
+          ]
+        },
+        {
+          "strength": 10.0,
+          "nominal": 0.8616361051882213,
+          "box_corners": [
+            0.8253646611232408,
+            0.8979254315013526
+          ],
+          "worst_tested_absolute_error": 0.1746353388767592,
+          "samples": [
+            {
+              "pressure_error": 0.0,
+              "speed_error": 0.0,
+              "tail_over_direct": 0.8616361051882213,
+              "soft_relative_offset": [
+                0.005994049617701465,
+                -0.00016457174357618873
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.8979254315013526,
+              "soft_relative_offset": [
+                0.013059427055608015,
+                -0.001490675452837236
+              ]
+            },
+            {
+              "pressure_error": -0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.8889870869881196,
+              "soft_relative_offset": [
+                0.01644036278281507,
+                -0.0022194467136917935
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": -0.01,
+              "tail_over_direct": 0.8343052067313792,
+              "soft_relative_offset": [
+                -0.004453157554036806,
+                0.0018903421724860022
+              ]
+            },
+            {
+              "pressure_error": 0.01,
+              "speed_error": 0.01,
+              "tail_over_direct": 0.8253646611232408,
+              "soft_relative_offset": [
+                -0.0010720575986172757,
+                0.0011615715512941196
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
