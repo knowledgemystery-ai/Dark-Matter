@@ -1,0 +1,20 @@
+{
+  "seed": {
+    "xi": 0.95,
+    "mu_positive": 0.12956572512623624,
+    "old_N": 0.35396792531620425,
+    "new_N": 0.3539679253162042,
+    "old_energy": 1.1068520264325867,
+    "new_energy": 1.068204426616305
+  },
+  "cut_score_upper_bound": -0.11840650748378023,
+  "initial_rates": {
+    "net": 0.013524935149769142,
+    "net_cold": 3.0837805808816786e-06,
+    "induced": 0.0,
+    "induced_cold": 0.0,
+    "positive_event_count": 1830,
+    "cold_positive_event_count": 0
+  },
+  "angular_spontaneous": 0.013525554033408181
+}
