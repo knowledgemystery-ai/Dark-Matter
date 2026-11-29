@@ -1,0 +1,75 @@
+{
+  "scope": "Independent stationary and instantaneous checks; no predicted maximum or continuum.",
+  "exact_g360_reference": "d7dde94c51db2b7adb4f19f7b1216607a07995a119c5f40b2d0e06732d1fe7b1",
+  "raw_state_sha256": "e3a6fea042947e1b8694245e19468b79e318a1ff0c25da48bf116b3851faf590",
+  "candidate_gibbs": {
+    "chemical_potential_donor": 0.2230601058067575,
+    "chemical_potential_scalar": -0.2230601058067575,
+    "active_scalar_shell_range": [
+      53,
+      355
+    ],
+    "active_donor_shell_range": [
+      53,
+      355
+    ],
+    "event_balance_relative_gross_max": 3.588737596633343e-15,
+    "stationary_generated_N": 0.0921929577713412,
+    "archived_generated_N": 0.008511494996244913,
+    "stationary_cold_q003_N": 1.804172893722882e-09,
+    "archived_cold_q003_N": 0.008282424126685345,
+    "archived_to_stationary_cold_N": 4590704.225466271,
+    "stationary_mean_q": 2.7964247065075702,
+    "initial_free_energy_gap": 0.09732438375889363,
+    "late_free_energy_gap": 0.09586182714262603,
+    "fractional_gap_dissipated": 0.015027648362930912,
+    "independent_free_energy_gap_error": 8.536227280586672e-14,
+    "archived_active_invariant_drift": -8.326672684688674e-16
+  },
+  "local_cold_clock": {
+    "generated_N": 0.008511494996244911,
+    "total_projected_dN": 0.46000107039375343,
+    "cuts": [
+      {
+        "q_cut": 0.001,
+        "fractional_scalar_mass": 0.005023516325412581,
+        "fractional_instantaneous_dN_dtGamma": 0.2532081454605554,
+        "instantaneous_log_derivative": 50.40456307062154,
+        "instantaneous_N_over_dN": 0.019839473632553974,
+        "direct_event_number_slope": 0.2536220982436331,
+        "signed_boundary_allocation_slope_lower": 0.23394345414088863,
+        "signed_boundary_allocation_slope_upper": 0.26278743768415225
+      },
+      {
+        "q_cut": 0.003,
+        "fractional_scalar_mass": 0.008282424126685343,
+        "fractional_instantaneous_dN_dtGamma": 0.4487857965242429,
+        "instantaneous_log_derivative": 54.185319377486245,
+        "instantaneous_N_over_dN": 0.018455183276367207,
+        "direct_event_number_slope": 0.4487859037539398,
+        "signed_boundary_allocation_slope_lower": 0.4487849109967711,
+        "signed_boundary_allocation_slope_upper": 0.4487958455962569
+      },
+      {
+        "q_cut": 0.01,
+        "fractional_scalar_mass": 0.008284465399865925,
+        "fractional_instantaneous_dN_dtGamma": 0.44888001833290603,
+        "instantaneous_log_derivative": 54.18334155154667,
+        "instantaneous_N_over_dN": 0.01845585693618881,
+        "direct_event_number_slope": 0.4488799716477366,
+        "signed_boundary_allocation_slope_lower": 0.44887995778112133,
+        "signed_boundary_allocation_slope_upper": 0.44888284505534937
+      },
+      {
+        "q_cut": 0.1,
+        "fractional_scalar_mass": 0.00830066283135734,
+        "fractional_instantaneous_dN_dtGamma": 0.44962747587863394,
+        "instantaneous_log_derivative": 54.16765925970156,
+        "instantaneous_N_over_dN": 0.018461200163839415,
+        "direct_event_number_slope": 0.4496272019330407,
+        "signed_boundary_allocation_slope_lower": 0.44961483346060505,
+        "signed_boundary_allocation_slope_upper": 0.4496510863590637
+      }
+    ]
+  }
+}
