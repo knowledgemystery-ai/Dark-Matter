@@ -1,0 +1,840 @@
+{
+ "scope": "Held elastic incidence balance at fixed visible T, no evolution.",
+ "case_sha256": {
+  "coarse": "07c457a9f7b250c49a72ba5cbae9097f227dc0696cb881e7f952008c18197bb3",
+  "fine": "aa9bbd93b6afd95b6ce1cd1a21289ad95c0ea8b4211abd2ff74d4ce10d9eeac2"
+ },
+ "max_balanced_equilibrium_over_activity": 4.552722717509852e-16,
+ "range_naive_512_equilibrium_over_activity": [
+  0.0025763491605927526,
+  0.0047033985059170644
+ ],
+ "range_improvement_512_tail_absolute_error": [
+  3.3804252199428166,
+  3.8776709275579377
+ ],
+ "cases": [
+  {
+   "scope": "Held elastic incidence balance at fixed visible T, no evolution.",
+   "normalised_eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+   "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+   "order": 22,
+   "cut": 35.0,
+   "rows": [
+    {
+     "T": 0.047669416024755995,
+     "within_event_absolute_equilibrium_closure": 3.334177532528042e-15,
+     "direct_kinetic_and_warm": [
+      5.076903764057085e-32,
+      2.3605993585330065e-34
+     ],
+     "grid": [
+      {
+       "n": 64,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.0045477614114606615,
+         0.004603568014236976,
+         0.004738273434384528
+        ],
+        "rate_bias": [
+         0.020405075955428842,
+         0.031603424509000666
+        ],
+        "cold_count_defect_over_gross": 2.6042386065403653e-17,
+        "entropy_for_cold_occupation_per_activity": 0.36038517337263043,
+        "entropy_for_small_tilt_per_activity": -2.3648622327744544e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         1.925633196408171e-16,
+         2.643616015660288e-16,
+         2.562897405637772e-16
+        ],
+        "rate_bias": [
+         0.008025952928116142,
+         0.008130734085628477
+        ],
+        "cold_count_defect_over_gross": 4.508566868702911e-17,
+        "entropy_for_cold_occupation_per_activity": 0.35729277976169077,
+        "entropy_for_small_tilt_per_activity": 1.7712355922532725e-11
+       }
+      },
+      {
+       "n": 128,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.005553403146442755,
+         0.005618524972197916,
+         0.0057548281286798186
+        ],
+        "rate_bias": [
+         0.005085605865500442,
+         0.007873927845209794
+        ],
+        "cold_count_defect_over_gross": 2.665786082481766e-17,
+        "entropy_for_cold_occupation_per_activity": 0.35713092123208556,
+        "entropy_for_small_tilt_per_activity": -2.540169678306936e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.2281653942645737e-16,
+         2.598886528709057e-16,
+         2.304748391792047e-16
+        ],
+        "rate_bias": [
+         0.001997723148798203,
+         0.002024497896719657
+        ],
+        "cold_count_defect_over_gross": 8.885953608272554e-18,
+        "entropy_for_cold_occupation_per_activity": 0.3563527340791348,
+        "entropy_for_small_tilt_per_activity": 1.6438826439404146e-11
+       }
+      },
+      {
+       "n": 256,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.00502806724902612,
+         0.005099877506239744,
+         0.005247030619010243
+        ],
+        "rate_bias": [
+         0.0012654216164846854,
+         0.001900904514170021
+        ],
+        "cold_count_defect_over_gross": 7.108762886618043e-17,
+        "entropy_for_cold_occupation_per_activity": 0.3563097911355605,
+        "entropy_for_small_tilt_per_activity": -2.1963633572902694e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.414181873036087e-16,
+         3.3494398441740625e-16,
+         3.1494974319567816e-16
+        ],
+        "rate_bias": [
+         0.0004959165870628279,
+         0.0004901453944134992
+        ],
+        "cold_count_defect_over_gross": 8.885953608272554e-18,
+        "entropy_for_cold_occupation_per_activity": 0.35611625915465916,
+        "entropy_for_small_tilt_per_activity": 1.478811609959185e-11
+       }
+      },
+      {
+       "n": 512,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.003475647392239331,
+         0.0035217000695821343,
+         0.0036173145057025145
+        ],
+        "rate_bias": [
+         0.0003102875083624834,
+         0.00046646937476335637
+        ],
+        "cold_count_defect_over_gross": 1.777190721654511e-17,
+        "entropy_for_cold_occupation_per_activity": 0.3561064082547508,
+        "entropy_for_small_tilt_per_activity": -1.304072674004768e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.9380516442169343e-16,
+         3.9216334795679926e-16,
+         3.8821335497345127e-16
+        ],
+        "rate_bias": [
+         0.00012190676227441521,
+         0.00012029627667686782
+        ],
+        "cold_count_defect_over_gross": 7.108762886618043e-17,
+        "entropy_for_cold_occupation_per_activity": 0.35605892577753195,
+        "entropy_for_small_tilt_per_activity": 1.0942007759470267e-11
+       }
+      }
+     ]
+    },
+    {
+     "T": 0.02307808394181141,
+     "within_event_absolute_equilibrium_closure": 5.591287357919164e-15,
+     "direct_kinetic_and_warm": [
+      1.1349928965706198e-34,
+      6.2021499735524834e-37
+     ],
+     "grid": [
+      {
+       "n": 64,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.006319777611614261,
+         0.006417659669513861,
+         0.006626049333323143
+        ],
+        "rate_bias": [
+         0.01688633847380716,
+         0.027444504110171186
+        ],
+        "cold_count_defect_over_gross": 6.713403697655448e-17,
+        "entropy_for_cold_occupation_per_activity": 0.552184665180856,
+        "entropy_for_small_tilt_per_activity": -2.4816122217985945e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         2.5125763936788846e-16,
+         2.551929405745557e-16,
+         1.7311790164682003e-16
+        ],
+        "rate_bias": [
+         0.007835871680530682,
+         0.007368642515227952
+        ],
+        "cold_count_defect_over_gross": 1.5317957976383027e-17,
+        "entropy_for_cold_occupation_per_activity": 0.5490829266095846,
+        "entropy_for_small_tilt_per_activity": 8.935257574225257e-12
+       }
+      },
+      {
+       "n": 128,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.00570412820204141,
+         0.0057341502784830165,
+         0.0057982481491136405
+        ],
+        "rate_bias": [
+         0.004377774524556566,
+         0.006574713366813922
+        ],
+        "cold_count_defect_over_gross": 2.0289026853867025e-17,
+        "entropy_for_cold_occupation_per_activity": 0.5485744130598306,
+        "entropy_for_small_tilt_per_activity": -2.3094435961289785e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         2.591731690242611e-16,
+         2.4946083412883123e-16,
+         2.332355823658215e-16
+        ],
+        "rate_bias": [
+         0.0020394749404513135,
+         0.0017796383777775038
+        ],
+        "cold_count_defect_over_gross": 0.0,
+        "entropy_for_cold_occupation_per_activity": 0.5477689308572539,
+        "entropy_for_small_tilt_per_activity": 1.2642912895660944e-11
+       }
+      },
+      {
+       "n": 256,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.005384042842421656,
+         0.005434157245843646,
+         0.005542750672675173
+        ],
+        "rate_bias": [
+         0.0010669767886613002,
+         0.001667226997892568
+        ],
+        "cold_count_defect_over_gross": 4.057805370773405e-17,
+        "entropy_for_cold_occupation_per_activity": 0.547599496124232,
+        "entropy_for_small_tilt_per_activity": -2.649265439740137e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.743329665739999e-16,
+         3.1214781554736465e-16,
+         3.6412997704571514e-16
+        ],
+        "rate_bias": [
+         0.0004929920454823655,
+         0.00046100720851405264
+        ],
+        "cold_count_defect_over_gross": 4.057805370773405e-17,
+        "entropy_for_cold_occupation_per_activity": 0.5474029823169915,
+        "entropy_for_small_tilt_per_activity": 1.8334868076125657e-11
+       }
+      },
+      {
+       "n": 512,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.0038759460541828777,
+         0.003930240477314473,
+         0.004047814027173357
+        ],
+        "rate_bias": [
+         0.00026231005781629513,
+         0.0004119994099682778
+        ],
+        "cold_count_defect_over_gross": 2.0289026853867025e-17,
+        "entropy_for_cold_occupation_per_activity": 0.5473688781072535,
+        "entropy_for_small_tilt_per_activity": -1.0494587081051509e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         4.145104196232896e-16,
+         4.552722717509852e-16,
+         3.748999734148046e-16
+        ],
+        "rate_bias": [
+         0.00012130606985993886,
+         0.00011146268566242234
+        ],
+        "cold_count_defect_over_gross": 0.0,
+        "entropy_for_cold_occupation_per_activity": 0.547320574075523,
+        "entropy_for_small_tilt_per_activity": 6.0039577796366225e-12
+       }
+      }
+     ]
+    },
+    {
+     "T": 0.0107,
+     "within_event_absolute_equilibrium_closure": 1.0076949102373943e-14,
+     "direct_kinetic_and_warm": [
+      2.8296197857356925e-37,
+      1.6309458143645985e-39
+     ],
+     "grid": [
+      {
+       "n": 64,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.007257306864118046,
+         0.007304993841809028,
+         0.007418621812864907
+        ],
+        "rate_bias": [
+         0.013737398361743924,
+         0.02396115759866624
+        ],
+        "cold_count_defect_over_gross": 4.827906484036501e-18,
+        "entropy_for_cold_occupation_per_activity": 0.9134987040143658,
+        "entropy_for_small_tilt_per_activity": -3.357060163933731e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         2.671268105967292e-16,
+         2.1592626674106492e-16,
+         1.9310959295381425e-16
+        ],
+        "rate_bias": [
+         0.007816383332673649,
+         0.007278440157330257
+        ],
+        "cold_count_defect_over_gross": 5.041534936482673e-17,
+        "entropy_for_cold_occupation_per_activity": 0.9108534645423648,
+        "entropy_for_small_tilt_per_activity": 1.7597753911160264e-11
+       }
+      },
+      {
+       "n": 128,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.008884775473195428,
+         0.008990659740175,
+         0.009252529820023125
+        ],
+        "rate_bias": [
+         0.003442681583369245,
+         0.006011087781101709
+        ],
+        "cold_count_defect_over_gross": 2.1825052406485583e-17,
+        "entropy_for_cold_occupation_per_activity": 0.9095456007392402,
+        "entropy_for_small_tilt_per_activity": -3.778397363156145e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.60909198654168e-16,
+         2.6779783590670403e-16,
+         2.6177792057719864e-16
+        ],
+        "rate_bias": [
+         0.00196004605975042,
+         0.0017421156924752879
+        ],
+        "cold_count_defect_over_gross": 4.3650104812971166e-17,
+        "entropy_for_cold_occupation_per_activity": 0.9088863378990697,
+        "entropy_for_small_tilt_per_activity": 1.0789397172675552e-11
+       }
+      },
+      {
+       "n": 256,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.006090937185997314,
+         0.006144847626249558,
+         0.0062758816787310025
+        ],
+        "rate_bias": [
+         0.0008727880409435951,
+         0.0015426265210864987
+        ],
+        "cold_count_defect_over_gross": 5.456263101621395e-17,
+        "entropy_for_cold_occupation_per_activity": 0.9085712538208268,
+        "entropy_for_small_tilt_per_activity": -1.9996469954574603e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.5189939573936843e-16,
+         3.1359480597636733e-16,
+         3.131054625448227e-16
+        ],
+        "rate_bias": [
+         0.0004911806528633544,
+         0.0004581413450635008
+        ],
+        "cold_count_defect_over_gross": 3.273757860972837e-17,
+        "entropy_for_cold_occupation_per_activity": 0.9084037252478023,
+        "entropy_for_small_tilt_per_activity": 6.884171570350413e-12
+       }
+      },
+      {
+       "n": 512,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.004579565577857781,
+         0.004615475568285988,
+         0.0047033985059170644
+        ],
+        "rate_bias": [
+         0.00022224807452664308,
+         0.00038534340916718257
+        ],
+        "cold_count_defect_over_gross": 6.547515721945675e-17,
+        "entropy_for_cold_occupation_per_activity": 0.9083436201617847,
+        "entropy_for_small_tilt_per_activity": -1.2468170777428882e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.908637825786699e-16,
+         3.635190774725389e-16,
+         4.0798999599220494e-16
+        ],
+        "rate_bias": [
+         0.0001267840480847493,
+         0.00011399258498423492
+        ],
+        "cold_count_defect_over_gross": 0.0,
+        "entropy_for_cold_occupation_per_activity": 0.9083009238479907,
+        "entropy_for_small_tilt_per_activity": 5.118163521444406e-12
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "Held elastic incidence balance at fixed visible T, no evolution.",
+   "normalised_eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+   "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+   "order": 28,
+   "cut": 42.0,
+   "rows": [
+    {
+     "T": 0.047669416024755995,
+     "within_event_absolute_equilibrium_closure": 3.1778619669326335e-15,
+     "direct_kinetic_and_warm": [
+      5.076903771150513e-32,
+      2.3605993499246027e-34
+     ],
+     "grid": [
+      {
+       "n": 64,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.003664915146868411,
+         0.0037381942783655704,
+         0.0038781713311601884
+        ],
+        "rate_bias": [
+         0.020625583916276558,
+         0.030946241178755107
+        ],
+        "cold_count_defect_over_gross": 4.807081686186441e-17,
+        "entropy_for_cold_occupation_per_activity": 0.3604460328876424,
+        "entropy_for_small_tilt_per_activity": -1.6492202811671983e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         2.767209809339901e-16,
+         2.4327448925147813e-16,
+         2.766026158016427e-16
+        ],
+        "rate_bias": [
+         0.008085575085001961,
+         0.007833154610753956
+        ],
+        "cold_count_defect_over_gross": 3.141464667927139e-17,
+        "entropy_for_cold_occupation_per_activity": 0.35730810944699926,
+        "entropy_for_small_tilt_per_activity": 1.0845232614060116e-11
+       }
+      },
+      {
+       "n": 128,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.003919567716005755,
+         0.0039716217718338085,
+         0.004081387664358835
+        ],
+        "rate_bias": [
+         0.005271456344924319,
+         0.007735756005784911
+        ],
+        "cold_count_defect_over_gross": 2.6657860880427514e-17,
+        "entropy_for_cold_occupation_per_activity": 0.35717071024864283,
+        "entropy_for_small_tilt_per_activity": -1.881382231160017e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.2553641387054467e-16,
+         2.3459821554088646e-16,
+         2.3704455554789784e-16
+        ],
+        "rate_bias": [
+         0.002073846416926095,
+         0.001972152205857114
+        ],
+        "cold_count_defect_over_gross": 0.0,
+        "entropy_for_cold_occupation_per_activity": 0.35636625312180875,
+        "entropy_for_small_tilt_per_activity": 1.5256247960787668e-11
+       }
+      },
+      {
+       "n": 256,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.0035251830576137127,
+         0.0035918938098041205,
+         0.00373154777420455
+        ],
+        "rate_bias": [
+         0.0012761730108787894,
+         0.0018904952095553096
+        ],
+        "cold_count_defect_over_gross": 5.331572176085503e-17,
+        "entropy_for_cold_occupation_per_activity": 0.35631494223196664,
+        "entropy_for_small_tilt_per_activity": -1.488484547798895e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.760557937584241e-16,
+         3.1577954410459274e-16,
+         3.2552492167820017e-16
+        ],
+        "rate_bias": [
+         0.0005034187162036297,
+         0.0004880830812479253
+        ],
+        "cold_count_defect_over_gross": 6.220167538766421e-17,
+        "entropy_for_cold_occupation_per_activity": 0.35611991461020004,
+        "entropy_for_small_tilt_per_activity": 1.125589404493442e-11
+       }
+      },
+      {
+       "n": 512,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.0025763491605927526,
+         0.002611616286888337,
+         0.00268292148313375
+        ],
+        "rate_bias": [
+         0.00032301669694612123,
+         0.0004743843509824597
+        ],
+        "cold_count_defect_over_gross": 0.0,
+        "entropy_for_cold_occupation_per_activity": 0.356109449076185,
+        "entropy_for_small_tilt_per_activity": -1.1676419565881676e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         4.4252320389456163e-16,
+         4.0720987482699747e-16,
+         3.859296011315785e-16
+        ],
+        "rate_bias": [
+         0.000127407513429878,
+         0.0001233384039502905
+        ],
+        "cold_count_defect_over_gross": 0.0,
+        "entropy_for_cold_occupation_per_activity": 0.356060105783866,
+        "entropy_for_small_tilt_per_activity": 1.4792341185634567e-11
+       }
+      }
+     ]
+    },
+    {
+     "T": 0.02307808394181141,
+     "within_event_absolute_equilibrium_closure": 5.529286657760869e-15,
+     "direct_kinetic_and_warm": [
+      1.1349928838752936e-34,
+      6.202149729286895e-37
+     ],
+     "grid": [
+      {
+       "n": 64,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.004474986297623625,
+         0.004576985802208012,
+         0.004802370317042315
+        ],
+        "rate_bias": [
+         0.01664192444706636,
+         0.027718112605268797
+        ],
+        "cold_count_defect_over_gross": 2.3744027407929308e-17,
+        "entropy_for_cold_occupation_per_activity": 0.5519681210553858,
+        "entropy_for_small_tilt_per_activity": -2.6373498226677475e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         2.730261113310444e-16,
+         2.1225326065602072e-16,
+         2.2135731428414995e-16
+        ],
+        "rate_bias": [
+         0.007655719270965866,
+         0.007509397318746114
+        ],
+        "cold_count_defect_over_gross": 9.530318194444473e-17,
+        "entropy_for_cold_occupation_per_activity": 0.5489289992469127,
+        "entropy_for_small_tilt_per_activity": 2.0577993576433534e-11
+       }
+      },
+      {
+       "n": 128,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.004491951826019668,
+         0.004530757777753398,
+         0.00461316629641065
+        ],
+        "rate_bias": [
+         0.004186631342419256,
+         0.006657198415458865
+        ],
+        "cold_count_defect_over_gross": 7.101159656079935e-17,
+        "entropy_for_cold_occupation_per_activity": 0.5485010668769998,
+        "entropy_for_small_tilt_per_activity": -1.898636968608011e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.3275104840240973e-16,
+         2.245126655827146e-16,
+         2.2820443686591176e-16
+        ],
+        "rate_bias": [
+         0.0019394632004190449,
+         0.0018172384006664988
+        ],
+        "cold_count_defect_over_gross": 3.0433541383199724e-17,
+        "entropy_for_cold_occupation_per_activity": 0.5477295826443013,
+        "entropy_for_small_tilt_per_activity": 1.2782203736175827e-11
+       }
+      },
+      {
+       "n": 256,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.0050932005896278144,
+         0.005189137857789479,
+         0.005397604778676049
+        ],
+        "rate_bias": [
+         0.0010970570241652933,
+         0.0017384953467949327
+        ],
+        "cold_count_defect_over_gross": 1.0144513794399908e-17,
+        "entropy_for_cold_occupation_per_activity": 0.5476063581784455,
+        "entropy_for_small_tilt_per_activity": -2.1889979712295472e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.81037814224342e-16,
+         3.453594934349477e-16,
+         2.9977409888230715e-16
+        ],
+        "rate_bias": [
+         0.0005076545265392252,
+         0.0004800220958420809
+        ],
+        "cold_count_defect_over_gross": 1.0144513794399908e-17,
+        "entropy_for_cold_occupation_per_activity": 0.5474051403205437,
+        "entropy_for_small_tilt_per_activity": 1.2008392752120037e-11
+       }
+      },
+      {
+       "n": 512,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.0032268627918572647,
+         0.0032824933062179495,
+         0.003402694409103681
+        ],
+        "rate_bias": [
+         0.0002661350837489529,
+         0.000418859981223374
+        ],
+        "cold_count_defect_over_gross": 0.0,
+        "entropy_for_cold_occupation_per_activity": 0.5473693664305033,
+        "entropy_for_small_tilt_per_activity": -1.1584864513923723e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         4.385709819362106e-16,
+         4.0418404013265885e-16,
+         4.470228609691043e-16
+        ],
+        "rate_bias": [
+         0.00012273229437331779,
+         0.00011664392410049018
+        ],
+        "cold_count_defect_over_gross": 2.0289027588799815e-17,
+        "entropy_for_cold_occupation_per_activity": 0.5473203802397236,
+        "entropy_for_small_tilt_per_activity": 8.129767907247544e-12
+       }
+      }
+     ]
+    },
+    {
+     "T": 0.0107,
+     "within_event_absolute_equilibrium_closure": 9.80775807503057e-15,
+     "direct_kinetic_and_warm": [
+      2.829621884239205e-37,
+      1.6309554390709006e-39
+     ],
+     "grid": [
+      {
+       "n": 64,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.004752352840397097,
+         0.004798888143426234,
+         0.0049126713982827
+        ],
+        "rate_bias": [
+         0.013774256206605884,
+         0.02403871761955334
+        ],
+        "cold_count_defect_over_gross": 4.4874704842980293e-17,
+        "entropy_for_cold_occupation_per_activity": 0.9134000307258234,
+        "entropy_for_small_tilt_per_activity": -2.5120973359520397e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.299256631448464e-16,
+         2.877830157979909e-16,
+         2.221511365265873e-16
+        ],
+        "rate_bias": [
+         0.007823309830033987,
+         0.00727471756492748
+        ],
+        "cold_count_defect_over_gross": 1.7186345650618915e-18,
+        "entropy_for_cold_occupation_per_activity": 0.9107609394426199,
+        "entropy_for_small_tilt_per_activity": 1.7442076356369366e-11
+       }
+      },
+      {
+       "n": 128,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.005103195564225098,
+         0.005149756433212098,
+         0.0052609529479567835
+        ],
+        "rate_bias": [
+         0.003430303522831357,
+         0.0058924132297226706
+        ],
+        "cold_count_defect_over_gross": 1.0912525165396574e-17,
+        "entropy_for_cold_occupation_per_activity": 0.909549244162878,
+        "entropy_for_small_tilt_per_activity": -2.449516292198528e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.343895000751149e-16,
+         2.523656438892437e-16,
+         2.2226877170643707e-16
+        ],
+        "rate_bias": [
+         0.00195193880768052,
+         0.0018013304812483089
+        ],
+        "cold_count_defect_over_gross": 0.0,
+        "entropy_for_cold_occupation_per_activity": 0.9088902654894352,
+        "entropy_for_small_tilt_per_activity": 1.5496125596376307e-11
+       }
+      },
+      {
+       "n": 256,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.004251440564514031,
+         0.004281281814654249,
+         0.004354286377334504
+        ],
+        "rate_bias": [
+         0.0008665716353082331,
+         0.0015033519987583954
+        ],
+        "cold_count_defect_over_gross": 3.273757549618972e-17,
+        "entropy_for_cold_occupation_per_activity": 0.9085733027829211,
+        "entropy_for_small_tilt_per_activity": -1.6161472774637005e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         3.757808614579713e-16,
+         2.82237489644594e-16,
+         3.122945140669109e-16
+        ],
+        "rate_bias": [
+         0.0004898773618640107,
+         0.00044889047388418923
+        ],
+        "cold_count_defect_over_gross": 7.638767615777602e-17,
+        "entropy_for_cold_occupation_per_activity": 0.908407605873386,
+        "entropy_for_small_tilt_per_activity": 1.0118840101899123e-11
+       }
+      },
+      {
+       "n": 512,
+       "naive": {
+        "equilibrium_l1_over_gross": [
+         0.003119928363573128,
+         0.0031421281507218895,
+         0.003195803250865196
+        ],
+        "rate_bias": [
+         0.0002158024326093244,
+         0.00036911563848462947
+        ],
+        "cold_count_defect_over_gross": 5.456262582698287e-17,
+        "entropy_for_cold_occupation_per_activity": 0.9083394276964182,
+        "entropy_for_small_tilt_per_activity": -1.0832318885420521e-08
+       },
+       "balanced": {
+        "equilibrium_l1_over_gross": [
+         4.313430038615493e-16,
+         4.062307241745105e-16,
+         3.982821234608136e-16
+        ],
+        "rate_bias": [
+         0.0001227040420030967,
+         0.00010636148683773605
+        ],
+        "cold_count_defect_over_gross": 6.547515099237944e-17,
+        "entropy_for_cold_occupation_per_activity": 0.9082983106636645,
+        "entropy_for_small_tilt_per_activity": 8.50387133301891e-12
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
