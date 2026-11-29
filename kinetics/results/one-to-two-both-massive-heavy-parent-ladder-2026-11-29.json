@@ -1,0 +1,88 @@
+{
+  "scope": "Only the heavy-scalar closed parent basis changes, not the event quadrature or daughters.",
+  "original_216_receipt_sha256": "be6274e33188ca2b64ccd6bfd9433385ac64e88c70b51fb98a8ff020be6185b0",
+  "cases": [
+    {
+      "parent_receivers": 144,
+      "cases": [
+        {
+          "steps": 8000,
+          "terminal_sha256": "02d878db45967b49fc7457d25d8b7d59001459d9fd25f0c4c65711dfdd6c583d",
+          "interior_sha256": "61fa500b61d4e1b9636d13a26f1f9881c807f12045ebd6094afb3dc59fa800c7",
+          "late_scalar_N": 0.00025726672212422725,
+          "late_net_count_relative_to_216": -5.053737096916144e-06,
+          "cold_rate_change_relative_to_216": 0.03191612566831292,
+          "late_projected_direct_total": [
+            -1.548214510577236e-08,
+            -1.6343353789630818e-08,
+            0.012054964370906343
+          ],
+          "at_0015_projected_direct_total": [
+            3.6056351648628997e-07,
+            3.570120272005065e-07,
+            0.01244417603863936
+          ]
+        },
+        {
+          "steps": 16000,
+          "terminal_sha256": "22d505484a40d05d767c0cc8faa77299f31cff85d1ae301cdb7940e0a3adc14e",
+          "interior_sha256": "7bc907139c16c7c8a393e62368d83ea845971ee742873f776c2ce4a932e6121c",
+          "late_scalar_N": 0.0002572667221471199,
+          "late_net_count_relative_to_216": -5.053737073934528e-06,
+          "cold_rate_change_relative_to_216": 0.03191608559268211,
+          "late_projected_direct_total": [
+            -1.548216540803286e-08,
+            -1.6343373986806383e-08,
+            0.012054964370023773
+          ],
+          "at_0015_projected_direct_total": [
+            3.605634919820409e-07,
+            3.570120028120569e-07,
+            0.012444176037871643
+          ]
+        }
+      ]
+    },
+    {
+      "parent_receivers": 300,
+      "cases": [
+        {
+          "steps": 8000,
+          "terminal_sha256": "ac1c9e15243600842f1d5b252b41b8c8c6e2e5c72784478d8abc0781dc79cd1d",
+          "interior_sha256": "2eb9f6ca2588a9c4feea8c8abe2a7adf7f20f4ccb308c332ea57f852ddc53f51",
+          "late_scalar_N": 0.0002572683654877907,
+          "late_net_count_relative_to_216": 1.3340119471294543e-06,
+          "cold_rate_change_relative_to_216": -0.0029089145480525325,
+          "late_projected_direct_total": [
+            -1.4930084759055098e-08,
+            -1.5791799318451707e-08,
+            0.012055160196526245
+          ],
+          "at_0015_projected_direct_total": [
+            3.615104815441451e-07,
+            3.579580288661686e-07,
+            0.0124443160059226
+          ]
+        },
+        {
+          "steps": 16000,
+          "terminal_sha256": "e74aabcf8e21581d81a979811fddfd8de45f870ac499bb8fa874a5012b58af49",
+          "interior_sha256": "6de75b5774587bea164216ff61e3f9e25a67497b6b006b9760a186d3a08ed648",
+          "late_scalar_N": 0.0002572683655106716,
+          "late_net_count_relative_to_216": 1.3340119238147707e-06,
+          "cold_rate_change_relative_to_216": -0.00290891101889057,
+          "late_projected_direct_total": [
+            -1.4930105048862196e-08,
+            -1.579181950320193e-08,
+            0.012055160195644912
+          ],
+          "at_0015_projected_direct_total": [
+            3.6151045706490853e-07,
+            3.5795800450270767e-07,
+            0.012444316005155526
+          ]
+        }
+      ]
+    }
+  ]
+}
