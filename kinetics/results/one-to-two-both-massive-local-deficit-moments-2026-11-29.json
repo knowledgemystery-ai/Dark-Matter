@@ -1,0 +1,440 @@
+{
+  "scope": "Localized cold deficit with both initial moments matched, experimental warm compensation only.",
+  "reference_sha256": [
+    "086632d423b42cb5f9f70b6466de938e02d199c0258db34a0cce8d85285b063b",
+    "be6274e33188ca2b64ccd6bfd9433385ac64e88c70b51fb98a8ff020be6185b0",
+    "3662f225d4b33173de026f8068b86d49ad491a4b42822a2c6ab8191dd359784f"
+  ],
+  "cases": [
+    {
+      "packet": "subcritical",
+      "static_sha256": "74d1ff0713ecea1507ad4cb1af8acb477ed85b2b039adcee5a31ae0c10187614",
+      "initial": {
+        "seed": {
+          "packet": "subcritical",
+          "xi": 0.99,
+          "local_deficit": 0.0028,
+          "old_N": 0.35396792531620425,
+          "old_energy": 1.1068520264325867,
+          "final_N": 0.3539679253162042,
+          "final_energy": 1.1068520264325867,
+          "low_removed_count": 4.730681657441134e-06,
+          "low_removed_energy": 1.7310371474570456e-06,
+          "warm_shift_count": [
+            6.523433642198875e-06,
+            -1.7927519847577414e-06
+          ]
+        },
+        "initial_rates": {
+          "net": 0.013698830546637304,
+          "net_cold": 3.2761152001374814e-06,
+          "induced": 0.0,
+          "induced_cold": 0.0,
+          "positive_event_count": 133,
+          "cold_positive_event_count": 87
+        }
+      },
+      "cases": [
+        {
+          "mode": "held",
+          "max_count_time_drift": 3.837235862391708e-09,
+          "cases": [
+            {
+              "steps": 8000,
+              "raw_sha256": "52a856ec26e698266033f819cf9b2418a4774b3d52f797d7b922b66829d3498f",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013303027276068946,
+                  "cold_N_q003": 2.8230140778796946e-08,
+                  "ledger_residual": 1.8232485833602485e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012908476913393788,
+                    "net_cold": 2.0626873677366508e-06,
+                    "induced": -0.0007876506574883477,
+                    "induced_cold": -1.2055619070323322e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.0002583086253038127,
+                  "cold_N_q003": 4.0843033031380325e-08,
+                  "ledger_residual": 2.161140190415356e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.01215840228348879,
+                    "net_cold": 5.71972978592403e-07,
+                    "induced": -0.0015354829423778386,
+                    "induced_cold": -2.691539788743448e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "compare_zero_deficit_like_bath": {
+                "bulk_relative": 0.0010677928913349621,
+                "cold_relative": 0.166058257455032,
+                "cold_base_rate": 3.5583925623909796e-07
+              },
+              "relative_to_uniform_deficit_bulk": -0.0036146129064867916,
+              "relative_to_uniform_deficit_cold": -0.0016648651720633234
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "64a7aad597408d864dc3848a91b91c6c5a685e06f9cedbd496dafd79c2b78505",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013303027277150362,
+                  "cold_N_q003": 2.8230140887122653e-08,
+                  "ledger_residual": 4.809629257362946e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012908476913131114,
+                    "net_cold": 2.0626873613453205e-06,
+                    "induced": -0.0007876506577497357,
+                    "induced_cold": -1.2055619134109534e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.000258308625322151,
+                  "cold_N_q003": 4.0843033166766055e-08,
+                  "ledger_residual": 8.579617051529542e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012158402282968744,
+                    "net_cold": 5.719729658347994e-07,
+                    "induced": -0.0015354829428959002,
+                    "induced_cold": -2.6915398014819235e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "compare_zero_deficit_like_bath": {
+                "bulk_relative": 0.0010677928902185219,
+                "cold_relative": 0.16605825724308,
+                "cold_base_rate": 3.558392427580513e-07
+              },
+              "relative_to_uniform_deficit_bulk": -0.0036146129012484263,
+              "relative_to_uniform_deficit_cold": -0.0016648651845534435
+            }
+          ]
+        },
+        {
+          "mode": "closed",
+          "max_count_time_drift": 6.870185309537646e-09,
+          "cases": [
+            {
+              "steps": 8000,
+              "raw_sha256": "17fb29994c0b362e386564fa2407a6c32f5a639b7e6340be626f7ba4dd29f057",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013287691995697088,
+                  "cold_N_q003": 2.561901287172214e-08,
+                  "ledger_residual": 2.7937459739519505e-16,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012869936632662036,
+                    "net_cold": 1.4598293466069365e-06,
+                    "induced": -0.0008196385675193677,
+                    "induced_cold": -1.8014640683726696e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.00025750848524790744,
+                  "cold_N_q003": 3.158917665036796e-08,
+                  "ledger_residual": 1.0344122296184686e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012069700628568148,
+                    "net_cold": 2.2358971794961202e-08,
+                    "induced": -0.001611876878156798,
+                    "induced_cold": -3.231784528158481e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "compare_zero_deficit_like_bath": {
+                "bulk_relative": 0.0009346787703830017,
+                "cold_relative": 0.13609575196164791,
+                "cold_base_rate": -1.583787032986442e-08
+              },
+              "relative_to_uniform_deficit_bulk": -0.003543728644238131,
+              "relative_to_uniform_deficit_cold": -0.0032956874016752957
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "b13ef2d4cbc2f34e23ce5ae6e99f1f8d63aa5ae29e34a5fc8386017951e1dd81",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013287691997128105,
+                  "cold_N_q003": 2.561901304772951e-08,
+                  "ledger_residual": 5.881753499956892e-16,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012869936632177384,
+                    "net_cold": 1.459829329485859e-06,
+                    "induced": -0.0008196385680000378,
+                    "induced_cold": -1.8014640854526196e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.00025750848527073623,
+                  "cold_N_q003": 3.158917679151478e-08,
+                  "ledger_residual": 5.531142648136905e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012069700627705675,
+                    "net_cold": 2.2358950172915797e-08,
+                    "induced": -0.0016118768790137719,
+                    "induced_cold": -3.2317845497297903e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "compare_zero_deficit_like_bath": {
+                "bulk_relative": 0.0009346787700741377,
+                "cold_relative": 0.13609575217355863,
+                "cold_base_rate": -1.5837890517444107e-08
+              },
+              "relative_to_uniform_deficit_bulk": -0.003543728639354482,
+              "relative_to_uniform_deficit_cold": -0.0032956874154873583
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packet": "supercritical",
+      "static_sha256": "187d70e6ecb98c11cadcaf2df30ff608a968facbd9b90a7f71b7a25a1c30b36a",
+      "initial": {
+        "seed": {
+          "packet": "supercritical",
+          "xi": 0.99,
+          "local_deficit": 0.004,
+          "old_N": 0.35396792531620425,
+          "old_energy": 1.1068520264325867,
+          "final_N": 0.35396792531620414,
+          "final_energy": 1.1068520264325867,
+          "low_removed_count": 6.7573652950573804e-06,
+          "low_removed_energy": 2.472618778924195e-06,
+          "warm_shift_count": [
+            9.318161953555316e-06,
+            -2.5607966584979347e-06
+          ]
+        },
+        "initial_rates": {
+          "net": 0.01369907734657691,
+          "net_cold": 3.2778920290053373e-06,
+          "induced": 0.0,
+          "induced_cold": 0.0,
+          "positive_event_count": 2157,
+          "cold_positive_event_count": 1757
+        }
+      },
+      "cases": [
+        {
+          "mode": "held",
+          "max_count_time_drift": 3.656339453428359e-09,
+          "cases": [
+            {
+              "steps": 8000,
+              "raw_sha256": "428dcde208127a992cb84c94446f811473d41f20dfdf4551a8896613d0193a21",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013307134544048073,
+                  "cold_N_q003": 2.9427704100174843e-08,
+                  "ledger_residual": 2.3238789365054302e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012915542425744594,
+                    "net_cold": 2.254864588663119e-06,
+                    "induced": -0.0007808226334096108,
+                    "induced_cold": -1.0150560623859502e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.0002584315433325887,
+                  "cold_N_q003": 4.3771332023713914e-08,
+                  "ledger_residual": 2.5676075848801716e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012166986897789335,
+                    "net_cold": 6.968081756882172e-07,
+                    "induced": -0.0015271174371990065,
+                    "induced_cold": -2.5681762347036085e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "compare_zero_deficit_like_bath": {
+                "bulk_relative": 0.0015441582454869263,
+                "cold_relative": 0.2496604526613566,
+                "cold_base_rate": 3.5583925623909796e-07
+              },
+              "relative_to_uniform_deficit_bulk": -0.005196217301164263,
+              "relative_to_uniform_deficit_cold": -0.002307318163851879
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "965e96443418fcd42a647fbbc357d032dc51a7cea3d2dbe27aea6fe1d64b4706",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013307134545114101,
+                  "cold_N_q003": 2.942770420777252e-08,
+                  "ledger_residual": 5.223360806383415e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012915542425496201,
+                    "net_cold": 2.254864583157061e-06,
+                    "induced": -0.0007808226336567466,
+                    "induced_cold": -1.0150560678795868e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.0002584315433508204,
+                  "cold_N_q003": 4.3771332165881915e-08,
+                  "ledger_residual": 5.482268285172953e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012166986897282694,
+                    "net_cold": 6.968081632457087e-07,
+                    "induced": -0.0015271174377036653,
+                    "induced_cold": -2.568176247127026e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "compare_zero_deficit_like_bath": {
+                "bulk_relative": 0.001544158243922844,
+                "cold_relative": 0.24966045235071754,
+                "cold_base_rate": 3.558392427580513e-07
+              },
+              "relative_to_uniform_deficit_bulk": -0.005196217293864325,
+              "relative_to_uniform_deficit_cold": -0.002307318182961704
+            }
+          ]
+        },
+        {
+          "mode": "closed",
+          "max_count_time_drift": 6.6444016955102825e-09,
+          "cases": [
+            {
+              "steps": 8000,
+              "raw_sha256": "6e910925e43469d3817571938fed0b260f6203398e1c8a7ed2a0412c10968dce",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013291592482772097,
+                  "cold_N_q003": 2.6646654183133866e-08,
+                  "ledger_residual": 4.4305266939088523e-16,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012876305680053145,
+                    "net_cold": 1.597488334737858e-06,
+                    "induced": -0.0008134986761795976,
+                    "induced_cold": -1.6653746939400467e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.0002576149149510057,
+                  "cold_N_q003": 3.345796131167689e-08,
+                  "ledger_residual": 8.200618885388545e-16,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012076193506031055,
+                    "net_cold": 4.759225132845278e-08,
+                    "induced": -0.001605583737463695,
+                    "induced_cold": -3.207808895039317e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "compare_zero_deficit_like_bath": {
+                "bulk_relative": 0.0013483706942811757,
+                "cold_relative": 0.20330606068678625,
+                "cold_base_rate": -1.583787032986442e-08
+              },
+              "relative_to_uniform_deficit_bulk": -0.005091848461038606,
+              "relative_to_uniform_deficit_cold": -0.004633431789678566
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "0d241f00d9850b4be508c4ee4ca44a7d7a924bf367de23357f8221f6f2241002",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.0001329159248419009,
+                  "cold_N_q003": 2.664665436018494e-08,
+                  "ledger_residual": 1.0533370205314047e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012876305679587086,
+                    "net_cold": 1.597488318793354e-06,
+                    "induced": -0.0008134986766417053,
+                    "induced_cold": -1.665374709843828e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.00025761491497381707,
+                  "cold_N_q003": 3.3457961463607335e-08,
+                  "ledger_residual": 5.761318695516149e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.01207619350517594,
+                    "net_cold": 4.759222908174214e-08,
+                    "induced": -0.0016055837383132923,
+                    "induced_cold": -3.207808917234794e-06,
+                    "positive_event_count": 0,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "compare_zero_deficit_like_bath": {
+                "bulk_relative": 0.0013483706938677287,
+                "cold_relative": 0.20330606099875426,
+                "cold_base_rate": -1.5837890517444107e-08
+              },
+              "relative_to_uniform_deficit_bulk": -0.005091848454204739,
+              "relative_to_uniform_deficit_cold": -0.004633431810053934
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

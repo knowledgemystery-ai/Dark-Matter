@@ -1,0 +1,25 @@
+{
+  "seed": {
+    "packet": "supercritical",
+    "xi": 0.99,
+    "local_deficit": 0.004,
+    "old_N": 0.35396792531620425,
+    "old_energy": 1.1068520264325867,
+    "final_N": 0.35396792531620414,
+    "final_energy": 1.1068520264325867,
+    "low_removed_count": 6.7573652950573804e-06,
+    "low_removed_energy": 2.472618778924195e-06,
+    "warm_shift_count": [
+      9.318161953555316e-06,
+      -2.5607966584979347e-06
+    ]
+  },
+  "initial_rates": {
+    "net": 0.01369907734657691,
+    "net_cold": 3.2778920290053373e-06,
+    "induced": 0.0,
+    "induced_cold": 0.0,
+    "positive_event_count": 2157,
+    "cold_positive_event_count": 1757
+  }
+}
