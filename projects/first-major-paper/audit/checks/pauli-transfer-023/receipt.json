@@ -1,0 +1,502 @@
+{
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "source_sections_fnv1a": [
+    "e6403c31",
+    "85e68da3"
+  ],
+  "cases": {
+    "infeasible": {
+      "oracle": {
+        "N": 0.06754745576155852,
+        "E": 0.08514189028003855,
+        "lo": 0.09989480566820766,
+        "hi": 0.13761855197665113,
+        "feasible": false
+      },
+      "rows": [
+        {
+          "variant": "original",
+          "scale": 1,
+          "status": "rejected",
+          "exception": "ValueError",
+          "message": "Exact energy at fixed number infeasible under Pauli bounds"
+        },
+        {
+          "variant": "original",
+          "scale": 0.001,
+          "status": "returned",
+          "relative_energy_error": 0.1732744638349648,
+          "raw_relative_energy_error": 0.1732744638349648,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            1,
+            0.2692307692307692,
+            0
+          ],
+          "reported_interval_relative_to_true_E": [
+            1.1732744638349655,
+            1.6163436297222507
+          ]
+        },
+        {
+          "variant": "original",
+          "scale": 0.00001,
+          "status": "returned",
+          "relative_energy_error": 0.1732744638349648,
+          "raw_relative_energy_error": 0.1732744638349648,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            1,
+            0.26923076923076916,
+            0
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.10630326476947187,
+            1.6163436297222504
+          ]
+        },
+        {
+          "variant": "original",
+          "scale": 1e-8,
+          "status": "returned",
+          "relative_energy_error": 0.1732744638349646,
+          "raw_relative_energy_error": 0.1732744638349646,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            1,
+            0.26923076923076916,
+            0
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.10630326476947187,
+            1.6163436297222509
+          ]
+        },
+        {
+          "variant": "extrema_only",
+          "scale": 1,
+          "status": "rejected",
+          "exception": "ValueError",
+          "message": "Exact energy at fixed number infeasible under Pauli bounds"
+        },
+        {
+          "variant": "extrema_only",
+          "scale": 0.001,
+          "status": "returned",
+          "relative_energy_error": 0.1732744638349648,
+          "raw_relative_energy_error": 0.1732744638349648,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            1,
+            0.2692307692307692,
+            0
+          ],
+          "reported_interval_relative_to_true_E": [
+            1.1732744638349655,
+            1.6163436297222507
+          ]
+        },
+        {
+          "variant": "extrema_only",
+          "scale": 0.00001,
+          "status": "returned",
+          "relative_energy_error": 0.1732744638349648,
+          "raw_relative_energy_error": 0.1732744638349648,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            1,
+            0.26923076923076916,
+            0
+          ],
+          "reported_interval_relative_to_true_E": [
+            1.173274463834965,
+            1.6163436297222504
+          ]
+        },
+        {
+          "variant": "extrema_only",
+          "scale": 1e-8,
+          "status": "returned",
+          "relative_energy_error": 0.1732744638349646,
+          "raw_relative_energy_error": 0.1732744638349646,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            1,
+            0.26923076923076916,
+            0
+          ],
+          "reported_interval_relative_to_true_E": [
+            1.173274463834965,
+            1.6163436297222509
+          ]
+        },
+        {
+          "variant": "relative_only",
+          "scale": 1,
+          "status": "rejected",
+          "exception": "ValueError",
+          "message": "Exact energy at fixed number infeasible under Pauli bounds"
+        },
+        {
+          "variant": "relative_only",
+          "scale": 0.001,
+          "status": "rejected",
+          "exception": "ValueError",
+          "message": "Exact energy at fixed number infeasible under Pauli bounds"
+        },
+        {
+          "variant": "relative_only",
+          "scale": 0.00001,
+          "status": "rejected",
+          "exception": "ValueError",
+          "message": "Exact energy at fixed number infeasible under Pauli bounds"
+        },
+        {
+          "variant": "relative_only",
+          "scale": 1e-8,
+          "status": "rejected",
+          "exception": "ValueError",
+          "message": "Exact energy at fixed number infeasible under Pauli bounds"
+        },
+        {
+          "variant": "relative_and_zero",
+          "scale": 1,
+          "status": "rejected",
+          "exception": "ValueError",
+          "message": "Exact energy at fixed number infeasible under Pauli bounds"
+        },
+        {
+          "variant": "relative_and_zero",
+          "scale": 0.001,
+          "status": "rejected",
+          "exception": "ValueError",
+          "message": "Exact energy at fixed number infeasible under Pauli bounds"
+        },
+        {
+          "variant": "relative_and_zero",
+          "scale": 0.00001,
+          "status": "rejected",
+          "exception": "ValueError",
+          "message": "Exact energy at fixed number infeasible under Pauli bounds"
+        },
+        {
+          "variant": "relative_and_zero",
+          "scale": 1e-8,
+          "status": "rejected",
+          "exception": "ValueError",
+          "message": "Exact energy at fixed number infeasible under Pauli bounds"
+        }
+      ]
+    },
+    "feasible": {
+      "oracle": {
+        "N": 0.6484555753109618,
+        "E": 1.645353213879908,
+        "lo": 1.318936077861719,
+        "hi": 1.9069714973689176,
+        "feasible": true
+      },
+      "rows": [
+        {
+          "variant": "original",
+          "scale": 1,
+          "status": "returned",
+          "relative_energy_error": 0,
+          "raw_relative_energy_error": -0.006870550536085651,
+          "shifted_fraction": 0.009830315142871244,
+          "relative_number_error": 1.7121034453173726e-16,
+          "f": [
+            0,
+            0.30173199219336494,
+            0.3244897959183674,
+            0.40829635387881885
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325065,
+            1.159004328846866
+          ]
+        },
+        {
+          "variant": "original",
+          "scale": 0.001,
+          "status": "returned",
+          "relative_energy_error": -0.00687055053608554,
+          "raw_relative_energy_error": -0.00687055053608554,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            0.6,
+            0.3076923076923077,
+            0.3244897959183673,
+            0.4000000000000001
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325066,
+            1.1590043288468659
+          ]
+        },
+        {
+          "variant": "original",
+          "scale": 0.00001,
+          "status": "returned",
+          "relative_energy_error": -0.006870550536085651,
+          "raw_relative_energy_error": -0.006870550536085651,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            0.6,
+            0.3076923076923077,
+            0.3244897959183673,
+            0.4000000000000001
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.005500861960253156,
+            1.1590043288468668
+          ]
+        },
+        {
+          "variant": "original",
+          "scale": 1e-8,
+          "status": "returned",
+          "relative_energy_error": -0.006870550536085762,
+          "raw_relative_energy_error": -0.006870550536085762,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            0.6,
+            0.30769230769230765,
+            0.32448979591836735,
+            0.4
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.005500861960253155,
+            1.1590043288468665
+          ]
+        },
+        {
+          "variant": "extrema_only",
+          "scale": 1,
+          "status": "returned",
+          "relative_energy_error": 0,
+          "raw_relative_energy_error": -0.006870550536085651,
+          "shifted_fraction": 0.009830315142871244,
+          "relative_number_error": 1.7121034453173726e-16,
+          "f": [
+            0,
+            0.30173199219336494,
+            0.3244897959183674,
+            0.40829635387881885
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325065,
+            1.159004328846866
+          ]
+        },
+        {
+          "variant": "extrema_only",
+          "scale": 0.001,
+          "status": "returned",
+          "relative_energy_error": -0.00687055053608554,
+          "raw_relative_energy_error": -0.00687055053608554,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            0.6,
+            0.3076923076923077,
+            0.3244897959183673,
+            0.4000000000000001
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325066,
+            1.1590043288468659
+          ]
+        },
+        {
+          "variant": "extrema_only",
+          "scale": 0.00001,
+          "status": "returned",
+          "relative_energy_error": -0.006870550536085651,
+          "raw_relative_energy_error": -0.006870550536085651,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            0.6,
+            0.3076923076923077,
+            0.3244897959183673,
+            0.4000000000000001
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325067,
+            1.1590043288468668
+          ]
+        },
+        {
+          "variant": "extrema_only",
+          "scale": 1e-8,
+          "status": "returned",
+          "relative_energy_error": -0.006870550536085762,
+          "raw_relative_energy_error": -0.006870550536085762,
+          "shifted_fraction": 0,
+          "relative_number_error": 0,
+          "f": [
+            0.6,
+            0.30769230769230765,
+            0.32448979591836735,
+            0.4
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325068,
+            1.1590043288468665
+          ]
+        },
+        {
+          "variant": "relative_only",
+          "scale": 1,
+          "status": "returned",
+          "relative_energy_error": 0,
+          "raw_relative_energy_error": -0.006870550536085651,
+          "shifted_fraction": 0.009830315142871244,
+          "relative_number_error": 1.7121034453173726e-16,
+          "f": [
+            0,
+            0.30173199219336494,
+            0.3244897959183674,
+            0.40829635387881885
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325065,
+            1.159004328846866
+          ]
+        },
+        {
+          "variant": "relative_only",
+          "scale": 0.001,
+          "status": "returned",
+          "relative_energy_error": 0,
+          "raw_relative_energy_error": -0.00687055053608554,
+          "shifted_fraction": 0.009830315142870886,
+          "relative_number_error": 0,
+          "f": [
+            0,
+            0.301731992193366,
+            0.3244897959183673,
+            0.4082963538788186
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325066,
+            1.1590043288468659
+          ]
+        },
+        {
+          "variant": "relative_only",
+          "scale": 0.00001,
+          "status": "returned",
+          "relative_energy_error": 0,
+          "raw_relative_energy_error": -0.006870550536085651,
+          "shifted_fraction": 0.02775695462222408,
+          "relative_number_error": -1.5206533324251232e-16,
+          "f": [
+            0.6,
+            0.3076923076923077,
+            0.3027374069899304,
+            0.4234256496152397
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325067,
+            1.1590043288468668
+          ]
+        },
+        {
+          "variant": "relative_only",
+          "scale": 1e-8,
+          "status": "rejected",
+          "exception": "ArithmeticError",
+          "message": "Pauli-safe correction cannot match target energy"
+        },
+        {
+          "variant": "relative_and_zero",
+          "scale": 1,
+          "status": "returned",
+          "relative_energy_error": 0,
+          "raw_relative_energy_error": -0.006870550536085651,
+          "shifted_fraction": 0.009830315142871244,
+          "relative_number_error": 1.7121034453173726e-16,
+          "f": [
+            0,
+            0.30173199219336494,
+            0.3244897959183674,
+            0.40829635387881885
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325065,
+            1.159004328846866
+          ]
+        },
+        {
+          "variant": "relative_and_zero",
+          "scale": 0.001,
+          "status": "returned",
+          "relative_energy_error": 0,
+          "raw_relative_energy_error": -0.00687055053608554,
+          "shifted_fraction": 0.009830315142870886,
+          "relative_number_error": 0,
+          "f": [
+            0,
+            0.301731992193366,
+            0.3244897959183673,
+            0.4082963538788186
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325066,
+            1.1590043288468659
+          ]
+        },
+        {
+          "variant": "relative_and_zero",
+          "scale": 0.00001,
+          "status": "returned",
+          "relative_energy_error": 0,
+          "raw_relative_energy_error": -0.006870550536085651,
+          "shifted_fraction": 0.009830315142871155,
+          "relative_number_error": -1.5206533324251232e-16,
+          "f": [
+            0,
+            0.3017319921933652,
+            0.3244897959183673,
+            0.40829635387881874
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325067,
+            1.1590043288468668
+          ]
+        },
+        {
+          "variant": "relative_and_zero",
+          "scale": 1e-8,
+          "status": "returned",
+          "relative_energy_error": 0,
+          "raw_relative_energy_error": -0.006870550536085762,
+          "shifted_fraction": 0.009830315142871394,
+          "relative_number_error": 0,
+          "f": [
+            0,
+            0.3017319921933644,
+            0.32448979591836735,
+            0.4082963538788189
+          ],
+          "reported_interval_relative_to_true_E": [
+            0.8016127277325068,
+            1.1590043288468665
+          ]
+        }
+      ]
+    }
+  }
+}

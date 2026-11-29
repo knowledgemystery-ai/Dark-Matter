@@ -2,13 +2,13 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "third_chart_recovered_raw_ledger_replayed_and_pr37_40_screened_corpus_partial",
+  "phase_status": "scoped_optional_transfer_counterexamples_replayed_corpus_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
   "assignment_channel": "Direct current user continuation via Info/continue-first-major-paper.md",
   "assignment_evidence": "Direct user continuation via Info/continue-first-major-paper.md; read blob 9124cc2f6b0938df0dec8910c117d0e79f59b385.",
   "chat_id": null,
   "branch": "research/first-major-paper-20261129",
-  "proposed_changes_branch": "knowledgemystery-ai:paper-i/corpus-intake-20261129",
+  "proposed_changes_branch": "knowledgemystery-ai:paper-i/round-023-pauli-transfer-20261129",
   "baseline_commit": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
   "risk_profile": "not_agreed",
   "methodology_review": "not_reviewed",
@@ -16,19 +16,21 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round022: 672 original recovered N34 members and geometry/admission hashes independently replayed, exact aggregate agreement; scoped conditional signed-angle check; PR37–40 actual patches screened, independent shape/EOS/Pauli arithmetic. Evidence commits d5fe5879338b16bc616bf1c6ed98b0e94dd738f6 and f4817959e1d84ec0a2c30c679abb2c219821bec1.",
-  "next_action": "Trace separate outer-axis convergence controls and fine full signed raw archives; review remaining PR1 continuum/chemical and small-density Pauli transfer domain, original distances and point membership, delta trees/history/reviews. No topic lock.",
+  "last_verified_action": "Round023: 32 actual extracted-source transfer calls, two analytic finite-box vertex oracles; extrema-only still accepts infeasible +17.3274% and leaves feasible -0.687055% relative energy error at small scales. Separate donor threshold identified; exploratory relative-and-zero works only on eight finite cases. Fork PR7/8 actual patches/reports screened, no duplicate counting or independent acceptance. Evidence commit 4adadfaf775e35442146cf17569ce9eb746bd052.",
+  "next_action": "Audit separate outer-axis q/cos/radial convergence and full fine signed candidate ledger; remaining PR1 continuum/chemical, original galaxy distances/point memberships and new/changed delta trees/history/reviews. Keep optional artificial transfer out of physical evidence; no topic lock.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-22-20261129-1644z",
+    "run_id": "paper-i-phase0-claim-intake-23-20261129-1655z",
     "target_active_minutes": 30,
-    "start_utc_platform_minute": "2026-11-29T16:44Z",
-    "first_exact_clock_utc": "2026-11-29T16:45:19Z",
-    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T16:49:42.769Z",
-    "measured_interval_seconds": 263,
+    "start_utc_platform_minute": "2026-11-29T16:55Z",
+    "first_exact_clock_utc": "2026-11-29T16:56:14.598Z",
+    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T16:59:37.235Z",
+    "measured_interval_seconds": 202.637,
     "active_seconds": null,
-    "method": "Confirmed clock bounds, elapsed duration only; active intervals not separately instrumented; final publication/readback after recorded cutoff.",
+    "method": "First exact clock to confirmed closing receipt; elapsed duration only, no separately instrumented active time. Final receipt publication/readback follows.",
     "target_status": "30-minute target not demonstrated",
-    "stop_reason": "Bounded synchronous turn; selected independent raw archive and patch intake completed and published. Direct container DNS failed; connector byte replay succeeded."
+    "stop_reason": "Bounded synchronous invocation; independent scoped replay and parallel intake completed. Upstream branch from latest fork checkpoint failed object lookup; preserve through isolated fork PR, no source modification.",
+    "closing_verified_clock_utc": "2026-11-29T17:00:26.483Z",
+    "elapsed_seconds_first_clock_to_closing": 251.885
   },
   "handoff_status": "NOT_REQUIRED",
   "handoff_note": "Intermediate Paper I audit; no selected method ticket ready, no transfer or Mayak notification.",
@@ -48,16 +50,19 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_summaries_screened; PR5_40_patch_or_report_screened_at_recorded_heads; nested fork1_6_screened; new or changed refs require refresh; delta trees/history/reviews pending",
+    "all_pr_coverage": "PR1_2_PARTIAL; prior upstream PR5_40 screened at recorded heads; fork PR1_8 screened at recorded heads; administrative PR excluded from scientific evidence; delta trees/history/reviews pending",
     "refresh_before_selection": true,
     "administrative_pr": {
-      "number": 3,
-      "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
-      "round_start_head": "ef7907479169ced1ebdfd0a1626720f9ef8b9175",
-      "scope": "Paper I audit and control only",
-      "refresh_before_selection": true
+      "previous": 3,
+      "previous_status": "closed unmerged",
+      "prior_checkpoint": "9aa08a15f2148cb9d4f3d65cdb37f85d0dfe65e5",
+      "proposed_branch": "paper-i/round-023-pauli-transfer-20261129",
+      "scope": "Paper I control/evidence only",
+      "refresh_before_selection": true,
+      "current_fork_pr": 9,
+      "current_status": "open draft, unmerged, verified"
     },
-    "latest_ref_refresh": "audit/source-refresh-round-022.json",
+    "latest_ref_refresh": "audit/source-refresh-round-023.json",
     "additional_audit_prs": [
       {
         "number": 4,
@@ -281,6 +286,18 @@
         "number": 6,
         "head": "8952281f9b904bd1af807b273c236c5b6b4169a9",
         "status": "actual two-file patch, ten complement arithmetic controls; no independent source replay"
+      },
+      {
+        "repo": "knowledgemystery-ai/Dark-Matter",
+        "number": 7,
+        "head": "c4318623ab3c8e4d4714732bc6872a4e18f7480d",
+        "status": "Actual two-file patch and empty discussion screened; shared endpoint correction distinct; no independent acceptance"
+      },
+      {
+        "repo": "knowledgemystery-ai/Dark-Matter",
+        "number": 8,
+        "head": "1f66dc84d20d09f0a70edc128991c65c9db3d4b9",
+        "status": "Actual supplemental report/patch and empty discussion screened; no duplicate Pauli extrema result; no independent acceptance"
       }
     ]
   }

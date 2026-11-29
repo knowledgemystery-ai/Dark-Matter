@@ -1,12 +1,12 @@
 {
-  "id": "P0-CLAIM-INTAKE-23",
+  "id": "P0-CLAIM-INTAKE-24",
   "phase": 0,
   "status": "pending",
-  "action": "Trace separate outer-axis convergence controls and fine full signed raw archives; review remaining PR1 continuum/chemical and small-density Pauli transfer domain, original distances and point membership, delta trees/history/reviews. No topic lock.",
+  "action": "Audit separate outer-axis q/cos/radial convergence and full fine signed candidate ledger; remaining PR1 continuum/chemical, original galaxy distances/point memberships and new/changed delta trees/history/reviews. Keep optional artificial transfer out of physical evidence; no topic lock.",
   "priority": [
-    "Review exact archived outer-axis q/cos/radial tests and reproduce full fine signed candidate ledger; do not repeat recovered third raw 672-member replay.",
-    "Audit remaining PR1 continuum/chemical, Pauli artificial bounded-transfer small-density caveats, PR2 physical rate dependencies and original galaxy distances/point membership; check parallel results first.",
-    "Refresh all PRs/branches and substantively assess changed delta trees, relevant history, reviews and inaccessible material; no selection gate until complete."
+    "Review exact archived outer-axis q/cos/radial tests and reproduce full fine signed candidate ledger; do not repeat the recovered third raw archive replay.",
+    "Keep optional artificial transfer classified as nonphysical; if relevant, audit near-degenerate, empty, and extreme inputs before any reviewed correction. Do not treat the exploratory variant as accepted.",
+    "Continue original galaxy distance/point memberships and PR1 continuum/chemical; refresh all refs, actual new/changed trees, histories, discussions and material gaps. No final selection until all-PR gate."
   ],
   "gates": {
     "all_pr_coverage": "open",
