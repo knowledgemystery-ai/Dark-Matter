@@ -1,0 +1,95 @@
+{
+  "scope": "Structured perturbations in a fixed four-moment reconstruction; not measured covariances or a physical forecast.",
+  "input_sha256": [
+    "6d9a9d788547fa33e56126a020da59aa386aa567d4031e8398abfc58e7babbb9",
+    "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a"
+  ],
+  "fields": [
+    "number",
+    "kinetic energy",
+    "pressure",
+    "speed-squared numerator"
+  ],
+  "rules": [
+    {
+      "order": 152,
+      "nominal": 1.0586908834682194,
+      "slopes": [
+        -0.04738766973041831,
+        28.53534902032915,
+        -32.70274448671478,
+        5.27308688234645
+      ],
+      "finite_difference": [
+        -0.04738766965117769,
+        28.53534668044333,
+        -32.702740351978285,
+        5.273086855382192
+      ],
+      "checks": {
+        "common_scale": {
+          "relative_error_direction": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linear_slope": 1.0583037462304032,
+          "negative_one_percent": 1.0481078070254222,
+          "positive_one_percent": 1.069273881944793
+        },
+        "max_linear_box": {
+          "relative_error_direction": [
+            -1.0,
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "linear_slope": 66.5585680591208,
+          "negative_one_percent": 0.39127698073412115,
+          "positive_one_percent": 1.7223802815657874
+        }
+      }
+    },
+    {
+      "order": 224,
+      "nominal": 1.0586908834682072,
+      "slopes": [
+        -0.047387669728381085,
+        28.53534902006478,
+        -32.70274448639352,
+        5.273086882283612
+      ],
+      "finite_difference": [
+        -0.04738766967615771,
+        28.535346680360394,
+        -32.702740351836624,
+        5.273086855295261
+      ],
+      "checks": {
+        "common_scale": {
+          "relative_error_direction": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "linear_slope": 1.05830374622649,
+          "negative_one_percent": 1.048107807025511,
+          "positive_one_percent": 1.0692738819448582
+        },
+        "max_linear_box": {
+          "relative_error_direction": [
+            -1.0,
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "linear_slope": 66.55856805847029,
+          "negative_one_percent": 0.3912769807341909,
+          "positive_one_percent": 1.7223802815657874
+        }
+      }
+    }
+  ]
+}
