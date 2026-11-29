@@ -1,0 +1,141 @@
+{
+  "scope": "First sampled crossover per held-receiver chart, not a physical onset.",
+  "two_chart_sampled_envelope": [
+    0.000105,
+    0.000115
+  ],
+  "rows": {
+    "180": [
+      {
+        "steps": 800,
+        "raw_uncompressed_sha256": "9cb8146a96975bc0dd6cb02d4280a23cc84c883e30cd1940d141caf5d34edda2",
+        "earlier": {
+          "clock": 0.00011,
+          "counts": [
+            1.2893764989137387e-06,
+            1.2317002202824124e-06
+          ],
+          "ratio": 0.9552680860245888,
+          "gross_count_or_energy_residual": 5.058887421341759e-11
+        },
+        "later": {
+          "clock": 0.000115,
+          "counts": [
+            1.3479557348662259e-06,
+            1.382401257094346e-06
+          ],
+          "ratio": 1.025553897162312,
+          "gross_count_or_energy_residual": 3.412484201449817e-11
+        },
+        "initial_shared_clock_slope_ratio": 0.801253883173147,
+        "last": {
+          "clock": 0.0005,
+          "counts": [
+            5.852820559035036e-06,
+            0.008967407422920565
+          ],
+          "ratio": 1532.1514357855244,
+          "gross_count_or_energy_residual": 3.5036577994555754e-11
+        }
+      },
+      {
+        "steps": 1600,
+        "raw_uncompressed_sha256": "4bc2296aceee587dcb24349cb60a9c273d32777350fc5b97f82cbab93767fd38",
+        "earlier": {
+          "clock": 0.00011,
+          "counts": [
+            1.2893764998740985e-06,
+            1.2323432202426353e-06
+          ],
+          "ratio": 0.9557667759284955,
+          "gross_count_or_energy_residual": 1.0362725088858444e-10
+        },
+        "later": {
+          "clock": 0.000115,
+          "counts": [
+            1.3479557358492802e-06,
+            1.383443839622102e-06
+          ],
+          "ratio": 1.026327350987132,
+          "gross_count_or_energy_residual": 1.1603526268451425e-10
+        },
+        "initial_shared_clock_slope_ratio": 0.801253883173147,
+        "last": {
+          "clock": 0.0005,
+          "counts": [
+            5.852820560304891e-06,
+            0.00896729465081948
+          ],
+          "ratio": 1532.1321674608707,
+          "gross_count_or_energy_residual": 6.029651379539414e-11
+        }
+      }
+    ],
+    "240": [
+      {
+        "steps": 800,
+        "raw_uncompressed_sha256": "bc276f63c5e90dc23e03a953184cffd3c80d45e8ee968336561ef0bb65091312",
+        "earlier": {
+          "clock": 0.000105,
+          "counts": [
+            1.2308241170407354e-06,
+            1.183999365108993e-06
+          ],
+          "ratio": 0.9619565856051611,
+          "gross_count_or_energy_residual": 3.0719457366321447e-11
+        },
+        "later": {
+          "clock": 0.00011,
+          "counts": [
+            1.2894072490928401e-06,
+            1.3429051722532328e-06
+          ],
+          "ratio": 1.041490322935621,
+          "gross_count_or_energy_residual": 5.3151316860955634e-11
+        },
+        "initial_shared_clock_slope_ratio": 0.8012635765365678,
+        "last": {
+          "clock": 0.0005,
+          "counts": [
+            5.853019089163526e-06,
+            0.00951841659266087
+          ],
+          "ratio": 1626.2404833573125,
+          "gross_count_or_energy_residual": 4.6214737287373746e-11
+        }
+      },
+      {
+        "steps": 1600,
+        "raw_uncompressed_sha256": "d3c6b58cb947420621a319236e331f922222dc8289d99e1d2f47a1242ef37369",
+        "earlier": {
+          "clock": 0.000105,
+          "counts": [
+            1.230824117973345e-06,
+            1.1847378714916748e-06
+          ],
+          "ratio": 0.9625565945542608,
+          "gross_count_or_energy_residual": 7.962793804607686e-10
+        },
+        "later": {
+          "clock": 0.00011,
+          "counts": [
+            1.2894072500494004e-06,
+            1.3441423970303495e-06
+          ],
+          "ratio": 1.0424498520377112,
+          "gross_count_or_energy_residual": 7.438862851534865e-10
+        },
+        "initial_shared_clock_slope_ratio": 0.8012635765365678,
+        "last": {
+          "clock": 0.0005,
+          "counts": [
+            5.853019090438248e-06,
+            0.009518277515367459
+          ],
+          "ratio": 1626.2167213698208,
+          "gross_count_or_energy_residual": 8.954089798777752e-11
+        }
+      }
+    ]
+  }
+}
