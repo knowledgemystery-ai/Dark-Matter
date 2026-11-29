@@ -1,0 +1,77 @@
+{
+  "status": "PASS_EXISTING_RETAINED_NODE_WITNESS_REPLAY_ONLY",
+  "repository": "knowledgemystery-ai/Dark-Matter",
+  "source_commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+  "archived_receipt_blob": "fb7366562c9ae7ab96e571c1f804220629a4d776",
+  "method": "Independent JS gzip/CRC32/SHA256 verification; compensated sums and row/column-scaled Gaussian elimination with partial pivoting; compares four warm metrics and coefficients with archived receipt. No collision solver run.",
+  "rows": [
+    {
+      "radial": 512,
+      "nodes": 513,
+      "coefficients": [
+        0.00005581952747689995,
+        -0.00005312316628170507,
+        0.00006483200303745118,
+        -0.00005664163679976669,
+        0.05
+      ],
+      "max_abs_coefficient_difference": 5.421010862427522e-19,
+      "monotone_interior": true,
+      "maximum_relative_nodal_perturbation": 0.04999559862640968,
+      "maximum_relative_full_moment_residual": 0,
+      "maximum_scaled_null_residual": 6.331042907453645e-17,
+      "warm_half_spread": 1.2204131431766263e-14,
+      "warm_half_spread_over_live_increment": 0.014711691540805462,
+      "warm_half_spread_over_abs_live_minus_frozen": 49.96496022360522,
+      "warm_half_spread_over_absolute_warm": 0.0008042756883991086,
+      "relative_difference_from_archived_four_warm_metrics": [
+        0,
+        0,
+        1.1102230246251565e-16,
+        0
+      ],
+      "denominators": {
+        "live_increment": 8.295532432770195e-13,
+        "live_minus_frozen": -2.442538006064618e-16,
+        "absolute_warm": 1.5174064823541158e-11
+      },
+      "input_sha256": "758d275058506841f2552cc02da871bcdd43a8febc35bd5f864ce2cc684d91e8",
+      "input_git_blob": "acdcc92686f2d94abd1c59a6d299e71be16f0099"
+    },
+    {
+      "radial": 1024,
+      "nodes": 1025,
+      "coefficients": [
+        0.00005581444236593088,
+        -0.00005311636772742617,
+        0.00006482349219130557,
+        -0.00005663524982897773,
+        0.05
+      ],
+      "max_abs_coefficient_difference": 2.392021043046144e-18,
+      "monotone_interior": true,
+      "maximum_relative_nodal_perturbation": 0.049999410971551916,
+      "maximum_relative_full_moment_residual": 1.7529300608126035e-16,
+      "maximum_scaled_null_residual": 6.591785685941701e-17,
+      "warm_half_spread": 1.2201481260894415e-14,
+      "warm_half_spread_over_live_increment": 0.01471021658715657,
+      "warm_half_spread_over_abs_live_minus_frozen": 50.03270325316181,
+      "warm_half_spread_over_absolute_warm": 0.0008041294841119217,
+      "relative_difference_from_archived_four_warm_metrics": [
+        1.1102230246251565e-16,
+        0,
+        1.1102230246251565e-16,
+        1.1102230246251565e-16
+      ],
+      "denominators": {
+        "live_increment": 8.294562618165309e-13,
+        "live_minus_frozen": -2.438701182935452e-16,
+        "absolute_warm": 1.5173528022504604e-11
+      },
+      "input_sha256": "9c7f451f25ead5151f7378b9c8109e9c1e2b6fc2859044acad40df67c076103f",
+      "input_git_blob": "157e327e591c7cfeb5c49a71fdec447ccaf631ce"
+    }
+  ],
+  "limits": "Positive monotone nodal witnesses, not dynamical solutions or continuum bounds. Relative entropy diagnostic not rechecked. No physical relic or paper topic claim.",
+  "checked_utc": "2026-11-29T09:19:11.763Z"
+}
