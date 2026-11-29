@@ -1,0 +1,137 @@
+{
+  "scope": "Kinematic and implicit derivative arithmetic of retained late-vacuum decay and low-reheat root controls, not a rate or physical history.",
+  "source_commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+  "sources": [
+    {
+      "path": "kinetics/results/warm-prompt-reheating-late-decay-cold-source-2026-11-26.json",
+      "sha": "7982c45c11aefb0fbf74ecb10eba0718bbd0403e"
+    },
+    {
+      "path": "kinetics/results/low-reheat-vacuum-root-sensitivity-2026-11-26.json",
+      "sha": "8d7b09b16498aa35201de74cff92a841e0dc4458"
+    },
+    {
+      "path": "kinetics/results/low-reheat-frw-count-check-2026-11-26.json",
+      "sha": "9431edd77e091ecf735c74e83d442c3adba29f09"
+    }
+  ],
+  "decay": [
+    {
+      "qcut": 0.01,
+      "Emin": 2904.118210886039,
+      "prob": 7.370495434976043e-11,
+      "direct_optimal_angle_fraction": 7.370495434976043e-11,
+      "relative_prob": 0,
+      "relative_Emin": 0,
+      "relative_yield": 0,
+      "initial_only_free_redshift_energy_bound": 1.6622148328991428e-20,
+      "old_rest_mass_grant_bound_for_initial_only": 4.827268366627294e-16,
+      "scope": "Initial-only alternative bound assumes no energy transfer into initial parents (free redshift before one decay); separate regeneration not included. Do not apply to sequential reboost/recycling or angular medium weighting."
+    },
+    {
+      "qcut": 0.1,
+      "Emin": 291.1922816991121,
+      "prob": 7.370495488757004e-9,
+      "direct_optimal_angle_fraction": 7.370495488757005e-9,
+      "relative_prob": 0,
+      "relative_Emin": 0,
+      "relative_yield": 0,
+      "initial_only_free_redshift_energy_bound": 1.657759736516251e-17,
+      "old_rest_mass_grant_bound_for_initial_only": 4.82726840185086e-14,
+      "scope": "Initial-only alternative bound assumes no energy transfer into initial parents (free redshift before one decay); separate regeneration not included. Do not apply to sequential reboost/recycling or angular medium weighting."
+    },
+    {
+      "qcut": 1,
+      "Emin": 29.120097857735136,
+      "prob": 7.370500866861104e-7,
+      "direct_optimal_angle_fraction": 7.370500866861104e-7,
+      "relative_prob": 0,
+      "relative_Emin": 0,
+      "relative_yield": 0,
+      "initial_only_free_redshift_energy_bound": 1.6577114362033055e-14,
+      "old_rest_mass_grant_bound_for_initial_only": 4.827271924212691e-12,
+      "scope": "Initial-only alternative bound assumes no energy transfer into initial parents (free redshift before one decay); separate regeneration not included. Do not apply to sequential reboost/recycling or angular medium weighting."
+    },
+    {
+      "qcut": 10,
+      "Emin": 2.912860501247879,
+      "prob": 0.00007371038756556305,
+      "direct_optimal_angle_fraction": 0.00007371038756556314,
+      "relative_prob": 0,
+      "relative_Emin": -1.1102230246251565e-16,
+      "relative_yield": 0,
+      "initial_only_free_redshift_energy_bound": 1.657348235610679e-11,
+      "old_rest_mass_grant_bound_for_initial_only": 4.82762421232321e-10,
+      "scope": "Initial-only alternative bound assumes no energy transfer into initial parents (free redshift before one decay); separate regeneration not included. Do not apply to sequential reboost/recycling or angular medium weighting."
+    }
+  ],
+  "root_sensitivity": [
+    {
+      "mass": 0.018000000000000002,
+      "TR": 0.008888100024047647,
+      "slope": 4.5065511735048425,
+      "root_slope": -0.4437983555492518,
+      "difference": 0,
+      "finite_mixing_approx_error": [
+        -0.000705729940358002,
+        -0.0005724653498780929
+      ]
+    },
+    {
+      "mass": 0.02,
+      "TR": 0.009019069936873398,
+      "slope": 4.790165390413319,
+      "root_slope": -0.4175221181303367,
+      "difference": 0,
+      "finite_mixing_approx_error": [
+        -0.0006783758633990278,
+        -0.0005466248806651475
+      ]
+    },
+    {
+      "mass": 0.022000000000000002,
+      "TR": 0.009181871418068716,
+      "slope": 5.064971424725681,
+      "root_slope": -0.3948689602149769,
+      "difference": 0,
+      "finite_mixing_approx_error": [
+        -0.0006445732579414276,
+        -0.0005174234855636062
+      ]
+    },
+    {
+      "mass": 0.018000000000000002,
+      "TR": 0.00888810002716957,
+      "slope": 4.50655108350519,
+      "root_slope": -0.4437983644122818,
+      "difference": 0,
+      "finite_mixing_approx_error": [
+        -0.0007057301227575419,
+        -0.0005724655297437709
+      ]
+    },
+    {
+      "mass": 0.02,
+      "TR": 0.009019069882775566,
+      "slope": 4.790165285511388,
+      "root_slope": -0.4175221272738367,
+      "difference": 0,
+      "finite_mixing_approx_error": [
+        -0.0006783760392203853,
+        -0.0005466250183334687
+      ]
+    },
+    {
+      "mass": 0.022000000000000002,
+      "TR": 0.009181871322608767,
+      "slope": 5.064971278975809,
+      "root_slope": -0.3948689715777463,
+      "difference": 0,
+      "finite_mixing_approx_error": [
+        -0.0006445732094432222,
+        -0.0005174231921396544
+      ]
+    }
+  ],
+  "limits": "No repeated inverse cycling, stimulation or actual source evolution. Initial-only energy refinement a conditional inequality, no new cosmological conclusion. TR root derivative assumes fixed spectral normalization and masses/widths. FRW report inspected; numerical solve not rerun."
+}
