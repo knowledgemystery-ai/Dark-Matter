@@ -1,0 +1,133 @@
+{
+  "scope": "Finite exact visible entropy inversion and Friedmann time conversion with deliberately frozen dark collision occupation.",
+  "native_sha256": {
+    "256-16": "74f5b1bcbcb862d2362a9db99af197d0c265a96e43f15e4010ff766f1c10f822",
+    "512-32": "34ecd83a67dfb451fcb3c651f5643c001a4cbd9f185b5f849fb036dbca5bf74d"
+  },
+  "coherent_second_order_sha256": "f7d473ba979ac5115f277e126a108b82975df852fa4fb50003106f3dfe9e2391",
+  "rate_one_finite_vs_bath_tangent_relative": [
+    -0.0014681776573722827,
+    -0.0014660148382655835,
+    -0.0014741421556954126
+  ],
+  "cases": {
+    "256-16": {
+      "scope": "Finite exact visible entropy inversion and Friedmann time conversion with deliberately frozen dark collision occupation.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "segments": 16,
+      "radial": 256,
+      "pair_orders": [
+        17,
+        44,
+        32
+      ],
+      "elastic_order": 22,
+      "multipliers": [
+        1,
+        2,
+        4
+      ],
+      "columns": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>32 endpoint kinetic"
+      ],
+      "relative_response_over_rate_squared": [
+        [
+          -5.079084350659901e-05,
+          -5.75262157987363e-05,
+          -9.225790333193101e-05
+        ],
+        [
+          -5.0788135976391004e-05,
+          -5.752286739243505e-05,
+          -9.225043615174163e-05
+        ],
+        [
+          -5.0782721810631207e-05,
+          -5.751617174755955e-05,
+          -9.223550519632699e-05
+        ]
+      ],
+      "endpoint_visible_relative_temperature_change": [
+        -1.2538721235744177e-05,
+        -2.5076527902290202e-05,
+        -5.014939800473961e-05
+      ],
+      "energy_closure_relative_to_transferred_heat": [
+        [
+          -0.00019495920594277686,
+          0.0001651555089577038
+        ],
+        [
+          -0.00019493291387723366,
+          0.00016515086660000901
+        ],
+        [
+          -0.00019487956272852742,
+          0.00016514157232301789
+        ]
+      ]
+    },
+    "512-32": {
+      "scope": "Finite exact visible entropy inversion and Friedmann time conversion with deliberately frozen dark collision occupation.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "segments": 32,
+      "radial": 512,
+      "pair_orders": [
+        21,
+        52,
+        40
+      ],
+      "elastic_order": 28,
+      "multipliers": [
+        1,
+        2,
+        4
+      ],
+      "columns": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>32 endpoint kinetic"
+      ],
+      "relative_response_over_rate_squared": [
+        [
+          -5.079390163481028e-05,
+          -5.7526702546208415e-05,
+          -9.224578236084043e-05
+        ],
+        [
+          -5.079119573512062e-05,
+          -5.752335624658644e-05,
+          -9.223832094436912e-05
+        ],
+        [
+          -5.078578481594927e-05,
+          -5.751666481811317e-05,
+          -9.222340161002252e-05
+        ]
+      ],
+      "endpoint_visible_relative_temperature_change": [
+        -1.2538713355159103e-05,
+        -2.5076512090382863e-05,
+        -5.0149366176199806e-05
+      ],
+      "energy_closure_relative_to_transferred_heat": [
+        [
+          -2.090189663428771e-05,
+          2.102209122884817e-05
+        ],
+        [
+          -2.089937843308016e-05,
+          2.102122729470152e-05
+        ],
+        [
+          -2.0893985796700917e-05,
+          2.1019498109345108e-05
+        ]
+      ]
+    }
+  }
+}
