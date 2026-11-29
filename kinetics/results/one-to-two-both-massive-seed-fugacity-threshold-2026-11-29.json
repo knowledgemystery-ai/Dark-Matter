@@ -1,0 +1,113 @@
+{
+  "scope": "Zero scalar seed, thermal mother and negative donor chemical potential, fixed vacuum event measure; no finite-time dynamics.",
+  "cases": [
+    {
+      "xi": 0.98,
+      "exact_event_deficit_threshold": 0.0,
+      "exact_local_gain_deficit_threshold": 0.0011499999999999974,
+      "donor_fugacity_at_local_threshold": 0.9988272188582087,
+      "probes": [
+        {
+          "chemical_deficit_over_bath_T": 0.0,
+          "positive_at_zero_q_limit": false,
+          "sampled_positive_gain_peak": 0.0,
+          "q_at_peak": null,
+          "donor_density_relative_to_same_T_zero_mu": 0.0
+        },
+        {
+          "chemical_deficit_over_bath_T": 0.0005749999999999987,
+          "positive_at_zero_q_limit": false,
+          "sampled_positive_gain_peak": 0.0,
+          "q_at_peak": null,
+          "donor_density_relative_to_same_T_zero_mu": -0.0005353185655555537
+        },
+        {
+          "chemical_deficit_over_bath_T": 0.0011499999999999974,
+          "positive_at_zero_q_limit": false,
+          "sampled_positive_gain_peak": 0.0,
+          "q_at_peak": null,
+          "donor_density_relative_to_same_T_zero_mu": -0.0010703723362512907
+        },
+        {
+          "chemical_deficit_over_bath_T": 0.0011699999999999974,
+          "positive_at_zero_q_limit": true,
+          "sampled_positive_gain_peak": 0.16176194019368675,
+          "q_at_peak": 3.4339470673163025e-10,
+          "donor_density_relative_to_same_T_zero_mu": -0.001088978138251151
+        }
+      ]
+    },
+    {
+      "xi": 0.99,
+      "exact_event_deficit_threshold": 0.0025980762113533198,
+      "exact_local_gain_deficit_threshold": 0.003074999999999999,
+      "donor_fugacity_at_local_threshold": 0.9968987582097146,
+      "probes": [
+        {
+          "chemical_deficit_over_bath_T": 0.0,
+          "positive_at_zero_q_limit": false,
+          "sampled_positive_gain_peak": 0.0,
+          "q_at_peak": null,
+          "donor_density_relative_to_same_T_zero_mu": 0.0
+        },
+        {
+          "chemical_deficit_over_bath_T": 0.0028365381056766597,
+          "positive_at_zero_q_limit": false,
+          "sampled_positive_gain_peak": 0.0,
+          "q_at_peak": null,
+          "donor_density_relative_to_same_T_zero_mu": -0.0026115835595881265
+        },
+        {
+          "chemical_deficit_over_bath_T": 0.003074999999999999,
+          "positive_at_zero_q_limit": false,
+          "sampled_positive_gain_peak": 0.0,
+          "q_at_peak": null,
+          "donor_density_relative_to_same_T_zero_mu": -0.0028308465536175387
+        },
+        {
+          "chemical_deficit_over_bath_T": 0.0030949999999999992,
+          "positive_at_zero_q_limit": true,
+          "sampled_positive_gain_peak": 0.16012798278531135,
+          "q_at_peak": 2.4748094205918653e-10,
+          "donor_density_relative_to_same_T_zero_mu": -0.0028492343008943433
+        }
+      ]
+    },
+    {
+      "xi": 1.0,
+      "exact_event_deficit_threshold": 0.005000000000000001,
+      "exact_local_gain_deficit_threshold": 0.005000000000000001,
+      "donor_fugacity_at_local_threshold": 0.9950124791926823,
+      "probes": [
+        {
+          "chemical_deficit_over_bath_T": 0.0,
+          "positive_at_zero_q_limit": false,
+          "sampled_positive_gain_peak": 0.0,
+          "q_at_peak": null,
+          "donor_density_relative_to_same_T_zero_mu": 0.0
+        },
+        {
+          "chemical_deficit_over_bath_T": 0.005000000000000001,
+          "positive_at_zero_q_limit": false,
+          "sampled_positive_gain_peak": 0.0,
+          "q_at_peak": null,
+          "donor_density_relative_to_same_T_zero_mu": -0.004553306741898022
+        },
+        {
+          "chemical_deficit_over_bath_T": 0.005000000000000001,
+          "positive_at_zero_q_limit": false,
+          "sampled_positive_gain_peak": 0.0,
+          "q_at_peak": null,
+          "donor_density_relative_to_same_T_zero_mu": -0.004553306741898022
+        },
+        {
+          "chemical_deficit_over_bath_T": 0.005020000000000001,
+          "positive_at_zero_q_limit": true,
+          "sampled_positive_gain_peak": 0.15852670449427234,
+          "q_at_peak": 1.8614205831397755e-10,
+          "donor_density_relative_to_same_T_zero_mu": -0.004571481434189617
+        }
+      ]
+    }
+  ]
+}
