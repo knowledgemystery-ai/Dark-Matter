@@ -1,0 +1,61 @@
+{
+  "scope": "Numerical parent-only perturbation, same unresolved G180 daughters, no physical rate or prediction.",
+  "kind": "mesh",
+  "parent_shells": 144,
+  "exact_live216_reference": "148cdfe4d4ce86338812da720d138c2bd078a4b0bef7622e3700acb86d677b13",
+  "cases": [
+    {
+      "steps": 8000,
+      "raw_sha256": "4754175ca2581eb46940b1dd1bc4f555c8d1fcc522ea12650666a71d8e67d510",
+      "obs": [
+        {
+          "clock": 0.01,
+          "scalar_N": 0.00012470103081020116,
+          "live216_reference_N": 0.00012470107399105394,
+          "held_reference_N": 0.00012510398930020282,
+          "relative_difference_from_closed_216": -3.4627490674843386e-07
+        },
+        {
+          "clock": 0.02,
+          "scalar_N": 0.0036194182550187983,
+          "live216_reference_N": 0.003586139171480072,
+          "held_reference_N": 0.006597274919925768,
+          "relative_difference_from_closed_216": 0.009279919698429229
+        }
+      ],
+      "terminal_absolute_budget_errors": [
+        2.383943736861127e-15,
+        3.8077180297690916e-16,
+        1.2970215191707457e-15
+      ],
+      "gross_energy_limiter_fraction": 0.0
+    },
+    {
+      "steps": 16000,
+      "raw_sha256": "d06b53a08fe8ed51fa58dbb0b4221d45edd703b5b9baa21bab1ed940f0369b7e",
+      "obs": [
+        {
+          "clock": 0.01,
+          "scalar_N": 0.00012470107177572193,
+          "live216_reference_N": 0.00012470107399105394,
+          "held_reference_N": 0.00012510398930020282,
+          "relative_difference_from_closed_216": -1.7765139692649257e-08
+        },
+        {
+          "clock": 0.02,
+          "scalar_N": 0.0036194211310836524,
+          "live216_reference_N": 0.003586139171480072,
+          "held_reference_N": 0.006597274919925768,
+          "relative_difference_from_closed_216": 0.009280721693197602
+        }
+      ],
+      "terminal_absolute_budget_errors": [
+        5.043708506402567e-16,
+        1.797173521111972e-15,
+        3.237740060750991e-15
+      ],
+      "gross_energy_limiter_fraction": 0.0
+    }
+  ],
+  "late_timestep_change": 7.946201201480818e-07
+}
