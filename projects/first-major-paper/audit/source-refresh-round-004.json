@@ -1,0 +1,192 @@
+{
+  "as_of_round_start": "2026-11-29T09:29:33.778Z",
+  "p4_delta": {
+    "prior": "220a1afa0bfb44394b2fa68740068d2bc7caa014",
+    "head": "61a98704784d7dcfc4f66ad6a478b7d573d4852d",
+    "prior_count": 250,
+    "head_count": 255,
+    "paths": [
+      {
+        "path": "projects/continuous-scientific-audit/research-control/BACKLOG.md",
+        "before": "b2ce4c4c606888e41f32992e5c06bc2cdb8b9503",
+        "after": "db15a683e7a965595b4c293b121ce26c373f0948"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/research-control/CLAIMS.md",
+        "before": "7a42d371e1c5eef05c4a00dfdf7e4d17a0b5d833",
+        "after": "53d4a07eabe04724810769f8ac838acff15ea073"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/research-control/DEFECTS.md",
+        "before": "776c7a5cc1b9dfd83082100eb50a54a341f65998",
+        "after": "d6be2f172458ac73d967c3ef2ccf7a4ad9ed7a0f"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/research-control/EVIDENCE.md",
+        "before": "53fe563793bb2a8dc2483bcd87b4e6c4e9fc80ea",
+        "after": "ab51274c2164c6dd6f4153048b7a4443be89796f"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/research-control/NEXT_ACTION.json",
+        "before": "9fe27c37d520b507094eb986665c2658c993726d",
+        "after": "927447be63c9b4a5fcdd31802d1d2a097e01fcc4"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/research-control/STATE.json",
+        "before": "69d95355d3bd24b7cb433e233d8a62010607508c",
+        "after": "97e98180fc1a3573d0fddc0cb3f74f58bf8105a9"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/rounds/002/DEPENDENCIES.md",
+        "before": null,
+        "after": "bf0aebeb2aec9a212b06887485b262fb2b652fd0"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/rounds/002/DERIVED-EVIDENCE.json",
+        "before": null,
+        "after": "6252575486cc4f0e927eb786fa1a212371300f42"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/rounds/002/GUARD-TESTS.md",
+        "before": null,
+        "after": "9e7c78a858231da2def9952c2062b2e6f2befacf"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/rounds/002/RESULT.md",
+        "before": null,
+        "after": "04c32cac666736f6202bbfe9ec0aa832eac49644"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/rounds/003/INTENT.md",
+        "before": null,
+        "after": "0cf5ab2b003b1e9dda617e2a40eea2225bbe9fb7"
+      }
+    ]
+  },
+  "p6_delta": {
+    "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+    "head": "d21a6c412c133e1b17bd6afa9f08787965313efd",
+    "base_count": 228,
+    "head_count": 229,
+    "paths": [
+      {
+        "path": "cosmology/kinetic_psd_class.py",
+        "before": "6126073ad15a1a4a0e27e2af9600f429f55e8af9",
+        "after": "afb3929b1c4d7838737fc1b2f6805d26e3804025"
+      },
+      {
+        "path": "tests/test_class_transfer_guard.py",
+        "before": null,
+        "after": "a7a64a686da0f3390c7ea4bc84fc20510d91192e"
+      }
+    ]
+  },
+  "source_P1_P2_unchanged_at_start": true,
+  "self_PR3_round_start": "0a9c09497420c8f7214c88b5112fd5fcec5303f6",
+  "at_checkpoint_refresh": {
+    "utc": "2026-11-29T09:34:17.815Z",
+    "prs": [
+      {
+        "number": 6,
+        "head": "d21a6c412c133e1b17bd6afa9f08787965313efd",
+        "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+        "state": "open",
+        "draft": true,
+        "repo": "IskanderAbdullin/Dark-Matter",
+        "title": "Audit: fail closed on missing CLASS normalization samples and out-of-range ratios"
+      },
+      {
+        "number": 5,
+        "head": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102",
+        "base": "90c141722376dab64e4cd10422d545474817787c",
+        "state": "open",
+        "draft": true,
+        "repo": "IskanderAbdullin/Dark-Matter",
+        "title": "Audit: distinguish historical BEST status from verified limited executions"
+      },
+      {
+        "number": 4,
+        "head": "e36314042ac057d34b9d80be600313eff9fc2157",
+        "base": "60434c7482af26ce71e584e4218155e403672325",
+        "state": "open",
+        "draft": true,
+        "repo": "IskanderAbdullin/Dark-Matter",
+        "title": "Полный аудит — rounds 001–002: evidence, repairs and checkpoint"
+      },
+      {
+        "number": 3,
+        "head": "52a67143bc3205d5e24e63c2ee08171c36b68c99",
+        "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
+        "state": "open",
+        "draft": true,
+        "repo": "knowledgemystery-ai/Dark-Matter",
+        "title": "Paper I — phase 0 source manifest and preliminary all-PR intake"
+      },
+      {
+        "number": 2,
+        "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+        "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+        "state": "open",
+        "draft": false,
+        "repo": "knowledgemystery-ai/Dark-Matter",
+        "title": "Add massive daughter shell moments and conservative pair projection reference"
+      },
+      {
+        "number": 1,
+        "head": "90c141722376dab64e4cd10422d545474817787c",
+        "base": "ea6ec461997600d5f00bf244ea808607d40ef8dd",
+        "state": "open",
+        "draft": true,
+        "repo": "IskanderAbdullin/Dark-Matter",
+        "title": "Research: closed Bose kinetics and FRW remapping with independent BEST verification gates (draft)"
+      }
+    ],
+    "branches": [
+      {
+        "name": "archive/research-history-20261122",
+        "head": "16f2228dc17220e5f4a2a90652d69ed184bd6e17"
+      },
+      {
+        "name": "audit/best-execution-status-20261129",
+        "head": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102"
+      },
+      {
+        "name": "audit/class-transfer-guard-20261129",
+        "head": "d21a6c412c133e1b17bd6afa9f08787965313efd"
+      },
+      {
+        "name": "audit/full-audit-round-001-20261129",
+        "head": "e36314042ac057d34b9d80be600313eff9fc2157"
+      },
+      {
+        "name": "docs/living-research-plan-20261122",
+        "head": "d1cea08159a5c1e622a2abbac5f48fcc70ae9fc4"
+      },
+      {
+        "name": "main",
+        "head": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca"
+      },
+      {
+        "name": "research/continuous-scientific-audit-20261129",
+        "head": "60434c7482af26ce71e584e4218155e403672325"
+      },
+      {
+        "name": "research/early-bootstrap-20261125",
+        "head": "0da1f070547706bf860715f222ccef92438176d7"
+      },
+      {
+        "name": "research/first-major-paper-20261129",
+        "head": "5366fa1e4e173c652b44ea06651023f7def9cbf4"
+      },
+      {
+        "name": "research/kinetic-equilibrium-audit-20261121",
+        "head": "90c141722376dab64e4cd10422d545474817787c"
+      },
+      {
+        "name": "research/two-mass-20261125",
+        "head": "acb06cfa971a3cd26f025307a63e06b3c4feba2f"
+      }
+    ]
+  },
+  "limits": "New or advanced refs after the pinned round-start heads are identified at checkpoint for next-round reconciliation. No write outside PR3."
+}

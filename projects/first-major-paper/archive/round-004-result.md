@@ -1,0 +1,8 @@
+# Round 004 result — Paper I
+
+- Assignment: direct user continuation via Info/continue.md (blob b02847726a0587a5d545e1bbdddf7e7012b896da); original project records identify owner, account/chat identity not independently verified. No new agent assignment.
+- Five critical PR1 cases and four bounded PR2 finite-lowered cases numerically replayed with alternative algorithms and two resolutions. Primary Dehnen mixing theorem read, all results conditional. PR1 max rounded table discrepancy 3.11e-4; tiny eta4/F1e-8 excess differs 5.45e-7 but sign unchanged. PR2 four lowest-threshold archived normalized deficits violate upper bound; F=.512,W5 old deficit 5.07e-7 vs direct 1.86e-8. All direct deficit bounds hold and all sampled necessary decisions remain unchanged. No source branch edit, no new dynamical solver.
+- Preliminary shape-independent finite-cap central curvature inequality, not a new physical or priority claim. PR4 round002 and PR6 source changes checked and recorded; no duplicate corrections. Claim ledger 35 distinct entries. No topic chosen.
+- Time: start 2026-11-29T09:29:33.778Z, checkpoint prepared 2026-11-29T09:34:17.816Z, elapsed 284s; active/cumulative active not measured due absent segmented timer, 20-minute goal not demonstrated. Current interactive round checkpoint, not project HOLD or background work.
+- Handoff: not required; no next independent review ticket ready or assigned. Result in existing draft PR3 only, no next agent receipt or Mayak notice. No merge or submission.
+- Next: observational/source fit and matched cosmological transfer evidence, reconcile new PRs, continue all-corpus audit.

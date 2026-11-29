@@ -9,3 +9,7 @@
 ## Round 003
 
 Halo Antonov source table and code accessible; original eigenvectors/raw late common-L C22 outputs not located in the pinned continuation-04/results listing. Alternative numerical projected-form computation and arithmetic of reported late ledgers saved separately, not a raw reproduction of full collision/halo solver. Root AGENTS.md absent on Paper I fork checkpoint; read root project instructions at the pinned PR1 ref and local Paper I AGENTS. New PR4/5 audit proposals reconciled; no independent reviewer or merge. No new full-text retrieval of 2019/2025 attempted this round.
+
+## Round 004
+
+PR1 original small-F ratio not reproduced to all digits (direct normalized deficit alternative, sign robust); PR2 absolute mass closure residual stored without sign, use direct deficit common normalization instead of inferring a physical discrepancy. Source PR2 unchanged. Dehnen primary arXiv PDF accessed and theorem page visually checked; journal full HTML and arXiv HTML inaccessible (500/disabled), Madsen abstract only. No new primary 2019/2025 retrieval attempted. Standalone wrappers not separately run, algorithms executed in JS runtime. PR6 mocked tests from parallel audit, not real CLASS execution or accepted repair.

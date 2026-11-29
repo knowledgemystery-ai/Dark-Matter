@@ -32,3 +32,7 @@ See [exact ref delta](source-refresh-2026-11-29.json), [document index](pr-docum
 ## Round 003 delta
 
 [New ref delta](source-refresh-round-003.json) reconciles PRs #4/#5, their matching upstream audit branches and updated PR3 at round start. Full previous manifest retained; no new scientific head for PR1/2. Source and scientific coverage remains incomplete; [halo audit](halo-stability-c22-audit.md) is claim-level progress, not metadata coverage or selection PASS.
+
+## Round 004
+
+[Ref delta](source-refresh-round-004.json): new PR6 and updated PR4 round002 at start; latest observed refs saved separately, next reconcile changes. [Mixing audit](halo-formation-mixing-audit.md) integrates PR1 and PR2 distinct assumptions, not whole-corpus completion. Both substantive scientific PRs remain PARTIAL.

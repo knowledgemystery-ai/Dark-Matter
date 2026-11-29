@@ -1,25 +1,25 @@
 {
   "phase": 0,
-  "id": "P0-CLAIM-INTAKE-04",
+  "id": "P0-CLAIM-INTAKE-05",
   "status": "pending",
-  "action": "Trace PR1 phase-space mixing and finite-mass halo formation evidence, including exact source distributions and excess-mass inequalities; trace PR2 early-pole/portal and transfer claim families not being actively audited by parallel project; compare relevant prior art. Refresh all PRs and changed heads; integrate verified parallel-audit findings without duplicate corrections. No topic lock.",
+  "action": "Audit observational/SPARC and original normalization/fit evidence, compare finite halo parameters and actual rotation-curve datasets; trace unreviewed PR2 cold-production/CLASS inputs to actual scalar count and transfer provenance without duplicating parallel massive-shell/projection audit. Reconcile latest refs and new audit proposals. Revisit prior-art gaps. No topic choice before all-PR coverage.",
   "outputs": [
-    "audit/claim-ledger.jsonl (source provenance, evidence scope and counterevidence)",
-    "audit/pr-coverage.md",
-    "halo formation/mixing and cosmological claim-family crosswalks",
-    "updated STATE and evidence"
+    "observational/source fit crosswalk, actual galaxy data and inference limitations",
+    "PR2 physical-source vs imposed transfer evidence chain",
+    "updated claim ledger and source coverage",
+    "refresh pending PRs, checkpoint and evidence"
   ],
-  "acceptance": "All accessible material scientific sources and all PRs covered before final topic choice. Existing bounded theorem and ideal cusp not standalone novelty. Exact critical form support is not a nonlinear stability theorem. No main experiments before applicable methodology/risk gate.",
+  "acceptance": "Material scientific PRs still partial, no selection until substantive all-PR gate. New mixing replay supports only scoped conditional tests. Small-F deficit normalization correction not accepted in source PR2. Independent methodology/risk approval required before main experiments.",
   "parallel_next": [
-    "Trace original and finite-mass phase-space mixing/excess-mass constraints with matched source distributions",
-    "Audit unreviewed PR2 early-pole source/rate and transfer families, respecting separate audit workstream",
-    "Review SPARC observational evidence and 2019/2025 primary sources; assess candidate relevance without ranking prematurely",
-    "Reconcile new audit PRs and resolved proof/provenance gaps"
+    "Original 2021 LSB model fit and SPARC data provenance, normalization and baryon assumptions",
+    "PR2 cold-occupation phase capacity, actual production/cosmological source history, CLASS transfer limits and conditional inputs",
+    "2019/2025 primary text access and external prior art, exact overlap with candidate claims",
+    "Integrate new independently checked audit evidence without duplicating parallel massive-shell/pair projection audit"
   ],
   "blocked_by": [
-    "Independent method review and risk agreement pending for selected-paper main experiments; reversible source rechecks permitted.",
-    "2019 full text and 2025 original PDF access gaps remain.",
-    "Some original BEST raw ZIPs and halo late-run raw outputs unavailable/not located; retain source reports and scoped arithmetic, no fresh solver claim.",
-    "Critical singular dynamical domain and HF nonlocal quantum validity unresolved; do not assert physical stability or astrophysical tail."
+    "Independent method/risk approval for selected main experiments pending",
+    "2019 full text/2025 original PDF gaps, missing raw BEST and late halo records remain",
+    "No actual physical matched primordial scalar spectrum demonstrated for bounded halo or near-packed input; exact critical dynamical domain open",
+    "PR2 low-threshold source normalization defect documented; proposed alternative in Paper I, no source correction authorization or independent acceptance"
   ]
 }

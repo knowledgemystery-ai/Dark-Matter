@@ -1,0 +1,69 @@
+{
+  "scope": "Arithmetic illustration of local moment bound; not galaxy fit",
+  "Icrit": 1.1575786866970583,
+  "A": 0.5539795457971796,
+  "rows": [
+    {
+      "F": 0.512,
+      "assumed_I0": 1.1575786866970583,
+      "qstar": 1.8929273167986733,
+      "kappa_upper": 0.06977054759061328,
+      "linear_tangent_intersection_xi": 7.94002003607193,
+      "explicit_shift_scale_xi": 2.5489573535467054,
+      "waterbag_I": 1.1575786866970583,
+      "waterbag_Iprime": 0.4845893931004604
+    },
+    {
+      "F": 1,
+      "assumed_I0": 1.1575786866970583,
+      "qstar": 1.5143418534389388,
+      "kappa_upper": 0.10901648061033326,
+      "linear_tangent_intersection_xi": 5.081612823086035,
+      "explicit_shift_scale_xi": 2.039333980337618,
+      "waterbag_I": 1.1575786866970585,
+      "waterbag_Iprime": 0.7571709267194694
+    },
+    {
+      "F": 100,
+      "assumed_I0": 1.1575786866970583,
+      "qstar": 0.3262550621616028,
+      "kappa_upper": 2.3486888761209017,
+      "linear_tangent_intersection_xi": 0.23586757336379652,
+      "explicit_shift_scale_xi": 0.24433989669926706,
+      "waterbag_I": 1.1575786866970585,
+      "waterbag_Iprime": 16.31275310808014
+    },
+    {
+      "F": 5000,
+      "assumed_I0": 1.1575786866970583,
+      "qstar": 0.0885592488234721,
+      "kappa_upper": 31.876612306215343,
+      "linear_tangent_intersection_xi": 0.01737887139560197,
+      "explicit_shift_scale_xi": 0.03463928428818356,
+      "waterbag_I": 1.1575786866970585,
+      "waterbag_Iprime": 221.39812205868026
+    },
+    {
+      "F": 7000,
+      "assumed_I0": 1.1575786866970583,
+      "qstar": 0.07916342558879826,
+      "kappa_upper": 39.8924629984001,
+      "linear_tangent_intersection_xi": 0.013886822325796156,
+      "explicit_shift_scale_xi": 0.029275956662137285,
+      "waterbag_I": 1.1575786866970583,
+      "waterbag_Iprime": 277.0719895607939
+    },
+    {
+      "F": 200000,
+      "assumed_I0": 1.1575786866970583,
+      "qstar": 0.02589488144426393,
+      "kappa_upper": 372.83111927003273,
+      "linear_tangent_intersection_xi": 0.0014858726033433528,
+      "explicit_shift_scale_xi": 0.005477218728538236,
+      "waterbag_I": 1.157578686697058,
+      "waterbag_Iprime": 2589.488144426393
+    }
+  ],
+  "source_p1": "90c141722376dab64e4cd10422d545474817787c",
+  "source_p2": "5c75413ce8f40073cf4951ae3dec48ec89d16db7"
+}
