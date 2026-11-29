@@ -1,0 +1,1468 @@
+{
+  "scope": "Pinned source pilot algorithm exact replay except minimal in-memory input/output wrapper; observed data mirror pinned by Git blob; no new hierarchical fit or official byte hash match",
+  "source_commit": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+  "source_blob": "1b42b89e6c0456259bf30d1739db79da205eff75",
+  "mirror_repo": "LoaneShark/gravity-sandbox",
+  "mass_model_blob": "3f0ea8e3577ec9e0226e4f6a65f1019d45f1aec6",
+  "metadata_blob": "8cdfb503c58bf5f4fc6321e976f7caec6e353bf3",
+  "wrapper": [
+    "replace Node fs read with raw supplied text",
+    "replace file arg with literal",
+    "return result instead of console logging",
+    "expose parsed groups and selected original functions"
+  ],
+  "qc": {
+    "galaxies": 175,
+    "points": 3391,
+    "negativeGas": 361,
+    "negativeNominalDM2": 214,
+    "metadata_count": 175,
+    "Q": [
+      99,
+      64,
+      12
+    ],
+    "inclination_lt30": 12,
+    "eligible": 153
+  },
+  "selected_match": true,
+  "counts_match": true,
+  "comparison": [
+    {
+      "model": "Bose86",
+      "train": 1749.9501520434108,
+      "train_difference": 0,
+      "holdout": 616.8262863039695,
+      "holdout_difference": 0,
+      "wins": 5,
+      "wins_match": true
+    },
+    {
+      "model": "Burkert",
+      "train": 961.8377864045559,
+      "train_difference": 0,
+      "holdout": 411.52074728965584,
+      "holdout_difference": 0,
+      "wins": 4,
+      "wins_match": true
+    },
+    {
+      "model": "PIS",
+      "train": 550.7877382215559,
+      "train_difference": 0,
+      "holdout": 252.9488235110777,
+      "holdout_difference": 0,
+      "wins": 11,
+      "wins_match": true
+    }
+  ],
+  "quality_removed": [
+    "F563-1"
+  ],
+  "quality_sensitivity": [
+    {
+      "model": "Bose86",
+      "train": 1744.9652725599658,
+      "holdout": 613.8373394278756
+    },
+    {
+      "model": "Burkert",
+      "train": 956.5022149633609,
+      "holdout": 408.15332757676146
+    },
+    {
+      "model": "PIS",
+      "train": 546.4624801423665,
+      "holdout": 248.23486602794128
+    }
+  ],
+  "boundary_nu_within_0p01pct": [
+    "NGC3741",
+    "UGC01281"
+  ],
+  "per_galaxy": [
+    {
+      "id": "ESO116-G012",
+      "n": 15,
+      "n_train": 11,
+      "n_holdout": 4,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 1.246059656912014,
+          "amp_km_s": 64.98926274676576,
+          "nu": 0.41494694385270176,
+          "chi2_train": 6.871913329716905,
+          "chi2_holdout": 4.173678618298382
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 3.742721012795908,
+          "amp_km_s": 109.93280438923513,
+          "nu": null,
+          "chi2_train": 6.500202091673034,
+          "chi2_holdout": 3.8762349795844453
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 2.1526049521624806,
+          "amp_km_s": 123.47372535129729,
+          "nu": null,
+          "chi2_train": 9.095035370721476,
+          "chi2_holdout": 4.361304573600135
+        }
+      ],
+      "metadata": {
+        "D": 13,
+        "eD": 3.9,
+        "inc": 74,
+        "ei": 3,
+        "q": 1,
+        "ref": "Ge04"
+      }
+    },
+    {
+      "id": "F563-1",
+      "n": 17,
+      "n_train": 12,
+      "n_holdout": 5,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 1.2732605993514619,
+          "amp_km_s": 65.19152731385276,
+          "nu": 0.39617411362100485,
+          "chi2_train": 4.984879483445105,
+          "chi2_holdout": 2.9889468760940017
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 3.888694166022448,
+          "amp_km_s": 110.4634883176595,
+          "nu": null,
+          "chi2_train": 5.3355714411951345,
+          "chi2_holdout": 3.367419712894336
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 1.9312748894568081,
+          "amp_km_s": 114.29076165758241,
+          "nu": null,
+          "chi2_train": 4.325258079189334,
+          "chi2_holdout": 4.7139574831364355
+        }
+      ],
+      "metadata": {
+        "D": 48.9,
+        "eD": 9.8,
+        "inc": 25,
+        "ei": 5,
+        "q": 1,
+        "ref": "KN08,dB96"
+      }
+    },
+    {
+      "id": "F568-3",
+      "n": 18,
+      "n_train": 13,
+      "n_holdout": 5,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 2.128411345324384,
+          "amp_km_s": 62.98347734642588,
+          "nu": 0.14674864034899468,
+          "chi2_train": 11.093317290849782,
+          "chi2_holdout": 2.963932549923716
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 6.874577597875869,
+          "amp_km_s": 110.75956045093423,
+          "nu": null,
+          "chi2_train": 13.523921952075813,
+          "chi2_holdout": 3.5368765117502217
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 4.284471388547397,
+          "amp_km_s": 128.97722060375744,
+          "nu": null,
+          "chi2_train": 13.301471550757512,
+          "chi2_holdout": 3.536851613951255
+        }
+      ],
+      "metadata": {
+        "D": 82.4,
+        "eD": 8.24,
+        "inc": 40,
+        "ei": 10,
+        "q": 1,
+        "ref": "KN08,dB96"
+      }
+    },
+    {
+      "id": "F568-V1",
+      "n": 15,
+      "n_train": 11,
+      "n_holdout": 4,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 0.9833838069434133,
+          "amp_km_s": 70.34365947402954,
+          "nu": 0.6155180429301421,
+          "chi2_train": 0.4412299687985811,
+          "chi2_holdout": 0.24145096219418602
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 2.9574494484518232,
+          "amp_km_s": 117.83476544066517,
+          "nu": null,
+          "chi2_train": 0.5130449858905196,
+          "chi2_holdout": 0.2255415428611584
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 1.4045504861981477,
+          "amp_km_s": 124.41307855668403,
+          "nu": null,
+          "chi2_train": 1.6369880728108974,
+          "chi2_holdout": 0.23424719401046992
+        }
+      ],
+      "metadata": {
+        "D": 80.6,
+        "eD": 8.06,
+        "inc": 40,
+        "ei": 10,
+        "q": 1,
+        "ref": "dB01,dB96"
+      }
+    },
+    {
+      "id": "F583-1",
+      "n": 25,
+      "n_train": 18,
+      "n_holdout": 7,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 1.5339858095722152,
+          "amp_km_s": 50.21676710404058,
+          "nu": 0.35434019269947836,
+          "chi2_train": 1.9664979217015708,
+          "chi2_holdout": 1.4970334876354328
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 4.682081081141848,
+          "amp_km_s": 85.66555752014027,
+          "nu": null,
+          "chi2_train": 2.9413615900868613,
+          "chi2_holdout": 1.8007114960960084
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 2.7564610232157642,
+          "amp_km_s": 96.47277413819153,
+          "nu": null,
+          "chi2_train": 4.916137985805923,
+          "chi2_holdout": 3.329623807823032
+        }
+      ],
+      "metadata": {
+        "D": 35.4,
+        "eD": 8.85,
+        "inc": 63,
+        "ei": 5,
+        "q": 1,
+        "ref": "KN08,dB96"
+      }
+    },
+    {
+      "id": "IC2574",
+      "n": 34,
+      "n_train": 25,
+      "n_holdout": 9,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 2.8404850921867135,
+          "amp_km_s": 41.85935984880682,
+          "nu": 0.12397503515736509,
+          "chi2_train": 66.82783590657088,
+          "chi2_holdout": 37.41059528336707
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 9.746188704320035,
+          "amp_km_s": 78.16436304093662,
+          "nu": null,
+          "chi2_train": 55.60983755584977,
+          "chi2_holdout": 30.21939109077102
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 5.9138858879777025,
+          "amp_km_s": 89.80984507254823,
+          "nu": null,
+          "chi2_train": 60.299672610534266,
+          "chi2_holdout": 35.38263180681828
+        }
+      ],
+      "metadata": {
+        "D": 3.91,
+        "eD": 0.2,
+        "inc": 75,
+        "ei": 7,
+        "q": 2,
+        "ref": "Sa96,MC94"
+      }
+    },
+    {
+      "id": "NGC0024",
+      "n": 29,
+      "n_train": 21,
+      "n_holdout": 8,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 0.48751693350553976,
+          "amp_km_s": 67.67549638232514,
+          "nu": 2.6031607709799194,
+          "chi2_train": 26.68852978017988,
+          "chi2_holdout": 7.535153654040317
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 1.440107231506622,
+          "amp_km_s": 108.48659014071049,
+          "nu": null,
+          "chi2_train": 7.326622164744654,
+          "chi2_holdout": 18.97239855613357
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 0.5647687118814685,
+          "amp_km_s": 103.40616050491643,
+          "nu": null,
+          "chi2_train": 5.610118082665123,
+          "chi2_holdout": 4.588192196414261
+        }
+      ],
+      "metadata": {
+        "D": 7.3,
+        "eD": 0.36,
+        "inc": 64,
+        "ei": 3,
+        "q": 1,
+        "ref": "Di08,Ch06"
+      }
+    },
+    {
+      "id": "NGC0100",
+      "n": 21,
+      "n_train": 15,
+      "n_holdout": 6,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 1.5578833471135158,
+          "amp_km_s": 53.317812535474445,
+          "nu": 0.3235710497150587,
+          "chi2_train": 1.0385370087971568,
+          "chi2_holdout": 0.466212219969264
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 4.794082972742203,
+          "amp_km_s": 91.74961459430298,
+          "nu": null,
+          "chi2_train": 1.1690934226841425,
+          "chi2_holdout": 0.4677732717449348
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 2.9269526748223487,
+          "amp_km_s": 106.1456802991851,
+          "nu": null,
+          "chi2_train": 1.1522086544024264,
+          "chi2_holdout": 0.4152375738805768
+        }
+      ],
+      "metadata": {
+        "D": 13.5,
+        "eD": 4.05,
+        "inc": 89,
+        "ei": 1,
+        "q": 1,
+        "ref": "dB02,Rh96"
+      }
+    },
+    {
+      "id": "NGC0247",
+      "n": 26,
+      "n_train": 19,
+      "n_holdout": 7,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 0.9628856306113466,
+          "amp_km_s": 48.61389849511185,
+          "nu": 0.9289706433567219,
+          "chi2_train": 81.2497561016097,
+          "chi2_holdout": 16.368906303839335
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 3.158737659450011,
+          "amp_km_s": 82.21869436700986,
+          "nu": null,
+          "chi2_train": 83.69344659567874,
+          "chi2_holdout": 19.388304130647924
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 1.652321962679662,
+          "amp_km_s": 89.3177987864672,
+          "nu": null,
+          "chi2_train": 43.32808922231969,
+          "chi2_holdout": 7.598505892452656
+        }
+      ],
+      "metadata": {
+        "D": 3.7,
+        "eD": 0.19,
+        "inc": 74,
+        "ei": 3,
+        "q": 2,
+        "ref": "Sa96,Ca90"
+      }
+    },
+    {
+      "id": "NGC0289",
+      "n": 28,
+      "n_train": 21,
+      "n_holdout": 7,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 3.5390152694310713,
+          "amp_km_s": 94.71525917384697,
+          "nu": 0.0352961247939908,
+          "chi2_train": 51.444664298048686,
+          "chi2_holdout": 18.841056143613404
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 10.752635516988398,
+          "amp_km_s": 162.8164569874488,
+          "nu": null,
+          "chi2_train": 48.752433251620715,
+          "chi2_holdout": 20.7152400640624
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 3.0352131850338266,
+          "amp_km_s": 157.8491307874299,
+          "nu": null,
+          "chi2_train": 32.861082605335845,
+          "chi2_holdout": 19.004014777702505
+        }
+      ],
+      "metadata": {
+        "D": 20.8,
+        "eD": 5.2,
+        "inc": 46,
+        "ei": 5,
+        "q": 2,
+        "ref": "Wa97"
+      }
+    },
+    {
+      "id": "NGC0300",
+      "n": 25,
+      "n_train": 18,
+      "n_holdout": 7,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 1.2040140652186377,
+          "amp_km_s": 55.17500035165982,
+          "nu": 0.5234875842799054,
+          "chi2_train": 10.092738955704355,
+          "chi2_holdout": 6.191149922886017
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 3.657882119737533,
+          "amp_km_s": 92.97809401429484,
+          "nu": null,
+          "chi2_train": 9.002540078072204,
+          "chi2_holdout": 5.2706308484681355
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 1.9632752481881095,
+          "amp_km_s": 101.10186533405842,
+          "nu": null,
+          "chi2_train": 6.246976794043128,
+          "chi2_holdout": 3.9418369239862123
+        }
+      ],
+      "metadata": {
+        "D": 2.08,
+        "eD": 0.1,
+        "inc": 42,
+        "ei": 10,
+        "q": 2,
+        "ref": "Sa96,CP90"
+      }
+    },
+    {
+      "id": "NGC1003",
+      "n": 36,
+      "n_train": 27,
+      "n_holdout": 9,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 3.141607436974961,
+          "amp_km_s": 64.72659045023619,
+          "nu": 0.06554284485666788,
+          "chi2_train": 138.8638619500477,
+          "chi2_holdout": 82.94555313921245
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 9.184459654457784,
+          "amp_km_s": 110.98240177839939,
+          "nu": null,
+          "chi2_train": 117.56722672897592,
+          "chi2_holdout": 73.41840635001282
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 4.053973513949725,
+          "amp_km_s": 115.8808166296065,
+          "nu": null,
+          "chi2_train": 65.4132689722271,
+          "chi2_holdout": 49.40560334297281
+        }
+      ],
+      "metadata": {
+        "D": 11.4,
+        "eD": 3.42,
+        "inc": 67,
+        "ei": 5,
+        "q": 1,
+        "ref": "Sa96,Br92"
+      }
+    },
+    {
+      "id": "NGC3109",
+      "n": 25,
+      "n_train": 18,
+      "n_holdout": 7,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 1.3736863129422325,
+          "amp_km_s": 44.36951178512373,
+          "nu": 0.5000944778160192,
+          "chi2_train": 3.3220312430876198,
+          "chi2_holdout": 2.215004528616524
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 4.468895968129446,
+          "amp_km_s": 77.59059211845691,
+          "nu": null,
+          "chi2_train": 2.4777375821403402,
+          "chi2_holdout": 2.100702327148614
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 2.7608140219354627,
+          "amp_km_s": 90.68338768015644,
+          "nu": null,
+          "chi2_train": 2.7709579080092577,
+          "chi2_holdout": 2.462390985361274
+        }
+      ],
+      "metadata": {
+        "D": 1.33,
+        "eD": 0.07,
+        "inc": 70,
+        "ei": 5,
+        "q": 1,
+        "ref": "Be91,JC90"
+      }
+    },
+    {
+      "id": "NGC3741",
+      "n": 21,
+      "n_train": 15,
+      "n_holdout": 6,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 0.7033193270112532,
+          "amp_km_s": 32.40195171489028,
+          "nu": 2.612375348503225,
+          "chi2_train": 13.851908913743543,
+          "chi2_holdout": 3.950522933859768
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 2.7153703126564572,
+          "amp_km_s": 51.54631676262984,
+          "nu": null,
+          "chi2_train": 17.773038918619584,
+          "chi2_holdout": 5.388224822163251
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 1.4988110184150072,
+          "amp_km_s": 57.11174344535328,
+          "nu": null,
+          "chi2_train": 15.742574236183492,
+          "chi2_holdout": 4.437573967216239
+        }
+      ],
+      "metadata": {
+        "D": 3.21,
+        "eD": 0.17,
+        "inc": 70,
+        "ei": 4,
+        "q": 1,
+        "ref": "Ge07,Bm05"
+      }
+    },
+    {
+      "id": "NGC4183",
+      "n": 23,
+      "n_train": 17,
+      "n_holdout": 6,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 1.1108044913401833,
+          "amp_km_s": 60.254882360297294,
+          "nu": 0.5631762791135807,
+          "chi2_train": 4.304440194266515,
+          "chi2_holdout": 2.5268623524839295
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 3.496348581956794,
+          "amp_km_s": 101.69933086780387,
+          "nu": null,
+          "chi2_train": 5.123171820837184,
+          "chi2_holdout": 2.9926764559452
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 1.3769164454707554,
+          "amp_km_s": 101.56972139852327,
+          "nu": null,
+          "chi2_train": 1.523007472565227,
+          "chi2_holdout": 1.2227378813213554
+        }
+      ],
+      "metadata": {
+        "D": 18,
+        "eD": 2.5,
+        "inc": 82,
+        "ei": 2,
+        "q": 1,
+        "ref": "VS01,SV98"
+      }
+    },
+    {
+      "id": "NGC5985",
+      "n": 33,
+      "n_train": 24,
+      "n_holdout": 9,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 1.3846691404502565,
+          "amp_km_s": 160.6740504451094,
+          "nu": 0.13591709461651733,
+          "chi2_train": 60.19185127672957,
+          "chi2_holdout": 17.647535224577553
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 4.191139440969711,
+          "amp_km_s": 275.03991638861936,
+          "nu": null,
+          "chi2_train": 82.04512768359135,
+          "chi2_holdout": 30.06933007041497
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 0.9062254201511564,
+          "amp_km_s": 256.54558015759585,
+          "nu": null,
+          "chi2_train": 57.22171076067014,
+          "chi2_holdout": 16.34013655632474
+        }
+      ],
+      "metadata": {
+        "D": 39.7,
+        "eD": 9.9,
+        "inc": 60,
+        "ei": 2,
+        "q": 1,
+        "ref": "Bl04,Br92"
+      }
+    },
+    {
+      "id": "NGC6503",
+      "n": 31,
+      "n_train": 23,
+      "n_holdout": 8,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 1.541233502749577,
+          "amp_km_s": 65.93969761662879,
+          "nu": 0.26731788598441425,
+          "chi2_train": 49.60913073142774,
+          "chi2_holdout": 24.650217840768
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 4.589449881533489,
+          "amp_km_s": 111.93935441172886,
+          "nu": null,
+          "chi2_train": 50.080546861601654,
+          "chi2_holdout": 24.332717142032745
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 1.8046859163112192,
+          "amp_km_s": 114.72834485232376,
+          "nu": null,
+          "chi2_train": 39.61097684122206,
+          "chi2_holdout": 10.304470654510972
+        }
+      ],
+      "metadata": {
+        "D": 6.26,
+        "eD": 0.31,
+        "inc": 74,
+        "ei": 2,
+        "q": 1,
+        "ref": "Be91,Be87"
+      }
+    },
+    {
+      "id": "NGC6674",
+      "n": 15,
+      "n_train": 11,
+      "n_holdout": 4,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 0.35574981269236283,
+          "amp_km_s": 151.2930813420585,
+          "nu": 2.1867715891502044,
+          "chi2_train": 39.806017157317925,
+          "chi2_holdout": 50.50530898638888
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 9.491069236048917,
+          "amp_km_s": 232.93121540160283,
+          "nu": null,
+          "chi2_train": 185.96123679051865,
+          "chi2_holdout": 103.18926550720954
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 0.08000000010100222,
+          "amp_km_s": 210.9394808319223,
+          "nu": null,
+          "chi2_train": 42.195913738936696,
+          "chi2_holdout": 45.46719720434329
+        }
+      ],
+      "metadata": {
+        "D": 51.2,
+        "eD": 10.2,
+        "inc": 54,
+        "ei": 6,
+        "q": 1,
+        "ref": "Sa96,Br92"
+      }
+    },
+    {
+      "id": "UGC00128",
+      "n": 22,
+      "n_train": 16,
+      "n_holdout": 6,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 2.905380978438402,
+          "amp_km_s": 74.74095472500463,
+          "nu": 0.06636621234317795,
+          "chi2_train": 159.77292570094156,
+          "chi2_holdout": 16.908378650244362
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 8.464886765723557,
+          "amp_km_s": 127.91021290342724,
+          "nu": null,
+          "chi2_train": 147.24720575174996,
+          "chi2_holdout": 19.48079233473825
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 2.658252387489134,
+          "amp_km_s": 127.46665596492029,
+          "nu": null,
+          "chi2_train": 58.50874701862356,
+          "chi2_holdout": 7.661750949938928
+        }
+      ],
+      "metadata": {
+        "D": 64.5,
+        "eD": 9.7,
+        "inc": 57,
+        "ei": 10,
+        "q": 1,
+        "ref": "VB99,VH93"
+      }
+    },
+    {
+      "id": "UGC01281",
+      "n": 25,
+      "n_train": 18,
+      "n_holdout": 7,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 0.4993727820955447,
+          "amp_km_s": 64.27269949465715,
+          "nu": 2.6123753346412553,
+          "chi2_train": 1017.528084830426,
+          "chi2_holdout": 316.79878662595695
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 0.6284392699576589,
+          "amp_km_s": 41.14974658414303,
+          "nu": null,
+          "chi2_train": 119.19441913694969,
+          "chi2_holdout": 42.70811007497632
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 0.3292027701330718,
+          "amp_km_s": 41.71996713389799,
+          "nu": null,
+          "chi2_train": 85.02754224453265,
+          "chi2_holdout": 28.54055812531224
+        }
+      ],
+      "metadata": {
+        "D": 5.27,
+        "eD": 0.24,
+        "inc": 90,
+        "ei": 1,
+        "q": 1,
+        "ref": "dB02,Sw02"
+      }
+    }
+  ],
+  "heldout_contrasts": [
+    {
+      "id": "UGC01281",
+      "bose_minus_PIS": 288.2582285006447,
+      "bose_minus_Burkert": 274.0906765509806
+    },
+    {
+      "id": "NGC1003",
+      "bose_minus_PIS": 33.53994979623964,
+      "bose_minus_Burkert": 9.527146789199634
+    },
+    {
+      "id": "NGC6503",
+      "bose_minus_PIS": 14.345747186257029,
+      "bose_minus_Burkert": 0.3175006987352553
+    },
+    {
+      "id": "UGC00128",
+      "bose_minus_PIS": 9.246627700305435,
+      "bose_minus_Burkert": -2.5724136844938883
+    },
+    {
+      "id": "NGC0247",
+      "bose_minus_PIS": 8.770400411386678,
+      "bose_minus_Burkert": -3.0193978268085893
+    },
+    {
+      "id": "NGC6674",
+      "bose_minus_PIS": 5.03811178204559,
+      "bose_minus_Burkert": -52.68395652082066
+    },
+    {
+      "id": "NGC0024",
+      "bose_minus_PIS": 2.946961457626056,
+      "bose_minus_Burkert": -11.437244902093251
+    },
+    {
+      "id": "NGC0300",
+      "bose_minus_PIS": 2.2493129988998044,
+      "bose_minus_Burkert": 0.9205190744178813
+    },
+    {
+      "id": "IC2574",
+      "bose_minus_PIS": 2.0279634765487913,
+      "bose_minus_Burkert": 7.191204192596054
+    },
+    {
+      "id": "NGC5985",
+      "bose_minus_PIS": 1.3073986682528123,
+      "bose_minus_Burkert": -12.421794845837418
+    },
+    {
+      "id": "NGC4183",
+      "bose_minus_PIS": 1.3041244711625741,
+      "bose_minus_Burkert": -0.4658141034612706
+    },
+    {
+      "id": "NGC0100",
+      "bose_minus_PIS": 0.05097464608868718,
+      "bose_minus_Burkert": -0.0015610517756708409
+    },
+    {
+      "id": "F568-V1",
+      "bose_minus_PIS": 0.007203768183716097,
+      "bose_minus_Burkert": 0.015909419333027613
+    },
+    {
+      "id": "NGC0289",
+      "bose_minus_PIS": -0.16295863408910094,
+      "bose_minus_Burkert": -1.8741839204489956
+    },
+    {
+      "id": "ESO116-G012",
+      "bose_minus_PIS": -0.18762595530175297,
+      "bose_minus_Burkert": 0.29744363871393675
+    },
+    {
+      "id": "NGC3109",
+      "bose_minus_PIS": -0.24738645674475013,
+      "bose_minus_Burkert": 0.11430220146790981
+    },
+    {
+      "id": "NGC3741",
+      "bose_minus_PIS": -0.48705103335647104,
+      "bose_minus_Burkert": -1.4377018883034833
+    },
+    {
+      "id": "F568-3",
+      "bose_minus_PIS": -0.572919064027539,
+      "bose_minus_Burkert": -0.5729439618265055
+    },
+    {
+      "id": "F563-1",
+      "bose_minus_PIS": -1.7250106070424338,
+      "bose_minus_Burkert": -0.3784728368003343
+    },
+    {
+      "id": "F583-1",
+      "bose_minus_PIS": -1.832590320187599,
+      "bose_minus_Burkert": -0.3036780084605757
+    }
+  ],
+  "largest_contrast_share_of_signed_aggregate": 0.7921848918263803,
+  "leave_one_galaxy_out_subtractions_only": [
+    {
+      "omitted": "ESO116-G012",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1743.0782387136937,
+          "holdout": 612.6526076856711
+        },
+        {
+          "model": "Burkert",
+          "train": 955.337584312883,
+          "holdout": 407.6445123100714
+        },
+        {
+          "model": "PIS",
+          "train": 541.6927028508344,
+          "holdout": 248.58751893747757
+        }
+      ]
+    },
+    {
+      "omitted": "F563-1",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1744.9652725599658,
+          "holdout": 613.8373394278756
+        },
+        {
+          "model": "Burkert",
+          "train": 956.5022149633609,
+          "holdout": 408.15332757676146
+        },
+        {
+          "model": "PIS",
+          "train": 546.4624801423665,
+          "holdout": 248.23486602794128
+        }
+      ]
+    },
+    {
+      "omitted": "F568-3",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1738.856834752561,
+          "holdout": 613.8623537540458
+        },
+        {
+          "model": "Burkert",
+          "train": 948.3138644524801,
+          "holdout": 407.98387077790557
+        },
+        {
+          "model": "PIS",
+          "train": 537.4862666707984,
+          "holdout": 249.41197189712642
+        }
+      ]
+    },
+    {
+      "omitted": "F568-V1",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1749.5089220746122,
+          "holdout": 616.5848353417754
+        },
+        {
+          "model": "Burkert",
+          "train": 961.3247414186654,
+          "holdout": 411.2952057467947
+        },
+        {
+          "model": "PIS",
+          "train": 549.1507501487449,
+          "holdout": 252.7145763170672
+        }
+      ]
+    },
+    {
+      "omitted": "F583-1",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1747.9836541217092,
+          "holdout": 615.329252816334
+        },
+        {
+          "model": "Burkert",
+          "train": 958.896424814469,
+          "holdout": 409.7200357935598
+        },
+        {
+          "model": "PIS",
+          "train": 545.87160023575,
+          "holdout": 249.61919970325465
+        }
+      ]
+    },
+    {
+      "omitted": "IC2574",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1683.1223161368398,
+          "holdout": 579.4156910206025
+        },
+        {
+          "model": "Burkert",
+          "train": 906.2279488487062,
+          "holdout": 381.3013561988848
+        },
+        {
+          "model": "PIS",
+          "train": 490.48806561102157,
+          "holdout": 217.56619170425938
+        }
+      ]
+    },
+    {
+      "omitted": "NGC0024",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1723.261622263231,
+          "holdout": 609.2911326499292
+        },
+        {
+          "model": "Burkert",
+          "train": 954.5111642398114,
+          "holdout": 392.54834873352223
+        },
+        {
+          "model": "PIS",
+          "train": 545.1776201388907,
+          "holdout": 248.3606313146634
+        }
+      ]
+    },
+    {
+      "omitted": "NGC0100",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1748.9116150346135,
+          "holdout": 616.3600740840002
+        },
+        {
+          "model": "Burkert",
+          "train": 960.6686929818717,
+          "holdout": 411.0529740179109
+        },
+        {
+          "model": "PIS",
+          "train": 549.6355295671534,
+          "holdout": 252.53358593719713
+        }
+      ]
+    },
+    {
+      "omitted": "NGC0247",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1668.7003959418012,
+          "holdout": 600.4573800001302
+        },
+        {
+          "model": "Burkert",
+          "train": 878.1443398088771,
+          "holdout": 392.1324431590079
+        },
+        {
+          "model": "PIS",
+          "train": 507.4596489992361,
+          "holdout": 245.350317618625
+        }
+      ]
+    },
+    {
+      "omitted": "NGC0289",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1698.5054877453622,
+          "holdout": 597.9852301603561
+        },
+        {
+          "model": "Burkert",
+          "train": 913.0853531529352,
+          "holdout": 390.80550722559343
+        },
+        {
+          "model": "PIS",
+          "train": 517.92665561622,
+          "holdout": 233.9448087333751
+        }
+      ]
+    },
+    {
+      "omitted": "NGC0300",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1739.8574130877064,
+          "holdout": 610.6351363810835
+        },
+        {
+          "model": "Burkert",
+          "train": 952.8352463264838,
+          "holdout": 406.2501164411877
+        },
+        {
+          "model": "PIS",
+          "train": 544.5407614275127,
+          "holdout": 249.0069865870915
+        }
+      ]
+    },
+    {
+      "omitted": "NGC1003",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1611.086290093363,
+          "holdout": 533.8807331647571
+        },
+        {
+          "model": "Burkert",
+          "train": 844.2705596755801,
+          "holdout": 338.10234093964306
+        },
+        {
+          "model": "PIS",
+          "train": 485.3744692493287,
+          "holdout": 203.54322016810482
+        }
+      ]
+    },
+    {
+      "omitted": "NGC3109",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1746.6281208003231,
+          "holdout": 614.611281775353
+        },
+        {
+          "model": "Burkert",
+          "train": 959.3600488224157,
+          "holdout": 409.42004496250723
+        },
+        {
+          "model": "PIS",
+          "train": 548.0167803135465,
+          "holdout": 250.4864325257164
+        }
+      ]
+    },
+    {
+      "omitted": "NGC3741",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1736.098243129667,
+          "holdout": 612.8757633701098
+        },
+        {
+          "model": "Burkert",
+          "train": 944.0647474859364,
+          "holdout": 406.1325224674926
+        },
+        {
+          "model": "PIS",
+          "train": 535.0451639853724,
+          "holdout": 248.51124954386142
+        }
+      ]
+    },
+    {
+      "omitted": "NGC4183",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1745.6457118491444,
+          "holdout": 614.2994239514856
+        },
+        {
+          "model": "Burkert",
+          "train": 956.7146145837188,
+          "holdout": 408.5280708337106
+        },
+        {
+          "model": "PIS",
+          "train": 549.2647307489906,
+          "holdout": 251.7260856297563
+        }
+      ]
+    },
+    {
+      "omitted": "NGC5985",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1689.7583007666813,
+          "holdout": 599.178751079392
+        },
+        {
+          "model": "Burkert",
+          "train": 879.7926587209646,
+          "holdout": 381.45141721924085
+        },
+        {
+          "model": "PIS",
+          "train": 493.56602746088566,
+          "holdout": 236.60868695475295
+        }
+      ]
+    },
+    {
+      "omitted": "NGC6503",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1700.341021311983,
+          "holdout": 592.1760684632015
+        },
+        {
+          "model": "Burkert",
+          "train": 911.7572395429544,
+          "holdout": 387.18803014762307
+        },
+        {
+          "model": "PIS",
+          "train": 511.17676138033374,
+          "holdout": 242.64435285656674
+        }
+      ]
+    },
+    {
+      "omitted": "NGC6674",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1710.1441348860928,
+          "holdout": 566.3209773175806
+        },
+        {
+          "model": "Burkert",
+          "train": 775.8765496140373,
+          "holdout": 308.3314817824463
+        },
+        {
+          "model": "PIS",
+          "train": 508.5918244826191,
+          "holdout": 207.4816263067344
+        }
+      ]
+    },
+    {
+      "omitted": "UGC00128",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 1590.177226342469,
+          "holdout": 599.9179076537251
+        },
+        {
+          "model": "Burkert",
+          "train": 814.590580652806,
+          "holdout": 392.0399549549176
+        },
+        {
+          "model": "PIS",
+          "train": 492.2789912029322,
+          "holdout": 245.28707256113879
+        }
+      ]
+    },
+    {
+      "omitted": "UGC01281",
+      "sums": [
+        {
+          "model": "Bose86",
+          "train": 732.4220672129848,
+          "holdout": 300.02749967801253
+        },
+        {
+          "model": "Burkert",
+          "train": 842.6433672676062,
+          "holdout": 368.8126372146795
+        },
+        {
+          "model": "PIS",
+          "train": 465.76019597702316,
+          "holdout": 224.40826538576547
+        }
+      ]
+    }
+  ],
+  "selection_diagnostics": {
+    "original": [
+      "ESO116-G012",
+      "F563-1",
+      "F568-3",
+      "F568-V1",
+      "F583-1",
+      "IC2574",
+      "NGC0024",
+      "NGC0100",
+      "NGC0247",
+      "NGC0289",
+      "NGC0300",
+      "NGC1003",
+      "NGC3109",
+      "NGC3741",
+      "NGC4183",
+      "NGC5985",
+      "NGC6503",
+      "NGC6674",
+      "UGC00128",
+      "UGC01281"
+    ],
+    "train_velocities_only_selection": [
+      "D631-7",
+      "ESO116-G012",
+      "F563-1",
+      "F568-3",
+      "F568-V1",
+      "F583-1",
+      "IC2574",
+      "NGC0024",
+      "NGC0100",
+      "NGC0247",
+      "NGC0289",
+      "NGC0300",
+      "NGC1003",
+      "NGC3109",
+      "NGC3741",
+      "NGC4183",
+      "NGC5985",
+      "NGC6503",
+      "NGC6674",
+      "UGC00128"
+    ],
+    "train_only_removed": [
+      "UGC01281"
+    ],
+    "train_only_added": [
+      "D631-7"
+    ],
+    "ordinary_median_all_velocities": [
+      "ESO116-G012",
+      "F563-1",
+      "F568-3",
+      "F568-V1",
+      "F583-1",
+      "IC2574",
+      "NGC0024",
+      "NGC0100",
+      "NGC0247",
+      "NGC0289",
+      "NGC0300",
+      "NGC1003",
+      "NGC3109",
+      "NGC3741",
+      "NGC4183",
+      "NGC5985",
+      "NGC6503",
+      "NGC6674",
+      "UGC00128",
+      "UGC01281"
+    ],
+    "median_removed": [],
+    "median_added": [],
+    "note": "Sensitivity of sample membership only; no model fits for altered samples."
+  },
+  "limits": "Original selection uses all observed velocities before radial split; upper median for even N; neighboring holdouts correlated; no official byte verification, covariance, nuisance fit, new mass inference or independent reviewer. JS runtime replay not standalone Node execution."
+}
