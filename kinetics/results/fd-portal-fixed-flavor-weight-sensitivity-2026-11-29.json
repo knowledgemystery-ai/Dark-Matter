@@ -1,0 +1,486 @@
+{
+  "scope": "Weight attribution at fixed propagator and fixed original baths, not recomputing a physical width or a cosmological interaction.",
+  "original_nulls_sha256": "b01ec16d8e9f7d9d6b126ebee0d104f8679ca0ed96fe8cbdfc6a201ed60fe52a",
+  "states": [
+    {
+      "T": 0.05,
+      "ratio": 0.8,
+      "rows": [
+        {
+          "null": "number",
+          "largest_refined_eta_difference": 3.0320190802513025e-13,
+          "original_eta": 1.0062439736393367,
+          "original_entropy": 1.2741521076882407e-29,
+          "local_slope": 2.530303643336935e-29,
+          "attributions": [
+            {
+              "flavor": "e",
+              "channel_current_at_total_null": 6.830180495808571e-31,
+              "implicit_derivative": -0.02699352116808008,
+              "centered_numeric_derivative": -0.026995588323279012,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": 1.0709901763962257,
+                  "eta_change": 0.06474620275688903,
+                  "number_rate": -7.962890429607984e-46,
+                  "combined_heat": -9.258526255791335e-31,
+                  "entropy": 4.6292631278956624e-30
+                },
+                {
+                  "weight": 2.0,
+                  "eta": 0.9891982999032832,
+                  "eta_change": -0.01704567373605348,
+                  "number_rate": -2.977759257295706e-45,
+                  "combined_heat": -4.138758509014897e-30,
+                  "entropy": 2.0693792545074465e-29
+                }
+              ]
+            },
+            {
+              "flavor": "tau",
+              "channel_current_at_total_null": -2.0605469462327861e-53,
+              "implicit_derivative": 8.143476976207332e-25,
+              "centered_numeric_derivative": 0.0,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": 1.0062439736393367,
+                  "eta_change": 0.0,
+                  "number_rate": -3.4156650067917416e-45,
+                  "combined_heat": -2.5483042153764667e-30,
+                  "entropy": 1.274152107688232e-29
+                },
+                {
+                  "weight": 2.0,
+                  "eta": 1.0062439736393367,
+                  "eta_change": 0.0,
+                  "number_rate": -3.415665048002681e-45,
+                  "combined_heat": -2.548304215376501e-30,
+                  "entropy": 1.274152107688249e-29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "null": "combined_heat",
+          "largest_refined_eta_difference": 1.1714807346407952e-08,
+          "original_eta": 1.253308195923048,
+          "original_entropy": 1.9544927461217383e-29,
+          "local_slope": 1.2939586340568254e-29,
+          "attributions": [
+            {
+              "flavor": "e",
+              "channel_current_at_total_null": 5.287693707757508e-32,
+              "implicit_derivative": -0.004086447254638663,
+              "centered_numeric_derivative": -0.004086733042559429,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": 1.2625422763959198,
+                  "eta_change": 0.009234080472871664,
+                  "number_rate": 2.5537191898851963e-30,
+                  "combined_heat": 2.1560195281973e-46,
+                  "entropy": 6.448356878547198e-30
+                },
+                {
+                  "weight": 2.0,
+                  "eta": 1.250684457734732,
+                  "eta_change": -0.0026237381883160715,
+                  "number_rate": 1.3022818885733692e-29,
+                  "combined_heat": -1.467082346038526e-45,
+                  "entropy": 3.257487435256294e-29
+                }
+              ]
+            },
+            {
+              "flavor": "tau",
+              "channel_current_at_total_null": -2.166453320486264e-44,
+              "implicit_derivative": 1.6742832911852744e-15,
+              "centered_numeric_derivative": 0.0,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": 1.2533081959230463,
+                  "eta_change": -1.7763568394002505e-15,
+                  "number_rate": 7.797334895277925e-30,
+                  "combined_heat": -1.7516230804060213e-46,
+                  "entropy": 1.9544927461217187e-29
+                },
+                {
+                  "weight": 2.0,
+                  "eta": 1.2533081959230499,
+                  "eta_change": 1.7763568394002505e-15,
+                  "number_rate": 7.797334895278065e-30,
+                  "combined_heat": 2.1255525268109108e-45,
+                  "entropy": 1.9544927461217576e-29
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "T": 0.3,
+      "ratio": 1.2,
+      "rows": [
+        {
+          "null": "number",
+          "largest_refined_eta_difference": 9.39556321633006e-10,
+          "original_eta": -0.8089113046680037,
+          "original_entropy": 2.385905130574341e-23,
+          "local_slope": 5.982853112107704e-23,
+          "attributions": [
+            {
+              "flavor": "e",
+              "channel_current_at_total_null": -5.54193476184405e-25,
+              "implicit_derivative": 0.009263029959115404,
+              "centered_numeric_derivative": 0.00926351609144005,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": -0.8268264660775494,
+                  "eta_change": -0.017915161409545743,
+                  "number_rate": 2.938735877055719e-39,
+                  "combined_heat": 2.304668769928775e-23,
+                  "entropy": 1.280371538849319e-23
+                },
+                {
+                  "weight": 2.0,
+                  "eta": -0.8026645517931923,
+                  "eta_change": 0.0062467528748113565,
+                  "number_rate": 2.0203809154758067e-39,
+                  "combined_heat": 6.275685365567192e-23,
+                  "entropy": 3.48649186975955e-23
+                }
+              ]
+            },
+            {
+              "flavor": "tau",
+              "channel_current_at_total_null": 1.111264585545479e-24,
+              "implicit_derivative": -0.018574157926367522,
+              "centered_numeric_derivative": -0.018574163464931313,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": -0.7896816571332489,
+                  "eta_change": 0.019229647534754757,
+                  "number_rate": -5.464212021400477e-39,
+                  "combined_heat": 3.9323314583030444e-23,
+                  "entropy": 2.1846285879461368e-23
+                },
+                {
+                  "weight": 2.0,
+                  "eta": -0.8268782967841035,
+                  "eta_change": -0.017966992116099867,
+                  "number_rate": -4.040761830951613e-39,
+                  "combined_heat": 4.62837323855871e-23,
+                  "entropy": 2.571318465865951e-23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "null": "combined_heat",
+          "largest_refined_eta_difference": 2.3255841696823154e-08,
+          "original_eta": -1.0512288646509373,
+          "original_entropy": 2.440020886793184e-23,
+          "local_slope": 1.4063425871074083e-22,
+          "attributions": [
+            {
+              "flavor": "e",
+              "channel_current_at_total_null": -1.872116312215844e-24,
+              "implicit_derivative": 0.01331195065397577,
+              "centered_numeric_derivative": 0.01331261552276845,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": -1.0764018440354113,
+                  "eta_change": -0.025172979384473937,
+                  "number_rate": -6.033378746128312e-24,
+                  "combined_heat": -3.6734198463196485e-39,
+                  "entropy": 1.2988680016193146e-23
+                },
+                {
+                  "weight": 2.0,
+                  "eta": -1.042178977896826,
+                  "eta_change": 0.009049886754111336,
+                  "number_rate": -1.7157133525365754e-23,
+                  "combined_heat": 7.346839692639297e-39,
+                  "entropy": 3.5761607762210105e-23
+                }
+              ]
+            },
+            {
+              "flavor": "tau",
+              "channel_current_at_total_null": 3.915699437185041e-24,
+              "implicit_derivative": -0.027843140590934706,
+              "centered_numeric_derivative": -0.02784316395626115,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": -1.0216666525227418,
+                  "eta_change": 0.029562212128195542,
+                  "number_rate": -1.1035591895363091e-23,
+                  "combined_heat": 7.346839692639297e-39,
+                  "entropy": 2.254939246068542e-23
+                },
+                {
+                  "weight": 2.0,
+                  "eta": -1.077560266836748,
+                  "eta_change": -0.02633140218581076,
+                  "number_rate": -1.2104221249668747e-23,
+                  "combined_heat": -1.0285575569695016e-38,
+                  "entropy": 2.6086055759288184e-23
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 0.8,
+      "rows": [
+        {
+          "null": "number",
+          "largest_refined_eta_difference": 1.0371126180075407e-09,
+          "original_eta": 1.9689855009980228,
+          "original_entropy": 8.859996935925654e-19,
+          "local_slope": 1.2526240584229068e-17,
+          "attributions": [
+            {
+              "flavor": "e",
+              "channel_current_at_total_null": 1.0768048403360788e-20,
+              "implicit_derivative": -0.000859639277319813,
+              "centered_numeric_derivative": -0.0008596609453404014,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": 1.9702775231375684,
+                  "eta_change": 0.001292022139545601,
+                  "number_rate": -9.027796614315168e-35,
+                  "combined_heat": -1.5481089438007696e-18,
+                  "entropy": 5.623363088548453e-19
+                },
+                {
+                  "weight": 2.0,
+                  "eta": 1.968341410583608,
+                  "eta_change": -0.0006440904144149329,
+                  "number_rate": 1.1134282490988707e-34,
+                  "combined_heat": -3.329952816056117e-18,
+                  "entropy": 1.2095746767307485e-18
+                }
+              ]
+            },
+            {
+              "flavor": "tau",
+              "channel_current_at_total_null": -2.154789564223403e-20,
+              "implicit_derivative": 0.0017202204841381948,
+              "centered_numeric_derivative": 0.0017202628214437374,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": 1.9664153775367506,
+                  "eta_change": -0.002570123461272278,
+                  "number_rate": -2.407412430484045e-34,
+                  "combined_heat": -1.781064742558227e-18,
+                  "entropy": 6.469553561926785e-19
+                },
+                {
+                  "weight": 2.0,
+                  "eta": 1.9702782322258918,
+                  "eta_change": 0.0012927312278689929,
+                  "number_rate": -3.912045199536573e-34,
+                  "combined_heat": -3.0962703528285626e-18,
+                  "entropy": 1.1246916752199675e-18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "null": "combined_heat",
+          "largest_refined_eta_difference": 1.1690783896511903e-09,
+          "original_eta": 1.9869356395759674,
+          "original_entropy": 9.095872327639314e-19,
+          "local_slope": 1.3832162247456922e-16,
+          "attributions": [
+            {
+              "flavor": "e",
+              "channel_current_at_total_null": 3.991862487487279e-20,
+              "implicit_derivative": -0.000288592803935711,
+              "centered_numeric_derivative": -0.00028860006174487773,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": 1.9873691424659499,
+                  "eta_change": 0.0004335028899824511,
+                  "number_rate": 1.4507137927156472e-19,
+                  "combined_heat": -1.0436132886148334e-32,
+                  "entropy": 5.76620765238568e-19
+                },
+                {
+                  "weight": 2.0,
+                  "eta": 1.9867193480705236,
+                  "eta_change": -0.0002162915054437775,
+                  "number_rate": 3.1270473073395294e-19,
+                  "combined_heat": 1.885003933069007e-32,
+                  "entropy": 1.2425130775646483e-18
+                }
+              ]
+            },
+            {
+              "flavor": "tau",
+              "channel_current_at_total_null": -8.002029018737528e-20,
+              "implicit_derivative": 0.0005785089037839128,
+              "centered_numeric_derivative": 0.0005785232072730295,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": 1.986070327014732,
+                  "eta_change": -0.000865312561235454,
+                  "number_rate": 1.676050051586916e-19,
+                  "combined_heat": 5.428715030741521e-33,
+                  "entropy": 6.657506548096552e-19
+                },
+                {
+                  "weight": 2.0,
+                  "eta": 1.9873701365297067,
+                  "eta_change": 0.0004344969537393162,
+                  "number_rate": 2.901476069391315e-19,
+                  "combined_heat": 5.92223457899075e-33,
+                  "entropy": 1.1532613784327766e-18
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 1.2,
+      "rows": [
+        {
+          "null": "number",
+          "largest_refined_eta_difference": 1.8284129765788748e-10,
+          "original_eta": -1.346760880175991,
+          "original_entropy": 3.7152568158714e-19,
+          "local_slope": 1.2626542763298888e-17,
+          "attributions": [
+            {
+              "flavor": "e",
+              "channel_current_at_total_null": -1.5206303630945458e-21,
+              "implicit_derivative": 0.00012043125276655354,
+              "centered_numeric_derivative": 0.00012043427929745813,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": -1.3469417501797056,
+                  "eta_change": -0.00018087000371469486,
+                  "number_rate": 4.280680227954442e-34,
+                  "combined_heat": 1.0103191970768035e-18,
+                  "entropy": 2.4465942586465833e-19
+                },
+                {
+                  "weight": 2.0,
+                  "eta": -1.34667061241264,
+                  "eta_change": 9.026776335097075e-05,
+                  "number_rate": 1.883800226853765e-33,
+                  "combined_heat": 2.058104345355876e-18,
+                  "entropy": 4.983916260932398e-19
+                }
+              ]
+            },
+            {
+              "flavor": "tau",
+              "channel_current_at_total_null": 3.042310456633727e-21,
+              "implicit_derivative": -0.00024094564233977805,
+              "centered_numeric_derivative": -0.00024095160839158564,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": -1.3464003516731131,
+                  "eta_change": 0.00036052850287782157,
+                  "number_rate": 4.9652881378733424e-34,
+                  "combined_heat": 1.0477642330707656e-18,
+                  "entropy": 2.5372713539078715e-19
+                },
+                {
+                  "weight": 2.0,
+                  "eta": -1.3469418127314794,
+                  "eta_change": -0.00018093255548845555,
+                  "number_rate": -1.157062599401394e-33,
+                  "combined_heat": 2.0206554438963092e-18,
+                  "entropy": 4.89322980503944e-19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "null": "combined_heat",
+          "largest_refined_eta_difference": 1.9419243990626e-10,
+          "original_eta": -1.3576821904783505,
+          "original_entropy": 3.703929763807482e-19,
+          "local_slope": 1.3895341377511972e-16,
+          "attributions": [
+            {
+              "flavor": "e",
+              "channel_current_at_total_null": -5.6411489239100676e-21,
+              "implicit_derivative": 4.059741153995414e-05,
+              "centered_numeric_derivative": 4.059843109101754e-05,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": -1.3577431514776133,
+                  "eta_change": -6.096099926278242e-05,
+                  "number_rate": -8.982267388443745e-20,
+                  "combined_heat": 1.1569121361244888e-32,
+                  "entropy": 2.4391224062800677e-19
+                },
+                {
+                  "weight": 2.0,
+                  "eta": -1.3576517586139536,
+                  "eta_change": 3.0431864396884833e-05,
+                  "number_rate": -1.8299001222115937e-19,
+                  "combined_heat": -8.155109608264702e-34,
+                  "entropy": 4.968734238016915e-19
+                }
+              ]
+            },
+            {
+              "flavor": "tau",
+              "channel_current_at_total_null": 1.13120861739644e-20,
+              "implicit_derivative": -8.14091994333563e-05,
+              "centered_numeric_derivative": -8.141121795220604e-05,
+              "modified_nulls": [
+                {
+                  "weight": 0.0,
+                  "eta": -1.3575603362081303,
+                  "eta_change": 0.00012185427022015638,
+                  "number_rate": -9.316573762198895e-20,
+                  "combined_heat": -1.6418552775901186e-32,
+                  "entropy": 2.5295622017836755e-19
+                },
+                {
+                  "weight": 2.0,
+                  "eta": -1.357743312468637,
+                  "eta_change": -6.112199028662779e-05,
+                  "number_rate": -1.7964683487404697e-19,
+                  "combined_heat": -9.750020343460382e-33,
+                  "entropy": 4.8782857731278715e-19
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
