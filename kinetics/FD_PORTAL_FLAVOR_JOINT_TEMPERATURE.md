@@ -1,0 +1,14 @@
+# Two bath calibration offsets cannot both be recovered from two number/heat probes
+
+This is a synthetic identifiability calculation in the finite full-FD vacuum vector portal. The quantities observed are one pair-number current and one combined (timelike plus elastic) heat current per state. The three nonnegative flavor weights multiply fixed e/μ/τ contributions, without recomputing the propagator. The archived fugacity parameter η is held at its specified value, including when a bath temperature changes. Each bath has one shared logarithmic calibration offset: its actual temperature is nominal times `exp(1e-4 × offset)` at every state. Row units are frozen sums of the absolute nominal species currents. Neither those units nor the 1e-4 offset scale are experimental uncertainties.
+
+## What can be determined
+
+- The two cold, nominal number-null probes at 0.05 and 0.6882487043 GeV have four measurement components. With one visible-temperature offset and three weights, all four local directions are resolved (smallest singular value 0.07852). With both bath offsets, the 4×5 Jacobian has a missing direction, despite its four nonzero singular values.
+- Nonlinear examples confirm the ambiguity: changing the true synthetic dark offset from −0.6 to either −0.8 or −0.4 and refitting the other four parameters gives positive weights and two-probe residuals below 1.5e-13 in these row units. The held third probe rejects both alternatives with residual about 0.1235.
+- Of four candidate third probes, the hot 0.6882487043 GeV state (dark/visible=1.2) maximizes the smallest singular value, 0.02507. All five local directions survive refinement: the operator changed by 9.90e-9. The other candidates have smallest singular values from 0.000332 to 0.00214. The selected design is resolved but still has condition about 95 under these scales.
+- Synthetic measurements generated with the finer quadrature at offsets (+0.4, −0.6) recover all five parameters with the coarser rule within 1.5e-7 in the stated parameter units; the three other states were not used for fitting and have residual norm 2.62e-9. Holding the dark calibration at the wrong zero value instead yields residual 0.0202 on the same training observations.
+
+The result establishes a local rank statement and explicit nonlinear witnesses for this fixed-propagator, known-η construction. It neither establishes global uniqueness nor quantifies what could be inferred with noisy data, different correlated errors, independent state-by-state offsets, uncertain fugacity, or a different portal model.
+
+Run `OPENBLAS_NUM_THREADS=1 python -W error kinetics/fd_portal_flavor_joint_temperature.py kinetics/results/fd-portal-nonlinear-nullclines-2026-11-27.json.gz`. The receipt reports all singular spectra under two quadratures and the centered-step differences rather than treating a nonzero numerical singular value alone as evidence.
