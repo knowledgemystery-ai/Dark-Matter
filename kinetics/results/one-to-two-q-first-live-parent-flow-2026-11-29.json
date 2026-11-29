@@ -1,0 +1,225 @@
+{
+  "scope": "Closed parent numerical intervention, no refill or FRW and not spatially converged.",
+  "held_parent_receipts": [
+    "f76752758c1d66a9354657d6c8d37b3196655235a1d2e586d86b836ae7568d82",
+    "20e6b972dedeb4f20ad33043465a167cb62b8164fe3bf4ff5947f6fcde250fa9"
+  ],
+  "exact_admission": "7c9b07e9fa6a12ece0506a73a028b432e44184cd8aca3c721e829f8b44521405",
+  "cases": [
+    {
+      "steps": 8000,
+      "raw_sha256": "222851b4b43650bf63d2c31e2e40efba887734c2d9e7679d8f080a93c79a078d",
+      "clocks": [
+        {
+          "tGamma": 0.01,
+          "scalar_N": 0.00012470103302733877,
+          "donor_increase_N": 0.00012470103302885188,
+          "parent_decrease_N": 0.00012470103302919945,
+          "parent_net_number_fraction": 0.00034216111966210727,
+          "parent_net_energy_fraction": 0.0002714334462245845,
+          "cold_shell_mean_fraction": 0.14950601297187216,
+          "closed_energy_difference": -1.6832238727837456e-15,
+          "entropy_increase": 0.0007200029027480959,
+          "held_parent_N": 0.00012510398930020282,
+          "live_over_held": 0.9967790293889262
+        },
+        {
+          "tGamma": 0.02,
+          "scalar_N": 0.0035861363391567697,
+          "donor_increase_N": 0.0035861363391586415,
+          "parent_decrease_N": 0.003586136339158917,
+          "parent_net_number_fraction": 0.009839825663515298,
+          "parent_net_energy_fraction": 0.012585438382826044,
+          "cold_shell_mean_fraction": 0.9414479272681779,
+          "closed_energy_difference": -1.83696374084219e-15,
+          "entropy_increase": 0.0013419001898102856,
+          "held_parent_N": 0.006597274919925768,
+          "live_over_held": 0.5435784293793112
+        }
+      ],
+      "final_parent_number_ledger_by_band": [
+        {
+          "p": [
+            0.0,
+            1.0
+          ],
+          "parent_initial_N": 0.02164648917371071,
+          "signed_parent_N_removed": 3.548235669019634e-05,
+          "net_fraction_removed": 0.0016391737433934113
+        },
+        {
+          "p": [
+            1.0,
+            2.0
+          ],
+          "parent_initial_N": 0.08035174182399653,
+          "signed_parent_N_removed": 0.0001294799059128628,
+          "net_fraction_removed": 0.0016114138035299497
+        },
+        {
+          "p": [
+            2.0,
+            3.0
+          ],
+          "parent_initial_N": 0.09426663546130022,
+          "signed_parent_N_removed": 0.0008187230962189696,
+          "net_fraction_removed": 0.008685184235254523
+        },
+        {
+          "p": [
+            3.0,
+            4.0
+          ],
+          "parent_initial_N": 0.07248112419648736,
+          "signed_parent_N_removed": 0.0010223818795800398,
+          "net_fraction_removed": 0.014105491476766959
+        },
+        {
+          "p": [
+            4.0,
+            6.0
+          ],
+          "parent_initial_N": 0.07068385632995783,
+          "signed_parent_N_removed": 0.0011960415169428773,
+          "net_fraction_removed": 0.016920999773408812
+        },
+        {
+          "p": [
+            6.0,
+            9.0
+          ],
+          "parent_initial_N": 0.022488324211477746,
+          "signed_parent_N_removed": 0.0003531434386348324,
+          "net_fraction_removed": 0.015703412816086698
+        },
+        {
+          "p": [
+            9.0,
+            16.0
+          ],
+          "parent_initial_N": 0.0025262909309162725,
+          "signed_parent_N_removed": 3.084303799909241e-05,
+          "net_fraction_removed": 0.012208822674237998
+        },
+        {
+          "p": [
+            16.0,
+            32.0
+          ],
+          "parent_initial_N": 6.74481333018746e-06,
+          "signed_parent_N_removed": 4.110718004653168e-08,
+          "net_fraction_removed": 0.006094635690294067
+        }
+      ],
+      "gross_energy_limiter_fraction": 0.0
+    },
+    {
+      "steps": 16000,
+      "raw_sha256": "20e5420d2dab2c269b8b04d5e37744065db8f750a0fce4519ed79df350f5d5f8",
+      "clocks": [
+        {
+          "tGamma": 0.01,
+          "scalar_N": 0.00012470107399105394,
+          "donor_increase_N": 0.00012470107399082102,
+          "parent_decrease_N": 0.00012470107398962986,
+          "parent_net_number_fraction": 0.00034216123205144675,
+          "parent_net_energy_fraction": 0.00027143358219312527,
+          "cold_shell_mean_fraction": 0.14950629231476387,
+          "closed_energy_difference": 2.2429373150987565e-15,
+          "entropy_increase": 0.0007200029040972389,
+          "held_parent_N": 0.00012510398930020282,
+          "live_over_held": 0.9967793568262476
+        },
+        {
+          "tGamma": 0.02,
+          "scalar_N": 0.003586139171480072,
+          "donor_increase_N": 0.003586139171481106,
+          "parent_decrease_N": 0.003586139171479526,
+          "parent_net_number_fraction": 0.00983983343498252,
+          "parent_net_energy_fraction": 0.01258545044094889,
+          "cold_shell_mean_fraction": 0.9414479736863076,
+          "closed_energy_difference": 3.0314292742694704e-15,
+          "entropy_increase": 0.0013419002148302717,
+          "held_parent_N": 0.006597274919925768,
+          "live_over_held": 0.5435788586964666
+        }
+      ],
+      "final_parent_number_ledger_by_band": [
+        {
+          "p": [
+            0.0,
+            1.0
+          ],
+          "parent_initial_N": 0.02164648917371071,
+          "signed_parent_N_removed": 3.54823567011286e-05,
+          "net_fraction_removed": 0.0016391737438984477
+        },
+        {
+          "p": [
+            1.0,
+            2.0
+          ],
+          "parent_initial_N": 0.08035174182399653,
+          "signed_parent_N_removed": 0.00012947994060101702,
+          "net_fraction_removed": 0.0016114142352337741
+        },
+        {
+          "p": [
+            2.0,
+            3.0
+          ],
+          "parent_initial_N": 0.09426663546130022,
+          "signed_parent_N_removed": 0.0008187235839956495,
+          "net_fraction_removed": 0.008685189409690606
+        },
+        {
+          "p": [
+            3.0,
+            4.0
+          ],
+          "parent_initial_N": 0.07248112419648736,
+          "signed_parent_N_removed": 0.0010223823016082905,
+          "net_fraction_removed": 0.014105497299362224
+        },
+        {
+          "p": [
+            4.0,
+            6.0
+          ],
+          "parent_initial_N": 0.07068385632995783,
+          "signed_parent_N_removed": 0.0011960427007541058,
+          "net_fraction_removed": 0.016921016521380554
+        },
+        {
+          "p": [
+            6.0,
+            9.0
+          ],
+          "parent_initial_N": 0.022488324211477746,
+          "signed_parent_N_removed": 0.00035314407096750466,
+          "net_fraction_removed": 0.01570344093435226
+        },
+        {
+          "p": [
+            9.0,
+            16.0
+          ],
+          "parent_initial_N": 0.0025262909309162725,
+          "signed_parent_N_removed": 3.084310956132616e-05,
+          "net_fraction_removed": 0.012208851001234259
+        },
+        {
+          "p": [
+            16.0,
+            32.0
+          ],
+          "parent_initial_N": 6.74481333018746e-06,
+          "signed_parent_N_removed": 4.110729050351184e-08,
+          "net_fraction_removed": 0.00609465206687482
+        }
+      ],
+      "gross_energy_limiter_fraction": 0.0
+    }
+  ],
+  "relative_late_number_timestep_change": 7.897973745008002e-07
+}
