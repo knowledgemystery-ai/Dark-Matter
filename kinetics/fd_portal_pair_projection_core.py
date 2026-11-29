@@ -49,8 +49,14 @@ def _project(energy, pivots):
     ok = (energy >= pivots[0]) & (energy <= pivots[-1])
     right = np.searchsorted(pivots, energy, side='right').clip(1, len(pivots) - 1)
     left = right - 1
-    frac = ((energy-pivots[left])/(pivots[right]-pivots[left])).clip(0., 1.)
-    return ok, (left, right), (1.-frac, frac)
+    # Preserve small positive endpoint weights instead of subtracting a
+    # rounded near-unity quotient from one. Clip excluded energies before
+    # division, retaining their boundary weights without extrapolation.
+    x = np.clip(energy, pivots[0], pivots[-1])
+    span = pivots[right] - pivots[left]
+    wl = (pivots[right] - x) / span
+    wr = (x - pivots[left]) / span
+    return ok, (left, right), (wl, wr)
 
 
 def deposit(f, pivots, ea, eb, upstream, downstream):
