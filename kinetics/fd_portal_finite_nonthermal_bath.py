@@ -1,0 +1,183 @@
+"""Finite late bath and momentum feedback with an exactly redshifting scalar spectator."""
+import argparse
+from functools import lru_cache
+from hashlib import sha256
+import json
+from pathlib import Path
+
+import numpy as np
+from scipy.optimize import brentq
+from scipy.special import expit
+
+from fd_portal_collisionless_hubble_weight import free_background
+from fd_portal_combined_entropy_split_expansion import CombinedExpansion
+from fd_portal_lepton_nullcline_cross import PositivePortal
+from fd_portal_pair_elastic_mixed_tangent import elastic_rows,leptons,mchi,redistrib
+from fd_portal_pair_projection_core import project
+from fd_portal_qcd_window_switch_off import EOS
+from fd_portal_redshifted_shape_vs_fd import PIN
+from fd_portal_pair_projection_probe import event_arrays
+from fd_portal_tabulated_entropy_split_expansion import hubble
+from sm_dark_entropy_exchange_reference import StandardModel
+
+
+def recover_visible_temperature(sm,T,entropy_shift_density):
+    target=sm.state(T)[2]+entropy_shift_density
+    return brentq(lambda x:sm.state(x)[2]-target,T*.95,T*1.05,xtol=2e-15)
+
+
+def occupation_at_events(q,baseline,pivots,profile,shape):
+    """Check rather than clip the actual dark Fermi factors on retained events."""
+    q=np.asarray(q)
+    f=baseline.copy()
+    if profile is not None:
+        f+=np.interp(q.ravel(),pivots,profile).reshape(shape)
+    if np.any((q<=pivots[-1])&((f<0.)|(f>1.))):
+        raise ArithmeticError('Actual Pauli factor outside [0,1]')
+    return f
+
+
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False):
+    if min(n,segments)<2:
+        raise ValueError('Require at least two radial and time intervals')
+    for p,h in ((eos,EOS),(restart,PIN)):
+        if sha256(p.read_bytes()).hexdigest()!=h:
+            raise ValueError('Require exact held-state inputs')
+    _,T0,e0,l0,*_=json.loads(restart.read_bytes())['live'][-1]
+    sm=StandardModel(eos)
+    orders,pc,nodes,eo,ec=((21,52,40),75.,192,28,42.) if fine else ((17,44,32),70.,168,22,35.)
+    portal=PositivePortal(orders,tail=pc)
+    bg=CombinedExpansion(sm,portal,nodes)
+    D0=np.exp(l0)
+    s0=sm.state(T0)[2]
+    end=np.log(s0/sm.state(.0107)[2])/3
+    q=3*np.sinh(np.linspace(0,np.arcsinh(64/3),n+1))
+    edge=np.r_[0.,(q[:-1]+q[1:])/2,64.]
+    volume=2*D0**3/(3*np.pi**2)*np.diff(edge**3)
+    base_occ=expit(e0-np.hypot(mchi,D0*q)/D0)
+
+    def mapq(E,x):
+        return np.sqrt(np.maximum((E-mchi)*(E+mchi),0.))*np.exp(x)/D0
+
+    def dark(E,x):
+        return expit(e0-np.hypot(mchi,D0*mapq(E,x))/D0)
+
+    def observ(E,x):
+        qq=mapq(E,x)
+        p=D0*qq*np.exp(-end)
+        K=p*p/(np.hypot(mchi,p)+mchi)
+        return np.stack((np.ones_like(E),K,K*expit(np.log(np.maximum(qq,1e-200)/32)/.18)),axis=-1)
+
+    @lru_cache(maxsize=256)
+    def bgat(x):
+        T,_,l=bg.drift_chart([T0,e0,l0],x)
+        return T,np.exp(l),free_background(x,D0,e0,168,96.)[1],sm.state(T)
+
+    def local(x,T,D,H,profile=None):
+        piv=np.hypot(mchi,D0*q*np.exp(-x))
+        def depo(E,w):
+            ok,ks,us=project(E,piv)
+            ans=np.zeros_like(q)
+            for k,u in zip(ks,us,strict=True):
+                ans+=np.bincount(k.ravel(),weights=(w*u*ok).ravel(),minlength=len(q))
+            return ans
+        def actual(E):
+            return occupation_at_events(mapq(E,x),dark(E,x),q,profile,E.shape)
+        ea,eb,U,R=event_arrays(portal,T,D)
+        f,g=actual(ea),actual(eb)
+        keep=(ea<=piv[-1])&(eb<=piv[-1])
+        w=(U*(1-f)*(1-g)-R*f*g)*keep
+        jout=depo(ea,w)+depo(eb,w)
+        obs=w@(observ(ea,x)+observ(eb,x))
+        source=abs(w@(ea+eb))
+        direct=w@(ea+eb)
+        for m in leptons:
+            for E,W in elastic_rows(T,D,m,eo,ec):
+                h=actual(E)
+                keep=E<=piv[-1]
+                z=redistrib(W*h[:,:,None]*(1-h[:,None,:])*(keep[:,:,None]&keep[:,None,:]))
+                jout+=depo(E,z)
+                obs+=np.einsum('ij,ijk->k',z,observ(E,x))
+                v=np.sum(z*E)
+                direct+=v
+                source+=abs(v)
+        if abs(jout@piv-direct)>8e-13*max(source,1e-290):
+            raise ArithmeticError('Direct collision heat does not match projected energy')
+        scale=np.exp(3*x)/H
+        return jout*scale,obs*scale,(jout@piv)*scale
+
+    @lru_cache(maxsize=256)
+    def frozen(x):
+        T,D,r,b=bgat(x)
+        return local(x,T,D,hubble(b[0],r))
+
+    def rhs(x,y,lam,feedback):
+        T0,D,r,vis=bgat(x)
+        if feedback:
+            ent=y[n+1]
+            T=recover_visible_temperature(sm,T0,ent*np.exp(-3*x))
+            e=np.hypot(mchi,D0*q*np.exp(-x))
+            vh=sm.state(T)
+            H=hubble(vh[0],r+np.exp(-3*x)*(y[:n+1]@e))
+            profile=y[:n+1]/volume
+            f=base_occ+profile
+            if np.any((f<0.)|(f>1.)):
+                raise ArithmeticError('Grid occupation outside [0,1]')
+            j,o,Q=local(x,T,D,H,profile)
+            Ws=3*np.exp(3*x)*(vh[1]-vis[1])
+            Wd=y[:n+1]@((D0*q*np.exp(-x))**2/e)
+        else:
+            T=T0; j,o,Q=frozen(x)
+            Ws=Wd=0.
+        return np.r_[lam*j,-lam*Q/T,lam*o,Ws,Wd,lam*Q]
+
+    def trajectory(lam,feedback):
+        y=np.zeros(n+8)
+        minimum=1.; maximum=0.; ndef=0.
+        x=np.linspace(0,end,segments+1)
+        for a,b in zip(x[:-1],x[1:],strict=True):
+            h=b-a
+            y1=y+h*rhs(a,y,lam,feedback)
+            y2=.75*y+.25*(y1+h*rhs(b,y1,lam,feedback))
+            y=y/3+2*(y2+h*rhs((a+b)/2,y2,lam,feedback))/3
+            if feedback:
+                f=base_occ+y[:n+1]/volume
+                if np.any((f<0.)|(f>1.)):
+                    raise ArithmeticError('Accepted grid occupation outside [0,1]')
+                minimum=min(minimum,float(f.min()))
+                maximum=max(maximum,float(f.max()))
+                ndef=max(ndef,float(abs(y[:n+1].sum()/y[n+2]-1.)))
+        T,D,r,vis=bgat(end)
+        if feedback:
+            S=y[n+1]
+            T1=recover_visible_temperature(sm,T,S*np.exp(-3*end))
+            U_s=np.exp(3*end)*(sm.state(T1)[0]-vis[0])
+            U_d=y[:n+1]@np.hypot(mchi,D0*q*np.exp(-end))
+            error=np.array([(U_s+y[-3]+y[-1])/y[-1],(U_d+y[-2]-y[-1])/y[-1]])
+        else:
+            error=np.zeros(2)
+            T1=T
+        return y[n+2:n+5],error.tolist(),T1/T-1,dict(
+            min_grid_occupation=minimum,max_grid_occupation=maximum,number_ledger_relative=ndef)
+    base,_,_,_=trajectory(1.,False)
+    multipliers=(1,) if rate_one else (1,2,4)
+    all_=[trajectory(x,True) for x in multipliers]
+    diff=np.stack([(z-x*base)/(x*x*base) for x,(z,_,__,___) in zip(multipliers,all_,strict=True)])
+    return dict(scope='Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.',
+                eos_sha256=EOS,restart_sha256=PIN,segments=segments,radial=n,pair_orders=list(orders),elastic_order=eo,
+                multipliers=list(multipliers),columns=['number','endpoint kinetic','smooth q>32 endpoint kinetic'],
+                relative_response_over_rate_squared=diff.tolist(),
+                endpoint_visible_relative_temperature_change=[t for _,__,t,___ in all_],
+                energy_closure_relative_to_transferred_heat=[e for _,e,__,___ in all_],
+                final_and_accepted_state_checks=[v for _,__,___,v in all_] )
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('eos',type=Path)
+    p.add_argument('restart',type=Path)
+    p.add_argument('--n',type=int,default=256)
+    p.add_argument('--segments',type=int,default=16)
+    p.add_argument('--fine',action='store_true')
+    p.add_argument('--rate-one',action='store_true')
+    print(json.dumps(run(**vars(p.parse_args())),indent=2,allow_nan=False))
