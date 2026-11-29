@@ -1,0 +1,1117 @@
+{
+  "scope": "Held simultaneous warm-moment feasibility with two exact gross counts; not a live solver.",
+  "raw_sha256": {
+    "128": "f738270e866ea67f42827edbdafafbdcf0dc386133971382afddb20e345a375d",
+    "256": "399f88823eedf292a47ece5b8c71691e0023fcd34d65fa5c58efab591e463039",
+    "512": "b7f7968ffb69adcf93bab9016a5df19eb6e046432b067dab56df67740f23f4af"
+  },
+  "cases": {
+    "128": {
+      "scope": "Held simultaneous warm-moment feasibility with two exact gross counts; not a live solver.",
+      "event_orders": [
+        17,
+        44,
+        32
+      ],
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "cases": [
+        {
+          "T": 0.047669416024755995,
+          "n": 128,
+          "receipt": {
+            "product": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.00037402389516172363,
+                  0.005426580010506665
+                ],
+                [
+                  -0.00024918895161485377,
+                  0.0009687375341655979
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.0003740238951620318,
+                0.005426580010506982
+              ],
+              "reference_entropy_excess_relative": 0.00025571504143639956,
+              "feasible_forward_event_and_moment_weight": null,
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "forward-only": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.00016637581068867924,
+                  0.00029640842329214934
+                ],
+                [
+                  -0.0002719797851392647,
+                  -0.0032566258056472286
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.00017138195456915093,
+                0.00029640842329247454
+              ],
+              "reference_entropy_excess_relative": 0.00016110373318323212,
+              "feasible_forward_event_and_moment_weight": [
+                0.9133353446783833,
+                0.9077915440727685
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-equal": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.00017036099971656782,
+                  0.0022970664893104953
+                ],
+                [
+                  -0.00022856660126424622,
+                  -0.001531135085468982
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.00017254792447382052,
+                0.00229706648940172
+              ],
+              "reference_entropy_excess_relative": 0.00014513084501044382,
+              "feasible_forward_event_and_moment_weight": [
+                1.1882285425916096e-19,
+                2.4753247699988994e-16
+              ],
+              "closest_relative_euclidean_tolerance_cdf": {
+                "1e-10": 2.4753247699988994e-16,
+                "1e-08": 2.4753247699988994e-16,
+                "1e-06": 2.0426784072268013e-05,
+                "0.0001": 0.008691634000080627,
+                "0.001": 0.13228659559899236
+              }
+            },
+            "two-inverse-quarter": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.00015025599805440493,
+                  0.0005255154237220339
+                ],
+                [
+                  -0.0002527806742462779,
+                  -0.0028322784438153947
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.00015701390534243517,
+                0.0005255154237313036
+              ],
+              "reference_entropy_excess_relative": 0.0001453286010411059,
+              "feasible_forward_event_and_moment_weight": [
+                1.1882285425916096e-19,
+                2.4753247699988994e-16
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-inverse-four": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.0001988248449604768,
+                  0.004218911386757007
+                ],
+                [
+                  -0.0002131542638520445,
+                  -0.0001766791364881115
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.0001995878417292977,
+                0.0042189113870199435
+              ],
+              "reference_entropy_excess_relative": 0.00015053870999270913,
+              "feasible_forward_event_and_moment_weight": [
+                1.1882285425916096e-19,
+                2.4753247699988994e-16
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            }
+          }
+        },
+        {
+          "T": 0.02307808394181141,
+          "n": 128,
+          "receipt": {
+            "product": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.0004462461805796458,
+                  0.005774194659269316
+                ],
+                [
+                  -0.0002594922176100134,
+                  0.0007363824855477485
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.0004462461805794827,
+                0.005774194659269431
+              ],
+              "reference_entropy_excess_relative": 0.0003256320469133822,
+              "feasible_forward_event_and_moment_weight": null,
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "forward-only": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.00019333760505757525,
+                  0.0003197068641724865
+                ],
+                [
+                  -0.0003533996664266681,
+                  -0.003616158560351246
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.00020514446220371157,
+                0.0003197068641726663
+              ],
+              "reference_entropy_excess_relative": 0.0002017308610806623,
+              "feasible_forward_event_and_moment_weight": [
+                0.9148871251007741,
+                0.9041669027316216
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-equal": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.00020285345764370355,
+                  0.002624587391997002
+                ],
+                [
+                  -0.00029413489288110384,
+                  -0.001704023608362193
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.0002075250172298686,
+                0.0026245873928780997
+              ],
+              "reference_entropy_excess_relative": 0.00018268508195595778,
+              "feasible_forward_event_and_moment_weight": [
+                2.125170108978422e-17,
+                2.4437765239304546e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": {
+                "1e-10": 2.4437765239304546e-14,
+                "1e-08": 2.4437765239304546e-14,
+                "1e-06": 1.124409210418601e-05,
+                "0.0001": 0.005942033244321821,
+                "0.001": 0.10775361724364388
+              }
+            },
+            "two-inverse-quarter": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.0001762554426252283,
+                  0.0005834820265144813
+                ],
+                [
+                  -0.00033383700629441293,
+                  -0.003157215670739011
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.00018959068730774507,
+                0.0005834820265875438
+              ],
+              "reference_entropy_excess_relative": 0.0001830782292453481,
+              "feasible_forward_event_and_moment_weight": [
+                2.125170108978422e-17,
+                2.4437765239304546e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-inverse-four": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.0002386116227151014,
+                  0.00484549033688686
+                ],
+                [
+                  -0.0002658603156923123,
+                  -0.00020067987940541876
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.00024017997000603733,
+                0.004845490339883582
+              ],
+              "reference_entropy_excess_relative": 0.0001888058670098669,
+              "feasible_forward_event_and_moment_weight": [
+                2.125170108978422e-17,
+                2.4437765239304546e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            }
+          }
+        },
+        {
+          "T": 0.0107,
+          "n": 128,
+          "receipt": {
+            "product": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.0004998671759723905,
+                  0.005957094347049496
+                ],
+                [
+                  -0.0002869672404197665,
+                  0.0007494612737730666
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.0004998671759720273,
+                0.005957094347049593
+              ],
+              "reference_entropy_excess_relative": 0.0004597025472472538,
+              "feasible_forward_event_and_moment_weight": null,
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "forward-only": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.00016559777344604676,
+                  0.00029134462734492494
+                ],
+                [
+                  -0.0004604497964492138,
+                  -0.0036562764114945745
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.00019094151199861747,
+                0.0002913446273450552
+              ],
+              "reference_entropy_excess_relative": 0.0002706199263327047,
+              "feasible_forward_event_and_moment_weight": [
+                0.9170870422318999,
+                0.9102635158964373
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-equal": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.00019713363953455243,
+                  0.002677718456659095
+                ],
+                [
+                  -0.00038042645596780833,
+                  -0.001728983056578981
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.00020620737583068154,
+                0.0026777184617746996
+              ],
+              "reference_entropy_excess_relative": 0.00024879250407860987,
+              "feasible_forward_event_and_moment_weight": [
+                3.1590136043947146e-17,
+                4.5456659649204755e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": {
+                "1e-10": 4.5456659649204755e-14,
+                "1e-08": 4.5456659649204755e-14,
+                "1e-06": 7.180431812042236e-09,
+                "0.0001": 0.0072951262270340815,
+                "0.001": 0.1072583252348523
+              }
+            },
+            "two-inverse-quarter": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.0001541595622989167,
+                  0.0005637548220382982
+                ],
+                [
+                  -0.0004408407190203967,
+                  -0.0032024498800237167
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.0001820517472528628,
+                0.0005637548224306134
+              ],
+              "reference_entropy_excess_relative": 0.0002491816426479776,
+              "feasible_forward_event_and_moment_weight": [
+                3.1590136043947146e-17,
+                4.5456659649204755e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-inverse-four": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.00024985042037628524,
+                  0.00496748787794532
+                ],
+                [
+                  -0.00033320056981556156,
+                  -0.00020233203720010362
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.0002527369220115549,
+                0.004967487891426823
+              ],
+              "reference_entropy_excess_relative": 0.00025722430633345894,
+              "feasible_forward_event_and_moment_weight": [
+                3.1590136043947146e-17,
+                4.5456659649204755e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            }
+          }
+        }
+      ]
+    },
+    "256": {
+      "scope": "Held simultaneous warm-moment feasibility with two exact gross counts; not a live solver.",
+      "event_orders": [
+        21,
+        52,
+        40
+      ],
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "cases": [
+        {
+          "T": 0.047669416024755995,
+          "n": 256,
+          "receipt": {
+            "product": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  9.347593431008328e-05,
+                  0.001344178425698006
+                ],
+                [
+                  -6.213098076746082e-05,
+                  0.00024230604289954272
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                9.347593430995356e-05,
+                0.0013441784256977198
+              ],
+              "reference_entropy_excess_relative": 6.390749981544097e-05,
+              "feasible_forward_event_and_moment_weight": null,
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "forward-only": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  4.111764026215603e-05,
+                  3.838048767623725e-05
+                ],
+                [
+                  -6.867673049182343e-05,
+                  -0.000841644915221984
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                4.240366879362091e-05,
+                3.838048767558027e-05
+              ],
+              "reference_entropy_excess_relative": 4.027565157116442e-05,
+              "feasible_forward_event_and_moment_weight": [
+                0.9545745641841143,
+                0.9519299588393031
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-equal": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  4.2498631412701826e-05,
+                  0.0005613418112808688
+                ],
+                [
+                  -5.760984501246291e-05,
+                  -0.0003929152377382117
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                4.305308207888173e-05,
+                0.0005613418112916265
+              ],
+              "reference_entropy_excess_relative": 3.636493458336609e-05,
+              "feasible_forward_event_and_moment_weight": [
+                7.608248583686353e-18,
+                1.368083833314182e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": {
+                "1e-10": 1.368083833314182e-14,
+                "1e-08": 1.368083833314182e-14,
+                "1e-06": 2.7030295459876004e-05,
+                "0.0001": 0.042196120325237965,
+                "0.001": 0.675910391248424
+              }
+            },
+            "two-inverse-quarter": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  3.719677316293968e-05,
+                  9.915062478582648e-05
+                ],
+                [
+                  -6.388903160514658e-05,
+                  -0.0007339984281348189
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                3.888163932687599e-05,
+                9.915062478735591e-05
+              ],
+              "reference_entropy_excess_relative": 3.638976770403701e-05,
+              "feasible_forward_event_and_moment_weight": [
+                7.608248583686353e-18,
+                1.368083833314182e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-inverse-four": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  4.887058593028293e-05,
+                  0.0010404505757479754
+                ],
+                [
+                  -5.251312315246448e-05,
+                  -4.582848306045051e-05
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                4.906122634554131e-05,
+                0.0010404505757731013
+              ],
+              "reference_entropy_excess_relative": 3.706758970034585e-05,
+              "feasible_forward_event_and_moment_weight": [
+                7.608248583686353e-18,
+                1.368083833314182e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            }
+          }
+        },
+        {
+          "T": 0.02307808394181141,
+          "n": 256,
+          "receipt": {
+            "product": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.00011125566651415397,
+                  0.0014396581471167735
+                ],
+                [
+                  -6.503972897786703e-05,
+                  0.00018604095924978914
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.00011125566651470339,
+                0.001439658147116755
+              ],
+              "reference_entropy_excess_relative": 8.118723979189113e-05,
+              "feasible_forward_event_and_moment_weight": null,
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "forward-only": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  4.746039636827071e-05,
+                  3.911652739652105e-05
+                ],
+                [
+                  -9.031936912851091e-05,
+                  -0.0009271708726016348
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                5.051743366725033e-05,
+                3.9116527396189095e-05
+              ],
+              "reference_entropy_excess_relative": 5.022878763538685e-05,
+              "feasible_forward_event_and_moment_weight": [
+                0.952395173242891,
+                0.9502108309355863
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-equal": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  5.020696634239208e-05,
+                  0.0006506405690698269
+                ],
+                [
+                  -7.478356313073142e-05,
+                  -0.00043299295758669754
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                5.1436004005577195e-05,
+                0.0006506405692138706
+              ],
+              "reference_entropy_excess_relative": 4.548112131286253e-05,
+              "feasible_forward_event_and_moment_weight": [
+                3.00650718723152e-17,
+                3.316720749028324e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": {
+                "1e-10": 3.316720749028324e-14,
+                "1e-08": 3.3168130582665187e-14,
+                "1e-06": 0.00013988463686679878,
+                "0.0001": 0.03837958896490053,
+                "0.001": 0.5682332002328391
+              }
+            },
+            "two-inverse-quarter": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  4.319961901488867e-05,
+                  0.00010975474340635394
+                ],
+                [
+                  -8.503266071224758e-05,
+                  -0.000808318938398056
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                4.6671931751133254e-05,
+                0.00010975474341708166
+              ],
+              "reference_entropy_excess_relative": 4.5501443357354177e-05,
+              "feasible_forward_event_and_moment_weight": [
+                3.00650718723152e-17,
+                3.316720749028324e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-inverse-four": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  5.831556219515477e-05,
+                  0.0012116477140720061
+                ],
+                [
+                  -6.57347485996107e-05,
+                  -5.052736300603655e-05
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                5.876320868460964e-05,
+                0.0012116477144154118
+              ],
+              "reference_entropy_excess_relative": 4.622639433016218e-05,
+              "feasible_forward_event_and_moment_weight": [
+                3.00650718723152e-17,
+                3.316720749028324e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            }
+          }
+        },
+        {
+          "T": 0.0107,
+          "n": 256,
+          "receipt": {
+            "product": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  0.00012411748102603148,
+                  0.0014876669383596663
+                ],
+                [
+                  -7.186646139079045e-05,
+                  0.00018495444500365998
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                0.00012411748102610808,
+                0.0014876669383585381
+              ],
+              "reference_entropy_excess_relative": 0.00011424810135807206,
+              "feasible_forward_event_and_moment_weight": null,
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "forward-only": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  4.0381387947707736e-05,
+                  3.7269567434661255e-05
+                ],
+                [
+                  -0.00011750114548036983,
+                  -0.0009281376159230303
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                4.69569232640913e-05,
+                3.726956743440595e-05
+              ],
+              "reference_entropy_excess_relative": 6.728000696742953e-05,
+              "feasible_forward_event_and_moment_weight": [
+                0.9561722850832405,
+                0.9518046541064955
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-equal": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  4.879911938449055e-05,
+                  0.0006680005429675617
+                ],
+                [
+                  -9.692447385034608e-05,
+                  -0.00043676655513191776
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                5.107693321331225e-05,
+                0.0006680005433983576
+              ],
+              "reference_entropy_excess_relative": 6.201626641244573e-05,
+              "feasible_forward_event_and_moment_weight": [
+                3.8352692320042036e-17,
+                5.545804391907254e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": {
+                "1e-10": 5.545804391907254e-14,
+                "1e-08": 7.214007250676484e-13,
+                "1e-06": 1.7633756296210227e-05,
+                "0.0001": 0.036649131994475094,
+                "0.001": 0.5555688607938408
+              }
+            },
+            "two-inverse-quarter": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  3.768772883261384e-05,
+                  0.00011005076455572471
+                ],
+                [
+                  -0.00011251123564937071,
+                  -0.0008141775043638555
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                4.4813291457658083e-05,
+                0.00011005076458947362
+              ],
+              "reference_entropy_excess_relative": 6.204925359964975e-05,
+              "feasible_forward_event_and_moment_weight": [
+                3.8352692320042036e-17,
+                5.545804391907254e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-inverse-four": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  6.115494050162873e-05,
+                  0.0012468088570600777
+                ],
+                [
+                  -8.285395157303643e-05,
+                  -5.146173884351679e-05
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                6.1924373058505e-05,
+                0.0012468088585812112
+              ],
+              "reference_entropy_excess_relative": 6.307353187740006e-05,
+              "feasible_forward_event_and_moment_weight": [
+                3.8352692320042036e-17,
+                5.545804391907254e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            }
+          }
+        }
+      ]
+    },
+    "512": {
+      "scope": "Held simultaneous warm-moment feasibility with two exact gross counts; not a live solver.",
+      "event_orders": [
+        21,
+        52,
+        40
+      ],
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "cases": [
+        {
+          "T": 0.047669416024755995,
+          "n": 512,
+          "receipt": {
+            "product": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  2.3375924676827253e-05,
+                  0.00033907056257986845
+                ],
+                [
+                  -1.5506557968780754e-05,
+                  6.001820221968046e-05
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                2.3375924676349262e-05,
+                0.0003390705625799285
+              ],
+              "reference_entropy_excess_relative": 1.598137402192279e-05,
+              "feasible_forward_event_and_moment_weight": null,
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "forward-only": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  1.020753396052676e-05,
+                  4.482258391336202e-06
+                ],
+                [
+                  -1.720061509880022e-05,
+                  -0.0002140528204747083
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                1.0535529601728752e-05,
+                4.482258391018612e-06
+              ],
+              "reference_entropy_excess_relative": 1.004871374221672e-05,
+              "feasible_forward_event_and_moment_weight": [
+                0.9761455447673373,
+                0.9759027856620989
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-equal": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  1.0586316520289074e-05,
+                  0.00014079489194585015
+                ],
+                [
+                  -1.4416022635521664e-05,
+                  -9.959738018483488e-05
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                1.0726656208910239e-05,
+                0.00014079489194787037
+              ],
+              "reference_entropy_excess_relative": 9.073860349539942e-06,
+              "feasible_forward_event_and_moment_weight": [
+                4.576609993573634e-19,
+                8.299712881466039e-16
+              ],
+              "closest_relative_euclidean_tolerance_cdf": {
+                "1e-10": 8.299712881466039e-16,
+                "1e-08": 8.417566537756751e-16,
+                "1e-06": 0.0009421849501144994,
+                "0.0001": 0.22924241042088206,
+                "0.001": 0.9999999998204742
+              }
+            },
+            "two-inverse-quarter": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  9.226337335244139e-06,
+                  2.038726018360748e-05
+                ],
+                [
+                  -1.600974821136525e-05,
+                  -0.00018686861359651363
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                9.654124035988838e-06,
+                2.038726018330951e-05
+              ],
+              "reference_entropy_excess_relative": 9.074853061896704e-06,
+              "feasible_forward_event_and_moment_weight": [
+                4.576609993573634e-19,
+                8.299712881466039e-16
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-inverse-four": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  1.2084728765460184e-05,
+                  0.00026319922337569857
+                ],
+                [
+                  -1.2980003303519894e-05,
+                  -1.1616074857778713e-05
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                1.2133032624807397e-05,
+                0.00026319922338102216
+              ],
+              "reference_entropy_excess_relative": 9.167855600455965e-06,
+              "feasible_forward_event_and_moment_weight": [
+                4.576609993573634e-19,
+                8.299712881466039e-16
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            }
+          }
+        },
+        {
+          "T": 0.02307808394181141,
+          "n": 512,
+          "receipt": {
+            "product": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  2.778320411156443e-05,
+                  0.0003605183112513899
+                ],
+                [
+                  -1.6243920077818608e-05,
+                  4.608224428181984e-05
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                2.7783204111517938e-05,
+                0.0003605183112519678
+              ],
+              "reference_entropy_excess_relative": 2.027399501502991e-05,
+              "feasible_forward_event_and_moment_weight": null,
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "forward-only": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  1.1869993058244432e-05,
+                  4.563927381573407e-06
+                ],
+                [
+                  -2.2725668613943206e-05,
+                  -0.0002352499819677778
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                1.2651103567270736e-05,
+                4.563927381631765e-06
+              ],
+              "reference_entropy_excess_relative": 1.2603102611752348e-05,
+              "feasible_forward_event_and_moment_weight": [
+                0.973951375713006,
+                0.9756459521418374
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-equal": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  1.2607080743132215e-05,
+                  0.0001622328832686648
+                ],
+                [
+                  -1.880575975121701e-05,
+                  -0.00010943754676207007
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                1.2914463161831847e-05,
+                0.0001622328832859713
+              ],
+              "reference_entropy_excess_relative": 1.1425047822477552e-05,
+              "feasible_forward_event_and_moment_weight": [
+                1.3661788070218431e-17,
+                1.5312294546707107e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": {
+                "1e-10": 1.5312294546707107e-14,
+                "1e-08": 1.5313217639089056e-14,
+                "1e-06": 0.0006170796379388285,
+                "0.0001": 0.1939004066973481,
+                "0.001": 0.999999999755328
+              }
+            },
+            "two-inverse-quarter": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  1.0815325310664647e-05,
+                  2.295507621652426e-05
+                ],
+                [
+                  -2.1422960825967508e-05,
+                  -0.00020525978088048458
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                1.1696282366425258e-05,
+                2.2955076218385972e-05
+              ],
+              "reference_entropy_excess_relative": 1.14270795703586e-05,
+              "feasible_forward_event_and_moment_weight": [
+                1.3661788070218431e-17,
+                1.5312294546707107e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-inverse-four": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  1.4525396580200578e-05,
+                  0.00030386304019325294
+                ],
+                [
+                  -1.6346718440973795e-05,
+                  -1.2808395228658398e-05
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                1.463600402267947e-05,
+                0.0003038630402410818
+              ],
+              "reference_entropy_excess_relative": 1.1511573241085316e-05,
+              "feasible_forward_event_and_moment_weight": [
+                1.3661788070218431e-17,
+                1.5312294546707107e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            }
+          }
+        },
+        {
+          "T": 0.0107,
+          "n": 512,
+          "receipt": {
+            "product": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  3.126214188498011e-05,
+                  0.0003746906579233933
+                ],
+                [
+                  -1.802836077979819e-05,
+                  4.650547861917431e-05
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                3.1262141885572945e-05,
+                0.0003746906579233235
+              ],
+              "reference_entropy_excess_relative": 2.876229257053886e-05,
+              "feasible_forward_event_and_moment_weight": null,
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "forward-only": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  1.0069800926881811e-05,
+                  4.255155807486588e-06
+                ],
+                [
+                  -2.9559702025006018e-05,
+                  -0.0002369263636525787
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                1.1728202034570326e-05,
+                4.255155807250306e-06
+              ],
+              "reference_entropy_excess_relative": 1.6940840741108687e-05,
+              "feasible_forward_event_and_moment_weight": [
+                0.9760438166817758,
+                0.9791402056300178
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-equal": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  1.2236918940145003e-05,
+                  0.00016754465188251189
+                ],
+                [
+                  -2.4314947501880013e-05,
+                  -0.0001104942799249331
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                1.2827616952135122e-05,
+                0.00016754465194318853
+              ],
+              "reference_entropy_excess_relative": 1.5575968430159293e-05,
+              "feasible_forward_event_and_moment_weight": [
+                1.8026938995989578e-17,
+                2.5020389017218688e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": {
+                "1e-10": 2.5020389017218688e-14,
+                "1e-08": 7.213419733368264e-13,
+                "1e-06": 0.0008851313615002305,
+                "0.0001": 0.18378462568099252,
+                "0.001": 0.9999999995421615
+              }
+            },
+            "two-inverse-quarter": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  9.366805602262218e-06,
+                  2.3333546545156736e-05
+                ],
+                [
+                  -2.827122508031188e-05,
+                  -0.00020744512513393154
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                1.1169453351624784e-05,
+                2.333354654988152e-05
+              ],
+              "reference_entropy_excess_relative": 1.557902413185097e-05,
+              "feasible_forward_event_and_moment_weight": [
+                1.8026938995989578e-17,
+                2.5020389017218688e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            },
+            "two-inverse-four": {
+              "forward_inverse_relative_kinetic_moment_bias": [
+                [
+                  1.5252236258200824e-05,
+                  0.00031402132932001336
+                ],
+                [
+                  -2.0588123754050613e-05,
+                  -1.2991313249388625e-05
+                ]
+              ],
+              "absolute_forward_displacement_per_moment": [
+                1.5454385994857216e-05,
+                0.00031402132945703847
+              ],
+              "reference_entropy_excess_relative": 1.5712043405891052e-05,
+              "feasible_forward_event_and_moment_weight": [
+                1.8026938995989578e-17,
+                2.5020389017218688e-14
+              ],
+              "closest_relative_euclidean_tolerance_cdf": null
+            }
+          }
+        }
+      ]
+    }
+  }
+}
