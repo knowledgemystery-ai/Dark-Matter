@@ -1,0 +1,123 @@
+{
+  "scope": "Reversible selection sensitivity of exact archived independent-galaxy fixed-mass pilot. No mass scan, new hierarchical inference or independent assessment. Original holdout velocities excluded from new sample eligibility except radial locations/count, fixed source algorithm; retained fits unchanged because galaxy fits independent.",
+  "source_commit": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+  "source_blob": "1b42b89e6c0456259bf30d1739db79da205eff75",
+  "removed": [
+    "UGC01281"
+  ],
+  "replacement": [
+    "D631-7"
+  ],
+  "eligibility": [
+    {
+      "id": "UGC01281",
+      "all": {
+        "n": 25,
+        "minimum_nominal_dm2": 35.0856,
+        "upper_median_fraction": 0.8134886385375703
+      },
+      "train": {
+        "n": 18,
+        "minimum_nominal_dm2": 46.30645,
+        "upper_median_fraction": 0.8161766557360862
+      }
+    },
+    {
+      "id": "D631-7",
+      "all": {
+        "n": 16,
+        "minimum_nominal_dm2": -49.731950000000005,
+        "upper_median_fraction": 0.7759914799449072
+      },
+      "train": {
+        "n": 12,
+        "minimum_nominal_dm2": 13.884700000000052,
+        "upper_median_fraction": 0.813289139249564
+      }
+    }
+  ],
+  "replacement_fits": [
+    {
+      "id": "D631-7",
+      "n": 16,
+      "n_train": 12,
+      "n_holdout": 4,
+      "fits": [
+        {
+          "model": "Bose86",
+          "R_kpc": 2.0674220007449495,
+          "amp_km_s": 44.68011064395679,
+          "nu": 0.21924986978377106,
+          "chi2_train": 5.43102493735945,
+          "chi2_holdout": 6.889055038490562
+        },
+        {
+          "model": "Burkert",
+          "R_kpc": 6.929932463099744,
+          "amp_km_s": 81.62696057831707,
+          "nu": null,
+          "chi2_train": 6.870447339959588,
+          "chi2_holdout": 7.653620974104036
+        },
+        {
+          "model": "PIS",
+          "R_kpc": 4.474064799240269,
+          "amp_km_s": 97.72838477693982,
+          "nu": null,
+          "chi2_train": 6.266638875727683,
+          "chi2_holdout": 7.0352892903281905
+        }
+      ]
+    }
+  ],
+  "new_sample": {
+    "train_points": 347,
+    "holdout_points": 128,
+    "sums": [
+      {
+        "model": "Bose86",
+        "train": 737.8530921503442,
+        "holdout": 306.91655471650313,
+        "wins": 6
+      },
+      {
+        "model": "Burkert",
+        "train": 849.5138146075658,
+        "holdout": 376.4662581887835,
+        "wins": 4
+      },
+      {
+        "model": "PIS",
+        "train": 472.0268348527509,
+        "holdout": 231.44355467609367,
+        "wins": 10
+      }
+    ]
+  },
+  "f583_extract": {
+    "source_blob": "b6cc0ca0e532ab49091fc869b67e8793a06ef65a",
+    "row_match_with_pinned_mirror": true,
+    "rows": 12,
+    "projection_blob": "2a87c9ece216520e522e78d473ee201babcf1073",
+    "rounding_pc": 19.173143471293937,
+    "rounding_arcsec": 0.0741978372092738,
+    "contrast_km_s": 0.000007976044324564668,
+    "diagonal_norm": 0.000002313723162437498,
+    "fixed_R_max": 0.07091904171346641,
+    "observed_first_radius_over_rounding": 11.474383443141933,
+    "scale": {
+      "original_critical_mass_eV": 86.20495852353572,
+      "angular_rescaled_critical_mass_eV": 82.65453419530473,
+      "rescale_R_kpc": 0.6526530612244897,
+      "frac_distance_uncertainty": 0.20075046904315197,
+      "distance_only_mass_at_D_minus_error": 92.45395362323688,
+      "distance_only_mass_at_D_plus_error": 75.42933870809377,
+      "velocity_scale_change_at_inc45": 1.1584559306791384,
+      "velocity_scale_change_at_inc65": 0.9038342779414587,
+      "local_mass_fraction_distance_only_linear": 0.10037523452157598,
+      "local_mass_fraction_inclination_only_linear": 0.030552317472608594,
+      "scope": "Conditional coordinate/normalization scaling, fixed dimensionless central shape; not nuisance-marginalized mass, not fit. Inclination also changes projected spatial/baryonic modeling."
+    }
+  },
+  "limits": "Source selection depends on observed velocities and chosen fiducial M/L; this removes holdout-dependent eligibility but not population bias, radial covariance or reuse of prior result. No claim of a blind holdout or of real mass inference. PR2 forward projection source inspected, numeric values read, not solver replay."
+}
