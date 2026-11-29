@@ -1,0 +1,1051 @@
+{
+ "scope": "Held original-event reference-fitted positive pair projection. Frozen reference only, no nonlinear evolution.",
+ "raw_sha256": {
+  "base": "807e3629dad106905d68ae0dce31989c2550f4fa7d7779cdc050dd026def54c0",
+  "fine": "1afb4a2f0bb04d0aa695b7b56c3ea460abf9a514360def83ccf3d4814efcb95d"
+ },
+ "largest_forward_q32_relative_bias_ratio_range_512": [
+  25.606753686615374,
+  36.1116500326138
+ ],
+ "cases": {
+  "base": {
+   "scope": "Held original-event reference-fitted positive pair projection. Frozen reference only, no nonlinear evolution.",
+   "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+   "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+   "event_orders": [
+    17,
+    44,
+    32
+   ],
+   "moments": [
+    "number",
+    "endpoint kinetic",
+    "smooth q>32 endpoint kinetic"
+   ],
+   "directions": [
+    "forward production",
+    "inverse removal"
+   ],
+   "cases": [
+    {
+     "T": 0.047669416024755995,
+     "redshifted_dark_momentum_scale": 0.030285225268024005,
+     "grid": [
+      {
+       "n": 64,
+       "same_retained_forward_inverse_count": [
+        1.9041261661145646e-29,
+        3.450380483622637e-31
+       ],
+       "exact_input_direction_identity_error": 3.0017028043184214e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0035482316471122655,
+          0.002200285080319997,
+          0.0008464317077339079
+         ],
+         [
+          0.008281027189521284,
+          0.00641063019918664,
+          0.0033414492898207193
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.00248026276231883,
+        "thermal_pair_l1_relative_to_gross": 1.1383179398712053e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          0.0,
+          0.0014963066904132294,
+          0.021807994199426473
+         ],
+         [
+          0.0,
+          -0.0009950141449048822,
+          0.0038682700521164293
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0010229775368897354,
+        "thermal_pair_l1_relative_to_gross": 1.0428358437086085e-16
+       }
+      },
+      {
+       "n": 128,
+       "same_retained_forward_inverse_count": [
+        1.9041261661145646e-29,
+        3.450380483622637e-31
+       ],
+       "exact_input_direction_identity_error": 3.0017028043184214e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0008865642274689112,
+          0.000549900876495979,
+          0.00021012703251410692
+         ],
+         [
+          0.0020681360830043793,
+          0.0016013228748470443,
+          0.0008315770052047533
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0006198825869669911,
+        "thermal_pair_l1_relative_to_gross": 1.4108737033898556e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          0.0,
+          0.0003740238951626118,
+          0.005426580010506887
+         ],
+         [
+          2.220446049250313e-16,
+          -0.0002491889516149648,
+          0.000968737534166042
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.00025571504144128454,
+        "thermal_pair_l1_relative_to_gross": 1.0956008956171935e-16
+       }
+      },
+      {
+       "n": 256,
+       "same_retained_forward_inverse_count": [
+        1.9041261661145646e-29,
+        3.450380483622637e-31
+       ],
+       "exact_input_direction_identity_error": 3.0017028043184214e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0002219536919576548,
+          0.00013745724084834876,
+          5.339790619429685e-05
+         ],
+         [
+          0.0005178756536829976,
+          0.0004011927502987067,
+          0.0002064142233875188
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.00015503660249804874,
+        "thermal_pair_l1_relative_to_gross": 1.361288828957756e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          2.220446049250313e-16,
+          9.363476323431819e-05,
+          0.0013476368507217007
+         ],
+         [
+          2.220446049250313e-16,
+          -6.243682732609557e-05,
+          0.0002433208902521411
+         ]
+        ],
+        "reference_entropy_relative_to_original": 6.401764267494059e-05,
+        "thermal_pair_l1_relative_to_gross": 1.4335770241669296e-16
+       }
+      },
+      {
+       "n": 512,
+       "same_retained_forward_inverse_count": [
+        1.9041261661145646e-29,
+        3.450380483622637e-31
+       ],
+       "exact_input_direction_identity_error": 3.0017028043184214e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          5.542113597045706e-05,
+          3.4485503985548505e-05,
+          1.3242681517144916e-05
+         ],
+         [
+          0.00012851704851635226,
+          9.967272935407223e-05,
+          5.186483942698494e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 3.884601332404536e-05,
+        "thermal_pair_l1_relative_to_gross": 1.4709422563744657e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          0.0,
+          2.3379048374572164e-05,
+          0.0003397288980517832
+         ],
+         [
+          0.0,
+          -1.5493887632556103e-05,
+          6.024285099459625e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 1.5983164012078888e-05,
+        "thermal_pair_l1_relative_to_gross": 1.5392486208812306e-16
+       }
+      }
+     ]
+    },
+    {
+     "T": 0.02307808394181141,
+     "redshifted_dark_momentum_scale": 0.01370986342131558,
+     "grid": [
+      {
+       "n": 64,
+       "same_retained_forward_inverse_count": [
+        3.6468746803339487e-32,
+        6.657892302930085e-34
+       ],
+       "exact_input_direction_identity_error": 2.897069246195902e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.003404958952778925,
+          0.0023548499642571663,
+          0.0008618971687563981
+         ],
+         [
+          0.007740858196063405,
+          0.0059870097836083325,
+          0.004181005491764145
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0025127405381695223,
+        "thermal_pair_l1_relative_to_gross": 1.2082500590349728e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          4.440892098500626e-16,
+          0.001783150851174753,
+          0.023218078338265835
+         ],
+         [
+          1.3322676295501878e-15,
+          -0.0010384277911631434,
+          0.0029539120500101657
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0013011503358708598,
+        "thermal_pair_l1_relative_to_gross": 1.0860130508929762e-16
+       }
+      },
+      {
+       "n": 128,
+       "same_retained_forward_inverse_count": [
+        3.6468746803339487e-32,
+        6.657892302930085e-34
+       ],
+       "exact_input_direction_identity_error": 2.897069246195902e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0008514406119706219,
+          0.0005894924412002123,
+          0.00021702036738369124
+         ],
+         [
+          0.0019312887732994,
+          0.0014932606690543082,
+          0.0010522936602250788
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0006288926131814421,
+        "thermal_pair_l1_relative_to_gross": 1.308229635656589e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          4.440892098500626e-16,
+          0.00044624618057875765,
+          0.005774194659269982
+         ],
+         [
+          1.3322676295501878e-15,
+          -0.0002594922176095693,
+          0.0007363824855481926
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0003256320469162688,
+        "thermal_pair_l1_relative_to_gross": 1.0687900016103415e-16
+       }
+      },
+      {
+       "n": 256,
+       "same_retained_forward_inverse_count": [
+        3.6468746803339487e-32,
+        6.657892302930085e-34
+       ],
+       "exact_input_direction_identity_error": 2.897069246195902e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0002117448336624861,
+          0.00014664429230815124,
+          5.3167963210531966e-05
+         ],
+         [
+          0.00047974083077129137,
+          0.00037098836953375347,
+          0.00026272103199209695
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0001564367261797095,
+        "thermal_pair_l1_relative_to_gross": 1.2563075561282592e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          6.661338147750939e-16,
+          0.00011104025315566979,
+          0.0014398749879744877
+         ],
+         [
+          1.1102230246251565e-15,
+          -6.446400339010783e-05,
+          0.00018111953889987653
+         ]
+        ],
+        "reference_entropy_relative_to_original": 8.102742793592022e-05,
+        "thermal_pair_l1_relative_to_gross": 1.4538221943705764e-16
+       }
+      },
+      {
+       "n": 512,
+       "same_retained_forward_inverse_count": [
+        3.6468746803339487e-32,
+        6.657892302930085e-34
+       ],
+       "exact_input_direction_identity_error": 2.897069246195902e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          5.285872539229075e-05,
+          3.65146955894069e-05,
+          1.325144217689811e-05
+         ],
+         [
+          0.00012069642634848776,
+          9.339474601510744e-05,
+          6.549590091764479e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 3.895221853666975e-05,
+        "thermal_pair_l1_relative_to_gross": 1.4329264104518126e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          2.220446049250313e-16,
+          2.773775426589964e-05,
+          0.00035998589692409766
+         ],
+         [
+          1.1102230246251565e-15,
+          -1.6240088670071984e-05,
+          4.594950700775868e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 2.0242920287349975e-05,
+        "thermal_pair_l1_relative_to_gross": 1.5391899924134224e-16
+       }
+      }
+     ]
+    },
+    {
+     "T": 0.0107,
+     "redshifted_dark_momentum_scale": 0.0062063383503896475,
+     "grid": [
+      {
+       "n": 64,
+       "same_retained_forward_inverse_count": [
+        5.736817980501583e-35,
+        3.622351989130963e-36
+       ],
+       "exact_input_direction_identity_error": 2.646187631492954e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0025695741559599306,
+          0.001563798836574426,
+          0.0006711493033499938
+         ],
+         [
+          0.00833340819215067,
+          0.006030736158920913,
+          0.004051459815745062
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0014539186055164688,
+        "thermal_pair_l1_relative_to_gross": 1.2044288710651775e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          1.9984014443252818e-15,
+          0.001997771305672913,
+          0.0239658460180745
+         ],
+         [
+          0.0,
+          -0.0011421439194506666,
+          0.0029737655687409603
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0018373073475186352,
+        "thermal_pair_l1_relative_to_gross": 1.0831520816654205e-16
+       }
+      },
+      {
+       "n": 128,
+       "same_retained_forward_inverse_count": [
+        5.736817980501583e-35,
+        3.622351989130963e-36
+       ],
+       "exact_input_direction_identity_error": 2.646187631492954e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0006428467506891522,
+          0.000390935240985435,
+          0.00016934902470078228
+         ],
+         [
+          0.0020829587326052224,
+          0.001507283280516969,
+          0.0010083878267388435
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0003634533843424048,
+        "thermal_pair_l1_relative_to_gross": 1.1546276878656136e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          1.7763568394002505e-15,
+          0.0004998671759719464,
+          0.005957094347049718
+         ],
+         [
+          2.220446049250313e-16,
+          -0.00028696724041799015,
+          0.0007494612737746209
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.00045970254724858606,
+        "thermal_pair_l1_relative_to_gross": 1.254284711115938e-16
+       }
+      },
+      {
+       "n": 256,
+       "same_retained_forward_inverse_count": [
+        5.736817980501583e-35,
+        3.622351989130963e-36
+       ],
+       "exact_input_direction_identity_error": 2.646187631492954e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0001608866385296448,
+          9.786102409425901e-05,
+          4.286319158630647e-05
+         ],
+         [
+          0.000520643604699611,
+          0.0003770083424381454,
+          0.00025148492192506033
+         ]
+        ],
+        "reference_entropy_relative_to_original": 9.104802157344771e-05,
+        "thermal_pair_l1_relative_to_gross": 1.446215732038603e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          1.7763568394002505e-15,
+          0.00012506112459198526,
+          0.0014887166422894449
+         ],
+         [
+          2.220446049250313e-16,
+          -7.163346881333688e-05,
+          0.00018685862035083822
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.00011500901973127142,
+        "thermal_pair_l1_relative_to_gross": 1.3246071770015813e-16
+       }
+      },
+      {
+       "n": 512,
+       "same_retained_forward_inverse_count": [
+        5.736817980501583e-35,
+        3.622351989130963e-36
+       ],
+       "exact_input_direction_identity_error": 2.646187631492954e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          4.014795475559829e-05,
+          2.454830820219911e-05,
+          1.0477805349573543e-05
+         ],
+         [
+          0.00013002956610974614,
+          9.409193294751539e-05,
+          6.383246923280517e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 2.282871415437704e-05,
+        "thermal_pair_l1_relative_to_gross": 1.3271065638128087e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          1.9984014443252818e-15,
+          3.123936498061752e-05,
+          0.0003750785181180216
+         ],
+         [
+          4.440892098500626e-16,
+          -1.7850947229614e-05,
+          4.639763961167276e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 2.8734683337861e-05,
+        "thermal_pair_l1_relative_to_gross": 1.3886877480584077e-16
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "fine": {
+   "scope": "Held original-event reference-fitted positive pair projection. Frozen reference only, no nonlinear evolution.",
+   "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+   "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+   "event_orders": [
+    21,
+    52,
+    40
+   ],
+   "moments": [
+    "number",
+    "endpoint kinetic",
+    "smooth q>32 endpoint kinetic"
+   ],
+   "directions": [
+    "forward production",
+    "inverse removal"
+   ],
+   "cases": [
+    {
+     "T": 0.047669416024755995,
+     "redshifted_dark_momentum_scale": 0.030285225268024005,
+     "grid": [
+      {
+       "n": 64,
+       "same_retained_forward_inverse_count": [
+        1.9041261661145834e-29,
+        3.450380483622663e-31
+       ],
+       "exact_input_direction_identity_error": 3.087571208870515e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0035472160916827367,
+          0.0021989045900248083,
+          0.0008468157095731232
+         ],
+         [
+          0.008280182839518035,
+          0.006411577722352346,
+          0.003345494477791977
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0024788742623547133,
+        "thermal_pair_l1_relative_to_gross": 1.1090785486992453e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          6.661338147750939e-16,
+          0.001496039642916669,
+          0.02179512580573384
+         ],
+         [
+          0.0,
+          -0.000994913577266221,
+          0.0038663335948760924
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.001022794929238735,
+        "thermal_pair_l1_relative_to_gross": 1.3029755683842167e-16
+       }
+      },
+      {
+       "n": 128,
+       "same_retained_forward_inverse_count": [
+        1.9041261661145834e-29,
+        3.450380483622663e-31
+       ],
+       "exact_input_direction_identity_error": 3.087571208870515e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0008871145092597121,
+          0.0005499916056990184,
+          0.00021222478397064926
+         ],
+         [
+          0.0020666014385248843,
+          0.0016025681863069963,
+          0.0008368690005442492
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0006200400672820017,
+        "thermal_pair_l1_relative_to_gross": 1.0553474767185141e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          4.440892098500626e-16,
+          0.000374340309446497,
+          0.005418013187733717
+         ],
+         [
+          0.0,
+          -0.0002490393871315,
+          0.0009688907534362023
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.00025592740788193957,
+        "thermal_pair_l1_relative_to_gross": 9.945146079309146e-17
+       }
+      },
+      {
+       "n": 256,
+       "same_retained_forward_inverse_count": [
+        1.9041261661145834e-29,
+        3.450380483622663e-31
+       ],
+       "exact_input_direction_identity_error": 3.087571208870515e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.00022153701566507422,
+          0.0001373156996669067,
+          5.415969907085483e-05
+         ],
+         [
+          0.0005151640454692519,
+          0.00040000358571590233,
+          0.00020845380974021666
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.00015484233923346302,
+        "thermal_pair_l1_relative_to_gross": 1.3431082895868561e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          4.440892098500626e-16,
+          9.347593431274781e-05,
+          0.0013441784256984501
+         ],
+         [
+          2.220446049250313e-16,
+          -6.213098076890411e-05,
+          0.00024230604289932067
+         ]
+        ],
+        "reference_entropy_relative_to_original": 6.390749981965982e-05,
+        "thermal_pair_l1_relative_to_gross": 1.3271064034383363e-16
+       }
+      },
+      {
+       "n": 512,
+       "same_retained_forward_inverse_count": [
+        1.9041261661145834e-29,
+        3.450380483622663e-31
+       ],
+       "exact_input_direction_identity_error": 3.087571208870515e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          5.5400415372108824e-05,
+          3.4455939641686584e-05,
+          1.3241450545820044e-05
+         ],
+         [
+          0.0001286409264107391,
+          9.969520657349129e-05,
+          5.2312294116285685e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 3.88137029414537e-05,
+        "thermal_pair_l1_relative_to_gross": 1.6089417291125905e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          6.661338147750939e-16,
+          2.33759246790477e-05,
+          0.00033907056258031254
+         ],
+         [
+          2.220446049250313e-16,
+          -1.5506557970335066e-05,
+          6.001820221901433e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 1.5981374025697548e-05,
+        "thermal_pair_l1_relative_to_gross": 1.4372592706213552e-16
+       }
+      }
+     ]
+    },
+    {
+     "T": 0.02307808394181141,
+     "redshifted_dark_momentum_scale": 0.01370986342131558,
+     "grid": [
+      {
+       "n": 64,
+       "same_retained_forward_inverse_count": [
+        3.6468746803338737e-32,
+        6.657892302930145e-34
+       ],
+       "exact_input_direction_identity_error": 2.838790897809549e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0034016183966141256,
+          0.002351325203171717,
+          0.0008594863924167306
+         ],
+         [
+          0.00774065222839071,
+          0.005984967318627632,
+          0.004161772210669046
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0025093935031710313,
+        "thermal_pair_l1_relative_to_gross": 1.373374531821499e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          2.4424906541753444e-15,
+          0.0017810446852701833,
+          0.023198707076969693
+         ],
+         [
+          -5.551115123125783e-16,
+          -0.001039002942825329,
+          0.0029576509802866635
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0012996062743282355,
+        "thermal_pair_l1_relative_to_gross": 1.008597033767524e-16
+       }
+      },
+      {
+       "n": 128,
+       "same_retained_forward_inverse_count": [
+        3.6468746803338737e-32,
+        6.657892302930145e-34
+       ],
+       "exact_input_direction_identity_error": 2.838790897809549e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0008494381874724066,
+          0.0005872127509369829,
+          0.00021409619239198818
+         ],
+         [
+          0.0019306493318242968,
+          0.0014942664886226087,
+          0.0010358724571202238
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0006267379672391105,
+        "thermal_pair_l1_relative_to_gross": 1.289884198280106e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          2.4424906541753444e-15,
+          0.0004449810332649573,
+          0.0057705115441426535
+         ],
+         [
+          -2.220446049250313e-16,
+          -0.00026001083677440473,
+          0.000741330788701644
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.00032469945250124255,
+        "thermal_pair_l1_relative_to_gross": 1.4426839864006135e-16
+       }
+      },
+      {
+       "n": 256,
+       "same_retained_forward_inverse_count": [
+        3.6468746803338737e-32,
+        6.657892302930145e-34
+       ],
+       "exact_input_direction_identity_error": 2.838790897809549e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0002122490677978206,
+          0.00014665373011690797,
+          5.403873076614829e-05
+         ],
+         [
+          0.00048239248119719136,
+          0.00037402831230326505,
+          0.0002610178221558179
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.00015651710760833382,
+        "thermal_pair_l1_relative_to_gross": 1.431020054475411e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          2.220446049250313e-15,
+          0.0001112556665132658,
+          0.0014396581471183278
+         ],
+         [
+          -2.220446049250313e-16,
+          -6.503972897908827e-05,
+          0.00018604095924934505
+         ]
+        ],
+        "reference_entropy_relative_to_original": 8.118723979988474e-05,
+        "thermal_pair_l1_relative_to_gross": 1.25880221781845e-16
+       }
+      },
+      {
+       "n": 512,
+       "same_retained_forward_inverse_count": [
+        3.6468746803338737e-32,
+        6.657892302930145e-34
+       ],
+       "exact_input_direction_identity_error": 2.838790897809549e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          5.300221335202693e-05,
+          3.670739837757786e-05,
+          1.3437281459749428e-05
+         ],
+         [
+          0.00012060358893051237,
+          9.314015443728785e-05,
+          6.515910330961994e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 3.915448609381755e-05,
+        "thermal_pair_l1_relative_to_gross": 1.4928589323584805e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          2.4424906541753444e-15,
+          2.7783204110232163e-05,
+          0.00036051831125361034
+         ],
+         [
+          -6.661338147750939e-16,
+          -1.624392007848474e-05,
+          4.6082244282041884e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 2.0273995022135338e-05,
+        "thermal_pair_l1_relative_to_gross": 1.6045327957530372e-16
+       }
+      }
+     ]
+    },
+    {
+     "T": 0.0107,
+     "redshifted_dark_momentum_scale": 0.0062063383503896475,
+     "grid": [
+      {
+       "n": 64,
+       "same_retained_forward_inverse_count": [
+        5.736817980493933e-35,
+        3.6223519886480695e-36
+       ],
+       "exact_input_direction_identity_error": 2.772682945433532e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.002566408275222143,
+          0.0015632897672632762,
+          0.0006742810001707511
+         ],
+         [
+          0.008360721184793807,
+          0.006026460627801988,
+          0.004042388272937902
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0014535461400353444,
+        "thermal_pair_l1_relative_to_gross": 1.3045291340693317e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          4.440892098500626e-16,
+          0.0019951746553557026,
+          0.023958091040654272
+         ],
+         [
+          0.0,
+          -0.0011468289556670896,
+          0.002970455734102151
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0018350812441667586,
+        "thermal_pair_l1_relative_to_gross": 1.4133499989586342e-16
+       }
+      },
+      {
+       "n": 128,
+       "same_retained_forward_inverse_count": [
+        5.736817980493933e-35,
+        3.6223519886480695e-36
+       ],
+       "exact_input_direction_identity_error": 2.772682945433532e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0006402029032261947,
+          0.00039031542498491056,
+          0.00016851473908019443
+         ],
+         [
+          0.0020867873509937684,
+          0.0015069930404822962,
+          0.0010097092469238955
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.00036268264592598243,
+        "thermal_pair_l1_relative_to_gross": 1.2289931956627307e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          4.440892098500626e-16,
+          0.0004982667971262789,
+          0.005961108330470255
+         ],
+         [
+          0.0,
+          -0.0002869195398155222,
+          0.0007443363057129115
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.0004583931509141159,
+        "thermal_pair_l1_relative_to_gross": 1.1706811502377552e-16
+       }
+      },
+      {
+       "n": 256,
+       "same_retained_forward_inverse_count": [
+        5.736817980493933e-35,
+        3.6223519886480695e-36
+       ],
+       "exact_input_direction_identity_error": 2.772682945433532e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          0.0001591575224553221,
+          9.728305990153174e-05,
+          4.184683610097828e-05
+         ],
+         [
+          0.0005227933535942864,
+          0.000376273815522854,
+          0.0002555284594987217
+         ]
+        ],
+        "reference_entropy_relative_to_original": 9.025112689986514e-05,
+        "thermal_pair_l1_relative_to_gross": 1.2297524709642098e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          4.440892098500626e-16,
+          0.0001241174810255874,
+          0.00148766693835789
+         ],
+         [
+          2.220446049250313e-16,
+          -7.186646138968023e-05,
+          0.00018495444500410407
+         ]
+        ],
+        "reference_entropy_relative_to_original": 0.00011424810136428931,
+        "thermal_pair_l1_relative_to_gross": 1.2351966906725949e-16
+       }
+      },
+      {
+       "n": 512,
+       "same_retained_forward_inverse_count": [
+        5.736817980493933e-35,
+        3.6223519886480695e-36
+       ],
+       "exact_input_direction_identity_error": 2.772682945433532e-16,
+       "geometric": {
+        "reference_directed_bias": [
+         [
+          4.01646795851196e-05,
+          2.452262759367052e-05,
+          1.0375894138991981e-05
+         ],
+         [
+          0.0001310462820609537,
+          9.434931723650841e-05,
+          6.367738859869299e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 2.2807686857140297e-05,
+        "thermal_pair_l1_relative_to_gross": 1.468121036428743e-16
+       },
+       "reference_matched": {
+        "reference_directed_bias": [
+         [
+          4.440892098500626e-16,
+          3.1262141885202155e-05,
+          0.00037469065792272715
+         ],
+         [
+          0.0,
+          -1.802836077924308e-05,
+          4.65054786196184e-05
+         ]
+        ],
+        "reference_entropy_relative_to_original": 2.876229257586793e-05,
+        "thermal_pair_l1_relative_to_gross": 1.4394946755652159e-16
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
