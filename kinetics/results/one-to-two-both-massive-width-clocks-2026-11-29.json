@@ -1,0 +1,269 @@
+{
+  "scope": "Two illustrative fixed-coupling width clocks at fixed fermion .9, not physical absolute widths.",
+  "cases": [
+    {
+      "mode": "held",
+      "time_refinement_count_error": 4.52352977298176e-09,
+      "replays": [
+        {
+          "raw_sha256": "192a5b4760fc3d8e58945f67890e96f22c529929af968f2bfa1f4b79b097db16",
+          "mode": "held",
+          "steps": 8000,
+          "scope": "Relative width at *fixed* r=.9 versus massless scalar in same illustrative channel.",
+          "exact_checkpoint_sha256": "02b9c391b8daca61efede1108e8fc10342f546e26c44a98dc6243795d76f9b56",
+          "exact_terminal_sha256": "620baaa014e8b2da6237c5c628668b1692f0b331038a32aa3e3358e31de102b7",
+          "exact_terminal_bitwise": true,
+          "cases": [
+            {
+              "coupling": "scalar",
+              "width_ratio": 0.8651259486757178,
+              "clocks": [
+                {
+                  "t_reference": 0.01,
+                  "t_actual": 0.008651259486757178,
+                  "partial_step": 1.2594867571762147e-06,
+                  "N": 0.00011547605476518218,
+                  "ratio_than_zero_scalar_same_coupling": 0.011481156833601566,
+                  "cold_N_q003": 2.324216268269926e-08,
+                  "N_rate_per_own_width": 0.012999469619449795,
+                  "cold_rate_per_own_width": 1.920844595198272e-06
+                },
+                {
+                  "t_reference": 0.02,
+                  "t_actual": 0.017302518973514355,
+                  "partial_step": 1.8973514353398668e-08,
+                  "N": 0.00022502501856878326,
+                  "ratio_than_zero_scalar_same_coupling": 0.022268105012393475,
+                  "cold_N_q003": 3.373589585684891e-08,
+                  "N_rate_per_own_width": 0.012334852698387667,
+                  "cold_rate_per_own_width": 6.057700193978989e-07
+                }
+              ]
+            },
+            {
+              "coupling": "pseudoscalar",
+              "width_ratio": 0.6492941111682622,
+              "clocks": [
+                {
+                  "t_reference": 0.01,
+                  "t_actual": 0.006492941111682622,
+                  "partial_step": 4.4111168262094685e-07,
+                  "N": 8.723291175001053e-05,
+                  "ratio_than_zero_scalar_same_coupling": 0.008673094546658983,
+                  "cold_N_q003": 1.8634084406413363e-08,
+                  "N_rate_per_own_width": 0.013172287916787397,
+                  "cold_rate_per_own_width": 2.3220020802530078e-06
+                },
+                {
+                  "t_reference": 0.02,
+                  "t_actual": 0.012985882223365244,
+                  "partial_step": 8.822233652418937e-07,
+                  "N": 0.00017108366802082262,
+                  "ratio_than_zero_scalar_same_coupling": 0.01693015785366386,
+                  "cold_N_q003": 2.994324786194482e-08,
+                  "N_rate_per_own_width": 0.012659874581047023,
+                  "cold_rate_per_own_width": 1.1728080154488764e-06
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "raw_sha256": "e5ba27d4bc416109052bca301b384122b933166898543373de7fd925a20dcdf0",
+          "mode": "held",
+          "steps": 16000,
+          "scope": "Relative width at *fixed* r=.9 versus massless scalar in same illustrative channel.",
+          "exact_checkpoint_sha256": "fc9f5cb6cc02939e4c8f562c1443e413599580fa595c75998f0582f2937c3e0f",
+          "exact_terminal_sha256": "80a41e33e9bb26bd58bb2559d80a26dfb9a5f2ab6cf9a39f3c00b1146da123e2",
+          "exact_terminal_bitwise": true,
+          "cases": [
+            {
+              "coupling": "scalar",
+              "width_ratio": 0.8651259486757178,
+              "clocks": [
+                {
+                  "t_reference": 0.01,
+                  "t_actual": 0.008651259486757178,
+                  "partial_step": 9.486757176699334e-09,
+                  "N": 0.0001154760547750836,
+                  "ratio_than_zero_scalar_same_coupling": 0.011481157927971197,
+                  "cold_N_q003": 2.3242162787835875e-08,
+                  "N_rate_per_own_width": 0.012999469619193136,
+                  "cold_rate_per_own_width": 1.9208445877271887e-06
+                },
+                {
+                  "t_reference": 0.02,
+                  "t_actual": 0.017302518973514355,
+                  "partial_step": 1.8973514353398668e-08,
+                  "N": 0.00022502501858582256,
+                  "ratio_than_zero_scalar_same_coupling": 0.02226804644998389,
+                  "cold_N_q003": 3.373589598873874e-08,
+                  "N_rate_per_own_width": 0.012334852697884022,
+                  "cold_rate_per_own_width": 6.057700059160905e-07
+                }
+              ]
+            },
+            {
+              "coupling": "pseudoscalar",
+              "width_ratio": 0.6492941111682622,
+              "clocks": [
+                {
+                  "t_reference": 0.01,
+                  "t_actual": 0.006492941111682622,
+                  "partial_step": 4.4111168262094685e-07,
+                  "N": 8.7232911757646e-05,
+                  "ratio_than_zero_scalar_same_coupling": 0.008673095373383084,
+                  "cold_N_q003": 1.863408448981463e-08,
+                  "N_rate_per_own_width": 0.013172287916602195,
+                  "cold_rate_per_own_width": 2.322002075155683e-06
+                },
+                {
+                  "t_reference": 0.02,
+                  "t_actual": 0.012985882223365244,
+                  "partial_step": 8.822233652418937e-07,
+                  "N": 0.00017108366803470968,
+                  "ratio_than_zero_scalar_same_coupling": 0.01693011332949875,
+                  "cold_N_q003": 2.9943247992954153e-08,
+                  "N_rate_per_own_width": 0.012659874580653287,
+                  "cold_rate_per_own_width": 1.1728080038998469e-06
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "closed",
+      "time_refinement_count_error": 7.706269622431705e-09,
+      "replays": [
+        {
+          "raw_sha256": "257b14caf74c46be6464026d672574a0def7254842179a5b5f205bfda1d45f0f",
+          "mode": "closed",
+          "steps": 8000,
+          "scope": "Relative width at *fixed* r=.9 versus massless scalar in same illustrative channel.",
+          "exact_checkpoint_sha256": "cf19ee6c4006b3aba7fb07106aa1b3c84cf53dff1038feb0d15e90aaf40e926c",
+          "exact_terminal_sha256": "d0f981152237d994549df06df186d3f199e7ccf71a5875af60346e272ed357fe",
+          "exact_terminal_bitwise": true,
+          "cases": [
+            {
+              "coupling": "scalar",
+              "width_ratio": 0.8651259486757178,
+              "clocks": [
+                {
+                  "t_reference": 0.01,
+                  "t_actual": 0.008651259486757178,
+                  "partial_step": 1.2594867571762147e-06,
+                  "N": 0.00011537254386311084,
+                  "ratio_than_zero_scalar_same_coupling": 0.022885242444962508,
+                  "cold_N_q003": 2.161769431206352e-08,
+                  "N_rate_per_own_width": 0.012969309054356292,
+                  "cold_rate_per_own_width": 1.483084726086869e-06
+                },
+                {
+                  "t_reference": 0.02,
+                  "t_actual": 0.017302518973514355,
+                  "partial_step": 1.8973514353398668e-08,
+                  "N": 0.0002244720813913709,
+                  "ratio_than_zero_scalar_same_coupling": 0.04413641832970353,
+                  "cold_N_q003": 2.7657161659918875e-08,
+                  "N_rate_per_own_width": 0.012262060477593255,
+                  "cold_rate_per_own_width": 1.386427210726585e-07
+                }
+              ]
+            },
+            {
+              "coupling": "pseudoscalar",
+              "width_ratio": 0.6492941111682622,
+              "clocks": [
+                {
+                  "t_reference": 0.01,
+                  "t_actual": 0.006492941111682622,
+                  "partial_step": 4.4111168262094685e-07,
+                  "N": 8.718299563913894e-05,
+                  "ratio_than_zero_scalar_same_coupling": 0.01729357718459521,
+                  "cold_N_q003": 1.7832126097949376e-08,
+                  "N_rate_per_own_width": 0.013152639518993075,
+                  "cold_rate_per_own_width": 2.0073093527838242e-06
+                },
+                {
+                  "t_reference": 0.02,
+                  "t_actual": 0.012985882223365244,
+                  "partial_step": 8.822233652418937e-07,
+                  "N": 0.00017080146831508142,
+                  "ratio_than_zero_scalar_same_coupling": 0.03358353078990888,
+                  "cold_N_q003": 2.610633934757579e-08,
+                  "N_rate_per_own_width": 0.012607621586762891,
+                  "cold_rate_per_own_width": 6.300651078417075e-07
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "raw_sha256": "0d627f8de00d2393c5d645f9f68a9e948196e8c3ab45be8e98dca1cd53d55957",
+          "mode": "closed",
+          "steps": 16000,
+          "scope": "Relative width at *fixed* r=.9 versus massless scalar in same illustrative channel.",
+          "exact_checkpoint_sha256": "624f3237b4135dfbd02e1cba99a9583e995fdffdb1aaf925ac0d06278aea5b29",
+          "exact_terminal_sha256": "09c7c707ba62646c8cda32fffac9ae43059c26ef64b3d74ab8384c1221113cc2",
+          "exact_terminal_bitwise": true,
+          "cases": [
+            {
+              "coupling": "scalar",
+              "width_ratio": 0.8651259486757178,
+              "clocks": [
+                {
+                  "t_reference": 0.01,
+                  "t_actual": 0.008651259486757178,
+                  "partial_step": 9.486757176699334e-09,
+                  "N": 0.00011537254387609561,
+                  "ratio_than_zero_scalar_same_coupling": 0.02288523513154085,
+                  "cold_N_q003": 2.1617694478407528e-08,
+                  "N_rate_per_own_width": 0.012969309053903545,
+                  "cold_rate_per_own_width": 1.4830847086802613e-06
+                },
+                {
+                  "t_reference": 0.02,
+                  "t_actual": 0.017302518973514355,
+                  "partial_step": 1.8973514353398668e-08,
+                  "N": 0.00022447208141269598,
+                  "ratio_than_zero_scalar_same_coupling": 0.04413599583762631,
+                  "cold_N_q003": 2.765716180934416e-08,
+                  "N_rate_per_own_width": 0.012262060476759474,
+                  "cold_rate_per_own_width": 1.386426979068507e-07
+                }
+              ]
+            },
+            {
+              "coupling": "pseudoscalar",
+              "width_ratio": 0.6492941111682622,
+              "clocks": [
+                {
+                  "t_reference": 0.01,
+                  "t_actual": 0.006492941111682622,
+                  "partial_step": 4.4111168262094685e-07,
+                  "N": 8.718299564919775e-05,
+                  "ratio_than_zero_scalar_same_coupling": 0.01729357165814722,
+                  "cold_N_q003": 1.7832126235368547e-08,
+                  "N_rate_per_own_width": 0.013152639518673171,
+                  "cold_rate_per_own_width": 2.0073093406670374e-06
+                },
+                {
+                  "t_reference": 0.02,
+                  "t_actual": 0.012985882223365244,
+                  "partial_step": 8.822233652418937e-07,
+                  "N": 0.00017080146833293764,
+                  "ratio_than_zero_scalar_same_coupling": 0.033583209314762594,
+                  "cold_N_q003": 2.6106339528548094e-08,
+                  "N_rate_per_own_width": 0.012607621586076256,
+                  "cold_rate_per_own_width": 6.300650839391734e-07
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

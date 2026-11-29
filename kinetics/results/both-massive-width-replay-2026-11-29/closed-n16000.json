@@ -1,0 +1,62 @@
+{
+  "mode": "closed",
+  "steps": 16000,
+  "scope": "Relative width at *fixed* r=.9 versus massless scalar in same illustrative channel.",
+  "exact_checkpoint_sha256": "624f3237b4135dfbd02e1cba99a9583e995fdffdb1aaf925ac0d06278aea5b29",
+  "exact_terminal_sha256": "09c7c707ba62646c8cda32fffac9ae43059c26ef64b3d74ab8384c1221113cc2",
+  "exact_terminal_bitwise": true,
+  "cases": [
+    {
+      "coupling": "scalar",
+      "width_ratio": 0.8651259486757178,
+      "clocks": [
+        {
+          "t_reference": 0.01,
+          "t_actual": 0.008651259486757178,
+          "partial_step": 9.486757176699334e-09,
+          "N": 0.00011537254387609561,
+          "ratio_than_zero_scalar_same_coupling": 0.02288523513154085,
+          "cold_N_q003": 2.1617694478407528e-08,
+          "N_rate_per_own_width": 0.012969309053903545,
+          "cold_rate_per_own_width": 1.4830847086802613e-06
+        },
+        {
+          "t_reference": 0.02,
+          "t_actual": 0.017302518973514355,
+          "partial_step": 1.8973514353398668e-08,
+          "N": 0.00022447208141269598,
+          "ratio_than_zero_scalar_same_coupling": 0.04413599583762631,
+          "cold_N_q003": 2.765716180934416e-08,
+          "N_rate_per_own_width": 0.012262060476759474,
+          "cold_rate_per_own_width": 1.386426979068507e-07
+        }
+      ]
+    },
+    {
+      "coupling": "pseudoscalar",
+      "width_ratio": 0.6492941111682622,
+      "clocks": [
+        {
+          "t_reference": 0.01,
+          "t_actual": 0.006492941111682622,
+          "partial_step": 4.4111168262094685e-07,
+          "N": 8.718299564919775e-05,
+          "ratio_than_zero_scalar_same_coupling": 0.01729357165814722,
+          "cold_N_q003": 1.7832126235368547e-08,
+          "N_rate_per_own_width": 0.013152639518673171,
+          "cold_rate_per_own_width": 2.0073093406670374e-06
+        },
+        {
+          "t_reference": 0.02,
+          "t_actual": 0.012985882223365244,
+          "partial_step": 8.822233652418937e-07,
+          "N": 0.00017080146833293764,
+          "ratio_than_zero_scalar_same_coupling": 0.033583209314762594,
+          "cold_N_q003": 2.6106339528548094e-08,
+          "N_rate_per_own_width": 0.012607621586076256,
+          "cold_rate_per_own_width": 6.300650839391734e-07
+        }
+      ]
+    }
+  ]
+}
