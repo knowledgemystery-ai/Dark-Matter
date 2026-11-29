@@ -1,0 +1,45 @@
+{
+  "kind": "fixed",
+  "tested_receiving_shells": 150,
+  "tGamma": 0.02,
+  "xi": 0.99,
+  "q_cuts": [
+    0.001,
+    0.003,
+    0.01,
+    0.1
+  ],
+  "exact_base_receiving_receipt": "f56068612c53e1f2b30df7ca89a58f78e01c63f25bb49970cf7d35b0220f261a",
+  "clocks": [
+    {
+      "step_count": 8000,
+      "generated": 0.0051059322764481895,
+      "fractional_shell_cumulative_shares": [
+        0.5330871620823336,
+        0.9551370847020618,
+        0.9555426316220277,
+        0.9587233684517619
+      ],
+      "mean_q": 0.049830575563583786,
+      "gross_energy_limited": 3.4155132720802526e-15,
+      "raw_sha256": "941a6228e6ad0e7965a60fef9135a7952319d19ea91ed9e9d15d552b81bc8c1c"
+    },
+    {
+      "step_count": 16000,
+      "generated": 0.005105942386221467,
+      "fractional_shell_cumulative_shares": [
+        0.533087440884076,
+        0.9551371736728114,
+        0.955542719670107,
+        0.9587234501834172
+      ],
+      "mean_q": 0.04983047876916575,
+      "gross_energy_limited": 1.3626720827982483e-15,
+      "raw_sha256": "a158d4d4a3c4b4196796cfbf05e7d1a4787dc69c6e245273a21346bb055f95d9"
+    }
+  ],
+  "relative_number_timestep_change": 1.9800014400273014e-06,
+  "exact_anchor_digest": "fbe58d5c70d97e033860390a9fc969216978b0176653b23795c75898f9824fbf",
+  "relative_change_from_adaptive_nodes_at_fixed_150": 0.0014742755522232365,
+  "relative_change_from_240_to_150_at_fixed_nodes": -0.34559460737156456
+}

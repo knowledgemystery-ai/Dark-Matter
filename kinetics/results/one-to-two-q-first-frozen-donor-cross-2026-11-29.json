@@ -1,0 +1,61 @@
+{
+  "scope": "Same G180 q/E nodes and stage with externally fixed donor only. Continuum-to-projected is a separate comparison, not a physical correction factor.",
+  "exact_early_sha256": "f76752758c1d66a9354657d6c8d37b3196655235a1d2e586d86b836ae7568d82",
+  "exact_late_sha256": "20e6b972dedeb4f20ad33043465a167cb62b8164fe3bf4ff5947f6fcde250fa9",
+  "exact_frozen_continuum_sha256": "6ea1dd34dda586bcbf0db6f40ba53a678c8450ac11d216edd49a93e103105fb6",
+  "cases": [
+    {
+      "steps": 8000,
+      "raw_sha256": "ab52e99246a6b911e4b69ba6e7772b628d72bc2012f42fe13da8fd146a7a0b44",
+      "clocks": [
+        {
+          "tGamma": 0.01,
+          "clamped_number": 0.00012698931597446866,
+          "evolving_number": 0.00012510398930020282,
+          "projected_to_evolving": 1.0150700763805522,
+          "continuum_to_projected": 1.1193483632259313,
+          "cold_shell_mean_fraction": 0.1518453120715544,
+          "measured_clamp_fermion_exchange": 0.00012698931597472047,
+          "gross_energy_limiter_fraction": 0.0
+        },
+        {
+          "tGamma": 0.02,
+          "clamped_number": 0.048654160086941775,
+          "evolving_number": 0.006597274919925768,
+          "projected_to_evolving": 7.374887461486785,
+          "continuum_to_projected": 12.27896701295141,
+          "cold_shell_mean_fraction": 0.9955792909194,
+          "measured_clamp_fermion_exchange": 0.048654160086942046,
+          "gross_energy_limiter_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "steps": 16000,
+      "raw_sha256": "fb75a474c4776003cd0ea347a2650de9f9fdbdc387d6918a20caa4f1cbdeef35",
+      "clocks": [
+        {
+          "tGamma": 0.01,
+          "clamped_number": 0.00012698936013932923,
+          "evolving_number": 0.00012510398930020282,
+          "projected_to_evolving": 1.01507042940575,
+          "continuum_to_projected": 1.1193479739345424,
+          "cold_shell_mean_fraction": 0.15184560704600472,
+          "measured_clamp_fermion_exchange": 0.00012698936013892816,
+          "gross_energy_limiter_fraction": 0.0
+        },
+        {
+          "tGamma": 0.02,
+          "clamped_number": 0.048654653774549084,
+          "evolving_number": 0.006597274919925768,
+          "projected_to_evolving": 7.374962293536881,
+          "continuum_to_projected": 12.278842421090722,
+          "cold_shell_mean_fraction": 0.9955793357753201,
+          "measured_clamp_fermion_exchange": 0.04865465377454864,
+          "gross_energy_limiter_fraction": 0.0
+        }
+      ]
+    }
+  ],
+  "max_relative_timestep_number_change": 1.0146770535013339e-05
+}
