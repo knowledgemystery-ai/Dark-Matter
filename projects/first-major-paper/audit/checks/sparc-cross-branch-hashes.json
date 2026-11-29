@@ -1,0 +1,80 @@
+{
+  "scope": "Cross-branch provenance reconciliation: hash current pinned mirror text versus official-download hashes reported in independent earlier branch, no fresh origin download",
+  "source_note": "https://github.com/IskanderAbdullin/Dark-Matter/blob/acb06cfa971a3cd26f025307a63e06b3c4feba2f/kinetics/SPARC-TWO-STATE-2026-11-25.md",
+  "test_vector": "SHA256('abc') matches standard digest",
+  "rows": [
+    {
+      "name": "mass_models",
+      "blob": "3f0ea8e3577ec9e0226e4f6a65f1019d45f1aec6",
+      "previously_reported_official_sha256": "9108994b12cc401b94a1768beca61c53ec354779385c9c9cc571049f3043244c",
+      "variants": [
+        {
+          "variant": "raw",
+          "ascii_bytes": 266102,
+          "sha256": "fd56b08f93ee6be38bb5b2305a16a2dc57d98ee29034223c5d14ecf8f50759d0"
+        },
+        {
+          "variant": "LF",
+          "ascii_bytes": 266102,
+          "sha256": "fd56b08f93ee6be38bb5b2305a16a2dc57d98ee29034223c5d14ecf8f50759d0"
+        },
+        {
+          "variant": "CRLF",
+          "ascii_bytes": 269518,
+          "sha256": "9108994b12cc401b94a1768beca61c53ec354779385c9c9cc571049f3043244c"
+        },
+        {
+          "variant": "LF_final_newline",
+          "ascii_bytes": 266101,
+          "sha256": "0088a517991023ae3ac42832da5c769a072c8e1afe2832379e6451dc0d4a821e"
+        },
+        {
+          "variant": "CRLF_final_newline",
+          "ascii_bytes": 269517,
+          "sha256": "841a7d71bec8bf0d4338f5ee74627210ac466d24fed6373c126abd55bedf4f35"
+        }
+      ],
+      "matching_variants": [
+        "CRLF"
+      ]
+    },
+    {
+      "name": "metadata",
+      "blob": "8cdfb503c58bf5f4fc6321e976f7caec6e353bf3",
+      "previously_reported_official_sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243",
+      "variants": [
+        {
+          "variant": "raw",
+          "ascii_bytes": 28259,
+          "sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243"
+        },
+        {
+          "variant": "LF",
+          "ascii_bytes": 28259,
+          "sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243"
+        },
+        {
+          "variant": "CRLF",
+          "ascii_bytes": 28532,
+          "sha256": "119d91f07aa8bf4c9be003ea2e836f45f28d7cb88f65dc3dabe87269f95be74a"
+        },
+        {
+          "variant": "LF_final_newline",
+          "ascii_bytes": 28259,
+          "sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243"
+        },
+        {
+          "variant": "CRLF_final_newline",
+          "ascii_bytes": 28532,
+          "sha256": "119d91f07aa8bf4c9be003ea2e836f45f28d7cb88f65dc3dabe87269f95be74a"
+        }
+      ],
+      "matching_variants": [
+        "raw",
+        "LF",
+        "LF_final_newline"
+      ]
+    }
+  ],
+  "limits": "Matching normalized hash supports archived provenance conditional on old official-download receipt. Not a fresh cryptographic bytewise origin verification. Text connector may normalize line endings. No changes to external datasets."
+}
