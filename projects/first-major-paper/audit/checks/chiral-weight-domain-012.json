@@ -1,0 +1,105 @@
+{
+  "scope": "Independent binary64 arithmetic and scale-free ratio; JS transcription of guard for finite number inputs only, not Python regression suite",
+  "source": "https://github.com/IskanderAbdullin/Dark-Matter/blob/92d30f594bea0e300e0158cb8ad99dd0ee6029d0/kinetics/lepton_portal_chirality.py",
+  "checks": [
+    {
+      "GL": 1e+154,
+      "GR": 1e+154,
+      "scale_free_ratio": 1.5,
+      "old_ratio": "NaN",
+      "candidate_guard_admits": false,
+      "old_left": "Infinity",
+      "old_right": "Infinity"
+    },
+    {
+      "GL": 1e+154,
+      "GR": 0,
+      "scale_free_ratio": 2,
+      "old_ratio": "NaN",
+      "candidate_guard_admits": false,
+      "old_left": "Infinity",
+      "old_right": 0
+    },
+    {
+      "GL": 8e+153,
+      "GR": 8e+153,
+      "scale_free_ratio": 1.5,
+      "old_ratio": "NaN",
+      "candidate_guard_admits": false,
+      "old_left": 1.28e+308,
+      "old_right": 1.28e+308
+    },
+    {
+      "GL": 1e-200,
+      "GR": 0,
+      "scale_free_ratio": 2,
+      "old_ratio": null,
+      "candidate_guard_admits": false,
+      "old_left": 0,
+      "old_right": 0
+    },
+    {
+      "GL": 1e-160,
+      "GR": 0,
+      "scale_free_ratio": 2,
+      "old_ratio": 2,
+      "candidate_guard_admits": false,
+      "old_left": 2e-320,
+      "old_right": 0
+    },
+    {
+      "GL": 1e-200,
+      "GR": 0.001,
+      "scale_free_ratio": 1,
+      "old_ratio": 1,
+      "candidate_guard_admits": false,
+      "old_left": 0,
+      "old_right": 0.000002
+    },
+    {
+      "GL": 1e+150,
+      "GR": -1e+150,
+      "scale_free_ratio": 1.5,
+      "old_ratio": 1.5,
+      "candidate_guard_admits": true,
+      "old_left": 1.9999999999999998e+300,
+      "old_right": 1.9999999999999998e+300
+    },
+    {
+      "GL": 1e-153,
+      "GR": 1e-153,
+      "scale_free_ratio": 1.5,
+      "old_ratio": 1.5,
+      "candidate_guard_admits": true,
+      "old_left": 2e-306,
+      "old_right": 2e-306
+    },
+    {
+      "GL": 3,
+      "GR": 4,
+      "scale_free_ratio": 1.36,
+      "old_ratio": 1.36,
+      "candidate_guard_admits": true,
+      "old_left": 18,
+      "old_right": 32
+    },
+    {
+      "GL": 0,
+      "GR": 0.001,
+      "scale_free_ratio": 1,
+      "old_ratio": 1,
+      "candidate_guard_admits": true,
+      "old_left": 0,
+      "old_right": 0.000002
+    },
+    {
+      "GL": 0,
+      "GR": 0,
+      "scale_free_ratio": null,
+      "old_ratio": null,
+      "candidate_guard_admits": true,
+      "old_left": 0,
+      "old_right": 0
+    }
+  ]
+}

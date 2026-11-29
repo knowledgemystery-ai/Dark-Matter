@@ -55,3 +55,5 @@ See [exact ref delta](source-refresh-2026-11-29.json), [document index](pr-docum
 
 ## Round012 delta
 122 ledger rows; [actual raw scalar endpoint audit](scalar-raw-endpoint-audit-012.md) resolves the Round011 raw histogram arithmetic gap at fixed mass and identifies the metadata-identical S1 alternative. [PR24](https://github.com/IskanderAbdullin/Dark-Matter/pull/24) actual patch and empty discussion screened, supplemental reported raw-node provenance/radial arithmetic distinguished from independent Paper I replay. [Ref refresh](source-refresh-round-012.json): 29 upstream branches, 25 upstream PRs, 8 fork branches, 4 nested fork PRs. PR1/2 remain PARTIAL; no independent acceptance or selection.
+
+Round012 addendum: [PR25](https://github.com/IskanderAbdullin/Dark-Matter/pull/25) pinned actual two-file patch, empty discussion and 11 finite-input arithmetic controls; 123 ledger rows, no independent acceptance. The guard concerns binary64 representation, not a new collision method.

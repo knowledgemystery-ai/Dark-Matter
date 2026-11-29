@@ -520,5 +520,27 @@
       "projects/continuous-scientific-audit/findings/DM-AUDIT-RAW-GAP-20261129/verify_raw_gap.py"
     ],
     "scope": "Parallel reported 96 raw-node hash/radial reductions; not independent Paper I replay"
-  }
+  },
+  "new_patches": [
+    {
+      "number": 24,
+      "head": "ee4cc708f9e3a617642015ad476cddb03cf2a973",
+      "discussion_count": 0,
+      "changed_files": [
+        "projects/continuous-scientific-audit/findings/DM-AUDIT-RAW-GAP-20261129/REPORT.md",
+        "projects/continuous-scientific-audit/findings/DM-AUDIT-RAW-GAP-20261129/verify_raw_gap.py"
+      ],
+      "scope": "Parallel reported 96 raw-node hash/radial reductions; not independent Paper I replay"
+    },
+    {
+      "number": 25,
+      "head": "92d30f594bea0e300e0158cb8ad99dd0ee6029d0",
+      "discussion_count": 0,
+      "changed_files": [
+        "kinetics/lepton_portal_chirality.py",
+        "tests/test_chiral_weight_domain.py"
+      ],
+      "scope": "Patch, source and finite-input arithmetic screened; Python tests not rerun"
+    }
+  ]
 }

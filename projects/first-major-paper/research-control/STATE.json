@@ -16,7 +16,7 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round012: 122 scoped claims; actual seven gzip inputs recovered, five scalar endpoint histograms reconstructed and 125 band moments plus 24 primary distance values reproduced; S1 metadata-only ambiguity distinguished by adverse count control. PR24 actual patch and empty discussion screened. No live solver, gap-mass replay, full coverage or independent PASS.",
+  "last_verified_action": "Round012: 123 scoped claims; actual seven gzip inputs recovered, five scalar endpoint histograms reconstructed and 125 band moments plus 24 primary distance values reproduced; S1 metadata-only ambiguity distinguished by adverse count control. PR24 and new PR25 actual patches and empty discussions screened; PR25 finite-coupling guard arithmetic checked. No live solver, gap-mass replay, full coverage or independent PASS.",
   "next_action": "Audit PR1 chemical strong deposition and nonthermal elastic source, PR2 alternate live conservative representation and RIS/medium scope; reconcile delta trees/history, Halpha and raw CLASS. Raw scalar endpoint arithmetic completed at fixed receipt mass; do not repeat.",
   "time_accounting": {
     "run_id": "paper-i-phase0-claim-intake-12-20261129",
@@ -45,7 +45,7 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_012_summary_screened; PR5_24_patch_screened; fork1_4_patch_screened; delta_trees_history_reviews_pending",
+    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_012_summary_screened; PR5_25_patch_screened; fork1_4_patch_screened; delta_trees_history_reviews_pending",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
@@ -160,6 +160,11 @@
         "number": 24,
         "head": "ee4cc708f9e3a617642015ad476cddb03cf2a973",
         "status": "actual two-file patch and empty discussion screened; parallel reported 96 raw-node and radial verification, independent Paper I replay not performed"
+      },
+      {
+        "number": 25,
+        "head": "92d30f594bea0e300e0158cb8ad99dd0ee6029d0",
+        "status": "actual two-file patch and empty discussion screened; 11 independent finite-input JS scale-free ratio/guard controls, Python suite not rerun; no acceptance"
       }
     ],
     "fork_audit_prs": [
