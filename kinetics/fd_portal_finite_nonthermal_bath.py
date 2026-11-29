@@ -19,6 +19,7 @@ from fd_portal_redshifted_shape_vs_fd import PIN
 from fd_portal_pair_projection_probe import event_arrays
 from fd_portal_tabulated_entropy_split_expansion import hubble
 from sm_dark_entropy_exchange_reference import StandardModel
+from fd_portal_nonthermal_extended_eos import ExtendedEOS,recover_with_safe_bracket
 
 
 def recover_visible_temperature(sm,T,entropy_shift_density):
@@ -72,9 +73,10 @@ def resolve_rates(rate_one,rates):
     return tuple(rates)
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False):
-    if not .0098<=stop_temperature<=.0107 or extra_panels<2:
-        raise ValueError("Continuation requires 9.8–10.7 MeV and at least two appended panels")
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False):
+    floor=.0085 if extend_eos else .0098
+    if not floor<=stop_temperature<=.0107 or extra_panels<2:
+        raise ValueError("Stop within the valid EOS interval and supply at least two appended panels")
     thresholds=(32.,) if warm_thresholds is None else tuple(warm_thresholds)
     if not thresholds or any(not 0<t<=q_max for t in thresholds):
         raise ValueError("Require warm thresholds inside or at the edge of the retained support")
@@ -90,7 +92,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         if sha256(p.read_bytes()).hexdigest()!=h:
             raise ValueError('Require exact held-state inputs')
     _,T0,e0,l0,*_=json.loads(restart.read_bytes())['live'][-1]
-    sm=StandardModel(eos)
+    sm=ExtendedEOS(eos) if extend_eos else StandardModel(eos)
+    recover=recover_with_safe_bracket if extend_eos else recover_visible_temperature
     orders,pc,nodes,eo,ec=((21,52,40),75.,192,28,42.) if fine else ((17,44,32),70.,168,22,35.)
     if pair_refine or elastic_refine:
         if not fine:
@@ -101,8 +104,10 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             eo=36
     portal=PositivePortal(orders,tail=pc)
     bg=CombinedExpansion(sm,portal,nodes)
+    upper_bg=CombinedExpansion(sm.original,portal,nodes) if extend_eos else bg
     D0=np.exp(l0)
     s0=sm.state(T0)[2]
+    old_bracket_end=np.log(s0/sm.state(.0098)[2])/3
     original_end=np.log(s0/sm.state(.0107)[2])/3
     end=np.log(s0/sm.state(stop_temperature)[2])/3
     observable_end=end if observe_at_stop else original_end
@@ -139,7 +144,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
 
     @lru_cache(maxsize=256)
     def bgat(x):
-        T,_,l=bg.drift_chart([T0,e0,l0],x)
+        clock=upper_bg if x<=old_bracket_end else bg
+        T,_,l=clock.drift_chart([T0,e0,l0],x)
         return T,np.exp(l),free_background(x,D0,e0,168,96.)[1],sm.state(T)
 
     def local(x,T,D,H,profile=None):
@@ -205,7 +211,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         T0,D,r,vis=bgat(x)
         if feedback:
             ent=y[n+1]
-            T=recover_visible_temperature(sm,T0,ent*np.exp(-3*x))
+            T=recover(sm,T0,ent*np.exp(-3*x))
             e=np.hypot(mchi,D0*q*np.exp(-x))
             vh=sm.state(T)
             H=hubble(vh[0],r+np.exp(-3*x)*(y[:n+1]@e))
@@ -254,7 +260,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         T,D,r,vis=bgat(end)
         if feedback:
             S=y[n+1]
-            T1=recover_visible_temperature(sm,T,S*np.exp(-3*end))
+            T1=recover(sm,T,S*np.exp(-3*end))
             U_s=np.exp(3*end)*(sm.state(T1)[0]-vis[0])
             U_d=y[:n+1]@np.hypot(mchi,D0*q*np.exp(-end))
             error=np.array([(U_s+y[-3]+y[-1])/y[-1],(U_d+y[-2]-y[-1])/y[-1]])
@@ -281,6 +287,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
                 endpoint_visible_relative_temperature_change=[t for _,__,t,___,____ in all_],
                 energy_closure_relative_to_transferred_heat=[e for _,e,__,___,____ in all_],
                 final_and_accepted_state_checks=[v for _,__,___,v,____ in all_] )
+    if extend_eos:
+        result.update(lower_eos_join_temperature=sm.join,lowest_eos_temperature=float(np.exp(sm.lo)))
     if extension:
         result.update(stop_visible_chart_temperature=stop_temperature,appended_time_panels=extra_panels,
             observable_terminal_redshift=observable_end, original_end_redshift=original_end,
@@ -309,6 +317,7 @@ if __name__=='__main__':
     p.add_argument('--stop-temperature',type=float,default=.0107)
     p.add_argument('--extra-panels',type=int,default=12)
     p.add_argument('--observe-at-stop',action='store_true')
+    p.add_argument('--extend-eos',action='store_true')
     p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--pair-refine',action='store_true')
     p.add_argument('--elastic-refine',action='store_true')
