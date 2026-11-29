@@ -4,3 +4,5 @@
 - 2026-11-29 — По указанию владельца проект назван «Полный аудит». Канонический ID, ветка, путь, цели и область работы сохранены.
 
 - 2026-11-29 — DM-AUDIT-003: selected final-gap raw-node provenance per checkpoint; actual 96 node and embedded digests verified, all 10 source hashes and relevant frozen input digests matched, raw and weighted sums reproduced to rounding and all three held D8 net signs positive. [Detailed findings, timing and limitations](../findings/DM-AUDIT-003/REPORT.md). D-001 remains pending independent check; next PR #1 BEST/FRW. No change to article or source branches.
+
+- 2026-11-29 — DM-AUDIT-004: switched to PR #1; actual job logs confirm historical external BEST vacuum/equilibrium and RD exprb2, matched printed fields to summaries. Raw ZIP absent, soft f exact values not in logs, total-number order not stable. Confirmed new D-002 false-positive 2×2 coverage gate; repaired isolated draft PR #27 with targeted regression (8 cases, remote tested section hash match), pending full test and separate review. [Report, replay and run timing](../findings/DM-AUDIT-004/REPORT.md). Next FRW qmin/closure or main. Article project untouched.

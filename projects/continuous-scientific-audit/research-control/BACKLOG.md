@@ -17,3 +17,5 @@ Priority is provisional and may change immediately after evidence. There are no 
 - Historical upper arithmetic replay now complete; raw node verification / independent review remain. Do not repeat receipt arithmetic without changes.
 
 - Final-gap stored-node hashes and moment aggregation now checked; keep PR #4 independent review and original angular recomputation separate. Prioritize PR #1 actual BEST gate / FRW evidence; avoid repeating this replay.
+
+- D-002 confirmed P1 crossed coverage gate; draft PR #27, isolated gate tests pass, full tests / independent review pending. C-004/005 historical logged fields now checked; further work on FRW qmin/zero-mode or other independent claims. Preserve missing raw-history limitation; future real runs should retain durable raw inputs/results if authorized.

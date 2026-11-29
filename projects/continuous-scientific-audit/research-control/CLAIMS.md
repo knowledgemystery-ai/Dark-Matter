@@ -1,6 +1,6 @@
 # Claim register
 
-Total inventory unknown; 3 mapped and reviewed nested bounded claims; receipt rows and 96 nodes are not distinct physical claims.
+Total inventory unknown; 5 mapped and reviewed bounded claims (including three nested D8 claims); receipt rows and 96 nodes are not distinct physical claims.
 
 | ID | Source and scope | Status | Evidence and next trigger |
 |---|---|---|---|
@@ -8,3 +8,6 @@ Total inventory unknown; 3 mapped and reviewed nested bounded claims; receipt ro
 | C-002 | PR #2 pinned head, finite held [3,15]×10⁻⁶, three adjacent blocks, D2 number−; D4/D8 three admitted moments+ | SUPPORTED_WITH_SCOPE (receipt arithmetic only) | [DM-AUDIT-002](../findings/DM-AUDIT-002/REPORT.md); verify raw nodes and independent review. |
 
 | C-003 | PR #2 pinned head, D8 exact final-gap [1e-5,1.0689130895889085e-5] | SUPPORTED_WITH_SCOPE (stored angular nodes, frozen aggregate and provenance) | [DM-AUDIT-003](../findings/DM-AUDIT-003/REPORT.md); 96/96 digests, raw and weighted sums to roundoff, positive three held net signs; no fresh angular recomputation or independent approval. Reopen on source/receipt changes. |
+
+| C-004 | PR #1 90c141722376dab64e4cd10422d545474817787c, historical vacuum and thermal detailed-balance BEST runs | SUPPORTED_WITH_SCOPE (actual job logs, limited diagnostic agreement) | [DM-AUDIT-004](../findings/DM-AUDIT-004/REPORT.md); 12 errors and 3 equilibrium ratios match, no full raw artifact or MC/grid convergence. D-002 gate defect does not invalidate real 2x2 series. |
+| C-005 | PR #1 pinned head, historical prescribed RD FRW exprb2 4/8/16/32 | SUPPORTED_WITH_SCOPE (logged n, N0, charges and pressure-work; soft f summary arithmetic only) | [DM-AUDIT-004](../findings/DM-AUDIT-004/REPORT.md); 16 printed fields match, pressure-work order ~2, total n not stable order; no raw histories or physical convergence. |

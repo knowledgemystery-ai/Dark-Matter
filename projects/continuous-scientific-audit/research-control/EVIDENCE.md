@@ -14,3 +14,5 @@ Add only exact observed evidence, commands, results, immutable paths and correct
 - [DM-AUDIT-002](../findings/DM-AUDIT-002/REPORT.md): actual intermediate [3,15] receipts, all four input digests and seven exact rational sums match. Neither raw-node replay nor independent reviewer approval is claimed.
 
 - [DM-AUDIT-003](../findings/DM-AUDIT-003/REPORT.md): actual 32+64 archived nodes verified, 10 source hashes, plan/canary/state/prior hashes; raw and weighted matrix aggregation reproduced to rounding, three positive held D8 net bounds. No fresh angular calculation or independent review.
+
+- [DM-AUDIT-004](../findings/DM-AUDIT-004/REPORT.md): actual external BEST runs and logs, 12 vacuum errors + 3 equilibrium ratios + 16 FRW fields matched; expired/missing raw artifacts and soft f provenance limits retained. Recomputed observed orders, total n not stable. Confirmed crossed-gate false positives repaired in draft PR #27; eight local isolated tests, no independent approval or new external run.

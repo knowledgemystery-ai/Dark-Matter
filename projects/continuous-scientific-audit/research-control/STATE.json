@@ -35,24 +35,38 @@
     "mode": "separate independent review for complex methodology or major conclusions",
     "risk_assumption": "conservative: isolated reversible work; no new risk acceptance, final scientific claims or merge inferred"
   },
-  "last_completed": "DM-AUDIT-003: 96/96 raw-node manifest hashes and embedded hashes, frozen state and preceding receipt hashes, 10 source files plus plan/canary verified. Raw and weighted frozen panel aggregation reproduced to binary64 roundoff; three D8 net signs positive. Full angular rerun and independent review pending.",
+  "last_completed": "DM-AUDIT-004: two historical external BEST jobs verified with actual logs; 12 vacuum error values, three equilibrium ratios, 16 FRW fields match durable summaries; soft f values not in logs. D-002 marginal-count 2x2 gate false positives reproduced and repaired in draft PR #27; 8 isolated aggregation checks pass, separate review and full target tests pending.",
   "scientific_work": {
-    "claims_reviewed": 3,
-    "confirmed_defects": 1,
+    "claims_reviewed": 5,
+    "confirmed_defects": 2,
     "verified_fixes": 0,
     "inventory_complete": false,
-    "claims_mapped": 3,
-    "locally_regression_tested_fixes": 1
+    "claims_mapped": 5,
+    "locally_regression_tested_fixes": 2
   },
   "next_action_file": "research-control/NEXT_ACTION.json",
   "handoff_status": "READY",
-  "handoff_note": "C-003 nested bounded raw-node receipt replay complete. PR #1 actual BEST execution and FRW convergence next; consequential independent review still pending.",
+  "handoff_note": "Two draft corrections pending independent review (#4 fork, #27 upstream); continue PR #1 FRW qmin/kinetic closure or main while review pending. Do not repeat completed checks absent changes. Historical raw artifacts absent; logs confirm only printed fields.",
   "project_name": "Полный аудит",
-  "last_finding": "findings/DM-AUDIT-003/REPORT.md",
+  "last_finding": "findings/DM-AUDIT-004/REPORT.md",
   "pending_correction_pr": {
     "url": "https://github.com/knowledgemystery-ai/Dark-Matter/pull/4",
     "head": "c5fceeb67d688e5a698f322213e3dd4e4cd9222e",
     "state": "draft",
     "review": "pending"
-  }
+  },
+  "pending_correction_prs": [
+    {
+      "url": "https://github.com/knowledgemystery-ai/Dark-Matter/pull/4",
+      "head": "c5fceeb67d688e5a698f322213e3dd4e4cd9222e",
+      "state": "draft",
+      "review": "pending"
+    },
+    {
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/27",
+      "head": "ff72bed8edbbb49def1f3a9170c97271ddc3a0a6",
+      "state": "draft",
+      "review": "pending"
+    }
+  ]
 }

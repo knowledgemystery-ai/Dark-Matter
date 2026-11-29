@@ -1,12 +1,13 @@
 {
   "status": "pending",
-  "operation_id": "DM-AUDIT-ROUND-004-BEST-EXTERNAL-GATE",
-  "action": "Refresh source refs, audit PR #1 actual external BEST execution receipts versus fixtures and FRW timestep/grid convergence; locate precise claim, inputs, source and observed gate status. Do not claim independent solver execution without actual evidence. Continue useful separate checks while awaiting PR #4 independent review. Raw-node replay is complete for final-gap stored angular records; do not repeat absent changed bytes.",
+  "operation_id": "DM-AUDIT-ROUND-005-FRW-QMIN-AND-CLOSURE",
+  "action": "Refresh refs including correction PRs #4 and #27. Obtain independent review and run full target-module tests for D-002 if local pinned checkout/dependencies available. While blocked, select highest-impact independent PR #1 FRW qmin/zero-mode or closure/convergence claim; trace actual run logs and immutable summaries, or shift to main CLASS normalization/halo claim. Do not repeat completed D8 final-gap or BEST 2x2 historical checks unless input changes. Do not start GitHub Actions computations.",
   "source": {
     "pr": 1,
     "head": "90c141722376dab64e4cd10422d545474817787c",
-    "base": "ea6ec461997600d5f00bf244ea808607d40ef8dd"
+    "correction_pr": "https://github.com/IskanderAbdullin/Dark-Matter/pull/27",
+    "correction_head": "ff72bed8edbbb49def1f3a9170c97271ddc3a0a6"
   },
-  "expected_evidence": "Pinned actual BEST gate evidence/absence, exact convergence limitations, or reproducible scoped defect and safe correction if authorized.",
-  "stop_or_switch": "Separate method review required for substantive new experiments; switch to independent read-only diagnostics meanwhile."
+  "expected_evidence": "Separate independent review/targeted test result or next pinned scientific claim, diagnostics and scoped repair. Preserve raw-vs-summary distinction and negative evidence.",
+  "stop_or_switch": "If method/independent review or raw data blocks a substantial experiment, choose independent authorized diagnostics."
 }
