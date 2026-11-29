@@ -19,15 +19,15 @@ between the deposited and exact **net** bands is normalised by the sum of
 the two exact positive directions, not their difference.
 
 Across all three states, the 64-interval mesh with upper q=64 misses
-the total gross forward endpoint kinetic rate by no more than 0.0081%,
+the total gross forward endpoint kinetic rate by no more than 0.00811%,
 but overstates that rate in the smooth q>32 window by 0.953–1.021%.
 Its inverse kinetic error in q>32 is +1.22% to +1.52%. At 1024 intervals
-the corresponding tail errors are below 0.0040% (forward) and 0.0060%
+the corresponding tail errors are below 0.00401% (forward) and 0.0060%
 (inverse). Each grid doubling reduces those tail errors by 3.95–4.06
 times in the three event quadratures.
 
 At 512 intervals, expanding the outer pivot from 64 to 96 increases the
-tail error by about 22–24%, not because q>64 contributes appreciably
+tail error by about 21–24%, not because q>64 contributes appreciably
 (the directly integrated q>32 forward kinetic leakage is below 2.5e-9
 of that band), but because spacing increases throughout the mapped grid.
 At q=96, increasing to 567 intervals approximately matches the original

@@ -42,7 +42,7 @@ nonnegative redistribution that preserves the unprojected energy there.
 At 47.67, 23.08 and 10.70 MeV, the projected net total-energy errors are
 negative, although the pure projection defect on that net is positive.
 The rate-reweighting term dominates with the opposite sign. In particular
-the 32-interval grid overestimates gross inverse energy by 5.29% to 7.13%,
+the 32-interval grid overestimates gross inverse energy by approximately 5.28% to 7.13%,
 while the net energy is underestimated by 0.094% to 0.267%. Refining to 512
 intervals cuts the remaining gross inverse error to 0.020% to 0.027%;
 the net underestimate is at most 0.00103%. Every halving of grid spacing
