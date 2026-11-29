@@ -1,0 +1,69 @@
+{
+  "scope": "Re-evolved single refined frozen-heat-null witness; not a measured uncertainty.",
+  "witness_sha256": "8f4a78dac4a7c5f560c814a67d7857f2f3b8218fb352aac14fb3d425fe847479",
+  "frozen_128_panel_prediction": 2.7326613545600924e-16,
+  "cases": {
+    "512": {
+      "files": {
+        "minus": "fd-portal-elastic-refined-local-live-512-minus-2026-11-29.json.gz",
+        "plus": "fd-portal-elastic-refined-local-live-512-plus-2026-11-29.json.gz"
+      },
+      "reference": "fd-portal-nonthermal-endpoint-profile-512-32-2026-11-29.json.gz",
+      "frozen_odd": [
+        0.0,
+        2.999451664996204e-18,
+        2.7339143111527107e-16
+      ],
+      "live_odd": [
+        1.428574005103581e-19,
+        -5.509282937432933e-18,
+        2.722963660145453e-16
+      ],
+      "live_even": [
+        1.737079286361358e-23,
+        -1.8383313632166772e-20,
+        -1.2844659874786058e-21
+      ],
+      "live_over_old_feedback": [
+        3.399951629851781e-07,
+        -0.00024392269850467902,
+        1.1184608179516415
+      ],
+      "frozen_heat_relative_to_original": [
+        -9.914291609902648e-14,
+        9.9253938401489e-14
+      ]
+    },
+    "1024": {
+      "files": {
+        "minus": "fd-portal-elastic-refined-local-live-1024-minus-2026-11-29.json.gz",
+        "plus": "fd-portal-elastic-refined-local-live-1024-plus-2026-11-29.json.gz"
+      },
+      "reference": "fd-portal-nonthermal-endpoint-profile-1024-32-2026-11-29.json.gz",
+      "frozen_odd": [
+        0.0,
+        2.999451664996204e-18,
+        2.7339143111527107e-16
+      ],
+      "live_odd": [
+        1.380812596534769e-19,
+        -5.478286567025404e-18,
+        2.7229995346944745e-16
+      ],
+      "live_even": [
+        2.812414082680294e-23,
+        -1.8312822334340768e-20,
+        -1.275743028645936e-21
+      ],
+      "live_over_old_feedback": [
+        3.2864171691252806e-07,
+        -0.00024273857960379797,
+        1.1201122389818667
+      ],
+      "frozen_heat_relative_to_original": [
+        -9.914291609902648e-14,
+        9.9253938401489e-14
+      ]
+    }
+  }
+}
