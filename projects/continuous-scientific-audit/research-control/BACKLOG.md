@@ -1,0 +1,12 @@
+# Backlog (initial triage leads, not findings)
+
+| Priority proposal | Source | Next scientific question |
+|---|---|---|
+| High | PR #2 | Trace latest decision/evidence map, shell energy versus physical event energy, positivity and conserved moments; identify the most material unsupported inference; verify current head. |
+| High | PR #1 | Trace reported FRW timestep nonconvergence and actual BEST gate; check which claims remain unresolved after latest commits. |
+| High | Main | Trace gauge normalization negative/recovery results and downstream transfer/production claims; do not reclassify already corrected defects as open without evidence. |
+| High | Cross-source | Compare closure assumptions, physical energy, hot tails, IR cutoffs, and numerical convergence across both PRs and main. |
+| Medium/high | Main/other branches | Audit halo asymptotics, truncation, observational/SPARC inference, source claims, other continuations, historical evidence and contradiction handling. |
+| Continuous | All in-scope sources | Refresh changed versions, rerun targeted checks, verify corrections, revisit affected downstream claims and record exact status. |
+
+Priority is provisional and may change immediately after evidence. There are no confirmed defects in this setup record.

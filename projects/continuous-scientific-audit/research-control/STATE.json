@@ -1,0 +1,48 @@
+{
+  "project_id": "dark-matter-continuous-scientific-audit-20261129",
+  "project_path": "projects/continuous-scientific-audit",
+  "repository": "IskanderAbdullin/Dark-Matter",
+  "branch": "research/continuous-scientific-audit-20261129",
+  "status": "active",
+  "phase": "0_inventory_and_priority_triage",
+  "last_updated": "2026-11-29",
+  "registration_id": "dark-matter-continuous-audit-bootstrap-20261129",
+  "chat_id": null,
+  "assigned_by": "repository owner",
+  "assignment_channel": "direct user request",
+  "baseline": {
+    "main": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+    "prs": [
+      {
+        "number": 1,
+        "head": "90c141722376dab64e4cd10422d545474817787c",
+        "base": "ea6ec461997600d5f00bf244ea808607d40ef8dd"
+      },
+      {
+        "number": 2,
+        "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+        "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+        "head_repository": "knowledgemystery-ai/Dark-Matter"
+      }
+    ]
+  },
+  "excluded_project": {
+    "branch": "research/first-major-paper-20261129",
+    "path": "projects/first-major-paper"
+  },
+  "method_gate": {
+    "status": "pending_for_substantive_scientific_work",
+    "mode": "separate independent review for complex methodology or major conclusions",
+    "risk_assumption": "conservative: isolated reversible work; no new risk acceptance, final scientific claims or merge inferred"
+  },
+  "last_completed": "Repository metadata, main tree, all-state PR collection and branch inventory read; initial project structure prepared.",
+  "scientific_work": {
+    "claims_reviewed": 0,
+    "confirmed_defects": 0,
+    "verified_fixes": 0,
+    "inventory_complete": false
+  },
+  "next_action_file": "research-control/NEXT_ACTION.json",
+  "handoff_status": "PENDING",
+  "handoff_note": "Project creation is not actual assignment or execution of another agent. Continue with a real active run; no service/schedule enabled."
+}

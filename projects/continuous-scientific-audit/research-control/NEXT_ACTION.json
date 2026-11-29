@@ -1,0 +1,13 @@
+{
+  "status": "pending",
+  "operation_id": "DM-AUDIT-ROUND-001-INVENTORY",
+  "action": "Refresh PR #2 head; retrieve the immutable head tree/subtrees and pinned decision/evidence maps, inspect the highest-risk evidence chain, and register its first exact claim plus reproduction/falsification plan. If fork access fails, record the failure and move to PR #1 or main without blocking the whole project.",
+  "source": {
+    "pr": 2,
+    "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+    "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+    "head_repo": "knowledgemystery-ai/Dark-Matter"
+  },
+  "expected_evidence": "Exact source paths and SHAs, bounded inventory, claim ID with testable statement and risk classification; a verified defect triggers the smallest permitted repair, subject to method/review gates.",
+  "stop_or_switch": "Missing access, mandatory review, or a higher-impact independent main/PR finding. Never label an unrun experiment as passed."
+}
