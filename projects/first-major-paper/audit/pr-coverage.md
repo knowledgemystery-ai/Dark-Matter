@@ -130,3 +130,6 @@ Round014: 132 scoped ledger rows; [audit](reservoir-live-witness-ris-014.md), [m
 - PR2: final D8 actual weighted node reduction and exact seven-moment union replayed independently; see [report](d8-weighted-final-union-020.md). PR2 remains PARTIAL, no angular/gap-root/live convergence claim.
 - PR33: actual two-file patch/full source/tests, old gate and two benchmark callers inspected, empty discussion; parallel tests not rerun. PR34: actual eight-file patch/report with exact rank receipt and empty discussion; shared correction not double-counted, independent acceptance pending.
 - [Current exact refs](source-refresh-round-020.json): 35 upstream PRs and 6 nested fork PRs, metadata only for unscreened changes. All-PR substantive gate remains open.
+
+## Round021 delta
+164 scoped ledger rows. [Native fine azimuth audit](native-fine-azimuth-audit-021.md) confirms 22 rational envelope rows, 275 synthetic controls, two archived four-node panel reductions and eight archived signed interval signs (not constructed from full archive). PR35/36 actual patches and empty discussions screened; parallel regressions not rerun. [Ref refresh](source-refresh-round-021.json): 44 upstream branches, 38 upstream PRs, 10 fork branches, 6 nested fork PRs. Both primary PRs remain PARTIAL; no selection or independent acceptance.

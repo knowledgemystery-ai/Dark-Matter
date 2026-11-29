@@ -1,12 +1,12 @@
 {
-  "id": "P0-CLAIM-INTAKE-21",
+  "id": "P0-CLAIM-INTAKE-22",
   "phase": 0,
   "status": "pending",
-  "action": "Continue original source-distance/galaxy fit provenance in parallel; audit PR1 continuum/chemical and PR2 unreviewed angular/physical rate and gap claims; reconcile all delta trees/history/discussions and changed refs. No topic lock.",
+  "action": "Third native chart and signed/outer-axis error provenance; remaining PR1 continuum/chemical, original distances/point memberships, all delta trees/history/discussions. No topic lock.",
   "priority": [
-    "Recover original exact distances/point membership and remaining 22-galaxy fits (parallel work may already cover; check latest head first).",
-    "Continue unreviewed PR1 continuum/chemical and PR2 angular/gap root/physical rate dependencies; do not repeat completed D8 weighted/rational reduction or parallel rank check.",
-    "Reconcile PR4 and PR33/34, any new/changed PRs, all source trees/history/discussions; maintain material PRs PARTIAL."
+    "Check third native chart and signed/outer-axis budgets; do not repeat completed fine azimuth envelope or two-panel arithmetic.",
+    "Continue original exact distances/point membership and remaining galaxy fits; check latest parallel work first.",
+    "Audit remaining PR1 continuum/chemical and PR2 physical rate dependencies, delta trees/history/discussions; no topic lock."
   ],
   "gates": {
     "all_pr_coverage": "open",
