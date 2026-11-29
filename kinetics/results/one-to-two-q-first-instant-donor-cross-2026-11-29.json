@@ -1,0 +1,58 @@
+{
+  "scope": "Same archived full scalar state re-evaluated with its own current or exact projected initial donor. Instantaneous intervention, before any further evolution; no abundance inference.",
+  "exact_unchanged_rate_receipt": "43aa5dbf0540cce75a48e9318ef159a0bdd1fa0ceedbb99cc89495437abd0dc4",
+  "cases": [
+    {
+      "family": "qE2",
+      "tGamma": 0.01,
+      "archive_sha256": "63f60b7f1172bde9fde6d88d8be3e102905c6969c6f2a817ea1d8904fbb5599f",
+      "instantaneous_actual_scalar_rate": 0.019231919160526592,
+      "same_scalar_initial_donor_rate": 0.01955189705502774,
+      "actual_over_initial_donor_at_same_scalar": 0.983634432321294,
+      "delta_due_to_current_donor": -0.0003199778945011506,
+      "delta_at_direct_q_lt_003": -4.3968884056503685e-05,
+      "direct_q_lt_003_share_of_signed_delta": 0.13741225507171895,
+      "delta_positive": 0.0,
+      "delta_negative": -0.0003199778945011506
+    },
+    {
+      "family": "qE2",
+      "tGamma": 0.02,
+      "archive_sha256": "b64aca07d61b38a08c937eba8a39256e1c4dd2588b14802faae89968cf4ae39d",
+      "instantaneous_actual_scalar_rate": 0.9043172553427856,
+      "same_scalar_initial_donor_rate": 5.503881355937779,
+      "actual_over_initial_donor_at_same_scalar": 0.16430536867717482,
+      "delta_due_to_current_donor": -4.599564100594991,
+      "delta_at_direct_q_lt_003": -4.598992895121343,
+      "direct_q_lt_003_share_of_signed_delta": 0.9998758131289933,
+      "delta_positive": 0.0,
+      "delta_negative": -4.599564100594991
+    },
+    {
+      "family": "split240",
+      "tGamma": 0.01,
+      "archive_sha256": "b2224f0fa2cd859ae5afd7635aff48292dac77af9dd21234445392ee6b118b21",
+      "instantaneous_actual_scalar_rate": 0.01923324110044054,
+      "same_scalar_initial_donor_rate": 0.019553171530970994,
+      "actual_over_initial_donor_at_same_scalar": 0.9836379264599758,
+      "delta_due_to_current_donor": -0.00031993043053045293,
+      "delta_at_direct_q_lt_003": -4.3969783208000535e-05,
+      "direct_q_lt_003_share_of_signed_delta": 0.13743545162333418,
+      "delta_positive": 0.0,
+      "delta_negative": -0.00031993043053045293
+    },
+    {
+      "family": "split240",
+      "tGamma": 0.02,
+      "archive_sha256": "a62af91e8e3c222cdec2ee461cee050c5854250040a7b220b36594b1df1f21a1",
+      "instantaneous_actual_scalar_rate": 0.9036606423187215,
+      "same_scalar_initial_donor_rate": 5.509229691419632,
+      "actual_over_initial_donor_at_same_scalar": 0.16402667758182796,
+      "delta_due_to_current_donor": -4.60556904910091,
+      "delta_at_direct_q_lt_003": -4.604998083673026,
+      "direct_q_lt_003_share_of_signed_delta": 0.999876027170194,
+      "delta_positive": 0.0,
+      "delta_negative": -4.60556904910091
+    }
+  ]
+}
