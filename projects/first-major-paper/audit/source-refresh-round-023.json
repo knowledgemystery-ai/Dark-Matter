@@ -1,0 +1,142 @@
+{
+  "scope": "public scientific fork only; upstream all-state metadata refreshed separately in session, no private-source content transferred",
+  "observed_utc": "2026-11-29T16:59:37.234Z",
+  "previous": "source-refresh-round-022.json",
+  "branches": [
+    {
+      "name": "audit/base-continuous-0e73862a",
+      "sha": "0e73862ac673c4a04eb147be9b00243e7a161d00"
+    },
+    {
+      "name": "audit/base-pr1-90c14172",
+      "sha": "90c141722376dab64e4cd10422d545474817787c"
+    },
+    {
+      "name": "audit/checkpoint-pauli-remap-20261129-1644",
+      "sha": "1f66dc84d20d09f0a70edc128991c65c9db3d4b9"
+    },
+    {
+      "name": "audit/decay-inverse-log-weights-20261129",
+      "sha": "baf4634c80bff3756226585286b967462585be3c"
+    },
+    {
+      "name": "audit/elastic-vacancy-round015-20261129",
+      "sha": "8952281f9b904bd1af807b273c236c5b6b4169a9"
+    },
+    {
+      "name": "audit/fd-realizability-domain-20261129",
+      "sha": "b005b130b492f57b6e97cfd043f936d54d580614"
+    },
+    {
+      "name": "audit/frw-pressure-bracket-domain-20261129",
+      "sha": "99d5e0ade3579d8b030432b95933e972d85bd104"
+    },
+    {
+      "name": "audit/parent-remap-domain-20261129-1644",
+      "sha": "c4318623ab3c8e4d4714732bc6872a4e18f7480d"
+    },
+    {
+      "name": "audit/pin-final-gap-receipt-20261129",
+      "sha": "c5fceeb67d688e5a698f322213e3dd4e4cd9222e"
+    },
+    {
+      "name": "audit/scalar-capacity-domain-20261129",
+      "sha": "c10f7f8a237fa5f8f5f942556f393d94ba8ef375"
+    },
+    {
+      "name": "dot/class-partition-censor-check",
+      "sha": "62442d9d02e5633ce4ea11c9b8023b0766b9c46c"
+    },
+    {
+      "name": "dot/massive-shell-projection-2026-11-26",
+      "sha": "5c75413ce8f40073cf4951ae3dec48ec89d16db7"
+    },
+    {
+      "name": "main",
+      "sha": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca"
+    },
+    {
+      "name": "paper-i/corpus-intake-20261129",
+      "sha": "9aa08a15f2148cb9d4f3d65cdb37f85d0dfe65e5"
+    },
+    {
+      "name": "paper-i/round-023-pauli-transfer-20261129",
+      "sha": "4adadfaf775e35442146cf17569ce9eb746bd052"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 8,
+      "state": "open",
+      "draft": true,
+      "head": "1f66dc84d20d09f0a70edc128991c65c9db3d4b9",
+      "base": "0e73862ac673c4a04eb147be9b00243e7a161d00",
+      "head_ref": "audit/checkpoint-pauli-remap-20261129-1644",
+      "base_ref": "audit/base-continuous-0e73862a"
+    },
+    {
+      "number": 7,
+      "state": "open",
+      "draft": true,
+      "head": "c4318623ab3c8e4d4714732bc6872a4e18f7480d",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "head_ref": "audit/parent-remap-domain-20261129-1644",
+      "base_ref": "audit/base-pr1-90c14172"
+    },
+    {
+      "number": 6,
+      "state": "open",
+      "draft": true,
+      "head": "8952281f9b904bd1af807b273c236c5b6b4169a9",
+      "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "head_ref": "audit/elastic-vacancy-round015-20261129",
+      "base_ref": "dot/massive-shell-projection-2026-11-26"
+    },
+    {
+      "number": 5,
+      "state": "open",
+      "draft": true,
+      "head": "baf4634c80bff3756226585286b967462585be3c",
+      "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "head_ref": "audit/decay-inverse-log-weights-20261129",
+      "base_ref": "dot/massive-shell-projection-2026-11-26"
+    },
+    {
+      "number": 4,
+      "state": "open",
+      "draft": true,
+      "head": "c5fceeb67d688e5a698f322213e3dd4e4cd9222e",
+      "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "head_ref": "audit/pin-final-gap-receipt-20261129",
+      "base_ref": "dot/massive-shell-projection-2026-11-26"
+    },
+    {
+      "number": 3,
+      "state": "open",
+      "draft": true,
+      "head": "c10f7f8a237fa5f8f5f942556f393d94ba8ef375",
+      "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "head_ref": "audit/scalar-capacity-domain-20261129",
+      "base_ref": "dot/massive-shell-projection-2026-11-26"
+    },
+    {
+      "number": 2,
+      "state": "open",
+      "draft": true,
+      "head": "b005b130b492f57b6e97cfd043f936d54d580614",
+      "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "head_ref": "audit/fd-realizability-domain-20261129",
+      "base_ref": "dot/massive-shell-projection-2026-11-26"
+    },
+    {
+      "number": 1,
+      "state": "open",
+      "draft": true,
+      "head": "99d5e0ade3579d8b030432b95933e972d85bd104",
+      "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "head_ref": "audit/frw-pressure-bracket-domain-20261129",
+      "base_ref": "dot/massive-shell-projection-2026-11-26"
+    }
+  ],
+  "coverage": "Fork PRs 7 and 8 actual patches/reports and empty discussion screened; administrative refs not scientific evidence. Complete upstream/fork delta-tree/history and independent acceptance remain pending."
+}
