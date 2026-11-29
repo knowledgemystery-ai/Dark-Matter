@@ -132,3 +132,35 @@ done
 python -W error -m unittest -v test_fd_portal_nonthermal_support
 ~~~
 [Matched radial-mask sensitivity](results/fd-portal-nonthermal-radial-support-2026-11-29.json).
+
+## Collision-quadrature sensitivity with fixed caps
+
+Hold q=64, the 512 × 32 numerical history, the occupation reconstruction,
+the same free background, and both integration caps fixed. Raise the
+pair orders (invariant mass, boost and decay angle) from (21,52,40)
+to (25,60,48); separately raise the elastic quadrature order from 28
+to 36. Then repeat with both higher orders. These are two-level
+contrasts, not an asymptotic convergence or error bound.
+
+Relative to the absolute baseline warm correction, the pair-only,
+elastic-only, and joint changes are respectively -0.00768%, +0.01678%,
+and +0.01502%. The joint change of the **finite warm increment itself**
+is +4.54e-8 relative to that increment; the frozen warm increment changes
+by +1.22e-9 relative. The mixed difference, joint minus the two
+single changes, is +0.00592% of the small correction. Adding the
+single changes is therefore not exact for the evolved feedback response.
+The combined warm correction is -2.9400971e-4 relative to the linear
+warm increment. The worst number-ledger discrepancy is below 1.6e-13
+of the integrated number increment; both pressure-work residuals
+remain below 2.11e-5 of transferred heat. This does not vary the
+independent collision caps, scalar treatment, or physical model.
+
+~~~sh
+for mode in '' '--pair-refine' '--elastic-refine' '--pair-refine --elastic-refine'; do
+  python -W error kinetics/fd_portal_finite_nonthermal_bath.py "$EOS_FILE" \
+    kinetics/results/fd-portal-post-transition-direct-2026-11-29.json \
+    --n 512 --segments 32 --fine --rate-one $mode
+done
+python -W error -m unittest -v test_fd_portal_nonthermal_kernel_quadrature
+~~~
+[Independent and combined kernel contrasts](results/fd-portal-nonthermal-kernel-quadrature-2026-11-29.json).

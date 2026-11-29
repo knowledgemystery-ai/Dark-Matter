@@ -62,7 +62,7 @@ def q_grid(n,limit):
     return np.r_[q,new,limit]
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False):
     if interpolation not in ("occupation","logit"):
         raise ValueError("Unknown interpolation")
     if min(n,segments)<2:
@@ -73,6 +73,13 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
     _,T0,e0,l0,*_=json.loads(restart.read_bytes())['live'][-1]
     sm=StandardModel(eos)
     orders,pc,nodes,eo,ec=((21,52,40),75.,192,28,42.) if fine else ((17,44,32),70.,168,22,35.)
+    if pair_refine or elastic_refine:
+        if not fine:
+            raise ValueError("Refinement contrasts require fixed fine caps and background")
+        if pair_refine:
+            orders=(25,60,48)
+        if elastic_refine:
+            eo=36
     portal=PositivePortal(orders,tail=pc)
     bg=CombinedExpansion(sm,portal,nodes)
     D0=np.exp(l0)
@@ -217,5 +224,7 @@ if __name__=='__main__':
     p.add_argument('--fine',action='store_true')
     p.add_argument('--rate-one',action='store_true')
     p.add_argument('--q-max',type=float,default=64.)
+    p.add_argument('--pair-refine',action='store_true')
+    p.add_argument('--elastic-refine',action='store_true')
     p.add_argument('--interpolation',choices=('occupation','logit'),default='occupation')
     print(json.dumps(run(**vars(p.parse_args())),indent=2,allow_nan=False))
