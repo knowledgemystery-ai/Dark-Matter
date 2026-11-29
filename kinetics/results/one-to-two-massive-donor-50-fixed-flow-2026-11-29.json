@@ -1,0 +1,76 @@
+{
+  "scope": "Fixed original parent and same prescribed rest width, comparing a separately massive FD seed and kinematics at fixed xi. No physical width, convergence or cosmology.",
+  "mass_ratio": 0.5,
+  "exact_massless_receipts": [
+    "f76752758c1d66a9354657d6c8d37b3196655235a1d2e586d86b836ae7568d82",
+    "20e6b972dedeb4f20ad33043465a167cb62b8164fe3bf4ff5947f6fcde250fa9"
+  ],
+  "static_sha256": "d5c6dd84b7dba0fdce781c3c414c65b416fe888a351e60f470f451dee873dd54",
+  "cases": [
+    {
+      "steps": 8000,
+      "raw_sha256": "f52fb89a9e4440e9951603e2e82899401fc96e486c82b43a61d71f2ff1fc7ec9",
+      "comparison": [
+        {
+          "tGamma": 0.01,
+          "N_generated": 0.007989031927355335,
+          "donor_added": 0.007989031927355044,
+          "absolute_energy_ledger_defect": 1.7208456881689926e-15,
+          "cold_q001": 0.9265071856763823,
+          "cold_q003": 0.9843888935165123,
+          "cold_q1": 0.9859083213654386,
+          "mean_scalar_q": 0.014234816010439947,
+          "massless_same_clock_N": 0.00012510398930020282,
+          "massive_over_massless": 63.85913008884668
+        },
+        {
+          "tGamma": 0.02,
+          "N_generated": 0.009050085037249085,
+          "donor_added": 0.009050085037248365,
+          "absolute_energy_ledger_defect": 4.2396641752873165e-15,
+          "cold_q001": 0.8851964954529473,
+          "cold_q003": 0.9726483099558472,
+          "cold_q1": 0.9751983141221953,
+          "mean_scalar_q": 0.024533167805396522,
+          "massless_same_clock_N": 0.006597274919925768,
+          "massive_over_massless": 1.3717914058598784
+        }
+      ],
+      "limiter_fraction": 0.0,
+      "terminal_donor_energy_increment": 0.03760560079854876
+    },
+    {
+      "steps": 16000,
+      "raw_sha256": "714114008ef01a708ce75559b12c9f4a3c5745ef39e2c2eeb31279110a536373",
+      "comparison": [
+        {
+          "tGamma": 0.01,
+          "N_generated": 0.007989044198709726,
+          "donor_added": 0.007989044198710918,
+          "absolute_energy_ledger_defect": 1.9984014443252818e-15,
+          "cold_q001": 0.9265076165264228,
+          "cold_q003": 0.9843889177270793,
+          "cold_q1": 0.9859083430245176,
+          "mean_scalar_q": 0.014234794908948318,
+          "massless_same_clock_N": 0.00012510398930020282,
+          "massive_over_massless": 63.85922817807997
+        },
+        {
+          "tGamma": 0.02,
+          "N_generated": 0.009050084238092027,
+          "donor_added": 0.009050084238094684,
+          "absolute_energy_ledger_defect": 6.446232436729815e-15,
+          "cold_q001": 0.8851968962921732,
+          "cold_q003": 0.972648307681825,
+          "cold_q1": 0.9751983119351271,
+          "mean_scalar_q": 0.02453316956269778,
+          "massless_same_clock_N": 0.006597274919925768,
+          "massive_over_massless": 1.3717912847254603
+        }
+      ],
+      "limiter_fraction": 0.0,
+      "terminal_donor_energy_increment": 0.03760559987367867
+    }
+  ],
+  "late_relative_time_refinement": 8.830382536295645e-08
+}

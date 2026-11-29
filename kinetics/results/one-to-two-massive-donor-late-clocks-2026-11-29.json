@@ -1,0 +1,53 @@
+{
+  "scope": "Matched finite endpoints and instantaneous signed rates; not location of a maximum, time convergence beyond samples or cosmology.",
+  "cases": [
+    {
+      "mass_label": 50,
+      "steps": 8000,
+      "raw_sha256": "f52fb89a9e4440e9951603e2e82899401fc96e486c82b43a61d71f2ff1fc7ec9",
+      "exact_number_receipt": "4e5a69062d0f33bbeac7288e4f203952e56efd13ea3b1c828169601824bf3547",
+      "early_cold_number": 0.007864314299237408,
+      "late_cold_number": 0.008802549916437023,
+      "cold_number_relative_interval_change": 0.11930291459620257,
+      "late_total_rate": 0.026419003263325757,
+      "late_cold_projected_rate": 0.014235812428195927,
+      "late_cold_direct_rate": 0.014236171214823519
+    },
+    {
+      "mass_label": 50,
+      "steps": 16000,
+      "raw_sha256": "714114008ef01a708ce75559b12c9f4a3c5745ef39e2c2eeb31279110a536373",
+      "exact_number_receipt": "4e5a69062d0f33bbeac7288e4f203952e56efd13ea3b1c828169601824bf3547",
+      "early_cold_number": 0.007864326572441668,
+      "late_cold_number": 0.008802549118558168,
+      "cold_number_relative_interval_change": 0.11930106633722937,
+      "late_total_rate": 0.026419045219174337,
+      "late_cold_projected_rate": 0.014235854272210365,
+      "late_cold_direct_rate": 0.014236213058999182
+    },
+    {
+      "mass_label": 90,
+      "steps": 8000,
+      "raw_sha256": "92bfdadb9efe1046aeee75546e7cb8f4dc1daddf6ffe4a59c50fa11e63d2e0e1",
+      "exact_number_receipt": "05082329ee1e366934c50fcedc4083487166c6a3a7d31a646644e69cdf720df8",
+      "early_cold_number": 0.009380141204712936,
+      "late_cold_number": 0.009310033789795507,
+      "cold_number_relative_interval_change": -0.007474025538357965,
+      "late_total_rate": 0.005313819061011124,
+      "late_cold_projected_rate": -0.005968318703201575,
+      "late_cold_direct_rate": -0.005968309592554658
+    },
+    {
+      "mass_label": 90,
+      "steps": 16000,
+      "raw_sha256": "6e4f08d579f2d8293e79c656185a8685e6b9155d6134d0c355260ddf633d6c8e",
+      "exact_number_receipt": "05082329ee1e366934c50fcedc4083487166c6a3a7d31a646644e69cdf720df8",
+      "early_cold_number": 0.009380142612913115,
+      "late_cold_number": 0.009310062220623028,
+      "cold_number_relative_interval_change": -0.0074711435829997175,
+      "late_total_rate": 0.005318893707803186,
+      "late_cold_projected_rate": -0.005963233067245704,
+      "late_cold_direct_rate": -0.005963223954063332
+    }
+  ]
+}
