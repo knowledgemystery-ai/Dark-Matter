@@ -35,20 +35,20 @@
     "mode": "separate independent review for complex methodology or major conclusions",
     "risk_assumption": "conservative: isolated reversible work; no new risk acceptance, final scientific claims or merge inferred"
   },
-  "last_completed": "First bounded receipt arithmetic verification: all seven admitted signs and exact sums agree; one provenance admission defect reproduced and corrected in draft fork PR #4, pending independent review and historical raw-node replay.",
+  "last_completed": "Two bounded arithmetic claims checked on immutable actual receipts (14 moment rows across nested joins; no independent reviewer certification). P1 integrity defect corrected in draft fork PR #4; all four historical upper receipt hashes and exact sums confirmed; local regression passes, raw-node replay and independent review pending.",
   "scientific_work": {
-    "claims_reviewed": 1,
+    "claims_reviewed": 2,
     "confirmed_defects": 1,
     "verified_fixes": 0,
     "inventory_complete": false,
-    "claims_mapped": 1,
+    "claims_mapped": 2,
     "locally_regression_tested_fixes": 1
   },
   "next_action_file": "research-control/NEXT_ACTION.json",
   "handoff_status": "READY",
-  "handoff_note": "Continue PR #2 provenance chain; verify correction PR head and pending independent review without duplicating existing work. No background execution.",
+  "handoff_note": "Check raw-node archive identities and numerical replay as available; independent reviewer gate remains for consequential work. Switch to PR #1 actual BEST run/FRW if blocked. No background execution.",
   "project_name": "Полный аудит",
-  "last_finding": "findings/DM-AUDIT-001/REPORT.md",
+  "last_finding": "findings/DM-AUDIT-002/REPORT.md",
   "pending_correction_pr": {
     "url": "https://github.com/knowledgemystery-ai/Dark-Matter/pull/4",
     "head": "c5fceeb67d688e5a698f322213e3dd4e4cd9222e",
