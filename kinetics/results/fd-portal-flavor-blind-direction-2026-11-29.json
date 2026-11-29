@@ -1,0 +1,594 @@
+{
+  "best_two_states_under_this_row_normalization": {
+    "states": [
+      {
+        "T": 0.05,
+        "ratio": 0.8,
+        "kind": "number_eta"
+      },
+      {
+        "T": 0.6882487043,
+        "ratio": 0.8,
+        "kind": "number_eta"
+      }
+    ],
+    "minimum_singular": 0.6179441656022596,
+    "condition": 1.476988436054628,
+    "observed_refinement_operator_norm": 5.749072417145999e-09
+  },
+  "all_two_state_designs": 66,
+  "scope": "Fixed-kernel flavor-weight identifiability of exact laboratory currents; specified rows only, no physical couplings or model fit.",
+  "exact_archive_sha256": "b01ec16d8e9f7d9d6b126ebee0d104f8679ca0ed96fe8cbdfc6a201ed60fe52a",
+  "states": [
+    {
+      "T": 0.05,
+      "ratio": 0.8,
+      "rows": [
+        {
+          "kind": "number_eta",
+          "eta": 1.0062439736393367,
+          "unit_blind_direction": [
+            -6.719938709777395e-15,
+            -6.719938739945626e-15,
+            1.0
+          ],
+          "weight_vectors": [
+            [
+              1.0000000000000053,
+              1.0000000000000053,
+              0.19999999999999996
+            ],
+            [
+              0.9999999999999947,
+              0.9999999999999947,
+              1.8
+            ]
+          ],
+          "two_row_singular_values": [
+            0.7369490993462308,
+            0.678472910060629
+          ],
+          "exact_snapshot_max_relative_difference": 2.822556002754102e-17,
+          "normalized_weighted_slopes": [
+            [
+              1.0000000000000053,
+              1.0000000000000069
+            ],
+            [
+              0.9999999999999947,
+              0.9999999999999932
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            -3.718688568919084e-15,
+            -1.0560182680753238e-15
+          ]
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": 1.2533081959230474,
+          "unit_blind_direction": [
+            1.2661089861216543e-13,
+            -2.8310521586482326e-13,
+            1.0
+          ],
+          "weight_vectors": [
+            [
+              0.9999999999998987,
+              1.0000000000002265,
+              0.19999999999999996
+            ],
+            [
+              1.0000000000001013,
+              0.9999999999997735,
+              1.8
+            ]
+          ],
+          "two_row_singular_values": [
+            0.8549289567074051,
+            0.5848439172367346
+          ],
+          "exact_snapshot_max_relative_difference": 2.2402482420367195e-17,
+          "normalized_weighted_slopes": [
+            [
+              1.0000000000000298,
+              1.0000000000000437
+            ],
+            [
+              0.9999999999999702,
+              0.999999999999956
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            -5.525039417571918e-15,
+            -8.759746619839326e-14
+          ]
+        }
+      ],
+      "stacked_condition": 7739331627700.8545,
+      "stacked_singular": [
+        1.1285509713232413,
+        0.8959565270616364,
+        1.4582021104818625e-13
+      ],
+      "finer_vs_base_operator_norm": 2.8316406884734666e-08,
+      "resolved_relative_to_rule_change": false
+    },
+    {
+      "T": 0.05,
+      "ratio": 1.2,
+      "rows": [
+        {
+          "kind": "number_eta",
+          "eta": -0.7837728695972028,
+          "unit_blind_direction": [
+            -1.0498871115274828e-14,
+            -1.050143557183845e-14,
+            1.0
+          ],
+          "weight_vectors": [
+            [
+              1.0000000000000084,
+              1.0000000000000084,
+              0.19999999999999996
+            ],
+            [
+              0.9999999999999916,
+              0.9999999999999916,
+              1.8
+            ]
+          ],
+          "two_row_singular_values": [
+            0.7465310799226499,
+            0.6697644792653337
+          ],
+          "exact_snapshot_max_relative_difference": 1.321711058952158e-16,
+          "normalized_weighted_slopes": [
+            [
+              1.0000000000000084,
+              1.0000000000000069
+            ],
+            [
+              0.9999999999999918,
+              0.999999999999993
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            -1.2274798365833052e-14,
+            -1.5804884638273826e-15
+          ]
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": -0.9862473109745451,
+          "unit_blind_direction": [
+            -2.136759483361504e-13,
+            3.648171508715796e-13,
+            1.0
+          ],
+          "weight_vectors": [
+            [
+              1.000000000000171,
+              0.9999999999997081,
+              0.19999999999999996
+            ],
+            [
+              0.999999999999829,
+              1.0000000000002918,
+              1.8
+            ]
+          ],
+          "two_row_singular_values": [
+            0.8054863427145752,
+            0.6207429890305017
+          ],
+          "exact_snapshot_max_relative_difference": 1.5016038563674208e-16,
+          "normalized_weighted_slopes": [
+            [
+              0.9999999999999595,
+              0.9999999999999569
+            ],
+            [
+              1.0000000000000406,
+              1.000000000000043
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            7.362581622092668e-15,
+            8.618164288814353e-14
+          ]
+        }
+      ],
+      "stacked_condition": 5335770756723.418,
+      "stacked_singular": [
+        1.0981833864086874,
+        0.9132450205296562,
+        2.0581532387329516e-13
+      ],
+      "finer_vs_base_operator_norm": 1.8564440650851442e-08,
+      "resolved_relative_to_rule_change": false
+    },
+    {
+      "T": 0.3,
+      "ratio": 0.8,
+      "rows": [
+        {
+          "kind": "number_eta",
+          "eta": 0.9858703881703959,
+          "unit_blind_direction": [
+            -0.9875757703847423,
+            1.0,
+            0.011671892442016489
+          ],
+          "weight_vectors": [
+            [
+              1.790060616307794,
+              0.19999999999999996,
+              0.9906624860463868
+            ],
+            [
+              0.2099393836922061,
+              1.8,
+              1.0093375139536132
+            ]
+          ],
+          "two_row_singular_values": [
+            0.7871416122728567,
+            0.44918536185242935
+          ],
+          "exact_snapshot_max_relative_difference": 1.681288576539256e-16,
+          "normalized_weighted_slopes": [
+            [
+              0.9946934366021568,
+              0.9931547377446411
+            ],
+            [
+              1.0053065633978435,
+              1.006845262255359
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            0.006357935602350175,
+            0.0008262979148344941
+          ]
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": 1.2582195910666565,
+          "unit_blind_direction": [
+            -0.9956775313474384,
+            1.0,
+            0.1586620934643043
+          ],
+          "weight_vectors": [
+            [
+              1.796542025077951,
+              0.19999999999999996,
+              0.8730703252285565
+            ],
+            [
+              0.2034579749220492,
+              1.8,
+              1.1269296747714435
+            ]
+          ],
+          "two_row_singular_values": [
+            0.831012536274558,
+            0.41398953568086605
+          ],
+          "exact_snapshot_max_relative_difference": 3.0764686791939913e-16,
+          "normalized_weighted_slopes": [
+            [
+              0.9975945606075388,
+              0.9963005392332402
+            ],
+            [
+              1.0024054393924613,
+              1.00369946076676
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            0.00039768022777184856,
+            0.0034566515248860316
+          ]
+        }
+      ],
+      "stacked_condition": 30.28808200610489,
+      "stacked_singular": [
+        1.144119416225245,
+        0.6106491800497776,
+        0.03777457469887448
+      ],
+      "finer_vs_base_operator_norm": 1.7785239064436357e-08,
+      "resolved_relative_to_rule_change": true
+    },
+    {
+      "T": 0.3,
+      "ratio": 1.2,
+      "rows": [
+        {
+          "kind": "number_eta",
+          "eta": -0.8089113046680037,
+          "unit_blind_direction": [
+            -0.9914016988626118,
+            1.0,
+            0.006877530043420788
+          ],
+          "weight_vectors": [
+            [
+              1.7931213590900894,
+              0.19999999999999996,
+              0.9944979759652633
+            ],
+            [
+              0.2068786409099106,
+              1.8,
+              1.0055020240347365
+            ]
+          ],
+          "two_row_singular_values": [
+            0.7005818696819498,
+            0.5046675033800802
+          ],
+          "exact_snapshot_max_relative_difference": 7.963534815835527e-17,
+          "normalized_weighted_slopes": [
+            [
+              0.9962475490145603,
+              0.9969267078930899
+            ],
+            [
+              1.00375245098544,
+              1.0030732921069099
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            0.007504683905042719,
+            0.0005818109165027927
+          ]
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": -1.0512288646509365,
+          "unit_blind_direction": [
+            -0.9971201948755023,
+            1.0,
+            0.045166424476664316
+          ],
+          "weight_vectors": [
+            [
+              1.7976961559004019,
+              0.19999999999999996,
+              0.9638668604186685
+            ],
+            [
+              0.20230384409959812,
+              1.8,
+              1.0361331395813314
+            ]
+          ],
+          "two_row_singular_values": [
+            0.8259576696433178,
+            0.3932151433284046
+          ],
+          "exact_snapshot_max_relative_difference": 1.1624514922728005e-16,
+          "normalized_weighted_slopes": [
+            [
+              0.9968656855360922,
+              0.9966556297439307
+            ],
+            [
+              1.003134314463908,
+              1.0033443702560692
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            0.00040291444024880734,
+            0.0035324346040996614
+          ]
+        }
+      ],
+      "stacked_condition": 105.0821061831928,
+      "stacked_singular": [
+        1.0822255364840387,
+        0.6411008405985315,
+        0.010298856539831456
+      ],
+      "finer_vs_base_operator_norm": 4.496811047453936e-09,
+      "resolved_relative_to_rule_change": true
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 0.8,
+      "rows": [
+        {
+          "kind": "number_eta",
+          "eta": 1.9689855009980228,
+          "unit_blind_direction": [
+            -1.0,
+            0.9997480626457692,
+            0.0004215255851837727
+          ],
+          "weight_vectors": [
+            [
+              1.8,
+              0.20020154988338457,
+              0.999662779531853
+            ],
+            [
+              0.19999999999999996,
+              1.7997984501166155,
+              1.000337220468147
+            ]
+          ],
+          "two_row_singular_values": [
+            0.6206820543964732,
+            0.5696208011878318
+          ],
+          "exact_snapshot_max_relative_difference": 5.037611350685955e-17,
+          "normalized_weighted_slopes": [
+            [
+              0.9999549169104593,
+              0.9999543343702382
+            ],
+            [
+              1.0000450830895407,
+              1.000045665629762
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            9.01642665667618e-05,
+            0.0008752340220463067
+          ]
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": 1.9869356395759674,
+          "unit_blind_direction": [
+            -1.0,
+            0.9988187646350705,
+            0.001695456640483718
+          ],
+          "weight_vectors": [
+            [
+              1.8,
+              0.20094498829194363,
+              0.9986436346876131
+            ],
+            [
+              0.19999999999999996,
+              1.7990550117080564,
+              1.001356365312387
+            ]
+          ],
+          "two_row_singular_values": [
+            0.6607043965804559,
+            0.5351163221252064
+          ],
+          "exact_snapshot_max_relative_difference": 4.306704403173109e-17,
+          "normalized_weighted_slopes": [
+            [
+              0.9998690238476522,
+              0.9998658743805007
+            ],
+            [
+              1.0001309761523478,
+              1.0001341256194995
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            0.0001405278619089898,
+            0.00026824851145173547
+          ]
+        }
+      ],
+      "stacked_condition": 2033.4573696845107,
+      "stacked_singular": [
+        0.8862651040086108,
+        0.8044425542697511,
+        0.0004358414969604768
+      ],
+      "finer_vs_base_operator_norm": 1.2823879978829834e-08,
+      "resolved_relative_to_rule_change": true
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 1.2,
+      "rows": [
+        {
+          "kind": "number_eta",
+          "eta": -1.346760880175991,
+          "unit_blind_direction": [
+            -1.0,
+            0.999803450718914,
+            0.0002467352778176885
+          ],
+          "weight_vectors": [
+            [
+              1.8,
+              0.20015723942486874,
+              0.9998026117777459
+            ],
+            [
+              0.19999999999999996,
+              1.7998427605751313,
+              1.0001973882222541
+            ]
+          ],
+          "two_row_singular_values": [
+            0.6127696261119611,
+            0.5769760487741634
+          ],
+          "exact_snapshot_max_relative_difference": 2.510643150928606e-16,
+          "normalized_weighted_slopes": [
+            [
+              0.9999863521163066,
+              0.9999865027118131
+            ],
+            [
+              1.0000136478836934,
+              1.000013497288187
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            2.7295518124370538e-05,
+            1.765238416260435e-05
+          ]
+        },
+        {
+          "kind": "combined_heat_eta",
+          "eta": -1.3576821904783505,
+          "unit_blind_direction": [
+            -1.0,
+            0.9983536520797807,
+            0.001807976890453362
+          ],
+          "weight_vectors": [
+            [
+              1.8,
+              0.2013170783361754,
+              0.9985536184876374
+            ],
+            [
+              0.19999999999999996,
+              1.7986829216638247,
+              1.0014463815123626
+            ]
+          ],
+          "two_row_singular_values": [
+            0.6177861280760965,
+            0.5722915810307289
+          ],
+          "exact_snapshot_max_relative_difference": 1.7648828084928548e-16,
+          "normalized_weighted_slopes": [
+            [
+              0.9999592049854252,
+              0.9999592353444687
+            ],
+            [
+              1.0000407950145749,
+              1.0000407646555312
+            ]
+          ],
+          "neighboring_eta_002_current_difference_in_unsigned_units": [
+            0.00017780250909297886,
+            8.15344226057228e-05
+          ]
+        }
+      ],
+      "stacked_condition": 1516.4186295862205,
+      "stacked_singular": [
+        0.867590596345355,
+        0.8153843014831748,
+        0.0005721313227219394
+      ],
+      "finer_vs_base_operator_norm": 1.7023195317693986e-08,
+      "resolved_relative_to_rule_change": true
+    }
+  ],
+  "all_states_singular_values": [
+    2.421807552668653,
+    1.529673438258138,
+    1.4237809460413884
+  ],
+  "all_states_condition": 1.7009692111712333
+}
