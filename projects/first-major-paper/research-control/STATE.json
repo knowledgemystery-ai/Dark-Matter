@@ -2,7 +2,7 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "shared_medium_screening_and_expanded_pr_reconciliation_partial",
+  "phase_status": "weak_kernel_and_finite_aperture_replay_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
   "assignment_channel": "Direct current user continuation via Info/continue-first-major-paper.md",
   "assignment_evidence": "User-provided https://github.com/IskanderAbdullin/Info/blob/main/continue-first-major-paper.md ; read blob 894a86a026b1b1fa9599d0e91d52cb6a0e871e64. Chat ID and identity not independently verified.",
@@ -16,16 +16,16 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round008: 95 ledger rows; upstream 21 PRs/25 branches and 3 nested fork PRs refreshed; PR4 rounds005–009 result summaries and new PR10–21/fork3 patches screened; nine independent shared-medium weight-box corner replays agree; archived screening and transfer guard arithmetic checked. No solver evolution, novelty or selection PASS.",
-  "next_action": "Continue remaining PR2 finite mediator/live source and PR1 weak-kernel audit, delta tree/history/discussion accounting for new refs, resolve original Halpha aggregation and preserve historical CLASS ZIPs where authorized. Refresh source heads before selection.",
+  "last_verified_action": "Round009: 103 scoped claims; independently replayed three archived PR1 weak number/energy cutoffs, adverse temperature controls, contact thresholds, PR2 frozen Gaussian/Lorentz aperture and integrated seed, PR22 width arithmetic. PR22 patch/empty discussion and PR4 round010 report screened. 22 upstream PRs/26 branches/3 nested fork PRs observed. No physical solver, novelty, or review PASS.",
+  "next_action": "Continue PR2 live-source/transport and physical finite-width scope; PR1 split-lepton, nonthermal weak and chemical kernel receipts; account delta trees/history/reviews, original Halpha aggregation, raw CLASS preservation. Refresh refs before topic selection.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-08-20261129",
+    "run_id": "paper-i-phase0-claim-intake-09-20261129",
     "target_active_minutes": 10,
     "active_seconds": null,
     "cumulative_active_seconds": null,
     "target_status": "not measured or demonstrated",
-    "method": "No reliable segmented clock available in this interaction; no fabricated active duration.",
-    "stop_reason": "Bounded interactive checkpoint; useful work remains."
+    "method": "No reliable segmented active-work clock; no fabricated duration.",
+    "stop_reason": "Bounded interactive checkpoint; further substantive work remains."
   },
   "handoff_status": "NOT_REQUIRED",
   "handoff_note": "Intermediate Paper I audit; no selected method ticket ready, no transfer or Mayak notification.",
@@ -45,21 +45,21 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_009_result_summary_screened; PR5_21_patch_level_screened; fork1_3_patch_level_screened; new_delta_trees_history_reviews_pending",
+    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_010_result_summary_screened; PR5_22_patch_level_screened; fork1_3_patch_level_screened; delta_trees_history_reviews_pending",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
       "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
-      "round_start_head": "5c9f8796c161e014e842322f8b4f2b38c600a2a3",
+      "round_start_head": "ab48e73f09be4606b6fd78b0b0d68226c0a624eb",
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
     },
-    "latest_ref_refresh": "audit/source-refresh-round-008.json",
+    "latest_ref_refresh": "audit/source-refresh-round-009.json",
     "additional_audit_prs": [
       {
         "number": 4,
-        "head": "5d77a380f2397034d9ac201aa91bd1ed9c10ecf4",
-        "status": "round005-009 results screened; full evidence intake pending"
+        "head": "d2d761806deb436e395ae874ab8b033ca56acb7d",
+        "status": "round005-010 results screened; full evidence intake pending"
       },
       {
         "number": 5,
@@ -145,6 +145,11 @@
         "number": 21,
         "head": "62442d9d02e5633ce4ea11c9b8023b0766b9c46c",
         "status": "patch-level screened, no independent acceptance"
+      },
+      {
+        "number": 22,
+        "head": "5e9e1c78043b15712e54429f384b6edecb97a428",
+        "status": "actual patch and empty discussion screened; partial-width arithmetic independently reproduced; no acceptance"
       }
     ],
     "fork_audit_prs": [
