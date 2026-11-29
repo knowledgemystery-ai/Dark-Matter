@@ -67,9 +67,26 @@ def parent_vacuum_gain(e,r,M,m,b,moment=None):
         avg=(lower+upper)/2
         w=avg if moment=="boson" else E-avg if moment=="fermion" else 1.
         return w*4/(2*np.pi**2)*p*p*M/E*expit(-E)*angle
+    # E_parent=E_b+E_f: the nonzero integrand cannot lie outside
+    # this interval. A fixed list of p cuts can miss its entire support.
+    emin=max(M,e[0]+r[0])
     emax=e[-1]+r[-1]
+    if not np.isfinite([emin,emax]).all():
+        raise ValueError("nonfinite parent energy support")
+    if emax<M:
+        return 0.
+    if emax<=emin:
+        raise ValueError("unresolved parent energy support")
+    pmin=np.sqrt((emin-M)*(emin+M))
     pmax=np.sqrt((emax-M)*(emax+M))
-    return quad(integrand,0.,pmax,points=[i for i in (.01,.04,.1,.3,1,2,4,8,16,32) if i<pmax],
+    if not (np.isfinite(pmin) and np.isfinite(pmax) and pmax>pmin):
+        raise ValueError("unresolved parent momentum support")
+    cuts=[.01,.04,.1,.3,1,2,4,8,16,32]
+    # The energy-sum rectangle changes its angular clipping at these corners.
+    for E in (e[0]+r[-1],e[-1]+r[0]):
+        if emin<E<emax:
+            cuts.append(np.sqrt((E-M)*(E+M)))
+    return quad(integrand,pmin,pmax,points=sorted(set(i for i in cuts if pmin<i<pmax)),
                 epsrel=2e-10,epsabs=1e-15,limit=500)[0]
 
 
