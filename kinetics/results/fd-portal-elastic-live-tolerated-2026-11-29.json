@@ -1,0 +1,80 @@
+{
+  "scope": "Live response to two specifically tolerated frozen heat-trace scenarios; not physical error bars.",
+  "baseline_file": "fd-portal-nonthermal-endpoint-profile-512-32-2026-11-29.json.gz",
+  "results": {
+    "6": {
+      "tolerance": 1e-06,
+      "scenario_files": {
+        "minus": "fd-portal-elastic-live-tolerated-1e6-minus-2026-11-29.json.gz",
+        "plus": "fd-portal-elastic-live-tolerated-1e6-plus-2026-11-29.json.gz"
+      },
+      "witness_sha256": "5c48c03dad03ef4c6ea062103694639ad962555d5272947d1b46651dc2c7da57",
+      "expected_high_grid_frozen_warm_odd": 1.5385757362448406e-16,
+      "actual_frozen_odd": [
+        0.0,
+        -3.0581295829040312e-18,
+        1.5382968699128572e-16
+      ],
+      "actual_live_odd": [
+        1.1923560375768128e-19,
+        -7.556838986644512e-18,
+        1.5303558720177372e-16
+      ],
+      "live_odd_over_original_feedback_mag": [
+        2.8377618792167217e-07,
+        -0.0003345779439395751,
+        0.6285956384311882
+      ],
+      "actual_live_even": [
+        7.444625512977249e-24,
+        -5.5232400463814195e-21,
+        -7.706861558098949e-22
+      ],
+      "frozen_heat_relative_to_baseline": {
+        "minus": 1.4874159459665748e-08,
+        "plus": -1.4874159237621143e-08
+      },
+      "terminal_pressure_relative_to_baseline": {
+        "minus": 8.241989779556036e-08,
+        "plus": -8.247178207021477e-08
+      }
+    },
+    "7": {
+      "tolerance": 1e-07,
+      "scenario_files": {
+        "minus": "fd-portal-elastic-live-tolerated-1e7-minus-2026-11-29.json.gz",
+        "plus": "fd-portal-elastic-live-tolerated-1e7-plus-2026-11-29.json.gz"
+      },
+      "witness_sha256": "fb5cdfc673afa32d672ea195078b87f7de3576046b76e6334ed280fb09faf756",
+      "expected_high_grid_frozen_warm_odd": 3.960830074228662e-17,
+      "actual_frozen_odd": [
+        0.0,
+        -4.779758479591394e-20,
+        3.961410717532331e-17
+      ],
+      "actual_live_odd": [
+        2.004258624215986e-21,
+        -1.562664751611646e-18,
+        3.921139201001507e-17
+      ],
+      "live_odd_over_original_feedback_mag": [
+        4.770059060085965e-09,
+        -6.918675395692487e-05,
+        0.16106129590506996
+      ],
+      "actual_live_even": [
+        8.271806125530277e-25,
+        -7.487018519370592e-22,
+        -2.1063611057489078e-22
+      ],
+      "frozen_heat_relative_to_baseline": {
+        "minus": -1.459196097286508e-10,
+        "plus": 1.4592016484016312e-10
+      },
+      "terminal_pressure_relative_to_baseline": {
+        "minus": 1.4445691087772161e-08,
+        "plus": -1.4452569807588134e-08
+      }
+    }
+  }
+}
