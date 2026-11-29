@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 from scipy.optimize import brentq
-from scipy.special import expit
+from scipy.special import expit, logit
 
 from fd_portal_collisionless_hubble_weight import free_background
 from fd_portal_combined_entropy_split_expansion import CombinedExpansion
@@ -26,18 +26,28 @@ def recover_visible_temperature(sm,T,entropy_shift_density):
     return brentq(lambda x:sm.state(x)[2]-target,T*.95,T*1.05,xtol=2e-15)
 
 
-def occupation_at_events(q,baseline,pivots,profile,shape):
+def occupation_at_events(q,baseline,pivots,profile,shape,interpolation="occupation"):
     """Check rather than clip the actual dark Fermi factors on retained events."""
     q=np.asarray(q)
     f=baseline.copy()
     if profile is not None:
-        f+=np.interp(q.ravel(),pivots,profile).reshape(shape)
-    if np.any((q<=pivots[-1])&((f<0.)|(f>1.))):
+        delta=np.interp(q.ravel(),pivots,profile).reshape(shape)
+        if interpolation=="logit":
+            if not np.isfinite(profile).all():
+                raise ArithmeticError("Non-finite logit profile")
+            f=expit(logit(f)+delta)
+        elif interpolation=="occupation":
+            f+=delta
+        else:
+            raise ValueError("Unknown interpolation")
+    if np.any((q<=pivots[-1])&((f<0.)|(f>1.)|(~np.isfinite(f)))):
         raise ArithmeticError('Actual Pauli factor outside [0,1]')
     return f
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation"):
+    if interpolation not in ("occupation","logit"):
+        raise ValueError("Unknown interpolation")
     if min(n,segments)<2:
         raise ValueError('Require at least two radial and time intervals')
     for p,h in ((eos,EOS),(restart,PIN)):
@@ -55,6 +65,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False):
     edge=np.r_[0.,(q[:-1]+q[1:])/2,64.]
     volume=2*D0**3/(3*np.pi**2)*np.diff(edge**3)
     base_occ=expit(e0-np.hypot(mchi,D0*q)/D0)
+
+    base_logits=logit(base_occ) if interpolation=="logit" else None
 
     def mapq(E,x):
         return np.sqrt(np.maximum((E-mchi)*(E+mchi),0.))*np.exp(x)/D0
@@ -82,7 +94,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False):
                 ans+=np.bincount(k.ravel(),weights=(w*u*ok).ravel(),minlength=len(q))
             return ans
         def actual(E):
-            return occupation_at_events(mapq(E,x),dark(E,x),q,profile,E.shape)
+            return occupation_at_events(mapq(E,x),dark(E,x),q,profile,E.shape,interpolation)
         ea,eb,U,R=event_arrays(portal,T,D)
         f,g=actual(ea),actual(eb)
         keep=(ea<=piv[-1])&(eb<=piv[-1])
@@ -123,6 +135,10 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False):
             f=base_occ+profile
             if np.any((f<0.)|(f>1.)):
                 raise ArithmeticError('Grid occupation outside [0,1]')
+            if interpolation=="logit":
+                if np.any((f<=0.)|(f>=1.)):
+                    raise ArithmeticError("Logit interpolation needs strictly interior knot occupations")
+                profile=logit(f)-base_logits
             j,o,Q=local(x,T,D,H,profile)
             Ws=3*np.exp(3*x)*(vh[1]-vis[1])
             Wd=y[:n+1]@((D0*q*np.exp(-x))**2/e)
@@ -165,7 +181,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False):
     diff=np.stack([(z-x*base)/(x*x*base) for x,(z,_,__,___) in zip(multipliers,all_,strict=True)])
     return dict(scope='Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.',
                 eos_sha256=EOS,restart_sha256=PIN,segments=segments,radial=n,pair_orders=list(orders),elastic_order=eo,
-                multipliers=list(multipliers),columns=['number','endpoint kinetic','smooth q>32 endpoint kinetic'],
+                interpolation=interpolation,multipliers=list(multipliers),columns=['number','endpoint kinetic','smooth q>32 endpoint kinetic'],
                 relative_response_over_rate_squared=diff.tolist(),
                 endpoint_visible_relative_temperature_change=[t for _,__,t,___ in all_],
                 energy_closure_relative_to_transferred_heat=[e for _,e,__,___ in all_],
@@ -180,4 +196,5 @@ if __name__=='__main__':
     p.add_argument('--segments',type=int,default=16)
     p.add_argument('--fine',action='store_true')
     p.add_argument('--rate-one',action='store_true')
+    p.add_argument('--interpolation',choices=('occupation','logit'),default='occupation')
     print(json.dumps(run(**vars(p.parse_args())),indent=2,allow_nan=False))

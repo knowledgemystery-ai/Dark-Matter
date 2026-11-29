@@ -58,3 +58,39 @@ python -W error kinetics/fd_portal_finite_nonthermal_bath.py "$EOS_FILE" \
   kinetics/results/fd-portal-post-transition-direct-2026-11-29.json --n 512 --segments 32 --fine
 ~~~
 [Finite source and independent pressure-work evidence](results/fd-portal-finite-nonthermal-bath-2026-11-29.json).
+
+## Isolate the event interpolation and time-panel sensitivities
+
+The original default adds an interpolated occupation increment to the
+local free reference. The alternate reconstructs
+`expit(logit(f_free(q)) + I_q[logit(f_node)-logit(f_free,node)])`.
+It reproduces the same nodal occupations, bounds the reconstructed
+event factors by construction, and does not repair or clip a rejected
+nodal state. The original event quadrature and projected energy update
+are identical. Positivity of an event reconstruction is not a proof of
+time-step positivity or of discrete entropy monotonicity.
+
+At fixed fine angular quadrature and 512 radial intervals, replace only
+the event interpolation, keeping 32 time panels and rate one. The smooth
+warm coefficient is -2.938757667e-4 rather than -2.940538697e-4:
+a change of +1.7810e-7 relative to the linear increment, or 0.0606% of the
+absolute finite correction. The independent number and heat checks
+remain within 8e-14 of the number increment and 2.11e-5 of the heat.
+
+Keep the original interpolation but double the time panels from 32 to
+64. This changes the warm coefficient by -7.0878e-8 relative to its
+linear increment (0.0241% of the finite correction). The maximum over
+the two absolute pressure-work residuals drops from 2.1024e-5 to
+2.6535e-6 of transferred heat, about 7.92 times smaller. These separate
+changes on one radial/angular grid are not extrapolations or bounds on
+the continuum error, and they do not remove the free-scalar assumption.
+
+~~~sh
+python -W error kinetics/fd_portal_finite_nonthermal_bath.py "$EOS_FILE" \
+  kinetics/results/fd-portal-post-transition-direct-2026-11-29.json \
+  --n 512 --segments 32 --fine --rate-one --interpolation logit
+python -W error kinetics/fd_portal_finite_nonthermal_bath.py "$EOS_FILE" \
+  kinetics/results/fd-portal-post-transition-direct-2026-11-29.json \
+  --n 512 --segments 64 --fine --rate-one
+~~~
+[Matched interpolation and time-panel evidence](results/fd-portal-nonthermal-interpolation-time-2026-11-29.json).
