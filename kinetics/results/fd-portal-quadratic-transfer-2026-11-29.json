@@ -1,0 +1,67 @@
+{
+  "scope": "Quadratic transfer terms versus exact retained late solver.",
+  "cases": {
+    "512": {
+      "file": "fd-portal-quadratic-transfer-512-2026-11-29.json.gz",
+      "reference": "fd-portal-nonthermal-endpoint-profile-512-32-2026-11-29.json.gz",
+      "raw_sha256": "f573f57cf72e65910367ad2c29f2e2c26fa57132c75a3f09e903b086323249c9",
+      "moments": {
+        "original": {
+          "live_delta_over_reference": [
+            -1.0714071508816998e-08,
+            -1.7547430897805346e-08,
+            -7.759064721077471e-08
+          ],
+          "live_delta_over_original_feedback": [
+            -0.00013538572584191055,
+            -0.00013196040625832733,
+            -0.0002637878272093194
+          ]
+        },
+        "terminal": {
+          "live_delta_over_reference": [
+            -1.0696269700830417e-08,
+            -1.751567545489242e-08,
+            -7.742817885477734e-08
+          ],
+          "live_delta_over_original_feedback": [
+            -0.00013471567451616313,
+            -0.00013146920683049178,
+            -0.0002629652083148915
+          ]
+        }
+      }
+    },
+    "1024": {
+      "file": "fd-portal-quadratic-transfer-1024-2026-11-29.json.gz",
+      "reference": "fd-portal-nonthermal-endpoint-profile-1024-32-2026-11-29.json.gz",
+      "raw_sha256": "9e05f79c7ab81b1b0e8ca6d99e81e70c66ef40c6ff3c91bee219ef228fd4cf4a",
+      "moments": {
+        "original": {
+          "live_delta_over_reference": [
+            -1.0714065865162692e-08,
+            -1.7547430610174914e-08,
+            -7.759064033597115e-08
+          ],
+          "live_delta_over_original_feedback": [
+            -0.00013539125241578714,
+            -0.00013206283085584448,
+            -0.00026417392284246004
+          ]
+        },
+        "terminal": {
+          "live_delta_over_reference": [
+            -1.0696264533139962e-08,
+            -1.7515676080744768e-08,
+            -7.742817235621867e-08
+          ],
+          "live_delta_over_original_feedback": [
+            -0.00013472116445741096,
+            -0.00013157097715195998,
+            -0.0002633497448230156
+          ]
+        }
+      }
+    }
+  }
+}
