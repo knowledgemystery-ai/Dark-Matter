@@ -1,0 +1,271 @@
+{
+  "scope": "Independent reconstruction of two archived low-reheat late snapshots, moment and geodesic post-processing only. No collision evolution, no native CLASS or actual physical abundance prediction.",
+  "source_commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+  "sources": [
+    {
+      "path": "kinetics/results/low-reheat-quantum-bridge-ordinary-shape-2026-11-26.json",
+      "sha": "f49a8de086a650c9f36e68dec6f7290e2ef6118f"
+    },
+    {
+      "path": "kinetics/results/low-reheat-quantum-bridge-wide-shape-2026-11-26.json",
+      "sha": "ba6bf5aecb6f04e1a09e48934040b76d16aa5129"
+    },
+    {
+      "path": "kinetics/results/low-reheat-quantum-bridge-streaming-2026-11-26.json",
+      "sha": "3b08e25b939a4ec62159f14fd11541b2632d339c"
+    },
+    {
+      "path": "kinetics/results/low-reheat-quantum-bridge-budget-2026-11-26.json",
+      "sha": "2cbcf5cce5e061c284672763de87cea85579a180"
+    }
+  ],
+  "eos": {
+    "url": "https://member.ipmu.jp/satoshi.shirai/DM2020/eos2020.dat",
+    "selection": "Displayed numeric prefix through 0.000369835 GeV, 76 rows including 0; enough neighboring knots for the 0.331478 MeV restart",
+    "verification": "Displayed text values transcribed; not byte/hash-verified full EOS.late.dat. No redistributed full table; standalone script accepts source table."
+  },
+  "cosmology": {
+    "H0_km_per_s_Mpc": 67.36,
+    "matter_fraction": 0.3153,
+    "present_effective_massless_radiation_fraction": 0.00009219028363330498,
+    "equality_scale_factor": 0.000292389101279115
+  },
+  "rows": [
+    {
+      "name": "ordinary",
+      "tiers": [
+        {
+          "nq": 16,
+          "nt": 5,
+          "ai": 5.32600899841896e-10,
+          "T0": 2.348636945931144e-13,
+          "rows": [
+            {
+              "kind": "scalar",
+              "mass": 8.6e-8,
+              "degeneracy": 1,
+              "N": 1.824124299373193e-21,
+              "normalized_mean": 4.588201522431991,
+              "normalized_rms": 4.965642835692187,
+              "mean_stream_Mpc": 19.799071928614907,
+              "constant_radiation_mean_stream_Mpc": 19.799040988685768,
+              "rms_speed": 0.0462933459495401,
+              "rho_over_rest": 1.0010745493021165,
+              "pressure_over_energy": 0.0007149279493060821,
+              "reconstructed_maximum_occupation": 1.1982990855680902e-11,
+              "min_entropy_variable": 25.147532900348104,
+              "minimum_represented_q_over_Tgamma0": 0.5723149642704308,
+              "maximum_represented_q_over_Tgamma0": 11.446299285408616,
+              "cold_fraction_sampled_lt_point1": 0,
+              "count_a3_relative_error": -1.5543122344752192e-15
+            },
+            {
+              "kind": "stable",
+              "mass": 0.02,
+              "degeneracy": 4,
+              "N": 3.166160268629457e-18,
+              "normalized_mean": 2.891264018336372,
+              "normalized_rms": 3.2254376640167877,
+              "mean_stream_Mpc": 0.00020304845740759623,
+              "constant_radiation_mean_stream_Mpc": 0.0002020366073175599,
+              "rms_speed": 1.2954282549122912e-7,
+              "rho_over_rest": 1.000000000000008,
+              "pressure_over_energy": 5.593781212083729e-15,
+              "reconstructed_maximum_occupation": 3.6021545588201444e-8,
+              "min_entropy_variable": 17.139148552930457,
+              "minimum_represented_q_over_Tgamma0": 0.5723149642704308,
+              "maximum_represented_q_over_Tgamma0": 11.446299285408616,
+              "cold_fraction_sampled_lt_point1": 0,
+              "count_a3_relative_error": -3.885780586188048e-15
+            }
+          ]
+        },
+        {
+          "nq": 40,
+          "nt": 9,
+          "ai": 5.32600899841896e-10,
+          "T0": 2.348636945931144e-13,
+          "rows": [
+            {
+              "kind": "scalar",
+              "mass": 8.6e-8,
+              "degeneracy": 1,
+              "N": 1.8241242993731932e-21,
+              "normalized_mean": 4.588201522431997,
+              "normalized_rms": 4.965642835692192,
+              "mean_stream_Mpc": 19.799071928614957,
+              "constant_radiation_mean_stream_Mpc": 19.799040988685846,
+              "rms_speed": 0.04629334594954011,
+              "rho_over_rest": 1.001074549302116,
+              "pressure_over_energy": 0.0007149279493060838,
+              "reconstructed_maximum_occupation": 1.1982990855680902e-11,
+              "min_entropy_variable": 25.147532900348104,
+              "minimum_represented_q_over_Tgamma0": 0.5723149642704308,
+              "maximum_represented_q_over_Tgamma0": 11.446299285408616,
+              "cold_fraction_sampled_lt_point1": 0,
+              "count_a3_relative_error": -1.4432899320127035e-15
+            },
+            {
+              "kind": "stable",
+              "mass": 0.02,
+              "degeneracy": 4,
+              "N": 3.166160268629457e-18,
+              "normalized_mean": 2.8912640183363765,
+              "normalized_rms": 3.2254376640167917,
+              "mean_stream_Mpc": 0.00020304845740759663,
+              "constant_radiation_mean_stream_Mpc": 0.00020203660731756053,
+              "rms_speed": 1.2954282549122922e-7,
+              "rho_over_rest": 1.0000000000000087,
+              "pressure_over_energy": 5.5937812120837395e-15,
+              "reconstructed_maximum_occupation": 3.6021545588201444e-8,
+              "min_entropy_variable": 17.139148552930457,
+              "minimum_represented_q_over_Tgamma0": 0.5723149642704308,
+              "maximum_represented_q_over_Tgamma0": 11.446299285408616,
+              "cold_fraction_sampled_lt_point1": 0,
+              "count_a3_relative_error": -3.885780586188048e-15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wide",
+      "tiers": [
+        {
+          "nq": 16,
+          "nt": 5,
+          "ai": 5.32600899841896e-10,
+          "T0": 2.348636945931144e-13,
+          "rows": [
+            {
+              "kind": "scalar",
+              "mass": 8.6e-8,
+              "degeneracy": 1,
+              "N": 1.8629728230489334e-21,
+              "normalized_mean": 4.822505130297989,
+              "normalized_rms": 5.472523435447795,
+              "mean_stream_Mpc": 20.328478826762073,
+              "constant_radiation_mean_stream_Mpc": 20.328447886832947,
+              "rms_speed": 0.05084236445201282,
+              "rho_over_rest": 1.0013027849330491,
+              "pressure_over_energy": 0.0008650850768310919,
+              "reconstructed_maximum_occupation": 1.1982990855661318e-11,
+              "min_entropy_variable": 25.147532900349738,
+              "minimum_represented_q_over_Tgamma0": 0.5723149642704308,
+              "maximum_represented_q_over_Tgamma0": 91.57039428326893,
+              "cold_fraction_sampled_lt_point1": 0,
+              "count_a3_relative_error": -9.992007221626409e-16
+            },
+            {
+              "kind": "stable",
+              "mass": 0.02,
+              "degeneracy": 4,
+              "N": 3.1661602686301007e-18,
+              "normalized_mean": 2.8912640183367957,
+              "normalized_rms": 3.225437664017864,
+              "mean_stream_Mpc": 0.00020304845740762604,
+              "constant_radiation_mean_stream_Mpc": 0.00020203660731758956,
+              "rms_speed": 1.2954282549127237e-7,
+              "rho_over_rest": 1.000000000000009,
+              "pressure_over_energy": 5.593781212087461e-15,
+              "reconstructed_maximum_occupation": 3.602154558825903e-8,
+              "min_entropy_variable": 17.13914855292886,
+              "minimum_represented_q_over_Tgamma0": 0.5723149642704308,
+              "maximum_represented_q_over_Tgamma0": 91.57039428326893,
+              "cold_fraction_sampled_lt_point1": 0,
+              "count_a3_relative_error": -4.9960036108132044e-15
+            }
+          ]
+        },
+        {
+          "nq": 40,
+          "nt": 9,
+          "ai": 5.32600899841896e-10,
+          "T0": 2.348636945931144e-13,
+          "rows": [
+            {
+              "kind": "scalar",
+              "mass": 8.6e-8,
+              "degeneracy": 1,
+              "N": 1.8629728230489368e-21,
+              "normalized_mean": 4.8225051302979836,
+              "normalized_rms": 5.472523435447791,
+              "mean_stream_Mpc": 20.32847882676211,
+              "constant_radiation_mean_stream_Mpc": 20.328447886832976,
+              "rms_speed": 0.05084236445201281,
+              "rho_over_rest": 1.0013027849330514,
+              "pressure_over_energy": 0.0008650850768310887,
+              "reconstructed_maximum_occupation": 1.1982990855661318e-11,
+              "min_entropy_variable": 25.147532900349738,
+              "minimum_represented_q_over_Tgamma0": 0.5723149642704308,
+              "maximum_represented_q_over_Tgamma0": 91.57039428326893,
+              "cold_fraction_sampled_lt_point1": 0,
+              "count_a3_relative_error": 8.881784197001252e-16
+            },
+            {
+              "kind": "stable",
+              "mass": 0.02,
+              "degeneracy": 4,
+              "N": 3.1661602686301073e-18,
+              "normalized_mean": 2.8912640183367926,
+              "normalized_rms": 3.225437664017864,
+              "mean_stream_Mpc": 0.0002030484574076261,
+              "constant_radiation_mean_stream_Mpc": 0.00020203660731759007,
+              "rms_speed": 1.2954282549127226e-7,
+              "rho_over_rest": 1.0000000000000073,
+              "pressure_over_energy": 5.593781212087458e-15,
+              "reconstructed_maximum_occupation": 3.602154558825903e-8,
+              "min_entropy_variable": 17.13914855292886,
+              "minimum_represented_q_over_Tgamma0": 0.5723149642704308,
+              "maximum_represented_q_over_Tgamma0": 91.57039428326893,
+              "cold_fraction_sampled_lt_point1": 0,
+              "count_a3_relative_error": -2.886579864025407e-15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "name": "ordinary",
+      "kind": "scalar",
+      "relative_stream": -5.218048215738236e-15,
+      "relative_number": -9.992007221626409e-16,
+      "relative_mean": 1.1102230246251565e-15,
+      "relative_rms_speed": 2.220446049250313e-16
+    },
+    {
+      "name": "ordinary",
+      "kind": "stable",
+      "relative_stream": -6.5503158452884236e-15,
+      "relative_number": -2.220446049250313e-15,
+      "relative_mean": 8.881784197001252e-16,
+      "relative_rms_speed": 4.440892098500626e-16
+    },
+    {
+      "name": "wide",
+      "kind": "scalar",
+      "relative_stream": -6.772360450213455e-15,
+      "relative_number": 1.1102230246251565e-15,
+      "relative_mean": -2.220446049250313e-15,
+      "relative_rms_speed": -7.771561172376096e-16
+    },
+    {
+      "name": "wide",
+      "kind": "stable",
+      "relative_stream": -7.438494264988549e-15,
+      "relative_number": -1.6653345369377348e-15,
+      "relative_mean": -1.3322676295501878e-15,
+      "relative_rms_speed": -4.440892098500626e-16
+    }
+  ],
+  "late_budget": {
+    "scalar": 2.9911095927938046e-10,
+    "stable": 0.11970159101733516,
+    "scalar_fraction": 2.4988052037557566e-9,
+    "scalar_share_half_target": 4.985182654656341e-9,
+    "half_target_over_scalar": 200594455.46412703
+  },
+  "limits": "Source reconstructed entropy-variable occupations with stable kinetic energy; fixed background parameters and a posteriori EOS interpolation. Only represented shells; early exterior counts in inclusive budget, not spectrum. Small mismatch from source evaluation and interpolation. Occupation maximum is within represented cells only, not a global primordial cap. Zero cold count in retained support does not bound missing exterior PSD."
+}
