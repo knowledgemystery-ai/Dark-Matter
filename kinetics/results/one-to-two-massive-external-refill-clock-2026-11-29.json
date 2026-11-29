@@ -1,0 +1,271 @@
+{
+  "scope": "Prescribed vacuum width and separately clocked toy relaxation, not a physical rate or cosmology.",
+  "modes": [
+    "closed",
+    "co-scaled",
+    "fixed"
+  ],
+  "max_relative_count_change_on_halving_step": 2.9670738995069e-05,
+  "results": [
+    {
+      "steps": 8000,
+      "cases": {
+        "closed": {
+          "raw_sha256": "455464aa3d205f04daec57d79984410568935f311f0b5bb8bf63bddcd6460f70",
+          "clocks": [
+            {
+              "tGamma0": 0.01,
+              "tGamma_r": 0.006858999999999997,
+              "N": 0.005031386560690965,
+              "cold_N_q003": 0.004942763669625429,
+              "closed_energy_absolute_defect": 5.178316406833959e-16,
+              "total_scalar_rate_per_reference_clock": 0.002034981132793216,
+              "direct_cold_rate_per_reference_clock": -0.006486144138606754
+            },
+            {
+              "tGamma0": 0.02,
+              "tGamma_r": 0.013717999999999994,
+              "N": 0.005056156427010263,
+              "cold_N_q003": 0.004885040926064579,
+              "closed_energy_absolute_defect": 1.178544217570537e-15,
+              "total_scalar_rate_per_reference_clock": 0.0029962444369383916,
+              "direct_cold_rate_per_reference_clock": -0.005005576745543485
+            }
+          ]
+        },
+        "co-scaled": {
+          "raw_sha256": "573134e75e43cc17c5861ff657da650ae91d7f50f0672a9715c68ab219790c15",
+          "clocks": [
+            {
+              "tGamma0": 0.01,
+              "tGamma_r": 0.006858999999999997,
+              "N": 0.008708001711129442,
+              "cold_N_q003": 0.008618937819052399,
+              "generated_donor": 0.008708001711129657,
+              "parent_number_change": -0.0013262498842281074,
+              "total_energy_change": 0.03057331276619198,
+              "external_number": 0.007381751826901425,
+              "external_energy": 0.030573312766191213,
+              "budget_max_defect": 7.667477763817487e-16,
+              "total_scalar_rate_per_reference_clock": 0.19810865085855037,
+              "direct_cold_rate_per_reference_clock": 0.189508295513653,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma0": 0.02,
+              "tGamma_r": 0.013717999999999994,
+              "N": 0.009709870485026426,
+              "cold_N_q003": 0.00953732648657931,
+              "generated_donor": 0.009709870485026379,
+              "parent_number_change": -0.0003407249790720479,
+              "total_energy_change": 0.038724226804817304,
+              "external_number": 0.009369145505954413,
+              "external_energy": 0.038724226804816894,
+              "budget_max_defect": 4.0939474033052647e-16,
+              "total_scalar_rate_per_reference_clock": 0.05294993284482729,
+              "direct_cold_rate_per_reference_clock": 0.04483444758378856,
+              "limiter_fraction": 0.0
+            }
+          ]
+        },
+        "fixed": {
+          "raw_sha256": "8c562196fe385938f42fed14ac150b2966d478cd9f80115157c348167b443dc5",
+          "clocks": [
+            {
+              "tGamma0": 0.01,
+              "tGamma_r": 0.006858999999999997,
+              "N": 0.009311688472992734,
+              "cold_N_q003": 0.009222524408072306,
+              "generated_donor": 0.009311688472992793,
+              "parent_number_change": -0.0007236340797234158,
+              "total_energy_change": 0.03555138390030821,
+              "external_number": 0.008588054393269108,
+              "external_energy": 0.03555138390030721,
+              "budget_max_defect": 9.992007221626409e-16,
+              "total_scalar_rate_per_reference_clock": 0.16016498963742656,
+              "direct_cold_rate_per_reference_clock": 0.15155374036113456,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma0": 0.02,
+              "tGamma_r": 0.013717999999999994,
+              "N": 0.009953942560266448,
+              "cold_N_q003": 0.009781238067475053,
+              "generated_donor": 0.00995394256026674,
+              "parent_number_change": -0.00010241880582039958,
+              "total_energy_change": 0.04069731955410654,
+              "external_number": 0.009851523754446168,
+              "external_energy": 0.04069731955410624,
+              "budget_max_defect": 2.983724378680108e-16,
+              "total_scalar_rate_per_reference_clock": 0.024080328872937342,
+              "direct_cold_rate_per_reference_clock": 0.015963434101906128,
+              "limiter_fraction": 0.0
+            }
+          ]
+        }
+      },
+      "comparison": [
+        {
+          "tGamma0": 0.01,
+          "fixed_over_scaled": 1.0693255217315516,
+          "fixed_over_closed": 1.850720146558159,
+          "late_or_early_signed_cold_rates": [
+            -0.006486144138606754,
+            0.189508295513653,
+            0.15155374036113456
+          ],
+          "cold_number_by_mode": [
+            0.004942763669625429,
+            0.008618937819052399,
+            0.009222524408072306
+          ]
+        },
+        {
+          "tGamma0": 0.02,
+          "fixed_over_scaled": 1.0251364913277068,
+          "fixed_over_closed": 1.9686777305962972,
+          "late_or_early_signed_cold_rates": [
+            -0.005005576745543485,
+            0.04483444758378856,
+            0.015963434101906128
+          ],
+          "cold_number_by_mode": [
+            0.004885040926064579,
+            0.00953732648657931,
+            0.009781238067475053
+          ]
+        }
+      ]
+    },
+    {
+      "steps": 16000,
+      "cases": {
+        "closed": {
+          "raw_sha256": "3b04748344c79cc7fdb07dab26a0186a97a013fd2be64c8296d87dc2b40abba2",
+          "clocks": [
+            {
+              "tGamma0": 0.01,
+              "tGamma_r": 0.006858999999999997,
+              "N": 0.005031387137639903,
+              "cold_N_q003": 0.004942764280246036,
+              "closed_energy_absolute_defect": 1.4288610285227747e-15,
+              "total_scalar_rate_per_reference_clock": 0.0020348853773659455,
+              "direct_cold_rate_per_reference_clock": -0.006486237128149788
+            },
+            {
+              "tGamma0": 0.02,
+              "tGamma_r": 0.013717999999999994,
+              "N": 0.005056162343997329,
+              "cold_N_q003": 0.004885046899657342,
+              "closed_energy_absolute_defect": 8.167990092361387e-16,
+              "total_scalar_rate_per_reference_clock": 0.002997759076778617,
+              "direct_cold_rate_per_reference_clock": -0.0050040588104405285
+            }
+          ]
+        },
+        "co-scaled": {
+          "raw_sha256": "b59f2478b47a359c19dbbdf6792ca8cd987cdb22037a39c4c8dc4d27fdf8ed9f",
+          "clocks": [
+            {
+              "tGamma0": 0.01,
+              "tGamma_r": 0.006858999999999997,
+              "N": 0.008708260083975381,
+              "cold_N_q003": 0.008619196174947392,
+              "generated_donor": 0.008708260083975804,
+              "parent_number_change": -0.0013260907246786652,
+              "total_energy_change": 0.030575292730789363,
+              "external_number": 0.0073821693592970245,
+              "external_energy": 0.03057529273078948,
+              "budget_max_defect": 3.0878077872387166e-16,
+              "total_scalar_rate_per_reference_clock": 0.18606165972442837,
+              "direct_cold_rate_per_reference_clock": 0.17746131017077887,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma0": 0.02,
+              "tGamma_r": 0.013717999999999994,
+              "N": 0.009709955319829228,
+              "cold_N_q003": 0.00953741131137469,
+              "generated_donor": 0.009709955319830373,
+              "parent_number_change": -0.0003406667732576977,
+              "total_energy_change": 0.03872487552471813,
+              "external_number": 0.00936928854657181,
+              "external_energy": 0.03872487552471579,
+              "budget_max_defect": 2.338407245616736e-15,
+              "total_scalar_rate_per_reference_clock": 0.0485773199649102,
+              "direct_cold_rate_per_reference_clock": 0.04046183701969647,
+              "limiter_fraction": 0.0
+            }
+          ]
+        },
+        "fixed": {
+          "raw_sha256": "edacc2780247e0034ae51ccf2b50c31d5e136c19dc9c2886e2c45be81f1cb869",
+          "clocks": [
+            {
+              "tGamma0": 0.01,
+              "tGamma_r": 0.006858999999999997,
+              "N": 0.009311920882051301,
+              "cold_N_q003": 0.009222756787882178,
+              "generated_donor": 0.00931192088205122,
+              "parent_number_change": -0.0007234885649030363,
+              "total_energy_change": 0.035553143763810864,
+              "external_number": 0.008588432317148328,
+              "external_energy": 0.03555314376381195,
+              "budget_max_defect": 1.0824674490095276e-15,
+              "total_scalar_rate_per_reference_clock": 0.14881471597214999,
+              "direct_cold_rate_per_reference_clock": 0.14020347191618923,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma0": 0.02,
+              "tGamma_r": 0.013717999999999994,
+              "N": 0.00995398389955511,
+              "cold_N_q003": 0.009781279387263149,
+              "generated_donor": 0.009953983899555527,
+              "parent_number_change": -0.00010238609874987689,
+              "total_energy_change": 0.04069764721540825,
+              "external_number": 0.00985159780080563,
+              "external_energy": 0.040697647215408625,
+              "budget_max_defect": 3.972516759986888e-16,
+              "total_scalar_rate_per_reference_clock": 0.022062309204153967,
+              "direct_cold_rate_per_reference_clock": 0.013945415883593701,
+              "limiter_fraction": 0.0
+            }
+          ]
+        }
+      },
+      "comparison": [
+        {
+          "tGamma0": 0.01,
+          "fixed_over_scaled": 1.069320483340496,
+          "fixed_over_closed": 1.850766126181912,
+          "late_or_early_signed_cold_rates": [
+            -0.006486237128149788,
+            0.17746131017077887,
+            0.14020347191618923
+          ],
+          "cold_number_by_mode": [
+            0.004942764280246036,
+            0.008619196174947392,
+            0.009222756787882178
+          ]
+        },
+        {
+          "tGamma0": 0.02,
+          "fixed_over_scaled": 1.0251317922367302,
+          "fixed_over_closed": 1.9686836027669226,
+          "late_or_early_signed_cold_rates": [
+            -0.0050040588104405285,
+            0.04046183701969647,
+            0.013945415883593701
+          ],
+          "cold_number_by_mode": [
+            0.004885046899657342,
+            0.00953741131137469,
+            0.009781279387263149
+          ]
+        }
+      ]
+    }
+  ]
+}
