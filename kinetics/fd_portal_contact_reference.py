@@ -40,3 +40,44 @@ def elastic_rows_contact(T,D,flavor,n,cut):
             raise ArithmeticError('Visible-phase directed weights must stay positive')
         yield E*T,W
 
+
+
+class LinearTransferPortal(ContactPortal):
+    """First-order pair dependence at zero invariant mass."""
+    def geometry(self,T):
+        E,q,p,W,v=super().geometry(T)
+        rate=1+2*mediator**2*E**2/(mediator**4+(mediator*width)**2)
+        return E,q,p,W*rate[:,None],v
+
+
+def elastic_rows_linear_transfer(T,D,flavor,n,cut):
+    """Same retained elastic quadrature with a first-order t propagator."""
+    M,u0=mchi/T,flavor/T
+    r,w=roots_legendre(n)
+    z=(1+r)*np.sqrt(cut*max(1.,D/T))/2
+    dz=w*np.sqrt(cut*max(1.,D/T))*z
+    ss=np.sqrt(1-r*r)
+    phi=(np.arange(2*n)+.5)*np.pi/n
+    angle=r[:,None,None]*r[None,:,None]+ss[:,None,None]*ss[None,:,None]*np.cos(phi)
+    omega=w[:,None]*w[None,:]
+    g=gprod/mediator**2
+    pref=T**8*16/(256*np.pi**5)
+    for u,d_u in zip(M+u0+z*z,dz,strict=True):
+        s=u*u
+        p2=((u-M-u0)*(u+M+u0)*(u-M+u0)*(u+M-u0))/(4*s)
+        t=-2*p2*(1-angle)
+        t0=s-M*M-u0*u0
+        weight=1+2*t/(mediator/T)**2
+        if np.any(weight<=0):
+            raise ArithmeticError("Linear elastic transfer correction is not positive on this support")
+        spin=2*g*g*(t0*t0+(t0+t)**2+2*(M*M+u0*u0)*t)
+        am=(spin*weight).mean(axis=2)*omega
+        L=u+z*z
+        P=np.sqrt((L-u)*(L+u))
+        E=(L[:,None]*(s+M*M-u0*u0)/(2*u)+P[:,None]*np.sqrt(p2)*r)/u
+        v=expit(E-L[:,None])
+        W=pref*(d_u*dz*P*p2/u)[:,None,None]*am*v[:,:,None]*(1-v)[:,None,:]
+        if np.any(W<0):
+            raise ArithmeticError('Visible-phase directed weights must stay positive')
+        yield E*T,W
+
