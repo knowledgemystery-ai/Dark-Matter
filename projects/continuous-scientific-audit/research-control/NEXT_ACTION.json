@@ -1,13 +1,12 @@
 {
   "status": "pending",
-  "operation_id": "DM-AUDIT-ROUND-005-FRW-QMIN-AND-CLOSURE",
-  "action": "Refresh refs including correction PRs #4 and #27. Obtain independent review and run full target-module tests for D-002 if local pinned checkout/dependencies available. While blocked, select highest-impact independent PR #1 FRW qmin/zero-mode or closure/convergence claim; trace actual run logs and immutable summaries, or shift to main CLASS normalization/halo claim. Do not repeat completed D8 final-gap or BEST 2x2 historical checks unless input changes. Do not start GitHub Actions computations.",
+  "operation_id": "DM-AUDIT-ROUND-006-MAIN-CLASS-NORMALIZATION",
+  "action": "Refresh main and PR refs and independent correction review status for fork #4, #27, #28. While pending, pin and audit the main CLASS gauge-normalization/transfer claim and negative/recovery evidence; alternatively select an unreviewed PR #1 kinetic-closure claim if higher risk or main unavailable. Do not repeat qmin/D8/BEST log checks absent source changes. No GitHub Actions computation.",
   "source": {
-    "pr": 1,
-    "head": "90c141722376dab64e4cd10422d545474817787c",
-    "correction_pr": "https://github.com/IskanderAbdullin/Dark-Matter/pull/27",
-    "correction_head": "ff72bed8edbbb49def1f3a9170c97271ddc3a0a6"
+    "main": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+    "correction_pr": "https://github.com/IskanderAbdullin/Dark-Matter/pull/28",
+    "correction_head": "09f7b41418cde47ffe5364d63891ac9fbe4738dc"
   },
-  "expected_evidence": "Separate independent review/targeted test result or next pinned scientific claim, diagnostics and scoped repair. Preserve raw-vs-summary distinction and negative evidence.",
-  "stop_or_switch": "If method/independent review or raw data blocks a substantial experiment, choose independent authorized diagnostics."
+  "expected_evidence": "Pinned source and derivation, exact diagnostics and limits, reproducible scoped repair if needed; independent review separately pending.",
+  "stop_or_switch": "If method gate or raw data blocks experiment, choose independent authorized diagnostics."
 }

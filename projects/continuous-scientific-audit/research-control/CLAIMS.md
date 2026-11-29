@@ -1,6 +1,6 @@
 # Claim register
 
-Total inventory unknown; 5 mapped and reviewed bounded claims (including three nested D8 claims); receipt rows and 96 nodes are not distinct physical claims.
+Total inventory unknown; 6 mapped and reviewed bounded claims (including three nested D8 claims); receipt rows and 96 nodes are not distinct physical claims.
 
 | ID | Source and scope | Status | Evidence and next trigger |
 |---|---|---|---|
@@ -11,3 +11,4 @@ Total inventory unknown; 5 mapped and reviewed bounded claims (including three n
 
 | C-004 | PR #1 90c141722376dab64e4cd10422d545474817787c, historical vacuum and thermal detailed-balance BEST runs | SUPPORTED_WITH_SCOPE (actual job logs, limited diagnostic agreement) | [DM-AUDIT-004](../findings/DM-AUDIT-004/REPORT.md); 12 errors and 3 equilibrium ratios match, no full raw artifact or MC/grid convergence. D-002 gate defect does not invalidate real 2x2 series. |
 | C-005 | PR #1 pinned head, historical prescribed RD FRW exprb2 4/8/16/32 | SUPPORTED_WITH_SCOPE (logged n, N0, charges and pressure-work; soft f summary arithmetic only) | [DM-AUDIT-004](../findings/DM-AUDIT-004/REPORT.md); 16 printed fields match, pressure-work order ~2, total n not stable order; no raw histories or physical convergence. |
+| C-006 | PR #1 90c141722376dab64e4cd10422d545474817787c, historical 3-cutoff RD FRW qmin scan, tΓ=4e-5 | SUPPORTED_WITH_SCOPE (24 logged fields; finite early qmin scaling) | [DM-AUDIT-005](../findings/DM-AUDIT-005/REPORT.md); no raw histories, independent charge verification, simultaneous grid/time/MC convergence or physical BEC exclusion. Re-open on changed data or source. |
