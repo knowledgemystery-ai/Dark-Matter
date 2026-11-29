@@ -1,0 +1,151 @@
+{
+  "scope": "One fixed event chart, parent receiver only varied; signs are observations, not admission demands.",
+  "closed_anchor_sha256": "84e2754ec4e5c0510036429622f6abcd19342f61b707d3eddd1c496e8b4c36a6",
+  "held_anchor_sha256": "b02683955fc92c3a2dad01edd9ae6a02eef8b4560d3b85f5e0cb8a432c00a32f",
+  "alternatives": [
+    {
+      "shells": 144,
+      "time_refinement_max_N_change": 9.782591162355025e-06,
+      "cases": [
+        {
+          "parent_shells": 144,
+          "steps": 8000,
+          "raw_sha256": "1fdd04da8883d494225a612e1c206877c146512f0c483321f3c4cd2258ebcd9b",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.00503918116751066,
+              "cold_N_q003": 0.00491213891478795,
+              "total_slope": 0.0035323556102682357,
+              "projected_cold_slope": -0.008517286042728809,
+              "direct_cold_slope": -0.008517299996947324,
+              "energy_absolute_residual": 1.6114496889652052e-15,
+              "entropy_increase": 0.00047131929031296593,
+              "limiter_fraction": 0.0,
+              "closed_over_held": 0.5010184095288792,
+              "closed_relative_to_216": -0.00043044141073189657
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.005083765096129912,
+              "cold_N_q003": 0.004841140354779389,
+              "total_slope": 0.0049891933387375,
+              "projected_cold_slope": -0.006130131922139268,
+              "direct_cold_slope": -0.00613012184738585,
+              "energy_absolute_residual": 1.7310371885903564e-15,
+              "entropy_increase": 0.0007092539178641388,
+              "limiter_fraction": 0.0,
+              "closed_over_held": 0.5030810162309038,
+              "closed_relative_to_216": -0.00041385288566753164
+            }
+          ]
+        },
+        {
+          "parent_shells": 144,
+          "steps": 16000,
+          "raw_sha256": "818bb7315583eb1ae8e2316e2b76ebd0e0efc64a57ba2bd5d1ad70e288aad7dd",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.005039183008842686,
+              "cold_N_q003": 0.004912140839896645,
+              "total_slope": 0.003533460642579811,
+              "projected_cold_slope": -0.008516175658889116,
+              "direct_cold_slope": -0.00851618961465359,
+              "energy_absolute_residual": 3.6335951608679196e-15,
+              "entropy_increase": 0.00047131887010909423,
+              "limiter_fraction": 0.0,
+              "closed_over_held": 0.5010186403160314,
+              "closed_relative_to_216": -0.00043039570938607774
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.005083814829011929,
+              "cold_N_q003": 0.0048411903071056694,
+              "total_slope": 0.004995926786194507,
+              "projected_cold_slope": -0.006123372521228099,
+              "direct_cold_slope": -0.0061233624433922485,
+              "energy_absolute_residual": 6.311140846038121e-15,
+              "entropy_increase": 0.0007092530720367307,
+              "limiter_fraction": 0.0,
+              "closed_over_held": 0.5030846146219894,
+              "closed_relative_to_216": -0.000413642888586252
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shells": 300,
+      "time_refinement_max_N_change": 2.527705696420135e-05,
+      "cases": [
+        {
+          "parent_shells": 300,
+          "steps": 8000,
+          "raw_sha256": "cd9926aad26f932b4c08f7fdd9bdad347ec7ec99ceddfdb38b98a8a64d85b006",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.005008488618400446,
+              "cold_N_q003": 0.004881427956845217,
+              "total_slope": 0.004555624519105068,
+              "projected_cold_slope": -0.00749578243470605,
+              "direct_cold_slope": -0.007495796245799578,
+              "energy_absolute_residual": 4.9636701449332545e-16,
+              "entropy_increase": 0.00047058038672220803,
+              "limiter_fraction": 0.0,
+              "closed_over_held": 0.4979668160996271,
+              "closed_relative_to_216": -0.006518600725954893
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.0050617696807872346,
+              "cold_N_q003": 0.004819110538688757,
+              "total_slope": 0.0055571049695103715,
+              "projected_cold_slope": -0.0055636925994190225,
+              "direct_cold_slope": -0.005563682368375825,
+              "energy_absolute_residual": 9.953909722313746e-17,
+              "entropy_increase": 0.000708702382949955,
+              "limiter_fraction": 0.0,
+              "closed_over_held": 0.5009043861754674,
+              "closed_relative_to_216": -0.0047386617745172055
+            }
+          ]
+        },
+        {
+          "parent_shells": 300,
+          "steps": 16000,
+          "raw_sha256": "73b155810220ced359cb1a80a3f4bdec56967f81d0c5368fbbbc5c9a2a930afd",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.005008362021748325,
+              "cold_N_q003": 0.0048813013948819295,
+              "total_slope": 0.004553869835148952,
+              "projected_cold_slope": -0.007497536388477355,
+              "direct_cold_slope": -0.007497550200958377,
+              "energy_absolute_residual": 9.360304089522362e-16,
+              "entropy_increase": 0.0004705768579511549,
+              "limiter_fraction": 0.0,
+              "closed_over_held": 0.4979542767038908,
+              "closed_relative_to_216": -0.006544029967101239
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.0050617194041682155,
+              "cold_N_q003": 0.004819060383375966,
+              "total_slope": 0.005570787433784059,
+              "projected_cold_slope": -0.005549988348269342,
+              "direct_cold_slope": -0.005549978114132154,
+              "energy_absolute_residual": 4.817552299447801e-16,
+              "entropy_increase": 0.0007086996145111435,
+              "limiter_fraction": 0.0,
+              "closed_over_held": 0.5008980935416043,
+              "closed_relative_to_216": -0.004758074377773647
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
