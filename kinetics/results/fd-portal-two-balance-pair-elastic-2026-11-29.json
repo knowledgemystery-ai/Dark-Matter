@@ -1,0 +1,433 @@
+{
+  "scope": "Both channel balances restored at actual intermediate times; same fixed EOS, temperatures and Hubble.",
+  "preferred": "512-128-pre",
+  "note_for_512_128_without_suffix": "Exact replay of the earlier projected-mean prototype before explicit option label.",
+  "raw_sha256": {
+    "256-64-pre": "e378a14e3baa49fd9d5ed12580efe6cf6a220190baeaa9df22b4517854121df8",
+    "512-64-pre": "83fa9dff5db1fb6905eb7c7c0e3f0893803b1336f8784eac88db1d3f6275ea89",
+    "512-64-post": "1935ba94c4f767471364aafa7a7bb4786b4c7da57fb48fb25ed2202ff71219fe",
+    "512-128-pre": "66f841c42beb0e1cbdfb3aea171596e6b9ca4f4fac48e64f57239eda150031d4",
+    "512-128": "00dead773c2ac8bc16bb4ecb853464aa806b60d5d6b74fd222dbbcd99e45db11"
+  },
+  "mean_placement_relative_feedback_difference_512_64": [
+    -2.504641456502199e-05,
+    -1.80288363568204e-05,
+    -3.41294317959262e-05
+  ],
+  "cases": {
+    "256-64-pre": {
+      "scope": "Prescribed expansion, all finite pair and elastic Pauli factors; no bath feedback.",
+      "radial": 256,
+      "segments": 64,
+      "elastic_order": 28,
+      "cut": 42.0,
+      "mode": "mobility-log-amplitude",
+      "ssp_steps": 4,
+      "pair_mobility": "original-mean",
+      "core_linear": [
+        0.0006346272900668152,
+        2.030200970225829e-05,
+        9.893707929888065e-08
+      ],
+      "core_tangent": [
+        -1.7980441713540543e-08,
+        -1.531409228792115e-09,
+        -1.995272695076773e-11
+      ],
+      "core_finite_remainders": [
+        [
+          -1.798771052054878e-08,
+          -1.5315452764865125e-09,
+          -1.9950087233965882e-11
+        ],
+        [
+          -7.197990964581991e-08,
+          -6.126724987139562e-09,
+          -7.978979277500777e-11
+        ],
+        [
+          -2.881520871108005e-07,
+          -2.4511247283585823e-08,
+          -3.190747542572368e-10
+        ],
+        [
+          -1.1544664646200048e-06,
+          -9.807970839446596e-08,
+          -1.2756242005252379e-09
+        ]
+      ],
+      "physical_rate_feedback_over_same_linear": [
+        -2.8343739391753837e-05,
+        -7.543811174103376e-05,
+        -0.00020164419017968315
+      ],
+      "tangent_relative_to_direct_archive": [
+        -0.0012374266948621537,
+        -0.001135962800887902,
+        -0.0013834837964076252
+      ],
+      "linear_relative_to_direct_archive": [
+        0.0002291525651798576,
+        0.00016499404154979302,
+        6.282732274964786e-05
+      ],
+      "rate_doubling_ratios": [
+        [
+          4.001615967946092,
+          4.000355119239281,
+          3.9994708714437204
+        ],
+        [
+          4.003229352866162,
+          4.000709569147742,
+          3.9989420094994816
+        ],
+        [
+          4.006448387014766,
+          4.001416462398709,
+          3.9978850833708854
+        ]
+      ],
+      "max_ssp_relative_feedback_difference": 1.781453310423231e-07,
+      "midpoint_pair_equilibrium_per_gross": 1.5402533117345442e-16,
+      "minimum_pair_entropy_term_per_gross": 0.0,
+      "pair_entropy_ledger_error_per_gross": 1.2079338613157044e-15,
+      "max_pauli_forward_gate": 0.0013144993004833873,
+      "max_elastic_thermal_balance_per_activity": 3.7561419917281267e-16,
+      "max_elastic_number_defect_per_activity": 7.441061346045331e-17,
+      "entropy_ledger_disagreement_per_activity": 3.6817891260784285e-16,
+      "minimum_elastic_symmetrized_entropy_term_per_activity": -0.0
+    },
+    "512-64-pre": {
+      "scope": "Prescribed expansion, all finite pair and elastic Pauli factors; no bath feedback.",
+      "radial": 512,
+      "segments": 64,
+      "elastic_order": 28,
+      "cut": 42.0,
+      "mode": "mobility-log-amplitude",
+      "ssp_steps": 4,
+      "pair_mobility": "original-mean",
+      "core_linear": [
+        0.0006345239580181866,
+        2.0299382575101817e-05,
+        9.893028886503883e-08
+      ],
+      "core_tangent": [
+        -1.797815436921095e-08,
+        -1.5314349719854355e-09,
+        -1.9948669552990144e-11
+      ],
+      "core_finite_remainders": [
+        [
+          -1.7985422909716172e-08,
+          -1.5315709402230908e-09,
+          -1.9946029677023577e-11
+        ],
+        [
+          -7.197075813569785e-08,
+          -6.126827324183499e-09,
+          -7.977356190611492e-11
+        ],
+        [
+          -2.881154725245104e-07,
+          -2.451165408761156e-08,
+          -3.1900982560104273e-10
+        ],
+        [
+          -1.1543199377214287e-06,
+          -9.80813152425842e-08,
+          -1.2753644436356734e-09
+        ]
+      ],
+      "physical_rate_feedback_over_same_linear": [
+        -2.834474992227272e-05,
+        -7.544913913301173e-05,
+        -0.00020161701644512577
+      ],
+      "tangent_relative_to_direct_archive": [
+        -0.001364482189107119,
+        -0.0011191717632428322,
+        -0.001586553003113167
+      ],
+      "linear_relative_to_direct_archive": [
+        6.6292049960337e-05,
+        3.557037092138948e-05,
+        -5.8108512768217935e-06
+      ],
+      "rate_doubling_ratios": [
+        [
+          4.001616114170853,
+          4.000354905722523,
+          3.9994707316618734
+        ],
+        [
+          4.003229644757677,
+          4.000709142048188,
+          3.998941729297279
+        ],
+        [
+          4.006448968558011,
+          4.001415607939551,
+          3.9978845204305977
+        ]
+      ],
+      "max_ssp_relative_feedback_difference": 8.057608645861691e-07,
+      "midpoint_pair_equilibrium_per_gross": 1.671750706191208e-16,
+      "minimum_pair_entropy_term_per_gross": 0.0,
+      "pair_entropy_ledger_error_per_gross": 8.787552463397561e-16,
+      "max_pauli_forward_gate": 0.0014695397507170909,
+      "max_elastic_thermal_balance_per_activity": 4.55336093839226e-16,
+      "max_elastic_number_defect_per_activity": 1.2959702940539318e-16,
+      "entropy_ledger_disagreement_per_activity": 3.069354475725346e-16,
+      "minimum_elastic_symmetrized_entropy_term_per_activity": -0.0
+    },
+    "512-64-post": {
+      "scope": "Prescribed expansion, all finite pair and elastic Pauli factors; no bath feedback.",
+      "radial": 512,
+      "segments": 64,
+      "elastic_order": 28,
+      "cut": 42.0,
+      "mode": "mobility-log-amplitude",
+      "ssp_steps": 4,
+      "pair_mobility": "projected-mean",
+      "core_linear": [
+        0.0006345424881091674,
+        2.0300050572244704e-05,
+        9.893555950605471e-08
+      ],
+      "core_tangent": [
+        -1.7979129280989555e-08,
+        -1.5315129585061027e-09,
+        -1.9950413147762522e-11
+      ],
+      "core_finite_remainders": [
+        [
+          -1.7986398635307812e-08,
+          -1.5316489538808108e-09,
+          -1.994777313410261e-11
+        ],
+        [
+          -7.197466429229248e-08,
+          -6.127139487302586e-09,
+          -7.978053518333177e-11
+        ],
+        [
+          -2.8813112317002733e-07,
+          -2.4512903607211207e-08,
+          -3.1903771429687045e-10
+        ],
+        [
+          -1.1543827482452048e-06,
+          -9.808632024602286e-08,
+          -1.2754759630484195e-09
+        ]
+      ],
+      "physical_rate_feedback_over_same_linear": [
+        -2.834545987441177e-05,
+        -7.545049941771877e-05,
+        -0.0002016238977541926
+      ],
+      "tangent_relative_to_direct_archive": [
+        -0.0013103286031020955,
+        -0.0010683049345623363,
+        -0.0014992876111915576
+      ],
+      "linear_relative_to_direct_archive": [
+        9.54971243225522e-05,
+        6.84788055165253e-05,
+        4.7465151951531226e-05
+      ],
+      "rate_doubling_ratios": [
+        [
+          4.001616207427104,
+          4.000354958476592,
+          3.9994707502933937
+        ],
+        [
+          4.0032298309848775,
+          4.000709247440811,
+          3.9989417664814777
+        ],
+        [
+          4.006449339955542,
+          4.0014158182863255,
+          3.9978845944889314
+        ]
+      ],
+      "max_ssp_relative_feedback_difference": 8.057192106836197e-07,
+      "midpoint_pair_equilibrium_per_gross": 1.688607410336966e-16,
+      "minimum_pair_entropy_term_per_gross": 0.0,
+      "pair_entropy_ledger_error_per_gross": 7.277463183965274e-16,
+      "max_pauli_forward_gate": 0.0014695409373539582,
+      "max_elastic_thermal_balance_per_activity": 4.55336093839226e-16,
+      "max_elastic_number_defect_per_activity": 1.1094850021596875e-16,
+      "entropy_ledger_disagreement_per_activity": 2.4206945501665907e-16,
+      "minimum_elastic_symmetrized_entropy_term_per_activity": -0.0
+    },
+    "512-128-pre": {
+      "scope": "Prescribed expansion, all finite pair and elastic Pauli factors; no bath feedback.",
+      "radial": 512,
+      "segments": 128,
+      "elastic_order": 28,
+      "cut": 42.0,
+      "mode": "mobility-log-amplitude",
+      "ssp_steps": 4,
+      "pair_mobility": "original-mean",
+      "core_linear": [
+        0.0006345183446420743,
+        2.0299502039005142e-05,
+        9.893243943324929e-08
+      ],
+      "core_tangent": [
+        -1.797777459236669e-08,
+        -1.5314814321336796e-09,
+        -1.9949035284507358e-11
+      ],
+      "core_finite_remainders": [
+        [
+          -1.7985043375997114e-08,
+          -1.5316174022485498e-09,
+          -1.9946395358030322e-11
+        ],
+        [
+          -7.196924097296687e-08,
+          -6.127013179759936e-09,
+          -7.977502442765954e-11
+        ],
+        [
+          -2.881094116451207e-07,
+          -2.4512397569368915e-08,
+          -3.1901567406287e-10
+        ],
+        [
+          -1.1542957562939649e-06,
+          -9.808428963954808e-08,
+          -1.2753878244128662e-09
+        ]
+      ],
+      "physical_rate_feedback_over_same_linear": [
+        -2.8344402534401595e-05,
+        -7.545098393574254e-05,
+        -0.0002016163300156806
+      ],
+      "tangent_relative_to_direct_archive": [
+        -0.0013855777163639393,
+        -0.0010888680597183065,
+        -0.0015682484608574576
+      ],
+      "linear_relative_to_direct_archive": [
+        5.744486907199864e-05,
+        4.145568059810145e-05,
+        1.5927240651247843e-05
+      ],
+      "rate_doubling_ratios": [
+        [
+          4.001616202328274,
+          4.000354899836564,
+          3.999470731213723
+        ],
+        [
+          4.00322982082499,
+          4.000709130240412,
+          3.9989417283369844
+        ],
+        [
+          4.006449319731945,
+          4.0014155841742625,
+          3.997884518243198
+        ]
+      ],
+      "max_ssp_relative_feedback_difference": 1.18758447076317e-07,
+      "midpoint_pair_equilibrium_per_gross": 1.7552942902566943e-16,
+      "minimum_pair_entropy_term_per_gross": 0.0,
+      "pair_entropy_ledger_error_per_gross": 9.951649469296706e-16,
+      "max_pauli_forward_gate": 0.0007446693490133707,
+      "max_elastic_thermal_balance_per_activity": 4.604839488959077e-16,
+      "max_elastic_number_defect_per_activity": 1.0742779869312456e-16,
+      "entropy_ledger_disagreement_per_activity": 2.7047129459603665e-16,
+      "minimum_elastic_symmetrized_entropy_term_per_activity": -0.0
+    },
+    "512-128": {
+      "scope": "Prescribed expansion, all finite pair and elastic Pauli factors; no bath feedback.",
+      "radial": 512,
+      "segments": 128,
+      "elastic_order": 28,
+      "cut": 42.0,
+      "mode": "mobility-log-amplitude",
+      "ssp_steps": 4,
+      "core_linear": [
+        0.0006345368920656296,
+        2.03001707573895e-05,
+        9.893771430781493e-08
+      ],
+      "core_tangent": [
+        -1.7978750386835237e-08,
+        -1.5315595001371977e-09,
+        -1.995078009326924e-11
+      ],
+      "core_finite_remainders": [
+        [
+          -1.7986019985246866e-08,
+          -1.5316954974234195e-09,
+          -1.9948140028730663e-11
+        ],
+        [
+          -7.19731506681599e-08,
+          -6.127325669094807e-09,
+          -7.978200255792297e-11
+        ],
+        [
+          -2.8812507647615216e-07,
+          -2.451364839497069e-08,
+          -3.1904358215931874e-10
+        ],
+        [
+          -1.1543586238082584e-06,
+          -9.808929987608599e-08,
+          -1.2754994213361747e-09
+        ]
+      ],
+      "physical_rate_feedback_over_same_linear": [
+        -2.8345113121313342e-05,
+        -7.54523454865947e-05,
+        -0.00020162321485079016
+      ],
+      "tangent_relative_to_direct_archive": [
+        -0.0013313750994343732,
+        -0.0010379480837223731,
+        -0.0014809223098241064
+      ],
+      "linear_relative_to_direct_archive": [
+        8.667726111610818e-05,
+        7.439964667410592e-05,
+        6.924603689295594e-05
+      ],
+      "rate_doubling_ratios": [
+        [
+          4.001616295722805,
+          4.000354952666535,
+          3.999470749805021
+        ],
+        [
+          4.003230007320152,
+          4.000709235778568,
+          3.9989417654399957
+        ],
+        [
+          4.006449691663001,
+          4.001415794811284,
+          3.9978845921408843
+        ]
+      ],
+      "max_ssp_relative_feedback_difference": 1.1876023187085138e-07,
+      "midpoint_pair_equilibrium_per_gross": 1.7001654684037998e-16,
+      "minimum_pair_entropy_term_per_gross": 0.0,
+      "pair_entropy_ledger_error_per_gross": 7.132480473123659e-16,
+      "max_pauli_forward_gate": 0.0007446717586817327,
+      "max_elastic_thermal_balance_per_activity": 4.604839488959077e-16,
+      "max_elastic_number_defect_per_activity": 1.016806889547512e-16,
+      "entropy_ledger_disagreement_per_activity": 2.6079949802644574e-16,
+      "minimum_elastic_symmetrized_entropy_term_per_activity": -0.0
+    }
+  }
+}
