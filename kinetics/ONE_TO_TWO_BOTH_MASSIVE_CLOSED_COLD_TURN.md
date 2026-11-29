@@ -1,0 +1,7 @@
+# Resolve a local cold-rate reversal without treating it as a resolved spectrum
+
+In the G240 closed-parent .05 scalar case, replay each exact .015 snapshot at its prescribed timestep, sampling the cold derivative every .00005 in tΓ. Reproduce the original .02 states bit for bit. At both time resolutions, both the shell-projected rate and the independent direct event cut turn from positive to negative between sampled .01960 and .01965. Bulk scalar production remains positive. The cut is fixed at q/T=.003, not a cosmological velocity or a threshold that changes with expansion.
+
+The sampled maximum of the piecewise-volume cold count is around .01965, only 2.66×10⁻¹² above its .02 count. The cold total **increases** when comparing .01 with .02 under that same reconstruction. The support-only .01 and .02 cold intervals nevertheless overlap, so even this finite-window increase cannot be certified from nonnegative shell support alone. The rate witnesses certify a reversal for these discrete definitions and these runs; they do not give a unique continuum turnover time, a global maximum, or a stable within-shell reconstruction.
+
+Reproduce both exact runs with `python -W error kinetics/one_to_two_both_massive_closed_cold_turn.py kinetics/results/both-massive-closed-2026-11-29 kinetics/results/both-massive-closed-2026-11-29`. The receipt retains the full sequence of local samples and support-only bounds, and pins both earlier and terminal raw states.

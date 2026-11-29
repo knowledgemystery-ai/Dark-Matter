@@ -1,0 +1,1690 @@
+{
+  "early_fine_sha256": "a2fa194816faeeb50cd2f7c46d9910ca8b06f826f95e804f5857b32abf8822c7",
+  "cold_q003_support_intervals_early_late": [
+    [
+      2.1841566193440255e-08,
+      2.6137463782540643e-08
+    ],
+    [
+      2.5868140144627582e-08,
+      3.1125502474714934e-08
+    ]
+  ],
+  "support_only_difference_interval": [
+    -2.6932363791306027e-10,
+    9.28393628127468e-09
+  ],
+  "scope": "First sampled local sign transition on a finite closed numerical chart, not a continuum time or global maximum.",
+  "cases": [
+    {
+      "steps": 8000,
+      "initial_raw_sha256": "09627635c55326b49b25b25f10b6697458ae70eb319d803d59cd8db64219b27e",
+      "target_raw_sha256": "d0f981152237d994549df06df186d3f199e7ccf71a5875af60346e272ed357fe",
+      "exact_endpoint_bitwise": true,
+      "brackets": {
+        "projected_derivative": [
+          0.019600000000000003,
+          0.01965
+        ],
+        "direct_event_derivative": [
+          0.019600000000000003,
+          0.01965
+        ]
+      },
+      "sampled_maximum": {
+        "step": 7860,
+        "tGamma": 0.01965,
+        "projected_cold_N": 2.7807690905434877e-08,
+        "projected_derivative": -9.679555015790976e-13,
+        "direct_event_derivative": -9.938059629953034e-10,
+        "total_scalar_derivative": 0.012081557160640546
+      },
+      "endpoint_minus_sampled_maximum": -2.660743299086269e-12,
+      "samples": [
+        {
+          "step": 6000,
+          "tGamma": 0.015000000000000001,
+          "projected_cold_N": 2.709666028713611e-08,
+          "projected_derivative": 3.6141684370072966e-07,
+          "direct_event_derivative": 3.5785889825191673e-07,
+          "total_scalar_derivative": 0.012444284247658938
+        },
+        {
+          "step": 6020,
+          "tGamma": 0.015050000000000001,
+          "projected_cold_N": 2.7114586057814514e-08,
+          "projected_derivative": 3.556218664232513e-07,
+          "direct_event_derivative": 3.5210137161788976e-07,
+          "total_scalar_derivative": 0.012440274706954106
+        },
+        {
+          "step": 6040,
+          "tGamma": 0.0151,
+          "projected_cold_N": 2.7132223254026795e-08,
+          "projected_derivative": 3.4987384013378695e-07,
+          "direct_event_derivative": 3.463905637027402e-07,
+          "total_scalar_derivative": 0.01243626743667465
+        },
+        {
+          "step": 6060,
+          "tGamma": 0.015150000000000002,
+          "projected_cold_N": 2.7149574219605608e-08,
+          "projected_derivative": 3.44172615818344e-07,
+          "direct_event_derivative": 3.40726325880027e-07,
+          "total_scalar_derivative": 0.012432262441549154
+        },
+        {
+          "step": 6080,
+          "tGamma": 0.015200000000000002,
+          "projected_cold_N": 2.7166641290881685e-08,
+          "projected_derivative": 3.3851804242255767e-07,
+          "direct_event_derivative": 3.3510850749452343e-07,
+          "total_scalar_derivative": 0.012428259726241161
+        },
+        {
+          "step": 6100,
+          "tGamma": 0.015250000000000001,
+          "projected_cold_N": 2.718342679658294e-08,
+          "projected_derivative": 3.3290996689451684e-07,
+          "direct_event_derivative": 3.295369559048705e-07,
+          "total_scalar_derivative": 0.01242425929534961
+        },
+        {
+          "step": 6120,
+          "tGamma": 0.015300000000000001,
+          "projected_cold_N": 2.719993305773564e-08,
+          "projected_derivative": 3.273482342268149e-07,
+          "direct_event_derivative": 3.240115165254533e-07,
+          "total_scalar_derivative": 0.012420261153409363
+        },
+        {
+          "step": 6140,
+          "tGamma": 0.01535,
+          "projected_cold_N": 2.7216162387567637e-08,
+          "projected_derivative": 3.218326874988947e-07,
+          "direct_event_derivative": 3.185320328685739e-07,
+          "total_scalar_derivative": 0.012416265304891635
+        },
+        {
+          "step": 6160,
+          "tGamma": 0.0154,
+          "projected_cold_N": 2.7232117091413843e-08,
+          "projected_derivative": 3.1636316791863535e-07,
+          "direct_event_derivative": 3.130983465858609e-07,
+          "total_scalar_derivative": 0.01241227175420451
+        },
+        {
+          "step": 6180,
+          "tGamma": 0.015450000000000002,
+          "projected_cold_N": 2.7247799466623607e-08,
+          "projected_derivative": 3.1093951486372367e-07,
+          "direct_event_derivative": 3.077102975094749e-07,
+          "total_scalar_derivative": 0.012408280505693384
+        },
+        {
+          "step": 6200,
+          "tGamma": 0.015500000000000002,
+          "projected_cold_N": 2.7263211802470268e-08,
+          "projected_derivative": 3.0556156592259025e-07,
+          "direct_event_derivative": 3.023677236928722e-07,
+          "total_scalar_derivative": 0.012404291563641454
+        },
+        {
+          "step": 6220,
+          "tGamma": 0.015550000000000001,
+          "projected_cold_N": 2.7278356380062693e-08,
+          "projected_derivative": 3.0022915693531145e-07,
+          "direct_event_derivative": 2.970704614515355e-07,
+          "total_scalar_derivative": 0.012400304932270196
+        },
+        {
+          "step": 6240,
+          "tGamma": 0.015600000000000001,
+          "projected_cold_N": 2.729323547225891e-08,
+          "projected_derivative": 2.949421220335313e-07,
+          "direct_event_derivative": 2.918183454027337e-07,
+          "total_scalar_derivative": 0.012396320615739798
+        },
+        {
+          "step": 6260,
+          "tGamma": 0.01565,
+          "projected_cold_N": 2.730785134358162e-08,
+          "projected_derivative": 2.8970029368080666e-07,
+          "direct_event_derivative": 2.866112085056922e-07,
+          "total_scalar_derivative": 0.012392338618149663
+        },
+        {
+          "step": 6280,
+          "tGamma": 0.015700000000000002,
+          "projected_cold_N": 2.732220625013586e-08,
+          "projected_derivative": 2.845035027120507e-07,
+          "direct_event_derivative": 2.814488821008777e-07,
+          "total_scalar_derivative": 0.01238835894353886
+        },
+        {
+          "step": 6300,
+          "tGamma": 0.01575,
+          "projected_cold_N": 2.7336302439528484e-08,
+          "projected_derivative": 2.793515783727498e-07,
+          "direct_event_derivative": 2.763311959490433e-07,
+          "total_scalar_derivative": 0.012384381595886593
+        },
+        {
+          "step": 6320,
+          "tGamma": 0.0158,
+          "projected_cold_N": 2.7350142150789714e-08,
+          "projected_derivative": 2.742443483580875e-07,
+          "direct_event_derivative": 2.7125797827019396e-07,
+          "total_scalar_derivative": 0.012380406579112668
+        },
+        {
+          "step": 6340,
+          "tGamma": 0.015850000000000003,
+          "projected_cold_N": 2.736372761429657e-08,
+          "projected_derivative": 2.691816388512084e-07,
+          "direct_event_derivative": 2.662290557816837e-07,
+          "total_scalar_derivative": 0.01237643389707795
+        },
+        {
+          "step": 6360,
+          "tGamma": 0.0159,
+          "projected_cold_N": 2.737706105169823e-08,
+          "projected_derivative": 2.641632745617068e-07,
+          "direct_event_derivative": 2.61244253736547e-07,
+          "total_scalar_derivative": 0.012372463553584814
+        },
+        {
+          "step": 6380,
+          "tGamma": 0.015950000000000002,
+          "projected_cold_N": 2.739014467584329e-08,
+          "projected_derivative": 2.59189078763228e-07,
+          "direct_event_derivative": 2.563033959609347e-07,
+          "total_scalar_derivative": 0.012368495552377616
+        },
+        {
+          "step": 6400,
+          "tGamma": 0.016,
+          "projected_cold_N": 2.7402980690708925e-08,
+          "projected_derivative": 2.5425887333112724e-07,
+          "direct_event_derivative": 2.514063048916173e-07,
+          "total_scalar_derivative": 0.012364529897143147
+        },
+        {
+          "step": 6420,
+          "tGamma": 0.016050000000000002,
+          "projected_cold_N": 2.7415571291331884e-08,
+          "projected_derivative": 2.4937247877960045e-07,
+          "direct_event_derivative": 2.4655280161295263e-07,
+          "total_scalar_derivative": 0.012360566591511083
+        },
+        {
+          "step": 6440,
+          "tGamma": 0.0161,
+          "projected_cold_N": 2.7427918663741376e-08,
+          "projected_derivative": 2.445297142983263e-07,
+          "direct_event_derivative": 2.417427058933781e-07,
+          "total_scalar_derivative": 0.012356605639054444
+        },
+        {
+          "step": 6460,
+          "tGamma": 0.01615,
+          "projected_cold_N": 2.7440024984893727e-08,
+          "projected_derivative": 2.3973039778910495e-07,
+          "direct_event_derivative": 2.3697583622188717e-07,
+          "total_scalar_derivative": 0.012352647043290066
+        },
+        {
+          "step": 6480,
+          "tGamma": 0.016200000000000003,
+          "projected_cold_N": 2.7451892422608916e-08,
+          "projected_derivative": 2.3497434590167756e-07,
+          "direct_event_derivative": 2.3225200984369417e-07,
+          "total_scalar_derivative": 0.012348690807678999
+        },
+        {
+          "step": 6500,
+          "tGamma": 0.01625,
+          "projected_cold_N": 2.746352313550884e-08,
+          "projected_derivative": 2.3026137406949858e-07,
+          "direct_event_derivative": 2.2757104279585692e-07,
+          "total_scalar_derivative": 0.012344736935626982
+        },
+        {
+          "step": 6520,
+          "tGamma": 0.016300000000000002,
+          "projected_cold_N": 2.7474919272957416e-08,
+          "projected_derivative": 2.2559129654514849e-07,
+          "direct_event_derivative": 2.2293274994253432e-07,
+          "total_scalar_derivative": 0.012340785430484913
+        },
+        {
+          "step": 6540,
+          "tGamma": 0.01635,
+          "projected_cold_N": 2.7486082975002392e-08,
+          "projected_derivative": 2.209639264352908e-07,
+          "direct_event_derivative": 2.183369450097909e-07,
+          "total_scalar_derivative": 0.012336836295549257
+        },
+        {
+          "step": 6560,
+          "tGamma": 0.0164,
+          "projected_cold_N": 2.7497016372318907e-08,
+          "projected_derivative": 2.1637907573526808e-07,
+          "direct_event_derivative": 2.137834406200447e-07,
+          "total_scalar_derivative": 0.012332889534062516
+        },
+        {
+          "step": 6580,
+          "tGamma": 0.016450000000000003,
+          "projected_cold_N": 2.750772158615482e-08,
+          "projected_derivative": 2.1183655536332144e-07,
+          "direct_event_derivative": 2.092720483261364e-07,
+          "total_scalar_derivative": 0.012328945149213644
+        },
+        {
+          "step": 6600,
+          "tGamma": 0.0165,
+          "projected_cold_N": 2.751820072827767e-08,
+          "projected_derivative": 2.073361751945297e-07,
+          "direct_event_derivative": 2.0480257864512066e-07,
+          "total_scalar_derivative": 0.012325003144138503
+        },
+        {
+          "step": 6620,
+          "tGamma": 0.016550000000000002,
+          "projected_cold_N": 2.7528455900923373e-08,
+          "projected_derivative": 2.0287774409439623e-07,
+          "direct_event_derivative": 2.0037484109170672e-07,
+          "total_scalar_derivative": 0.012321063521920292
+        },
+        {
+          "step": 6640,
+          "tGamma": 0.0166,
+          "projected_cold_N": 2.753848919674657e-08,
+          "projected_derivative": 1.9846106995197165e-07,
+          "direct_event_derivative": 1.9598864421123467e-07,
+          "total_scalar_derivative": 0.01231712628558999
+        },
+        {
+          "step": 6660,
+          "tGamma": 0.01665,
+          "projected_cold_N": 2.7548302698772634e-08,
+          "projected_derivative": 1.940859597125795e-07,
+          "direct_event_derivative": 1.9164379561225827e-07,
+          "total_scalar_derivative": 0.012313191438126776
+        },
+        {
+          "step": 6680,
+          "tGamma": 0.016700000000000003,
+          "projected_cold_N": 2.755789848035127e-08,
+          "projected_derivative": 1.8975221941050996e-07,
+          "direct_event_derivative": 1.873401019990936e-07,
+          "total_scalar_derivative": 0.012309258982458462
+        },
+        {
+          "step": 6700,
+          "tGamma": 0.01675,
+          "projected_cold_N": 2.7567278605111815e-08,
+          "projected_derivative": 1.854596542009244e-07,
+          "direct_event_derivative": 1.8307736920358133e-07,
+          "total_scalar_derivative": 0.012305328921461946
+        },
+        {
+          "step": 6720,
+          "tGamma": 0.016800000000000002,
+          "projected_cold_N": 2.7576445126920037e-08,
+          "projected_derivative": 1.812080683917303e-07,
+          "direct_event_derivative": 1.7885540221682503e-07,
+          "total_scalar_derivative": 0.012301401257963586
+        },
+        {
+          "step": 6740,
+          "tGamma": 0.01685,
+          "projected_cold_N": 2.758540008983657e-08,
+          "projected_derivative": 1.7699726547482678e-07,
+          "direct_event_derivative": 1.7467400522029062e-07,
+          "total_scalar_derivative": 0.012297475994739697
+        },
+        {
+          "step": 6760,
+          "tGamma": 0.016900000000000002,
+          "projected_cold_N": 2.7594145528076886e-08,
+          "projected_derivative": 1.7282704815732015e-07,
+          "direct_event_derivative": 1.7053298161688962e-07,
+          "total_scalar_derivative": 0.012293553134516896
+        },
+        {
+          "step": 6780,
+          "tGamma": 0.01695,
+          "projected_cold_N": 2.7602683465972846e-08,
+          "projected_derivative": 1.686972183920082e-07,
+          "direct_event_derivative": 1.6643213406132127e-07,
+          "total_scalar_derivative": 0.012289632679972582
+        },
+        {
+          "step": 6800,
+          "tGamma": 0.017,
+          "projected_cold_N": 2.761101591793571e-08,
+          "projected_derivative": 1.6460757740775225e-07,
+          "direct_event_derivative": 1.623712644903128e-07,
+          "total_scalar_derivative": 0.012285714633735324
+        },
+        {
+          "step": 6820,
+          "tGamma": 0.017050000000000003,
+          "projected_cold_N": 2.761914488842072e-08,
+          "projected_derivative": 1.6055792573951473e-07,
+          "direct_event_derivative": 1.5835017415251795e-07,
+          "total_scalar_derivative": 0.01228179899838528
+        },
+        {
+          "step": 6840,
+          "tGamma": 0.0171,
+          "projected_cold_N": 2.762707237189313e-08,
+          "projected_derivative": 1.56548063257952e-07,
+          "direct_event_derivative": 1.543686636379795e-07,
+          "total_scalar_derivative": 0.012277885776454632
+        },
+        {
+          "step": 6860,
+          "tGamma": 0.017150000000000002,
+          "projected_cold_N": 2.763480035279573e-08,
+          "projected_derivative": 1.525777891986362e-07,
+          "direct_event_derivative": 1.5042653290721707e-07,
+          "total_scalar_derivative": 0.012273974970427969
+        },
+        {
+          "step": 6880,
+          "tGamma": 0.0172,
+          "projected_cold_N": 2.7642330805517814e-08,
+          "projected_derivative": 1.486469021908393e-07,
+          "direct_event_derivative": 1.4652358131988184e-07,
+          "total_scalar_derivative": 0.012270066582742701
+        },
+        {
+          "step": 6900,
+          "tGamma": 0.01725,
+          "projected_cold_N": 2.7649665694365577e-08,
+          "projected_derivative": 1.4475520028634445e-07,
+          "direct_event_derivative": 1.4265960766343605e-07,
+          "total_scalar_derivative": 0.01226616061578948
+        },
+        {
+          "step": 6920,
+          "tGamma": 0.017300000000000003,
+          "projected_cold_N": 2.7656806973533948e-08,
+          "projected_derivative": 1.4090248098743096e-07,
+          "direct_event_derivative": 1.388344101810067e-07,
+          "total_scalar_derivative": 0.012262257071912613
+        },
+        {
+          "step": 6940,
+          "tGamma": 0.01735,
+          "projected_cold_N": 2.766375658707982e-08,
+          "projected_derivative": 1.3708854127472902e-07,
+          "direct_event_derivative": 1.3504778659912075e-07,
+          "total_scalar_derivative": 0.01225835595341043
+        },
+        {
+          "step": 6960,
+          "tGamma": 0.017400000000000002,
+          "projected_cold_N": 2.7670516468896662e-08,
+          "projected_derivative": 1.333131776350523e-07,
+          "direct_event_derivative": 1.3129953415540164e-07,
+          "total_scalar_derivative": 0.012254457262535722
+        },
+        {
+          "step": 6980,
+          "tGamma": 0.01745,
+          "projected_cold_N": 2.767708854269048e-08,
+          "projected_derivative": 1.2957618608800255e-07,
+          "direct_event_derivative": 1.27589449625056e-07,
+          "total_scalar_derivative": 0.012250561001496126
+        },
+        {
+          "step": 7000,
+          "tGamma": 0.0175,
+          "projected_cold_N": 2.768347472195716e-08,
+          "projected_derivative": 1.2587736221331794e-07,
+          "direct_event_derivative": 1.2391732934809532e-07,
+          "total_scalar_derivative": 0.012246667172454503
+        },
+        {
+          "step": 7020,
+          "tGamma": 0.017550000000000003,
+          "projected_cold_N": 2.768967690996111e-08,
+          "projected_derivative": 1.2221650117691877e-07,
+          "direct_event_derivative": 1.2028296925525694e-07,
+          "total_scalar_derivative": 0.012242775777529342
+        },
+        {
+          "step": 7040,
+          "tGamma": 0.0176,
+          "projected_cold_N": 2.7695696999715256e-08,
+          "projected_derivative": 1.1859339775742125e-07,
+          "direct_event_derivative": 1.166861648943984e-07,
+          "total_scalar_derivative": 0.0122388868187952
+        },
+        {
+          "step": 7060,
+          "tGamma": 0.017650000000000002,
+          "projected_cold_N": 2.7701536873962292e-08,
+          "projected_derivative": 1.1500784637161161e-07,
+          "direct_event_derivative": 1.1312671145585418e-07,
+          "total_scalar_derivative": 0.012235000298282997
+        },
+        {
+          "step": 7080,
+          "tGamma": 0.0177,
+          "projected_cold_N": 2.7707198405157244e-08,
+          "projected_derivative": 1.1145964109991768e-07,
+          "direct_event_derivative": 1.0960440379778054e-07,
+          "total_scalar_derivative": 0.0122311162179805
+        },
+        {
+          "step": 7100,
+          "tGamma": 0.017750000000000002,
+          "projected_cold_N": 2.7712683455451276e-08,
+          "projected_derivative": 1.0794857571164598e-07,
+          "direct_event_derivative": 1.0611903647128252e-07,
+          "total_scalar_derivative": 0.012227234579832632
+        },
+        {
+          "step": 7120,
+          "tGamma": 0.0178,
+          "projected_cold_N": 2.771799387667675e-08,
+          "projected_derivative": 1.0447444368986342e-07,
+          "direct_event_derivative": 1.0267040374517169e-07,
+          "total_scalar_derivative": 0.012223355385741904
+        },
+        {
+          "step": 7140,
+          "tGamma": 0.01785,
+          "projected_cold_N": 2.7723131510333527e-08,
+          "projected_derivative": 1.0103703825539246e-07,
+          "direct_event_derivative": 9.925829962985254e-08,
+          "total_scalar_derivative": 0.012219478637568771
+        },
+        {
+          "step": 7160,
+          "tGamma": 0.017900000000000003,
+          "projected_cold_N": 2.7728098187576482e-08,
+          "projected_derivative": 9.763615239142096e-08,
+          "direct_event_derivative": 9.588251790181373e-08,
+          "total_scalar_derivative": 0.012215604337132022
+        },
+        {
+          "step": 7180,
+          "tGamma": 0.01795,
+          "projected_cold_N": 2.7732895729204183e-08,
+          "projected_derivative": 9.427157886687625e-08,
+          "direct_event_derivative": 9.254285212688833e-08,
+          "total_scalar_derivative": 0.012211732486209145
+        },
+        {
+          "step": 7200,
+          "tGamma": 0.018000000000000002,
+          "projected_cold_N": 2.7737525945648782e-08,
+          "projected_derivative": 9.094311026017136e-08,
+          "direct_event_derivative": 8.923909568389325e-08,
+          "total_scalar_derivative": 0.012207863086536697
+        },
+        {
+          "step": 7220,
+          "tGamma": 0.01805,
+          "projected_cold_N": 2.7741990636967077e-08,
+          "projected_derivative": 8.76505389820492e-08,
+          "direct_event_derivative": 8.597104178735535e-08,
+          "total_scalar_derivative": 0.01220399613981071
+        },
+        {
+          "step": 7240,
+          "tGamma": 0.0181,
+          "projected_cold_N": 2.7746291592832675e-08,
+          "projected_derivative": 8.439365729855612e-08,
+          "direct_event_derivative": 8.273848351038091e-08,
+          "total_scalar_derivative": 0.012200131647687018
+        },
+        {
+          "step": 7260,
+          "tGamma": 0.018150000000000003,
+          "projected_cold_N": 2.7750430592529337e-08,
+          "projected_derivative": 8.11722573533883e-08,
+          "direct_event_derivative": 7.954121380688983e-08,
+          "total_scalar_derivative": 0.01219626961178165
+        },
+        {
+          "step": 7280,
+          "tGamma": 0.0182,
+          "projected_cold_N": 2.775440940494542e-08,
+          "projected_derivative": 7.798613119001037e-08,
+          "direct_event_derivative": 7.637902553363176e-08,
+          "total_scalar_derivative": 0.012192410033671167
+        },
+        {
+          "step": 7300,
+          "tGamma": 0.018250000000000002,
+          "projected_cold_N": 2.775822978856941e-08,
+          "projected_derivative": 7.483507077368493e-08,
+          "direct_event_derivative": 7.325171147210323e-08,
+          "total_scalar_derivative": 0.012188552914893062
+        },
+        {
+          "step": 7320,
+          "tGamma": 0.0183,
+          "projected_cold_N": 2.7761893491486523e-08,
+          "projected_derivative": 7.17188680126136e-08,
+          "direct_event_derivative": 7.015906434958731e-08,
+          "total_scalar_derivative": 0.012184698256946083
+        },
+        {
+          "step": 7340,
+          "tGamma": 0.01835,
+          "projected_cold_N": 2.776540225137643e-08,
+          "projected_derivative": 6.863731477943311e-08,
+          "direct_event_derivative": 6.710087686054752e-08,
+          "total_scalar_derivative": 0.01218084606129062
+        },
+        {
+          "step": 7360,
+          "tGamma": 0.018400000000000003,
+          "projected_cold_N": 2.776875779551196e-08,
+          "projected_derivative": 6.559020293180959e-08,
+          "direct_event_derivative": 6.407694168711687e-08,
+          "total_scalar_derivative": 0.012176996329349044
+        },
+        {
+          "step": 7380,
+          "tGamma": 0.01845,
+          "projected_cold_N": 2.777196184075888e-08,
+          "projected_derivative": 6.25773243332014e-08,
+          "direct_event_derivative": 6.108705151975768e-08,
+          "total_scalar_derivative": 0.012173149062506047
+        },
+        {
+          "step": 7400,
+          "tGamma": 0.018500000000000003,
+          "projected_cold_N": 2.777501609357672e-08,
+          "projected_derivative": 5.9598470873002884e-08,
+          "direct_event_derivative": 5.8130999077307634e-08,
+          "total_scalar_derivative": 0.012169304262109028
+        },
+        {
+          "step": 7420,
+          "tGamma": 0.01855,
+          "projected_cold_N": 2.7777922250020502e-08,
+          "projected_derivative": 5.6653434486409276e-08,
+          "direct_event_derivative": 5.520857712674818e-08,
+          "total_scalar_derivative": 0.012165461929468413
+        },
+        {
+          "step": 7440,
+          "tGamma": 0.018600000000000002,
+          "projected_cold_N": 2.7780681995743617e-08,
+          "projected_derivative": 5.3742007174218866e-08,
+          "direct_event_derivative": 5.2319578502900096e-08,
+          "total_scalar_derivative": 0.012161622065858
+        },
+        {
+          "step": 7460,
+          "tGamma": 0.01865,
+          "projected_cold_N": 2.7783297006001487e-08,
+          "projected_derivative": 5.086398102199238e-08,
+          "direct_event_derivative": 4.94637961274958e-08,
+          "total_scalar_derivative": 0.01215778467251532
+        },
+        {
+          "step": 7480,
+          "tGamma": 0.0187,
+          "projected_cold_N": 2.778576894565636e-08,
+          "projected_derivative": 4.8019148218992794e-08,
+          "direct_event_derivative": 4.664102302801426e-08,
+          "total_scalar_derivative": 0.012153949750641973
+        },
+        {
+          "step": 7500,
+          "tGamma": 0.018750000000000003,
+          "projected_cold_N": 2.7788099469182904e-08,
+          "projected_derivative": 4.5207301076951166e-08,
+          "direct_event_derivative": 4.385105235636163e-08,
+          "total_scalar_derivative": 0.012150117301403954
+        },
+        {
+          "step": 7520,
+          "tGamma": 0.0188,
+          "projected_cold_N": 2.779029022067485e-08,
+          "projected_derivative": 4.2428232048686894e-08,
+          "direct_event_derivative": 4.1093677407388096e-08,
+          "total_scalar_derivative": 0.012146287325932014
+        },
+        {
+          "step": 7540,
+          "tGamma": 0.018850000000000002,
+          "projected_cold_N": 2.7792342833852458e-08,
+          "projected_derivative": 3.9681733745858324e-08,
+          "direct_event_derivative": 3.836869163655453e-08,
+          "total_scalar_derivative": 0.012142459825321944
+        },
+        {
+          "step": 7560,
+          "tGamma": 0.0189,
+          "projected_cold_N": 2.7794258932070906e-08,
+          "projected_derivative": 3.696759895704384e-08,
+          "direct_event_derivative": 3.567588867791734e-08,
+          "total_scalar_derivative": 0.012138634800634967
+        },
+        {
+          "step": 7580,
+          "tGamma": 0.01895,
+          "projected_cold_N": 2.7796040128329603e-08,
+          "projected_derivative": 3.428562066511139e-08,
+          "direct_event_derivative": 3.301506236140955e-08,
+          "total_scalar_derivative": 0.01213481225289804
+        },
+        {
+          "step": 7600,
+          "tGamma": 0.019000000000000003,
+          "projected_cold_N": 2.779768802528232e-08,
+          "projected_derivative": 3.163559206456486e-08,
+          "direct_event_derivative": 3.038600673009646e-08,
+          "total_scalar_derivative": 0.012130992183104185
+        },
+        {
+          "step": 7620,
+          "tGamma": 0.01905,
+          "projected_cold_N": 2.779920421524818e-08,
+          "projected_derivative": 2.9017306578297808e-08,
+          "direct_event_derivative": 2.7788516056844506e-08,
+          "total_scalar_derivative": 0.012127174592212783
+        },
+        {
+          "step": 7640,
+          "tGamma": 0.019100000000000002,
+          "projected_cold_N": 2.780059028022352e-08,
+          "projected_derivative": 2.6430557874541174e-08,
+          "direct_event_derivative": 2.522238486117852e-08,
+          "total_scalar_derivative": 0.012123359481149974
+        },
+        {
+          "step": 7660,
+          "tGamma": 0.01915,
+          "projected_cold_N": 2.7801847791894567e-08,
+          "projected_derivative": 2.3875139883015266e-08,
+          "direct_event_derivative": 2.2687407925350015e-08,
+          "total_scalar_derivative": 0.012119546850808889
+        },
+        {
+          "step": 7680,
+          "tGamma": 0.019200000000000002,
+          "projected_cold_N": 2.780297831165091e-08,
+          "projected_derivative": 2.135084681103603e-08,
+          "direct_event_derivative": 2.0183380310358875e-08,
+          "total_scalar_derivative": 0.012115736702050022
+        },
+        {
+          "step": 7700,
+          "tGamma": 0.019250000000000003,
+          "projected_cold_N": 2.7803983390599747e-08,
+          "projected_derivative": 1.8857473159237257e-08,
+          "direct_event_derivative": 1.7710097371590315e-08,
+          "total_scalar_derivative": 0.012111929035701527
+        },
+        {
+          "step": 7720,
+          "tGamma": 0.0193,
+          "projected_cold_N": 2.7804864569580995e-08,
+          "projected_derivative": 1.6394813737420444e-08,
+          "direct_event_derivative": 1.5267354774583063e-08,
+          "total_scalar_derivative": 0.012108123852559535
+        },
+        {
+          "step": 7740,
+          "tGamma": 0.019350000000000003,
+          "projected_cold_N": 2.7805623379183103e-08,
+          "projected_derivative": 1.3962663679479356e-08,
+          "direct_event_derivative": 1.2854948509875097e-08,
+          "total_scalar_derivative": 0.012104321153388465
+        },
+        {
+          "step": 7760,
+          "tGamma": 0.0194,
+          "projected_cold_N": 2.7806261339759604e-08,
+          "projected_derivative": 1.156081845852067e-08,
+          "direct_event_derivative": 1.04726749080376e-08,
+          "total_scalar_derivative": 0.012100520938921337
+        },
+        {
+          "step": 7780,
+          "tGamma": 0.019450000000000002,
+          "projected_cold_N": 2.7806779961446516e-08,
+          "projected_derivative": 9.189073901641478e-09,
+          "direct_event_derivative": 8.12033065437845e-09,
+          "total_scalar_derivative": 0.012096723209860064
+        },
+        {
+          "step": 7800,
+          "tGamma": 0.0195,
+          "projected_cold_N": 2.780718074418033e-08,
+          "projected_derivative": 6.84722620430038e-09,
+          "direct_event_derivative": 5.7977128032321085e-09,
+          "total_scalar_derivative": 0.012092927966875775
+        },
+        {
+          "step": 7820,
+          "tGamma": 0.01955,
+          "projected_cold_N": 2.780746517771682e-08,
+          "projected_derivative": 4.535071944363491e-09,
+          "direct_event_derivative": 3.504618791930388e-09,
+          "total_scalar_derivative": 0.012089135210609114
+        },
+        {
+          "step": 7840,
+          "tGamma": 0.019600000000000003,
+          "projected_cold_N": 2.780763474165053e-08,
+          "projected_derivative": 2.252408096274109e-09,
+          "direct_event_derivative": 1.2408464548938396e-09,
+          "total_scalar_derivative": 0.012085344941670515
+        },
+        {
+          "step": 7860,
+          "tGamma": 0.01965,
+          "projected_cold_N": 2.7807690905434877e-08,
+          "projected_derivative": -9.679555015790976e-13,
+          "direct_event_derivative": -9.938059629953034e-10,
+          "total_scalar_derivative": 0.012081557160640546
+        },
+        {
+          "step": 7880,
+          "tGamma": 0.019700000000000002,
+          "projected_cold_N": 2.7807635128403074e-08,
+          "projected_derivative": -2.2252584029959313e-09,
+          "direct_event_derivative": -3.1995397929929624e-09,
+          "total_scalar_derivative": 0.01207777186807014
+        },
+        {
+          "step": 7900,
+          "tGamma": 0.01975,
+          "projected_cold_N": 2.7807468859789577e-08,
+          "projected_derivative": -4.420665001565533e-09,
+          "direct_event_derivative": -5.376555929386998e-09,
+          "total_scalar_derivative": 0.01207398906448096
+        },
+        {
+          "step": 7920,
+          "tGamma": 0.0198,
+          "projected_cold_N": 2.7807193538752273e-08,
+          "projected_derivative": -6.587389056974686e-09,
+          "direct_event_derivative": -7.525054816657989e-09,
+          "total_scalar_derivative": 0.012070208750365638
+        },
+        {
+          "step": 7940,
+          "tGamma": 0.019850000000000003,
+          "projected_cold_N": 2.7806810594395234e-08,
+          "projected_derivative": -8.725631413056784e-09,
+          "direct_event_derivative": -9.645236437206161e-09,
+          "total_scalar_derivative": 0.01206643092618807
+        },
+        {
+          "step": 7960,
+          "tGamma": 0.0199,
+          "projected_cold_N": 2.7806321445792187e-08,
+          "projected_derivative": -1.083559243895913e-08,
+          "direct_event_derivative": -1.1737300298672307e-08,
+          "total_scalar_derivative": 0.012062655592383748
+        },
+        {
+          "step": 7980,
+          "tGamma": 0.019950000000000002,
+          "projected_cold_N": 2.7805727502010484e-08,
+          "projected_derivative": -1.2917472017208375e-08,
+          "direct_event_derivative": -1.380144542206878e-08,
+          "total_scalar_derivative": 0.012058882749359966
+        },
+        {
+          "step": 8000,
+          "tGamma": 0.02,
+          "projected_cold_N": 2.780503016213579e-08,
+          "projected_derivative": -1.4971469531726113e-08,
+          "direct_event_derivative": -1.583787032986442e-08,
+          "total_scalar_derivative": 0.012055112397496171
+        }
+      ]
+    },
+    {
+      "steps": 16000,
+      "initial_raw_sha256": "bc785f8d86130385a72cf47d139fb3452b8aa5f56a553e617ad789bfbe7122d0",
+      "target_raw_sha256": "09c7c707ba62646c8cda32fffac9ae43059c26ef64b3d74ab8384c1221113cc2",
+      "exact_endpoint_bitwise": true,
+      "brackets": {
+        "projected_derivative": [
+          0.019600000000000003,
+          0.01965
+        ],
+        "direct_event_derivative": [
+          0.019600000000000003,
+          0.01965
+        ]
+      },
+      "sampled_maximum": {
+        "step": 15720,
+        "tGamma": 0.01965,
+        "projected_cold_N": 2.780769102857423e-08,
+        "projected_derivative": -9.886988838095258e-13,
+        "direct_event_derivative": -9.938265997896486e-10,
+        "total_scalar_derivative": 0.0120815571597636
+      },
+      "endpoint_minus_sampled_maximum": -2.660747386298172e-12,
+      "samples": [
+        {
+          "step": 12000,
+          "tGamma": 0.015000000000000001,
+          "projected_cold_N": 2.7096660457464884e-08,
+          "projected_derivative": 3.61416819219119e-07,
+          "direct_event_derivative": 3.5785887388597877e-07,
+          "total_scalar_derivative": 0.012444284246891972
+        },
+        {
+          "step": 12040,
+          "tGamma": 0.015050000000000001,
+          "projected_cold_N": 2.7114586227772846e-08,
+          "projected_derivative": 3.556218419496847e-07,
+          "direct_event_derivative": 3.521013472600486e-07,
+          "total_scalar_derivative": 0.012440274706185406
+        },
+        {
+          "step": 12080,
+          "tGamma": 0.0151,
+          "projected_cold_N": 2.7132223423610252e-08,
+          "projected_derivative": 3.4987381566917373e-07,
+          "direct_event_derivative": 3.463905393539014e-07,
+          "total_scalar_derivative": 0.012436267435904234
+        },
+        {
+          "step": 12120,
+          "tGamma": 0.015150000000000002,
+          "projected_cold_N": 2.7149574388809806e-08,
+          "projected_derivative": 3.4417259136361003e-07,
+          "direct_event_derivative": 3.407263015411113e-07,
+          "total_scalar_derivative": 0.012432262440777045
+        },
+        {
+          "step": 12160,
+          "tGamma": 0.015200000000000002,
+          "projected_cold_N": 2.7166641459702293e-08,
+          "projected_derivative": 3.3851801797855646e-07,
+          "direct_event_derivative": 3.351084831663817e-07,
+          "total_scalar_derivative": 0.012428259725467366
+        },
+        {
+          "step": 12200,
+          "tGamma": 0.015250000000000001,
+          "projected_cold_N": 2.7183426965015683e-08,
+          "projected_derivative": 3.3290994246203083e-07,
+          "direct_event_derivative": 3.295369315882816e-07,
+          "total_scalar_derivative": 0.012424259294574129
+        },
+        {
+          "step": 12240,
+          "tGamma": 0.015300000000000001,
+          "projected_cold_N": 2.7199933225776262e-08,
+          "projected_derivative": 3.2734820980677166e-07,
+          "direct_event_derivative": 3.240114922213414e-07,
+          "total_scalar_derivative": 0.012420261152632216
+        },
+        {
+          "step": 12280,
+          "tGamma": 0.01535,
+          "projected_cold_N": 2.7216162555211974e-08,
+          "projected_derivative": 3.2183266309222705e-07,
+          "direct_event_derivative": 3.185320085778673e-07,
+          "total_scalar_derivative": 0.012416265304112835
+        },
+        {
+          "step": 12320,
+          "tGamma": 0.0154,
+          "projected_cold_N": 2.723211725865776e-08,
+          "projected_derivative": 3.1636314352611406e-07,
+          "direct_event_derivative": 3.130983223093259e-07,
+          "total_scalar_derivative": 0.012412271753424067
+        },
+        {
+          "step": 12360,
+          "tGamma": 0.015450000000000002,
+          "projected_cold_N": 2.7247799633463015e-08,
+          "projected_derivative": 3.109394904862749e-07,
+          "direct_event_derivative": 3.0771027324803415e-07,
+          "total_scalar_derivative": 0.012408280504911308
+        },
+        {
+          "step": 12400,
+          "tGamma": 0.015500000000000002,
+          "projected_cold_N": 2.7263211968901138e-08,
+          "projected_derivative": 3.055615415610169e-07,
+          "direct_event_derivative": 3.0236769944732444e-07,
+          "total_scalar_derivative": 0.012404291562857763
+        },
+        {
+          "step": 12440,
+          "tGamma": 0.015550000000000001,
+          "projected_cold_N": 2.727835654608105e-08,
+          "projected_derivative": 3.0022913259043867e-07,
+          "direct_event_derivative": 2.9707043722270354e-07,
+          "total_scalar_derivative": 0.0124003049314849
+        },
+        {
+          "step": 12480,
+          "tGamma": 0.015600000000000001,
+          "projected_cold_N": 2.729323563786081e-08,
+          "projected_derivative": 2.949420977062104e-07,
+          "direct_event_derivative": 2.918183211914647e-07,
+          "total_scalar_derivative": 0.012396320614952912
+        },
+        {
+          "step": 12520,
+          "tGamma": 0.01565,
+          "projected_cold_N": 2.730785150876319e-08,
+          "projected_derivative": 2.8970026937185835e-07,
+          "direct_event_derivative": 2.866111843128032e-07,
+          "total_scalar_derivative": 0.0123923386173612
+        },
+        {
+          "step": 12560,
+          "tGamma": 0.015700000000000002,
+          "projected_cold_N": 2.7322206414893266e-08,
+          "projected_derivative": 2.8450347842224646e-07,
+          "direct_event_derivative": 2.8144885792713585e-07,
+          "total_scalar_derivative": 0.012388358942748836
+        },
+        {
+          "step": 12600,
+          "tGamma": 0.01575,
+          "projected_cold_N": 2.7336302603857935e-08,
+          "projected_derivative": 2.793515541029351e-07,
+          "direct_event_derivative": 2.7633117179529146e-07,
+          "total_scalar_derivative": 0.012384381595095017
+        },
+        {
+          "step": 12640,
+          "tGamma": 0.0158,
+          "projected_cold_N": 2.735014231468748e-08,
+          "projected_derivative": 2.7424432410904656e-07,
+          "direct_event_derivative": 2.712579541372129e-07,
+          "total_scalar_derivative": 0.012380406578319559
+        },
+        {
+          "step": 12680,
+          "tGamma": 0.015850000000000003,
+          "projected_cold_N": 2.7363727777758955e-08,
+          "projected_derivative": 2.691816146237084e-07,
+          "direct_event_derivative": 2.6622903167023626e-07,
+          "total_scalar_derivative": 0.012376433896283304
+        },
+        {
+          "step": 12720,
+          "tGamma": 0.0159,
+          "projected_cold_N": 2.7377061214721605e-08,
+          "projected_derivative": 2.6416325035664046e-07,
+          "direct_event_derivative": 2.6124422964752245e-07,
+          "total_scalar_derivative": 0.012372463552788648
+        },
+        {
+          "step": 12760,
+          "tGamma": 0.015950000000000002,
+          "projected_cold_N": 2.7390144838424067e-08,
+          "projected_derivative": 2.5918905458133474e-07,
+          "direct_event_derivative": 2.5630337189506923e-07,
+          "total_scalar_derivative": 0.012368495551579945
+        },
+        {
+          "step": 12800,
+          "tGamma": 0.016,
+          "projected_cold_N": 2.7402980852843568e-08,
+          "projected_derivative": 2.542588491732262e-07,
+          "direct_event_derivative": 2.51406280849725e-07,
+          "total_scalar_derivative": 0.01236452989634398
+        },
+        {
+          "step": 12840,
+          "tGamma": 0.016050000000000002,
+          "projected_cold_N": 2.7415571453016902e-08,
+          "projected_derivative": 2.493724546464488e-07,
+          "direct_event_derivative": 2.4655277759578896e-07,
+          "total_scalar_derivative": 0.012360566590710442
+        },
+        {
+          "step": 12880,
+          "tGamma": 0.0161,
+          "projected_cold_N": 2.7427918824973327e-08,
+          "projected_derivative": 2.445296901907103e-07,
+          "direct_event_derivative": 2.417426819017251e-07,
+          "total_scalar_derivative": 0.012356605638252341
+        },
+        {
+          "step": 12920,
+          "tGamma": 0.01615,
+          "projected_cold_N": 2.744002514566923e-08,
+          "projected_derivative": 2.3973037370773295e-07,
+          "direct_event_derivative": 2.3697581225645005e-07,
+          "total_scalar_derivative": 0.0123526470424865
+        },
+        {
+          "step": 12960,
+          "tGamma": 0.016200000000000003,
+          "projected_cold_N": 2.745189258292462e-08,
+          "projected_derivative": 2.3497432184727768e-07,
+          "direct_event_derivative": 2.3225198590519767e-07,
+          "total_scalar_derivative": 0.012348690806873988
+        },
+        {
+          "step": 13000,
+          "tGamma": 0.01625,
+          "projected_cold_N": 2.7463523295361464e-08,
+          "projected_derivative": 2.302613500428816e-07,
+          "direct_event_derivative": 2.275710188851078e-07,
+          "total_scalar_derivative": 0.012344736934820546
+        },
+        {
+          "step": 13040,
+          "tGamma": 0.016300000000000002,
+          "projected_cold_N": 2.7474919432343712e-08,
+          "projected_derivative": 2.255912725471094e-07,
+          "direct_event_derivative": 2.2293272606032533e-07,
+          "total_scalar_derivative": 0.012340785429677065
+        },
+        {
+          "step": 13080,
+          "tGamma": 0.01635,
+          "projected_cold_N": 2.748608313391916e-08,
+          "projected_derivative": 2.209639024664817e-07,
+          "direct_event_derivative": 2.1833692115677022e-07,
+          "total_scalar_derivative": 0.01233683629474
+        },
+        {
+          "step": 13120,
+          "tGamma": 0.0164,
+          "projected_cold_N": 2.749701653076301e-08,
+          "projected_derivative": 2.1637905179635969e-07,
+          "direct_event_derivative": 2.1378341679687997e-07,
+          "total_scalar_derivative": 0.01233288953325187
+        },
+        {
+          "step": 13160,
+          "tGamma": 0.016450000000000003,
+          "projected_cold_N": 2.750772174412315e-08,
+          "projected_derivative": 2.1183653145512545e-07,
+          "direct_event_derivative": 2.092720245336349e-07,
+          "total_scalar_derivative": 0.012328945148401618
+        },
+        {
+          "step": 13200,
+          "tGamma": 0.0165,
+          "projected_cold_N": 2.7518200885767175e-08,
+          "projected_derivative": 2.073361513177631e-07,
+          "direct_event_derivative": 2.0480255488399665e-07,
+          "total_scalar_derivative": 0.0123250031433251
+        },
+        {
+          "step": 13240,
+          "tGamma": 0.016550000000000002,
+          "projected_cold_N": 2.7528456057931045e-08,
+          "projected_derivative": 2.0287772024980607e-07,
+          "direct_event_derivative": 2.0037481736270355e-07,
+          "total_scalar_derivative": 0.012321063521105523
+        },
+        {
+          "step": 13280,
+          "tGamma": 0.0166,
+          "projected_cold_N": 2.7538489353269466e-08,
+          "projected_derivative": 1.9846104614011008e-07,
+          "direct_event_derivative": 1.9598862051490222e-07,
+          "total_scalar_derivative": 0.012317126284773876
+        },
+        {
+          "step": 13320,
+          "tGamma": 0.01665,
+          "projected_cold_N": 2.7548302854807823e-08,
+          "projected_derivative": 1.9408593593428937e-07,
+          "direct_event_derivative": 1.9164377194943506e-07,
+          "total_scalar_derivative": 0.012313191437309327
+        },
+        {
+          "step": 13360,
+          "tGamma": 0.016700000000000003,
+          "projected_cold_N": 2.7557898635895905e-08,
+          "projected_derivative": 1.8975219566638132e-07,
+          "direct_event_derivative": 1.873400783703665e-07,
+          "total_scalar_derivative": 0.012309258981639684
+        },
+        {
+          "step": 13400,
+          "tGamma": 0.01675,
+          "projected_cold_N": 2.7567278760163085e-08,
+          "projected_derivative": 1.8545963049171247e-07,
+          "direct_event_derivative": 1.8307734560970302e-07,
+          "total_scalar_derivative": 0.012305328920641853
+        },
+        {
+          "step": 13440,
+          "tGamma": 0.016800000000000002,
+          "projected_cold_N": 2.7576445281475167e-08,
+          "projected_derivative": 1.8120804471802196e-07,
+          "direct_event_derivative": 1.7885537865837827e-07,
+          "total_scalar_derivative": 0.012301401257142202
+        },
+        {
+          "step": 13480,
+          "tGamma": 0.01685,
+          "projected_cold_N": 2.7585400243892844e-08,
+          "projected_derivative": 1.7699724183735851e-07,
+          "direct_event_derivative": 1.7467398169801e-07,
+          "total_scalar_derivative": 0.012297475993917029
+        },
+        {
+          "step": 13520,
+          "tGamma": 0.016900000000000002,
+          "projected_cold_N": 2.7594145681631638e-08,
+          "projected_derivative": 1.728270245567892e-07,
+          "direct_event_derivative": 1.7053295813146837e-07,
+          "total_scalar_derivative": 0.012293553133692956
+        },
+        {
+          "step": 13560,
+          "tGamma": 0.01695,
+          "projected_cold_N": 2.7602683619023444e-08,
+          "projected_derivative": 1.6869719482904346e-07,
+          "direct_event_derivative": 1.6643211061338446e-07,
+          "total_scalar_derivative": 0.012289632679147374
+        },
+        {
+          "step": 13600,
+          "tGamma": 0.017,
+          "projected_cold_N": 2.7611016070479573e-08,
+          "projected_derivative": 1.64607553882966e-07,
+          "direct_event_derivative": 1.623712410804694e-07,
+          "total_scalar_derivative": 0.01228571463290887
+        },
+        {
+          "step": 13640,
+          "tGamma": 0.017050000000000003,
+          "projected_cold_N": 2.7619145040455317e-08,
+          "projected_derivative": 1.605579022535712e-07,
+          "direct_event_derivative": 1.583501507814302e-07,
+          "total_scalar_derivative": 0.012281798997557587
+        },
+        {
+          "step": 13680,
+          "tGamma": 0.0171,
+          "projected_cold_N": 2.7627072523415966e-08,
+          "projected_derivative": 1.5654803981147677e-07,
+          "direct_event_derivative": 1.5436864030626894e-07,
+          "total_scalar_derivative": 0.012277885775625701
+        },
+        {
+          "step": 13720,
+          "tGamma": 0.017150000000000002,
+          "projected_cold_N": 2.7634800503804372e-08,
+          "projected_derivative": 1.525777657921656e-07,
+          "direct_event_derivative": 1.5042650961541843e-07,
+          "total_scalar_derivative": 0.01227397496959782
+        },
+        {
+          "step": 13760,
+          "tGamma": 0.0172,
+          "projected_cold_N": 2.7642330956009853e-08,
+          "projected_derivative": 1.486468788251002e-07,
+          "direct_event_derivative": 1.4652355806871836e-07,
+          "total_scalar_derivative": 0.012270066581911342
+        },
+        {
+          "step": 13800,
+          "tGamma": 0.01725,
+          "projected_cold_N": 2.7649665844338666e-08,
+          "projected_derivative": 1.4475517696193858e-07,
+          "direct_event_derivative": 1.4265958445350568e-07,
+          "total_scalar_derivative": 0.012266160614956927
+        },
+        {
+          "step": 13840,
+          "tGamma": 0.017300000000000003,
+          "projected_cold_N": 2.765680712298579e-08,
+          "projected_derivative": 1.409024577050631e-07,
+          "direct_event_derivative": 1.388343870130119e-07,
+          "total_scalar_derivative": 0.012262257071078888
+        },
+        {
+          "step": 13880,
+          "tGamma": 0.01735,
+          "projected_cold_N": 2.766375673600816e-08,
+          "projected_derivative": 1.3708851803497525e-07,
+          "direct_event_derivative": 1.3504776347363406e-07,
+          "total_scalar_derivative": 0.012258355952575541
+        },
+        {
+          "step": 13920,
+          "tGamma": 0.017400000000000002,
+          "projected_cold_N": 2.7670516617299283e-08,
+          "projected_derivative": 1.3331315443845096e-07,
+          "direct_event_derivative": 1.312995110729592e-07,
+          "total_scalar_derivative": 0.012254457261699674
+        },
+        {
+          "step": 13960,
+          "tGamma": 0.01745,
+          "projected_cold_N": 2.7677088690565215e-08,
+          "projected_derivative": 1.295761629353393e-07,
+          "direct_event_derivative": 1.2758942658644014e-07,
+          "total_scalar_derivative": 0.012250561000658935
+        },
+        {
+          "step": 14000,
+          "tGamma": 0.0175,
+          "projected_cold_N": 2.7683474869301886e-08,
+          "projected_derivative": 1.2587733910501366e-07,
+          "direct_event_derivative": 1.2391730635372335e-07,
+          "total_scalar_derivative": 0.012246667171616165
+        },
+        {
+          "step": 14040,
+          "tGamma": 0.017550000000000003,
+          "projected_cold_N": 2.7689677056773748e-08,
+          "projected_derivative": 1.2221647811353354e-07,
+          "direct_event_derivative": 1.2028294630568705e-07,
+          "total_scalar_derivative": 0.012242775776689894
+        },
+        {
+          "step": 14080,
+          "tGamma": 0.0176,
+          "projected_cold_N": 2.7695697145993773e-08,
+          "projected_derivative": 1.1859337473959825e-07,
+          "direct_event_derivative": 1.1668614199027078e-07,
+          "total_scalar_derivative": 0.012238886817954635
+        },
+        {
+          "step": 14120,
+          "tGamma": 0.017650000000000002,
+          "projected_cold_N": 2.77015370197047e-08,
+          "projected_derivative": 1.1500782339981698e-07,
+          "direct_event_derivative": 1.1312668859763124e-07,
+          "total_scalar_derivative": 0.012235000297441338
+        },
+        {
+          "step": 14160,
+          "tGamma": 0.0177,
+          "projected_cold_N": 2.7707198550361585e-08,
+          "projected_derivative": 1.1145961817475626e-07,
+          "direct_event_derivative": 1.0960438098606469e-07,
+          "total_scalar_derivative": 0.012231116217137749
+        },
+        {
+          "step": 14200,
+          "tGamma": 0.017750000000000002,
+          "projected_cold_N": 2.771268360011565e-08,
+          "projected_derivative": 1.0794855283366399e-07,
+          "direct_event_derivative": 1.0611901370661666e-07,
+          "total_scalar_derivative": 0.01222723457898881
+        },
+        {
+          "step": 14240,
+          "tGamma": 0.0178,
+          "projected_cold_N": 2.77179940207993e-08,
+          "projected_derivative": 1.0447442085951808e-07,
+          "direct_event_derivative": 1.0267038102801167e-07,
+          "total_scalar_derivative": 0.01222335538489702
+        },
+        {
+          "step": 14280,
+          "tGamma": 0.01785,
+          "projected_cold_N": 2.7723131653912435e-08,
+          "projected_derivative": 1.0103701547330978e-07,
+          "direct_event_derivative": 9.92582769608211e-08,
+          "total_scalar_derivative": 0.01221947863672282
+        },
+        {
+          "step": 14320,
+          "tGamma": 0.017900000000000003,
+          "projected_cold_N": 2.772809833060997e-08,
+          "projected_derivative": 9.763612965806922e-08,
+          "direct_event_derivative": 9.588249528137649e-08,
+          "total_scalar_derivative": 0.012215604336285022
+        },
+        {
+          "step": 14360,
+          "tGamma": 0.01795,
+          "projected_cold_N": 2.7732895871690514e-08,
+          "projected_derivative": 9.427155618286134e-08,
+          "direct_event_derivative": 9.25428295556491e-08,
+          "total_scalar_derivative": 0.01221173248536111
+        },
+        {
+          "step": 14400,
+          "tGamma": 0.018000000000000002,
+          "projected_cold_N": 2.7737526087586272e-08,
+          "projected_derivative": 9.094308762600022e-08,
+          "direct_event_derivative": 8.923907316235554e-08,
+          "total_scalar_derivative": 0.012207863085687639
+        },
+        {
+          "step": 14440,
+          "tGamma": 0.01805,
+          "projected_cold_N": 2.774199077835406e-08,
+          "projected_derivative": 8.765051639815804e-08,
+          "direct_event_derivative": 8.597101931595283e-08,
+          "total_scalar_derivative": 0.012203996138960636
+        },
+        {
+          "step": 14480,
+          "tGamma": 0.0181,
+          "projected_cold_N": 2.7746291733667546e-08,
+          "projected_derivative": 8.439363476553155e-08,
+          "direct_event_derivative": 8.273846108969716e-08,
+          "total_scalar_derivative": 0.012200131646835945
+        },
+        {
+          "step": 14520,
+          "tGamma": 0.018150000000000003,
+          "projected_cold_N": 2.7750430732810546e-08,
+          "projected_derivative": 8.117223487168251e-08,
+          "direct_event_derivative": 7.954119143737474e-08,
+          "total_scalar_derivative": 0.012196269610929587
+        },
+        {
+          "step": 14560,
+          "tGamma": 0.0182,
+          "projected_cold_N": 2.775440954467144e-08,
+          "projected_derivative": 7.798610876019147e-08,
+          "direct_event_derivative": 7.637900321584964e-08,
+          "total_scalar_derivative": 0.012192410032818133
+        },
+        {
+          "step": 14600,
+          "tGamma": 0.018250000000000002,
+          "projected_cold_N": 2.7758229927738756e-08,
+          "projected_derivative": 7.483504839611322e-08,
+          "direct_event_derivative": 7.325168920641232e-08,
+          "total_scalar_derivative": 0.01218855291403906
+        },
+        {
+          "step": 14640,
+          "tGamma": 0.0183,
+          "projected_cold_N": 2.7761893630097754e-08,
+          "projected_derivative": 7.171884568776403e-08,
+          "direct_event_derivative": 7.015904213646208e-08,
+          "total_scalar_derivative": 0.012184698256091128
+        },
+        {
+          "step": 14680,
+          "tGamma": 0.01835,
+          "projected_cold_N": 2.7765402389428135e-08,
+          "projected_derivative": 6.863729250771986e-08,
+          "direct_event_derivative": 6.710085470039872e-08,
+          "total_scalar_derivative": 0.012180846060434711
+        },
+        {
+          "step": 14720,
+          "tGamma": 0.018400000000000003,
+          "projected_cold_N": 2.7768757933002782e-08,
+          "projected_derivative": 6.559018071383067e-08,
+          "direct_event_derivative": 6.407691958053883e-08,
+          "total_scalar_derivative": 0.012176996328492189
+        },
+        {
+          "step": 14760,
+          "tGamma": 0.01845,
+          "projected_cold_N": 2.777196197768751e-08,
+          "projected_derivative": 6.257730216943671e-08,
+          "direct_event_derivative": 6.108702946722795e-08,
+          "total_scalar_derivative": 0.01217314906164827
+        },
+        {
+          "step": 14800,
+          "tGamma": 0.018500000000000003,
+          "projected_cold_N": 2.7775016229941864e-08,
+          "projected_derivative": 5.9598448763800644e-08,
+          "direct_event_derivative": 5.813097707917392e-08,
+          "total_scalar_derivative": 0.012169304261250326
+        },
+        {
+          "step": 14840,
+          "tGamma": 0.01855,
+          "projected_cold_N": 2.777792238582092e-08,
+          "projected_derivative": 5.665341243233784e-08,
+          "direct_event_derivative": 5.520855518357449e-08,
+          "total_scalar_derivative": 0.012165461928608796
+        },
+        {
+          "step": 14880,
+          "tGamma": 0.018600000000000002,
+          "projected_cold_N": 2.7780682130978108e-08,
+          "projected_derivative": 5.3741985175628276e-08,
+          "direct_event_derivative": 5.2319556615035763e-08,
+          "total_scalar_derivative": 0.01216162206499749
+        },
+        {
+          "step": 14920,
+          "tGamma": 0.01865,
+          "projected_cold_N": 2.7783297140668892e-08,
+          "projected_derivative": 5.0863959079293826e-08,
+          "direct_event_derivative": 4.9463774295347756e-08,
+          "total_scalar_derivative": 0.012157784671653939
+        },
+        {
+          "step": 14960,
+          "tGamma": 0.0187,
+          "projected_cold_N": 2.7785769079755554e-08,
+          "projected_derivative": 4.8019126332690046e-08,
+          "direct_event_derivative": 4.664100125208584e-08,
+          "total_scalar_derivative": 0.012153949749779715
+        },
+        {
+          "step": 15000,
+          "tGamma": 0.018750000000000003,
+          "projected_cold_N": 2.7788099602712804e-08,
+          "projected_derivative": 4.520727924745485e-08,
+          "direct_event_derivative": 4.3851030637058995e-08,
+          "total_scalar_derivative": 0.012150117300540834
+        },
+        {
+          "step": 15040,
+          "tGamma": 0.0188,
+          "projected_cold_N": 2.779029035363441e-08,
+          "projected_derivative": 4.242821027636541e-08,
+          "direct_event_derivative": 4.109365574507863e-08,
+          "total_scalar_derivative": 0.012146287325068023
+        },
+        {
+          "step": 15080,
+          "tGamma": 0.018850000000000002,
+          "projected_cold_N": 2.7792342966240663e-08,
+          "projected_derivative": 3.96817120311462e-08,
+          "direct_event_derivative": 3.8368670031670296e-08,
+          "total_scalar_derivative": 0.012142459824457112
+        },
+        {
+          "step": 15120,
+          "tGamma": 0.0189,
+          "projected_cold_N": 2.7794259063886795e-08,
+          "projected_derivative": 3.696757730026098e-08,
+          "direct_event_derivative": 3.5675867130775695e-08,
+          "total_scalar_derivative": 0.012138634799769309
+        },
+        {
+          "step": 15160,
+          "tGamma": 0.01895,
+          "projected_cold_N": 2.7796040259572233e-08,
+          "projected_derivative": 3.428559906673751e-08,
+          "direct_event_derivative": 3.3015040872488624e-08,
+          "total_scalar_derivative": 0.012134812252031559
+        },
+        {
+          "step": 15200,
+          "tGamma": 0.019000000000000003,
+          "projected_cold_N": 2.7797688155950798e-08,
+          "projected_derivative": 3.1635570524944614e-08,
+          "direct_event_derivative": 3.038598529973737e-08,
+          "total_scalar_derivative": 0.012130992182236892
+        },
+        {
+          "step": 15240,
+          "tGamma": 0.01905,
+          "projected_cold_N": 2.779920434534164e-08,
+          "projected_derivative": 2.9017285097841936e-08,
+          "direct_event_derivative": 2.77884946854563e-08,
+          "total_scalar_derivative": 0.012127174591344695
+        },
+        {
+          "step": 15280,
+          "tGamma": 0.019100000000000002,
+          "projected_cold_N": 2.780059040974115e-08,
+          "projected_derivative": 2.6430536453651707e-08,
+          "direct_event_derivative": 2.5222363549160777e-08,
+          "total_scalar_derivative": 0.012123359480281093
+        },
+        {
+          "step": 15320,
+          "tGamma": 0.01915,
+          "projected_cold_N": 2.7801847920835584e-08,
+          "projected_derivative": 2.3875118521963002e-08,
+          "direct_event_derivative": 2.2687386672972366e-08,
+          "total_scalar_derivative": 0.012119546849939239
+        },
+        {
+          "step": 15360,
+          "tGamma": 0.019200000000000002,
+          "projected_cold_N": 2.7802978440014552e-08,
+          "projected_derivative": 2.135082551018709e-08,
+          "direct_event_derivative": 2.018335911798438e-08,
+          "total_scalar_derivative": 0.012115736701179596
+        },
+        {
+          "step": 15400,
+          "tGamma": 0.019250000000000003,
+          "projected_cold_N": 2.7803983518385302e-08,
+          "projected_derivative": 1.8857451918971078e-08,
+          "direct_event_derivative": 1.7710076239597807e-08,
+          "total_scalar_derivative": 0.012111929034830342
+        },
+        {
+          "step": 15440,
+          "tGamma": 0.0193,
+          "projected_cold_N": 2.7804864696787784e-08,
+          "projected_derivative": 1.6394792558074995e-08,
+          "direct_event_derivative": 1.5267333703307623e-08,
+          "total_scalar_derivative": 0.012108123851687597
+        },
+        {
+          "step": 15480,
+          "tGamma": 0.019350000000000003,
+          "projected_cold_N": 2.7805623505810476e-08,
+          "projected_derivative": 1.3962642561420001e-08,
+          "direct_event_derivative": 1.2854927499680303e-08,
+          "total_scalar_derivative": 0.012104321152515779
+        },
+        {
+          "step": 15520,
+          "tGamma": 0.0194,
+          "projected_cold_N": 2.780626146580696e-08,
+          "projected_derivative": 1.1560797402097212e-08,
+          "direct_event_derivative": 1.047265395926991e-08,
+          "total_scalar_derivative": 0.012100520938047917
+        },
+        {
+          "step": 15560,
+          "tGamma": 0.019450000000000002,
+          "projected_cold_N": 2.7806780086913285e-08,
+          "projected_derivative": 9.189052907256458e-09,
+          "direct_event_derivative": 8.120309767439917e-09,
+          "total_scalar_derivative": 0.012096723208985926
+        },
+        {
+          "step": 15600,
+          "tGamma": 0.0195,
+          "projected_cold_N": 2.7807180869065965e-08,
+          "projected_derivative": 6.847205272139552e-09,
+          "direct_event_derivative": 5.797691978306268e-09,
+          "total_scalar_derivative": 0.012092927966000925
+        },
+        {
+          "step": 15640,
+          "tGamma": 0.01955,
+          "projected_cold_N": 2.7807465302020822e-08,
+          "projected_derivative": 4.5350510748541895e-09,
+          "direct_event_derivative": 3.50459802944245e-09,
+          "total_scalar_derivative": 0.01208913520973356
+        },
+        {
+          "step": 15680,
+          "tGamma": 0.019600000000000003,
+          "projected_cold_N": 2.7807634865372424e-08,
+          "projected_derivative": 2.2523872896761386e-09,
+          "direct_event_derivative": 1.2408257551018375e-09,
+          "total_scalar_derivative": 0.01208534494079426
+        },
+        {
+          "step": 15720,
+          "tGamma": 0.01965,
+          "projected_cold_N": 2.780769102857423e-08,
+          "projected_derivative": -9.886988838095258e-13,
+          "direct_event_derivative": -9.938265997896486e-10,
+          "total_scalar_derivative": 0.0120815571597636
+        },
+        {
+          "step": 15760,
+          "tGamma": 0.019700000000000002,
+          "projected_cold_N": 2.7807635250959487e-08,
+          "projected_derivative": -2.22527908277642e-09,
+          "direct_event_derivative": -3.1995603664044806e-09,
+          "total_scalar_derivative": 0.01207777186719252
+        },
+        {
+          "step": 15800,
+          "tGamma": 0.01975,
+          "projected_cold_N": 2.780746898176268e-08,
+          "projected_derivative": -4.420685617486889e-09,
+          "direct_event_derivative": -5.3765764391619865e-09,
+          "total_scalar_derivative": 0.012073989063602669
+        },
+        {
+          "step": 15840,
+          "tGamma": 0.0198,
+          "projected_cold_N": 2.7807193660141722e-08,
+          "projected_derivative": -6.587409608790812e-09,
+          "direct_event_derivative": -7.525075262550498e-09,
+          "total_scalar_derivative": 0.012070208749486685
+        },
+        {
+          "step": 15880,
+          "tGamma": 0.019850000000000003,
+          "projected_cold_N": 2.780681071520074e-08,
+          "projected_derivative": -8.725651900431628e-09,
+          "direct_event_derivative": -9.645256818882615e-09,
+          "total_scalar_derivative": 0.01206643092530847
+        },
+        {
+          "step": 15920,
+          "tGamma": 0.0199,
+          "projected_cold_N": 2.7806321566013466e-08,
+          "projected_derivative": -1.0835612861665943e-08,
+          "direct_event_derivative": -1.1737320615907721e-08,
+          "total_scalar_derivative": 0.012062655591503504
+        },
+        {
+          "step": 15960,
+          "tGamma": 0.019950000000000002,
+          "projected_cold_N": 2.7805727621647297e-08,
+          "projected_derivative": -1.2917492374976182e-08,
+          "direct_event_derivative": -1.3801465674593796e-08,
+          "total_scalar_derivative": 0.01205888274847908
+        },
+        {
+          "step": 16000,
+          "tGamma": 0.02,
+          "projected_cold_N": 2.7805030281187932e-08,
+          "projected_derivative": -1.497148982431857e-08,
+          "direct_event_derivative": -1.5837890517444107e-08,
+          "total_scalar_derivative": 0.012055112396614652
+        }
+      ]
+    }
+  ]
+}
