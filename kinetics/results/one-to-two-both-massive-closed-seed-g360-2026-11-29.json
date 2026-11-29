@@ -1,0 +1,408 @@
+{
+  "scope": "G360 regenerated, dynamically closed 216-shell mother, same seed construction; not a continuum limit.",
+  "reference_sha256": {
+    "moment-matched": "fe27069f333b41cbed6b7729209bc8c38174f2c76c7aca3cf1b532ef9572257d",
+    "local-deficit-moments": "00ae87da1de1fc9b9229882d05cec68db9446a3815b314f5d779ea7e99e0f248",
+    "closed-g360": "da2b8e3e897668b1acb84f6f811f87e9215e18c1cd1f309dbb2732abeac8c0d7",
+    "moment-matched-g360": "19844822a8b48f223711558a0748fc3440a5fda4f908d57d5e30c1d116a80a8c"
+  },
+  "wide_to_alternate_closed_G360_bulk": 1.8298584224346564,
+  "cases": [
+    {
+      "seed": "wide",
+      "initial": {
+        "mu_positive": 0.1295657251262361,
+        "old_N": 0.35396792531620414,
+        "new_N": 0.3539679253162041,
+        "old_energy": 1.1060554491241725,
+        "new_energy": 1.0674357105582062,
+        "warm_bands": [
+          [
+            0.5,
+            1.55
+          ],
+          [
+            2.4,
+            4.5
+          ]
+        ],
+        "number_shifted": 0.01564273663052958,
+        "final_N": 0.3539679253162041,
+        "final_energy": 1.1060554491241725,
+        "packet": "wide"
+      },
+      "time_relative_count_drift": 1.4493608424537285e-07,
+      "rows": [
+        {
+          "steps": 8000,
+          "raw_terminal_sha256": "58b56e90b23cdf13c9f15dd37bbca68a5ccfbc2155bcad1fde8671e6098f0983",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "scalar_N": 0.00015491395510521748,
+              "donor_N": 0.00015491395510648664,
+              "mother_deficit_N": 0.0001549139551065894,
+              "energy_absolute_residual": 5.336392630479219e-16,
+              "entropy_increase": 0.000421924065140189,
+              "cold_N_q003": 3.4443070292173696e-09,
+              "cold_rate_q003": 9.614826202034832e-08,
+              "direct_cold_rate_q003": 9.588730147867007e-08,
+              "total_N_rate": 0.018423776316126125,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "scalar_N": 0.0004927518226433162,
+              "donor_N": 0.0004927518226462685,
+              "mother_deficit_N": 0.0004927518226456418,
+              "energy_absolute_residual": 5.254985793796621e-15,
+              "entropy_increase": 0.0008464739312401548,
+              "cold_N_q003": 9.037790474862968e-09,
+              "cold_rate_q003": 1.7157283359169582e-06,
+              "direct_cold_rate_q003": 1.711924087621286e-06,
+              "total_N_rate": 0.07044323701118818,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "direct_cold_rate_no_perturbation_360": -1.2364449109253492e-08,
+          "relative_G360_to_G240_closed_bulk": 0.008745510639856846,
+          "relative_G360_to_G240_closed_cold": 0.009784104665274018,
+          "relative_same_seed_G360_closed_to_held_bulk_cold": [
+            1.005826944306481,
+            1.486231519347172
+          ]
+        },
+        {
+          "steps": 16000,
+          "raw_terminal_sha256": "69d537b374adbceceb188c3e018d5386dbf8c06ec1ef2eb20d298ad73a7ddb11",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "scalar_N": 0.00015491395693726525,
+              "donor_N": 0.00015491395693947505,
+              "mother_deficit_N": 0.00015491395693995413,
+              "energy_absolute_residual": 6.891826368118325e-15,
+              "entropy_increase": 0.0004219240668348334,
+              "cold_N_q003": 3.4443070745316726e-09,
+              "cold_rate_q003": 9.614827659065647e-08,
+              "direct_cold_rate_q003": 9.58873160146382e-08,
+              "total_N_rate": 0.018423776766191568,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "scalar_N": 0.0004927518797758997,
+              "donor_N": 0.0004927518797783423,
+              "mother_deficit_N": 0.0004927518797815885,
+              "energy_absolute_residual": 2.2114056155428575e-14,
+              "entropy_increase": 0.0008464739720093206,
+              "cold_N_q003": 9.037791784764929e-09,
+              "cold_rate_q003": 1.715729042582782e-06,
+              "direct_cold_rate_q003": 1.7119247928480437e-06,
+              "total_N_rate": 0.07044325367558531,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "direct_cold_rate_no_perturbation_360": -1.2364469251134297e-08,
+          "relative_G360_to_G240_closed_bulk": 0.00874551843535376,
+          "relative_G360_to_G240_closed_cold": 0.009784112476587614,
+          "relative_same_seed_G360_closed_to_held_bulk_cold": [
+            1.0058269486383151,
+            1.4862315738208969
+          ]
+        }
+      ]
+    },
+    {
+      "seed": "alternate",
+      "initial": {
+        "mu_positive": 0.1295657251262361,
+        "old_N": 0.35396792531620414,
+        "new_N": 0.3539679253162041,
+        "old_energy": 1.1060554491241725,
+        "new_energy": 1.0674357105582062,
+        "warm_bands": [
+          [
+            0.65,
+            1.8
+          ],
+          [
+            3.0,
+            5.2
+          ]
+        ],
+        "number_shifted": 0.013233314396126595,
+        "final_N": 0.3539679253162041,
+        "final_energy": 1.1060554491241725,
+        "packet": "alternate"
+      },
+      "time_relative_count_drift": 3.618338961786094e-10,
+      "rows": [
+        {
+          "steps": 8000,
+          "raw_terminal_sha256": "4a10f5986849740a158b3ee8355b697e81f34a09680bf6e9631868991fdd6ab9",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "scalar_N": 0.00013571850314169452,
+              "donor_N": 0.00013571850314240537,
+              "mother_deficit_N": 0.00013571850314265794,
+              "energy_absolute_residual": 6.246329398785549e-16,
+              "entropy_increase": 0.0003975761253571797,
+              "cold_N_q003": 3.2353969011468124e-09,
+              "cold_rate_q003": 1.6128293252523763e-08,
+              "direct_cold_rate_q003": 1.6086623539816995e-08,
+              "total_N_rate": 0.01343657847251255,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "scalar_N": 0.0002692841553745135,
+              "donor_N": 0.000269284155375989,
+              "mother_deficit_N": 0.0002692841553763942,
+              "energy_absolute_residual": 7.141235361525524e-16,
+              "entropy_increase": 0.000655118779924635,
+              "cold_N_q003": 3.5903600398556878e-09,
+              "cold_rate_q003": 5.7055606392532477e-08,
+              "direct_cold_rate_q003": 5.6907586401856706e-08,
+              "total_N_rate": 0.013297492817571617,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "direct_cold_rate_no_perturbation_360": -1.2364449109253492e-08,
+          "relative_G360_to_G240_closed_bulk": -0.00015247466454404446,
+          "relative_G360_to_G240_closed_cold": -0.00047224177991067595,
+          "relative_same_seed_G360_closed_to_held_bulk_cold": [
+            0.998330633184167,
+            1.0448572946205723
+          ]
+        },
+        {
+          "steps": 16000,
+          "raw_terminal_sha256": "88dacb1e702f2f062bbff33fbaad657e3be1e721b58bdf49f028077f432a3c5e",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "scalar_N": 0.00013571850315495445,
+              "donor_N": 0.00013571850315592437,
+              "mother_deficit_N": 0.00013571850315597598,
+              "energy_absolute_residual": 3.611690712719202e-17,
+              "entropy_increase": 0.00039757612536206466,
+              "cold_N_q003": 3.2353969023174884e-09,
+              "cold_rate_q003": 1.6128292059485596e-08,
+              "direct_cold_rate_q003": 1.6086622353462302e-08,
+              "total_N_rate": 0.013436578471173539,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "scalar_N": 0.0002692841553939924,
+              "donor_N": 0.0002692841553945146,
+              "mother_deficit_N": 0.00026928415539464144,
+              "energy_absolute_residual": 2.717925139211679e-15,
+              "entropy_increase": 0.0006551187799379576,
+              "cold_N_q003": 3.590360039194985e-09,
+              "cold_rate_q003": 5.705560799108437e-08,
+              "direct_cold_rate_q003": 5.6907587997153926e-08,
+              "total_N_rate": 0.013297492817791207,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "direct_cold_rate_no_perturbation_360": -1.2364469251134297e-08,
+          "relative_G360_to_G240_closed_bulk": -0.0001524746644815389,
+          "relative_G360_to_G240_closed_cold": -0.00047224177808669054,
+          "relative_same_seed_G360_closed_to_held_bulk_cold": [
+            0.9983306331955585,
+            1.0448572944123466
+          ]
+        }
+      ]
+    },
+    {
+      "seed": "subcritical",
+      "initial": {
+        "packet": "subcritical",
+        "xi": 0.99,
+        "local_deficit": 0.0028,
+        "old_N": 0.35396792531620414,
+        "old_energy": 1.1060554491241725,
+        "final_N": 0.3539679253162041,
+        "final_energy": 1.1060554491241725,
+        "low_removed_count": 4.7381328761623904e-06,
+        "low_removed_energy": 1.7342636454511088e-06,
+        "warm_shift_count": [
+          6.533872758817218e-06,
+          -1.7957398826548279e-06
+        ]
+      },
+      "time_relative_count_drift": 6.840783717265708e-09,
+      "rows": [
+        {
+          "steps": 8000,
+          "raw_terminal_sha256": "b64ce3af92a49042a57fcfff49a4baa434fdefde2111313fdebfe28dbbd457c7",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "scalar_N": 0.0001328983496909953,
+              "donor_N": 0.00013289834969063886,
+              "mother_deficit_N": 0.00013289834969073487,
+              "energy_absolute_residual": 2.2664733341182414e-16,
+              "entropy_increase": 0.00038731523526891465,
+              "cold_N_q003": 2.5562563789901946e-08,
+              "cold_rate_q003": 1.4707385709591902e-06,
+              "direct_cold_rate_q003": 1.4662163955707036e-06,
+              "total_N_rate": 0.012873760418115483,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "scalar_N": 0.00025758184520890135,
+              "donor_N": 0.0002575818452081808,
+              "mother_deficit_N": 0.0002575818452080356,
+              "energy_absolute_residual": 1.3406277585404103e-16,
+              "entropy_increase": 0.0006293470744478391,
+              "cold_N_q003": 3.156578878025436e-08,
+              "cold_rate_q003": 2.743024359305212e-08,
+              "direct_cold_rate_q003": 2.6942319511235705e-08,
+              "total_N_rate": 0.012076109724471266,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "direct_cold_rate_no_perturbation_360": -1.2364449109253492e-08,
+          "relative_G360_to_G240_closed_bulk": 0.0002848836647977304,
+          "relative_G360_to_G240_closed_cold": -0.0007403760589413944,
+          "relative_same_seed_G360_closed_to_held_bulk_cold": null
+        },
+        {
+          "steps": 16000,
+          "raw_terminal_sha256": "f3dc3d1c6b9e8d0460e1c3ee83a33335a2d9d394b8102591f8fd585986542405",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "scalar_N": 0.00013289834970524236,
+              "donor_N": 0.00013289834970585705,
+              "mother_deficit_N": 0.00013289834970556583,
+              "energy_absolute_residual": 8.812859225101906e-16,
+              "entropy_increase": 0.00038731523527379963,
+              "cold_N_q003": 2.5562563964769916e-08,
+              "cold_rate_q003": 1.4707385539366392e-06,
+              "direct_cold_rate_q003": 1.4662163785863733e-06,
+              "total_N_rate": 0.012873760417634276,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "scalar_N": 0.0002575818452316386,
+              "donor_N": 0.0002575818452323862,
+              "mother_deficit_N": 0.00025758184523247976,
+              "energy_absolute_residual": 1.1791345598820882e-15,
+              "entropy_increase": 0.0006293470744509477,
+              "cold_N_q003": 3.156578892111346e-08,
+              "cold_rate_q003": 2.7430221987594246e-08,
+              "direct_cold_rate_q003": 2.694229795840955e-08,
+              "total_N_rate": 0.012076109723613383,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "direct_cold_rate_no_perturbation_360": -1.2364469251134297e-08,
+          "relative_G360_to_G240_closed_bulk": 0.0002848836644169239,
+          "relative_G360_to_G240_closed_cold": -0.0007403760647411994,
+          "relative_same_seed_G360_closed_to_held_bulk_cold": null
+        }
+      ]
+    },
+    {
+      "seed": "supercritical",
+      "initial": {
+        "packet": "supercritical",
+        "xi": 0.99,
+        "local_deficit": 0.004,
+        "old_N": 0.35396792531620414,
+        "old_energy": 1.1060554491241725,
+        "final_N": 0.35396792531620414,
+        "final_energy": 1.1060554491241725,
+        "low_removed_count": 6.7680084884053795e-06,
+        "low_removed_energy": 2.477227408767062e-06,
+        "warm_shift_count": [
+          9.333073040460963e-06,
+          -2.565064552055584e-06
+        ]
+      },
+      "time_relative_count_drift": 6.615850312030602e-09,
+      "rows": [
+        {
+          "steps": 8000,
+          "raw_terminal_sha256": "7d358f3f7d644fd05baed8eabf7bb7ce31cb5c9e0ace8848766d08de6d4f2a01",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "scalar_N": 0.00013293729392268813,
+              "donor_N": 0.0001329372939223416,
+              "mother_deficit_N": 0.0001329372939222865,
+              "energy_absolute_residual": 5.787705202722282e-17,
+              "entropy_increase": 0.00038732094846416487,
+              "cold_N_q003": 2.6585281031071537e-08,
+              "cold_rate_q003": 1.6087718830135097e-06,
+              "direct_cold_rate_q003": 1.6038728755091026e-06,
+              "total_N_rate": 0.012880122992317455,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "scalar_N": 0.00025768820200160436,
+              "donor_N": 0.00025768820200071466,
+              "mother_deficit_N": 0.0002576882020007197,
+              "energy_absolute_residual": 1.1485820731242994e-15,
+              "entropy_increase": 0.0006293548389026959,
+              "cold_N_q003": 3.3430082627932115e-08,
+              "cold_rate_q003": 5.333688018885199e-08,
+              "direct_cold_rate_q003": 5.272631069507237e-08,
+              "total_N_rate": 0.012082606652170255,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "direct_cold_rate_no_perturbation_360": -1.2364449109253492e-08,
+          "relative_G360_to_G240_closed_bulk": 0.0002844829485613154,
+          "relative_G360_to_G240_closed_cold": -0.000833245142615513,
+          "relative_same_seed_G360_closed_to_held_bulk_cold": null
+        },
+        {
+          "steps": 16000,
+          "raw_terminal_sha256": "da8e6187c0beb4a3eb463fb83a6581d0facfd957046197685bc326680b2948e0",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "scalar_N": 0.0001329372939368055,
+              "donor_N": 0.00013293729393729716,
+              "mother_deficit_N": 0.00013293729393721936,
+              "energy_absolute_residual": 2.370355673070178e-16,
+              "entropy_increase": 0.0003873209484632767,
+              "cold_N_q003": 2.6585281206955775e-08,
+              "cold_rate_q003": 1.608771867163449e-06,
+              "direct_cold_rate_q003": 1.603872859694523e-06,
+              "total_N_rate": 0.012880122991854741,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "scalar_N": 0.0002576882020243244,
+              "donor_N": 0.000257688202024778,
+              "mother_deficit_N": 0.00025768820202507294,
+              "energy_absolute_residual": 2.6408243985351936e-15,
+              "entropy_increase": 0.0006293548389058046,
+              "cold_N_q003": 3.343008277948897e-08,
+              "cold_rate_q003": 5.333685797002105e-08,
+              "direct_cold_rate_q003": 5.2726288529687505e-08,
+              "total_N_rate": 0.01208260665131985,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "direct_cold_rate_no_perturbation_360": -1.2364469251134297e-08,
+          "relative_G360_to_G240_closed_bulk": 0.00028448294818184117,
+          "relative_G360_to_G240_closed_cold": -0.000833245149997941,
+          "relative_same_seed_G360_closed_to_held_bulk_cold": null
+        }
+      ]
+    }
+  ]
+}

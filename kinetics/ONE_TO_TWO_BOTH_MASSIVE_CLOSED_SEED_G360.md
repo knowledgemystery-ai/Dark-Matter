@@ -1,0 +1,9 @@
+# Refine the closed response to two-moment-matched seed shapes
+
+Keep the fermion at .9M, the scalar at .05M, and the 216-shell mother dynamically closed. Rebuild the daughter receivers and all events on G360, then construct the same two families with exact initial donor number and energy on this chart. The first family preserves the initial cold events of the number-matched .95 seed while changing the warm bands. The second preserves the targeted cold events of the .99 uniform-deficit controls while compensating both global moments at higher donor energies. All comparisons use the same prescribed rest width.
+
+For the warm redistribution, the wide and alternate G360 closed late bulk counts are about .000493 and .000269, a ratio near 1.83. Cold counts remain about 9.04×10⁻⁹ and 3.59×10⁻⁹. The wide-to-alternate contrast therefore survives changing both the event quadrature and daughter receivers, as well as closing the mother. At the same G360 chart the wide closed and held bulk counts differ by less than 1%; their cold counts differ more strongly.
+
+For the localized deficit, both G360 closed histories have a positive late direct cold rate, about 2.69×10⁻⁸ and 5.27×10⁻⁸. The unperturbed regenerated G360 reference still has a negative late rate, about −1.24×10⁻⁸. Global donor number and energy initially agree in these cases. The magnitude of the small rate is not claimed converged. This excludes a single daughter mesh as the sole source of the tested sign change and does not determine a continuous-domain or physical-cosmology outcome.
+
+Run `python -W error kinetics/one_to_two_both_massive_closed_seed_g360.py supercritical 16000 scratch-checkpoints` or select `wide`, `alternate`, or `subcritical`. The reducer takes the raw orbits followed by the kinetics/results directory; it rechecks both paired-number and actual energy budgets and independently evaluates the cold rate at each terminal state.
