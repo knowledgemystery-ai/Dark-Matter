@@ -1,0 +1,2216 @@
+{
+ "128": {
+  "raw_sha256": "d9e88722b359ccd03a42cf7a47c90b889705dc2d0094257e58f83ebf877f4183",
+  "maxima_by_time_width": {
+   "8": {
+    "directed-linear": {
+     "worst_absolute_moment_bias": [
+      0.03931600324632689,
+      0.03313163921926976
+     ],
+     "worst_balance_defect": 0.0026932441610034974
+    },
+    "mobility-linear": {
+     "worst_absolute_moment_bias": [
+      0.046212500785891564,
+      0.04156452453627768
+     ],
+     "worst_balance_defect": 2.6625449085167407e-16
+    },
+    "mobility-log-hybrid": {
+     "worst_absolute_moment_bias": [
+      0.0870958985823086,
+      0.10142963673528338
+     ],
+     "worst_balance_defect": 2.9169566547997845e-16
+    },
+    "mobility-sqrt": {
+     "worst_absolute_moment_bias": [
+      0.023180135402847246,
+      0.031308264196101
+     ],
+     "worst_balance_defect": 2.880722528452785e-16
+    },
+    "mobility-log-amplitude": {
+     "worst_absolute_moment_bias": [
+      0.001072002994169985,
+      0.0010264641792285811
+     ],
+     "worst_balance_defect": 2.794663032077174e-16
+    }
+   },
+   "16": {
+    "directed-linear": {
+     "worst_absolute_moment_bias": [
+      0.009757305556731488,
+      0.00827598646517047
+     ],
+     "worst_balance_defect": 0.0007583781343585471
+    },
+    "mobility-linear": {
+     "worst_absolute_moment_bias": [
+      0.011469780155653586,
+      0.01037342682107445
+     ],
+     "worst_balance_defect": 3.0117955625570384e-16
+    },
+    "mobility-log-hybrid": {
+     "worst_absolute_moment_bias": [
+      0.043505569802105626,
+      0.047144271700831464
+     ],
+     "worst_balance_defect": 2.683875844055568e-16
+    },
+    "mobility-sqrt": {
+     "worst_absolute_moment_bias": [
+      0.016703889764160595,
+      0.01890065819395781
+     ],
+     "worst_balance_defect": 2.997525538058026e-16
+    },
+    "mobility-log-amplitude": {
+     "worst_absolute_moment_bias": [
+      0.00030960077244523987,
+      0.00038449212945113054
+     ],
+     "worst_balance_defect": 2.967549106237987e-16
+    }
+   },
+   "32": {
+    "directed-linear": {
+     "worst_absolute_moment_bias": [
+      0.002418080153587132,
+      0.0020657666192194224
+     ],
+     "worst_balance_defect": 0.00019511373814803143
+    },
+    "mobility-linear": {
+     "worst_absolute_moment_bias": [
+      0.002844805880735768,
+      0.002588426334418026
+     ],
+     "worst_balance_defect": 2.699186047460751e-16
+    },
+    "mobility-log-hybrid": {
+     "worst_absolute_moment_bias": [
+      0.014840715321493447,
+      0.016495667553179327
+     ],
+     "worst_balance_defect": 2.6196994324419684e-16
+    },
+    "mobility-sqrt": {
+     "worst_absolute_moment_bias": [
+      0.006171598390782074,
+      0.007163995740806506
+     ],
+     "worst_balance_defect": 2.9938796110285244e-16
+    },
+    "mobility-log-amplitude": {
+     "worst_absolute_moment_bias": [
+      9.511907445580725e-05,
+      0.00013407940933629625
+     ],
+     "worst_balance_defect": 2.908383142417839e-16
+    }
+   },
+   "64": {
+    "directed-linear": {
+     "worst_absolute_moment_bias": [
+      0.0006000646952222244,
+      0.0005178398628840064
+     ],
+     "worst_balance_defect": 4.927393835350838e-05
+    },
+    "mobility-linear": {
+     "worst_absolute_moment_bias": [
+      0.0007063379174911955,
+      0.000647911541019841
+     ],
+     "worst_balance_defect": 3.0372011877025254e-16
+    },
+    "mobility-log-hybrid": {
+     "worst_absolute_moment_bias": [
+      0.004610034293611953,
+      0.005257623146676549
+     ],
+     "worst_balance_defect": 2.790579400821177e-16
+    },
+    "mobility-sqrt": {
+     "worst_absolute_moment_bias": [
+      0.002013672139723921,
+      0.002412477899683685
+     ],
+     "worst_balance_defect": 3.1779897486194455e-16
+    },
+    "mobility-log-amplitude": {
+     "worst_absolute_moment_bias": [
+      4.083364237228437e-05,
+      5.795251891149711e-05
+     ],
+     "worst_balance_defect": 2.914104653735868e-16
+    }
+   }
+  },
+  "probe": {
+   "scope": "Held time interpolation probes only. Exact thermal equilibrium does not imply off-equilibrium source accuracy.",
+   "normalized_eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+   "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+   "n": 128,
+   "order": 22,
+   "cut": 35.0,
+   "columns": [
+    "endpoint kinetic",
+    "smooth q>32 endpoint kinetic"
+   ],
+   "cases": [
+    {
+     "center": 0.125,
+     "T": 0.03977286043958063,
+     "time_intervals": 8,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0019401937557361616,
+       "moment_relative_bias": [
+        0.03931600324632689,
+        0.03313163921926976
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.3207902094580177e-16,
+       "moment_relative_bias": [
+        0.046212500785891564,
+        0.04156452453627768
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.48981391572092e-16,
+       "moment_relative_bias": [
+        -0.04000732036070265,
+        -0.047009629368206296
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.2513453312170265e-16,
+       "moment_relative_bias": [
+        0.003098676771845721,
+        -0.0027228282266441584
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.1388404277644055e-16,
+       "moment_relative_bias": [
+        0.0004286613084134583,
+        0.00017808787036766027
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.125,
+     "T": 0.03977286043958063,
+     "time_intervals": 16,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0005076913497483932,
+       "moment_relative_bias": [
+        0.009757305556731488,
+        0.00827598646517047
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.5795254802449854e-16,
+       "moment_relative_bias": [
+        0.011469780155653586,
+        0.01037342682107445
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.4449469447839304e-16,
+       "moment_relative_bias": [
+        -0.018198112560103286,
+        -0.019620466726478547
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.454006138897538e-16,
+       "moment_relative_bias": [
+        -0.0033665850084472204,
+        -0.004623670828545756
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.4809791423811647e-16,
+       "moment_relative_bias": [
+        8.156756017529965e-05,
+        8.409611694881747e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.125,
+     "T": 0.03977286043958063,
+     "time_intervals": 32,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.00012864007025726392,
+       "moment_relative_bias": [
+        0.002418080153587132,
+        0.0020657666192194224
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.2132929311937122e-16,
+       "moment_relative_bias": [
+        0.002844805880735768,
+        0.002588426334418026
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.364727449889657e-16,
+       "moment_relative_bias": [
+        -0.005951099726577591,
+        -0.006327608381026639
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.4370401230885128e-16,
+       "moment_relative_bias": [
+        -0.00155442169874076,
+        -0.001869609522428206
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.719766014266933e-16,
+       "moment_relative_bias": [
+        2.5771541483088356e-06,
+        2.9270246625801022e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.125,
+     "T": 0.03977286043958063,
+     "time_intervals": 64,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 3.233991844556632e-05,
+       "moment_relative_bias": [
+        0.0006000646952222244,
+        0.0005178398628840064
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.87466033300689e-16,
+       "moment_relative_bias": [
+        0.0007063379174911955,
+        0.000647911541019841
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.763591922372856e-16,
+       "moment_relative_bias": [
+        -0.0016559508185559624,
+        -0.001728241568519584
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.249378170072793e-16,
+       "moment_relative_bias": [
+        -0.00047568614265125486,
+        -0.0005401778192829498
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.914104653735868e-16,
+       "moment_relative_bias": [
+        -4.60146654468474e-06,
+        5.337159267648772e-06
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.375,
+     "T": 0.027713719916668475,
+     "time_intervals": 8,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0022711441275686936,
+       "moment_relative_bias": [
+        0.03693615625367164,
+        0.03147810960568398
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.6625449085167407e-16,
+       "moment_relative_bias": [
+        0.0446965168865856,
+        0.04096403682597405
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.7109336575840774e-16,
+       "moment_relative_bias": [
+        -0.048064373001339145,
+        -0.07016286015551576
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.880722528452785e-16,
+       "moment_relative_bias": [
+        -0.0016839388676869183,
+        -0.01459998132045992
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.794663032077174e-16,
+       "moment_relative_bias": [
+        0.001050331458715359,
+        0.000851832821975762
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.375,
+     "T": 0.027713719916668475,
+     "time_intervals": 16,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0005935761434543558,
+       "moment_relative_bias": [
+        0.009169435293983508,
+        0.007841010900782708
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.8642534629437466e-16,
+       "moment_relative_bias": [
+        0.011091451333745006,
+        0.010193412137994518
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.4977871391106254e-16,
+       "moment_relative_bias": [
+        -0.02282132040033724,
+        -0.02719119375506407
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.521563557554014e-16,
+       "moment_relative_bias": [
+        -0.005864934549946965,
+        -0.008498890873698262
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.4574091818966535e-16,
+       "moment_relative_bias": [
+        0.0002894988903661133,
+        0.0003063842260448979
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.375,
+     "T": 0.027713719916668475,
+     "time_intervals": 32,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.00015094562542944693,
+       "moment_relative_bias": [
+        0.0022860768949457544,
+        0.0019491444438286543
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.500438534887186e-16,
+       "moment_relative_bias": [
+        0.002765864486419689,
+        0.0025367862324294776
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 1.9453702532746271e-16,
+       "moment_relative_bias": [
+        -0.007274860276268003,
+        -0.008345634776483979
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.682260784826736e-16,
+       "moment_relative_bias": [
+        -0.002254497897971719,
+        -0.0029044242997016134
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.908383142417839e-16,
+       "moment_relative_bias": [
+        9.193539154273012e-05,
+        0.000100725431372517
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.375,
+     "T": 0.027713719916668475,
+     "time_intervals": 64,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 3.838538160717603e-05,
+       "moment_relative_bias": [
+        0.000567686704840531,
+        0.0004914534153734884
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.0372011877025254e-16,
+       "moment_relative_bias": [
+        0.0006875870332117007,
+        0.0006383298129157833
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.3998484297864024e-16,
+       "moment_relative_bias": [
+        -0.0020476418428088117,
+        -0.0023191092273491254
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.666387061858488e-16,
+       "moment_relative_bias": [
+        -0.0006800274049307831,
+        -0.0008403897194907417
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.4950341285351913e-16,
+       "moment_relative_bias": [
+        1.2989090515169721e-05,
+        1.4447909413739524e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.5,
+     "T": 0.02307808394181141,
+     "time_intervals": 8,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.002324470196829165,
+       "moment_relative_bias": [
+        0.035419961131696986,
+        0.03080987945470115
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.6333413519950985e-16,
+       "moment_relative_bias": [
+        0.04316660951957285,
+        0.040060525153891025
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.9169566547997845e-16,
+       "moment_relative_bias": [
+        -0.059932565991346554,
+        -0.07625900266870522
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.741023941779291e-16,
+       "moment_relative_bias": [
+        -0.008406435330124973,
+        -0.018113145920537255
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.644334594158485e-16,
+       "moment_relative_bias": [
+        0.001072002994169985,
+        0.0010264641792285811
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.5,
+     "T": 0.02307808394181141,
+     "time_intervals": 16,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0006167148695254828,
+       "moment_relative_bias": [
+        0.008779024162184568,
+        0.007708409759836776
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.7003646361859805e-16,
+       "moment_relative_bias": [
+        0.010695512011325903,
+        0.00999882124072804
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.378891631701341e-16,
+       "moment_relative_bias": [
+        -0.0289839020745416,
+        -0.030860457230412308
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.5666961304493344e-16,
+       "moment_relative_bias": [
+        -0.009154926469219338,
+        -0.010435234398003423
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.967549106237987e-16,
+       "moment_relative_bias": [
+        0.00030960077244523987,
+        0.00038449212945113054
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.5,
+     "T": 0.02307808394181141,
+     "time_intervals": 32,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0001598759518349609,
+       "moment_relative_bias": [
+        0.002199455393276928,
+        0.0019525859131304113
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.347575677157578e-16,
+       "moment_relative_bias": [
+        0.00267450174220496,
+        0.0025191303764866557
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.2474692788087123e-16,
+       "moment_relative_bias": [
+        -0.009496800112127834,
+        -0.009468912215686687
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.9938796110285244e-16,
+       "moment_relative_bias": [
+        -0.0034115264780846255,
+        -0.003476356486495469
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.646059956449908e-16,
+       "moment_relative_bias": [
+        9.511907445580725e-05,
+        0.00013407940933629625
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.5,
+     "T": 0.02307808394181141,
+     "time_intervals": 64,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 4.135516342616521e-05,
+       "moment_relative_bias": [
+        0.0005504315583384489,
+        0.0004938244158252392
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.862440165143254e-16,
+       "moment_relative_bias": [
+        0.0006686448815906854,
+        0.0006346531004670641
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.790579400821177e-16,
+       "moment_relative_bias": [
+        -0.0026172098829111423,
+        -0.0025898432004560767
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.5981427300165326e-16,
+       "moment_relative_bias": [
+        -0.000974410382222568,
+        -0.0009779424946808613
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.738907054950387e-16,
+       "moment_relative_bias": [
+        4.083364237228437e-05,
+        5.795251891149711e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.625,
+     "T": 0.019149026990926497,
+     "time_intervals": 8,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.002436407188533837,
+       "moment_relative_bias": [
+        0.03429310933201446,
+        0.030661960394420706
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.464211987110251e-16,
+       "moment_relative_bias": [
+        0.041855792201927366,
+        0.03918650599954843
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.533686107937675e-16,
+       "moment_relative_bias": [
+        -0.07183092945999836,
+        -0.0820002341835897
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.7260558033132633e-16,
+       "moment_relative_bias": [
+        -0.015035399340180389,
+        -0.02149620545654063
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.2021263995601987e-16,
+       "moment_relative_bias": [
+        0.00040115046416167033,
+        -9.418766405588919e-06
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.625,
+     "T": 0.019149026990926497,
+     "time_intervals": 16,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0006535150701480671,
+       "moment_relative_bias": [
+        0.008485210598260684,
+        0.007624729725937307
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.0117955625570384e-16,
+       "moment_relative_bias": [
+        0.010358586222093846,
+        0.009739385914621979
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.4355925764011895e-16,
+       "moment_relative_bias": [
+        -0.033709061512321004,
+        -0.033062595905924974
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.653029321334617e-16,
+       "moment_relative_bias": [
+        -0.011684374482168303,
+        -0.011700928043491987
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.358867617743064e-16,
+       "moment_relative_bias": [
+        7.962981441722583e-05,
+        1.4277956664088265e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.625,
+     "T": 0.019149026990926497,
+     "time_intervals": 32,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0001696805358101782,
+       "moment_relative_bias": [
+        0.0021193431166852683,
+        0.0019118873218022525
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.6911015910136976e-16,
+       "moment_relative_bias": [
+        0.0025848151713980805,
+        0.0024363297175968857
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.4827125487565315e-16,
+       "moment_relative_bias": [
+        -0.011121038696149221,
+        -0.010120017523571279
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.4189652260767535e-16,
+       "moment_relative_bias": [
+        -0.0042716258932943285,
+        -0.003854109098052838
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.6161587770309047e-16,
+       "moment_relative_bias": [
+        2.9620721624379343e-05,
+        2.2398346953389492e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.625,
+     "T": 0.019149026990926497,
+     "time_intervals": 64,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 4.224258533764096e-05,
+       "moment_relative_bias": [
+        0.000532029134247658,
+        0.00047983033290832644
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.859425673325964e-16,
+       "moment_relative_bias": [
+        0.000647483371666091,
+        0.0006094290249420986
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.391453076475596e-16,
+       "moment_relative_bias": [
+        -0.0030418615438296825,
+        -0.002750661336366589
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.1779897486194455e-16,
+       "moment_relative_bias": [
+        -0.0011971919045670187,
+        -0.0010709270770743462
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.4195722461241686e-16,
+       "moment_relative_bias": [
+        2.3572378473168953e-05,
+        2.348218872127994e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.875,
+     "T": 0.013026326702942435,
+     "time_intervals": 8,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0026932441610034974,
+       "moment_relative_bias": [
+        0.03334915257417159,
+        0.032359052655493326
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.277103693044197e-16,
+       "moment_relative_bias": [
+        0.041189085148269244,
+        0.0395847183768161
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.616881135986547e-16,
+       "moment_relative_bias": [
+        -0.0870958985823086,
+        -0.10142963673528338
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.536774356687109e-16,
+       "moment_relative_bias": [
+        -0.023180135402847246,
+        -0.031308264196101
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.722031439909438e-16,
+       "moment_relative_bias": [
+        0.00011962125102238375,
+        -2.432889772097102e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.875,
+     "T": 0.013026326702942435,
+     "time_intervals": 16,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0007583781343585471,
+       "moment_relative_bias": [
+        0.00834630226294597,
+        0.008029628255933785
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.5366409600190346e-16,
+       "moment_relative_bias": [
+        0.010290891021279114,
+        0.009819046862366898
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.683875844055568e-16,
+       "moment_relative_bias": [
+        -0.043505569802105626,
+        -0.047144271700831464
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.997525538058026e-16,
+       "moment_relative_bias": [
+        -0.016703889764160595,
+        -0.01890065819395781
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.2250240516057616e-16,
+       "moment_relative_bias": [
+        6.121639268341639e-05,
+        -4.8761039398992345e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.875,
+     "T": 0.013026326702942435,
+     "time_intervals": 32,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.00019511373814803143,
+       "moment_relative_bias": [
+        0.0021096713235737585,
+        0.0020118852783963526
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.699186047460751e-16,
+       "moment_relative_bias": [
+        0.0025950738217628277,
+        0.0024587056934730622
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.6196994324419684e-16,
+       "moment_relative_bias": [
+        -0.014840715321493447,
+        -0.016495667553179327
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.7458607296648797e-16,
+       "moment_relative_bias": [
+        -0.006171598390782074,
+        -0.007163995740806506
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.866532331619007e-16,
+       "moment_relative_bias": [
+        3.475429051791323e-05,
+        -1.4744299022595442e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.875,
+     "T": 0.013026326702942435,
+     "time_intervals": 64,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 4.927393835350838e-05,
+       "moment_relative_bias": [
+        0.0005215654033461359,
+        0.0005034290794427854
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.6958204190307143e-16,
+       "moment_relative_bias": [
+        0.0006428944407312898,
+        0.0006150883858804246
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.5482205623000676e-16,
+       "moment_relative_bias": [
+        -0.004610034293611953,
+        -0.005257623146676549
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.4237122013177715e-16,
+       "moment_relative_bias": [
+        -0.002013672139723921,
+        -0.002412477899683685
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.5468455616990414e-16,
+       "moment_relative_bias": [
+        2.6942925304140886e-06,
+        -3.26510738846153e-06
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "256": {
+  "raw_sha256": "52f86135c6e626000ea6609a5c5f2fe3418e0bc5ffc2b16ca21b1acbc5ee086d",
+  "maxima_by_time_width": {
+   "8": {
+    "directed-linear": {
+     "worst_absolute_moment_bias": [
+      0.039333696572505294,
+      0.03319982063877647
+     ],
+     "worst_balance_defect": 0.003031281406445831
+    },
+    "mobility-linear": {
+     "worst_absolute_moment_bias": [
+      0.04623062791159649,
+      0.04163462353168779
+     ],
+     "worst_balance_defect": 3.416013837597388e-16
+    },
+    "mobility-log-hybrid": {
+     "worst_absolute_moment_bias": [
+      0.17041459470520826,
+      0.21107038196412298
+     ],
+     "worst_balance_defect": 3.5206683119375313e-16
+    },
+    "mobility-sqrt": {
+     "worst_absolute_moment_bias": [
+      0.06571579680770812,
+      0.08665886657098243
+     ],
+     "worst_balance_defect": 3.714524931954785e-16
+    },
+    "mobility-log-amplitude": {
+     "worst_absolute_moment_bias": [
+      0.0011242908032216281,
+      0.0007167345696297289
+     ],
+     "worst_balance_defect": 3.3188467375503626e-16
+    }
+   },
+   "16": {
+    "directed-linear": {
+     "worst_absolute_moment_bias": [
+      0.00978589579418676,
+      0.008238994970095614
+     ],
+     "worst_balance_defect": 0.001241915484512436
+    },
+    "mobility-linear": {
+     "worst_absolute_moment_bias": [
+      0.01149808637566263,
+      0.010336593374731695
+     ],
+     "worst_balance_defect": 3.4377548724442234e-16
+    },
+    "mobility-log-hybrid": {
+     "worst_absolute_moment_bias": [
+      0.16204342715682996,
+      0.16439427438662302
+     ],
+     "worst_balance_defect": 3.869974875969847e-16
+    },
+    "mobility-sqrt": {
+     "worst_absolute_moment_bias": [
+      0.07652346584125236,
+      0.07802999002289368
+     ],
+     "worst_balance_defect": 3.5736283924990794e-16
+    },
+    "mobility-log-amplitude": {
+     "worst_absolute_moment_bias": [
+      0.0003380019143215396,
+      0.00027122419768899064
+     ],
+     "worst_balance_defect": 3.509689863173884e-16
+    }
+   },
+   "32": {
+    "directed-linear": {
+     "worst_absolute_moment_bias": [
+      0.0024490288046272735,
+      0.0020584668379273197
+     ],
+     "worst_balance_defect": 0.00037577457459862985
+    },
+    "mobility-linear": {
+     "worst_absolute_moment_bias": [
+      0.0028755710145285107,
+      0.0025810780902333352
+     ],
+     "worst_balance_defect": 3.5101921383462113e-16
+    },
+    "mobility-log-hybrid": {
+     "worst_absolute_moment_bias": [
+      0.0817567456995475,
+      0.07878679346554107
+     ],
+     "worst_balance_defect": 3.4099410237304457e-16
+    },
+    "mobility-sqrt": {
+     "worst_absolute_moment_bias": [
+      0.03992410022327597,
+      0.038451134668156195
+     ],
+     "worst_balance_defect": 3.529020447237419e-16
+    },
+    "mobility-log-amplitude": {
+     "worst_absolute_moment_bias": [
+      7.350859249810604e-05,
+      4.9825079387444404e-05
+     ],
+     "worst_balance_defect": 3.592267813289614e-16
+    }
+   },
+   "64": {
+    "directed-linear": {
+     "worst_absolute_moment_bias": [
+      0.0006159368892046935,
+      0.0005174004028345447
+     ],
+     "worst_balance_defect": 0.00010084357853804245
+    },
+    "mobility-linear": {
+     "worst_absolute_moment_bias": [
+      0.0007221582257082027,
+      0.0006474416230488611
+     ],
+     "worst_balance_defect": 3.504090139210901e-16
+    },
+    "mobility-log-hybrid": {
+     "worst_absolute_moment_bias": [
+      0.028655640086039935,
+      0.02762013994925472
+     ],
+     "worst_balance_defect": 3.5652451161394635e-16
+    },
+    "mobility-sqrt": {
+     "worst_absolute_moment_bias": [
+      0.01411774155636425,
+      0.013645307779481253
+     ],
+     "worst_balance_defect": 3.53393073501884e-16
+    },
+    "mobility-log-amplitude": {
+     "worst_absolute_moment_bias": [
+      2.4485424682918477e-05,
+      1.9603974366733112e-05
+     ],
+     "worst_balance_defect": 3.631979210780015e-16
+    }
+   }
+  },
+  "probe": {
+   "scope": "Held time interpolation probes only. Exact thermal equilibrium does not imply off-equilibrium source accuracy.",
+   "normalized_eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+   "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+   "n": 256,
+   "order": 28,
+   "cut": 42.0,
+   "columns": [
+    "endpoint kinetic",
+    "smooth q>32 endpoint kinetic"
+   ],
+   "cases": [
+    {
+     "center": 0.125,
+     "T": 0.03977286043958063,
+     "time_intervals": 8,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0020556238558279856,
+       "moment_relative_bias": [
+        0.039333696572505294,
+        0.03319982063877647
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.8873734095658814e-16,
+       "moment_relative_bias": [
+        0.04623062791159649,
+        0.04163462353168779
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.0764582012000763e-16,
+       "moment_relative_bias": [
+        -0.08564297334782023,
+        -0.12245984030059909
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.858799190994862e-16,
+       "moment_relative_bias": [
+        -0.019718197743225474,
+        -0.04041661829203835
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.12691867029523e-16,
+       "moment_relative_bias": [
+        0.0004868218327054308,
+        0.0001784358142058462
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.125,
+     "T": 0.03977286043958063,
+     "time_intervals": 16,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0006800659541112779,
+       "moment_relative_bias": [
+        0.00978589579418676,
+        0.008238994970095614
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.3334434210691615e-16,
+       "moment_relative_bias": [
+        0.01149808637566263,
+        0.010336593374731695
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.1218016276139655e-16,
+       "moment_relative_bias": [
+        -0.07252509554027886,
+        -0.09259323389512264
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.156346135626592e-16,
+       "moment_relative_bias": [
+        -0.030520536480443616,
+        -0.04113020921621546
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.237339439559095e-16,
+       "moment_relative_bias": [
+        0.00011892660571843905,
+        2.7943696862209322e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.125,
+     "T": 0.03977286043958063,
+     "time_intervals": 32,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.00019644853291866295,
+       "moment_relative_bias": [
+        0.0024490288046272735,
+        0.0020584668379273197
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.9570184788431283e-16,
+       "moment_relative_bias": [
+        0.0028755710145285107,
+        0.0025810780902333352
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.795268229609634e-16,
+       "moment_relative_bias": [
+        -0.03315606812680005,
+        -0.04080760199277356
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.297063474175401e-16,
+       "moment_relative_bias": [
+        -0.01514137909547586,
+        -0.01911393028817132
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.481559945167973e-16,
+       "moment_relative_bias": [
+        5.350385755842346e-05,
+        9.373840801796263e-06
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.125,
+     "T": 0.03977286043958063,
+     "time_intervals": 64,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 5.160994642907323e-05,
+       "moment_relative_bias": [
+        0.0006159368892046935,
+        0.0005174004028345447
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.0300046665605324e-16,
+       "moment_relative_bias": [
+        0.0007221582257082027,
+        0.0006474416230488611
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.5652451161394635e-16,
+       "moment_relative_bias": [
+        -0.010608988500741878,
+        -0.012856295124493378
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.0033064620372993e-16,
+       "moment_relative_bias": [
+        -0.004943882973383218,
+        -0.006104579777302055
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.109111296190929e-16,
+       "moment_relative_bias": [
+        1.7176702514554165e-05,
+        4.912703785109329e-06
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.375,
+     "T": 0.027713719916668475,
+     "time_intervals": 8,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0024872600200462453,
+       "moment_relative_bias": [
+        0.03700671613201201,
+        0.03132857277293155
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.416013837597388e-16,
+       "moment_relative_bias": [
+        0.04476599362806244,
+        0.04081115598566232
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.133691966206994e-16,
+       "moment_relative_bias": [
+        -0.1196155760693487,
+        -0.1541753511587266
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.6373471301768606e-16,
+       "moment_relative_bias": [
+        -0.03747952911289576,
+        -0.056721148838312696
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.765683187102446e-16,
+       "moment_relative_bias": [
+        0.0011242908032216281,
+        0.0007167345696297289
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.375,
+     "T": 0.027713719916668475,
+     "time_intervals": 16,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.000830063016215754,
+       "moment_relative_bias": [
+        0.009215882797398711,
+        0.007804922137870207
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.1324067171956454e-16,
+       "moment_relative_bias": [
+        0.011137702146549078,
+        0.01015731298787581
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.198020372706103e-16,
+       "moment_relative_bias": [
+        -0.10004989779142415,
+        -0.10966680256830674
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.5105064535939777e-16,
+       "moment_relative_bias": [
+        -0.04448876322203732,
+        -0.04977201518080554
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.4944332807035916e-16,
+       "moment_relative_bias": [
+        0.0003380019143215396,
+        0.00027122419768899064
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.375,
+     "T": 0.027713719916668475,
+     "time_intervals": 32,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.00024002033178468734,
+       "moment_relative_bias": [
+        0.002301606203611417,
+        0.0019534598441137696
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.89303258877396e-16,
+       "moment_relative_bias": [
+        0.0027814945501747346,
+        0.002541253293661061
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.275874611202328e-16,
+       "moment_relative_bias": [
+        -0.04676243732284657,
+        -0.04820455144785862
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.428677865968033e-16,
+       "moment_relative_bias": [
+        -0.021999570564323,
+        -0.022834837364200444
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.1047161208570455e-16,
+       "moment_relative_bias": [
+        7.350859249810604e-05,
+        4.9825079387444404e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.375,
+     "T": 0.027713719916668475,
+     "time_intervals": 64,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 6.421164683421446e-05,
+       "moment_relative_bias": [
+        0.0005767368233275949,
+        0.0004870372046992255
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.974172015850483e-16,
+       "moment_relative_bias": [
+        0.0006966547260136569,
+        0.0006339410060458572
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.0642544825048786e-16,
+       "moment_relative_bias": [
+        -0.015504843097334131,
+        -0.015501136099588697
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.1300109261642902e-16,
+       "moment_relative_bias": [
+        -0.0074074540985322734,
+        -0.007434531138967082
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 2.817810373235793e-16,
+       "moment_relative_bias": [
+        2.4485424682918477e-05,
+        1.9603974366733112e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.5,
+     "T": 0.02307808394181141,
+     "time_intervals": 8,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.002598579570527172,
+       "moment_relative_bias": [
+        0.035510917155066046,
+        0.030643688546745373
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.124325935432759e-16,
+       "moment_relative_bias": [
+        0.04325654825121528,
+        0.039891932505512706
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.4765131733991054e-16,
+       "moment_relative_bias": [
+        -0.1407246216498842,
+        -0.18195198899331466
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.714524931954785e-16,
+       "moment_relative_bias": [
+        -0.04881922015219031,
+        -0.07111879100386287
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.1240049614120727e-16,
+       "moment_relative_bias": [
+        0.00103918717400453,
+        0.0006854195020822296
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.5,
+     "T": 0.02307808394181141,
+     "time_intervals": 16,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0008839992495787448,
+       "moment_relative_bias": [
+        0.008811900066922673,
+        0.007607849491864993
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.3275610418043684e-16,
+       "moment_relative_bias": [
+        0.01072776930301167,
+        0.00989717350279573
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.869974875969847e-16,
+       "moment_relative_bias": [
+        -0.1206189455593436,
+        -0.13420414213780563
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.0379942334571784e-16,
+       "moment_relative_bias": [
+        -0.055027121838076454,
+        -0.06220540484583459
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.509689863173884e-16,
+       "moment_relative_bias": [
+        0.00020504072711879928,
+        8.665118977102537e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.5,
+     "T": 0.02307808394181141,
+     "time_intervals": 32,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0002557239847739306,
+       "moment_relative_bias": [
+        0.002208965915696526,
+        0.0019096014181645415
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.5101921383462113e-16,
+       "moment_relative_bias": [
+        0.002683795312727222,
+        0.0024757124135905695
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.400828272225205e-16,
+       "moment_relative_bias": [
+        -0.05382978876764777,
+        -0.053533553121199895
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.529020447237419e-16,
+       "moment_relative_bias": [
+        -0.025598855548810695,
+        -0.02555109696862201
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.1094806939039216e-16,
+       "moment_relative_bias": [
+        5.717943120475688e-05,
+        2.7724154515684774e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.5,
+     "T": 0.02307808394181141,
+     "time_intervals": 64,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 6.933580014718783e-05,
+       "moment_relative_bias": [
+        0.0005526788271781324,
+        0.00047967934233561493
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.504090139210901e-16,
+       "moment_relative_bias": [
+        0.0006708823038221734,
+        0.0006203944628351277
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.9668026734047435e-16,
+       "moment_relative_bias": [
+        -0.01732739808958328,
+        -0.01690014451352273
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.315812669180865e-16,
+       "moment_relative_bias": [
+        -0.008330815202139408,
+        -0.008142345216781255
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.3126649265473255e-16,
+       "moment_relative_bias": [
+        1.4283175236995405e-05,
+        7.271834307598368e-06
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.625,
+     "T": 0.019149026990926497,
+     "time_intervals": 8,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0026989705167224454,
+       "moment_relative_bias": [
+        0.03432571116157335,
+        0.030605985963481075
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.9705799593649736e-16,
+       "moment_relative_bias": [
+        0.04188878489397663,
+        0.039128247624636625
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.5206683119375313e-16,
+       "moment_relative_bias": [
+        -0.15106097105399974,
+        -0.20240920439360466
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.5459797677624344e-16,
+       "moment_relative_bias": [
+        -0.05472556939030193,
+        -0.08177403089309143
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.3188467375503626e-16,
+       "moment_relative_bias": [
+        0.0005185114848129668,
+        0.00010443583551733582
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.625,
+     "T": 0.019149026990926497,
+     "time_intervals": 16,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.000910886951323401,
+       "moment_relative_bias": [
+        0.008496319040159905,
+        0.007585881860319166
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.4377548724442234e-16,
+       "moment_relative_bias": [
+        0.01036987974312975,
+        0.00969834451539131
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.42334666895148e-16,
+       "moment_relative_bias": [
+        -0.13100302258519336,
+        -0.136890202593288
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.5736283924990794e-16,
+       "moment_relative_bias": [
+        -0.06049405159360943,
+        -0.06376509417781628
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.088747084431135e-16,
+       "moment_relative_bias": [
+        0.00011622747201056605,
+        3.4343777172818335e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.625,
+     "T": 0.019149026990926497,
+     "time_intervals": 32,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.0002672392000447848,
+       "moment_relative_bias": [
+        0.0021292895884077456,
+        0.0019003806446984406
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.2498819017322154e-16,
+       "moment_relative_bias": [
+        0.002594777174989682,
+        0.002424190532070325
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.4099410237304457e-16,
+       "moment_relative_bias": [
+        -0.05899549031271811,
+        -0.05633611457527887
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.3395127108605947e-16,
+       "moment_relative_bias": [
+        -0.028296057566606136,
+        -0.02705358336607744
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.592267813289614e-16,
+       "moment_relative_bias": [
+        5.089598253094074e-05,
+        3.2115564290169374e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.625,
+     "T": 0.019149026990926497,
+     "time_intervals": 64,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 7.274695303116584e-05,
+       "moment_relative_bias": [
+        0.0005344699331655267,
+        0.0004798382732096318
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.396633161697994e-16,
+       "moment_relative_bias": [
+        0.0006499409971909564,
+        0.0006092843820391103
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.1869102542640153e-16,
+       "moment_relative_bias": [
+        -0.019350722725140934,
+        -0.017866687939115056
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.4180488202342744e-16,
+       "moment_relative_bias": [
+        -0.00936840130229566,
+        -0.008650963063774442
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.631979210780015e-16,
+       "moment_relative_bias": [
+        6.285492772262202e-06,
+        -1.4841516171593128e-07
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.875,
+     "T": 0.013026326702942435,
+     "time_intervals": 8,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.003031281406445831,
+       "moment_relative_bias": [
+        0.03324605466410002,
+        0.032380139251870554
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 2.920868573460377e-16,
+       "moment_relative_bias": [
+        0.04108205334404569,
+        0.03960468211890422
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.1430649840763334e-16,
+       "moment_relative_bias": [
+        -0.17041459470520826,
+        -0.21107038196412298
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.4166549623291826e-16,
+       "moment_relative_bias": [
+        -0.06571579680770812,
+        -0.08665886657098243
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.1614523468909073e-16,
+       "moment_relative_bias": [
+        1.1597567979970691e-05,
+        -2.983554011992684e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.875,
+     "T": 0.013026326702942435,
+     "time_intervals": 16,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.001241915484512436,
+       "moment_relative_bias": [
+        0.008259075695638218,
+        0.008069417385641264
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.0133073615327434e-16,
+       "moment_relative_bias": [
+        0.010201911584800882,
+        0.009858604157743978
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 2.819685947297464e-16,
+       "moment_relative_bias": [
+        -0.16204342715682996,
+        -0.16439427438662302
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 2.908123247954149e-16,
+       "moment_relative_bias": [
+        -0.07652346584125236,
+        -0.07802999002289368
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.158486802719488e-16,
+       "moment_relative_bias": [
+        5.565049485456441e-06,
+        2.0985920628158183e-05
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.875,
+     "T": 0.013026326702942435,
+     "time_intervals": 32,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.00037577457459862985,
+       "moment_relative_bias": [
+        0.0020621531790134817,
+        0.002016455763704794
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.0951354913105835e-16,
+       "moment_relative_bias": [
+        0.0025471832172303532,
+        0.0024632880422974512
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.0549291553748074e-16,
+       "moment_relative_bias": [
+        -0.0817567456995475,
+        -0.07878679346554107
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.283910380439923e-16,
+       "moment_relative_bias": [
+        -0.03992410022327597,
+        -0.038451134668156195
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.1057112011113254e-16,
+       "moment_relative_bias": [
+        -1.0288537308666967e-05,
+        -9.638450094162643e-06
+       ]
+      }
+     ]
+    },
+    {
+     "center": 0.875,
+     "T": 0.013026326702942435,
+     "time_intervals": 64,
+     "modes": [
+      {
+       "mode": "directed-linear",
+       "equilibrium_relative_to_gross": 0.00010084357853804245,
+       "moment_relative_bias": [
+        0.0005180271387901225,
+        0.0005051421653514687
+       ]
+      },
+      {
+       "mode": "mobility-linear",
+       "equilibrium_relative_to_gross": 3.0037226146337216e-16,
+       "moment_relative_bias": [
+        0.0006392383352715747,
+        0.0006168180340253571
+       ]
+      },
+      {
+       "mode": "mobility-log-hybrid",
+       "equilibrium_relative_to_gross": 3.207452107834704e-16,
+       "moment_relative_bias": [
+        -0.028655640086039935,
+        -0.02762013994925472
+       ]
+      },
+      {
+       "mode": "mobility-sqrt",
+       "equilibrium_relative_to_gross": 3.53393073501884e-16,
+       "moment_relative_bias": [
+        -0.01411774155636425,
+        -0.013645307779481253
+       ]
+      },
+      {
+       "mode": "mobility-log-amplitude",
+       "equilibrium_relative_to_gross": 3.054326793434285e-16,
+       "moment_relative_bias": [
+        1.1069570104993431e-07,
+        -1.2153842552375949e-06
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
