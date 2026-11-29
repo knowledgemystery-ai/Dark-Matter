@@ -1,0 +1,45 @@
+{
+  "kind": "finer",
+  "tested_receiving_shells": 360,
+  "tGamma": 0.02,
+  "xi": 0.99,
+  "q_cuts": [
+    0.001,
+    0.003,
+    0.01,
+    0.1
+  ],
+  "exact_base_receiving_receipt": "f56068612c53e1f2b30df7ca89a58f78e01c63f25bb49970cf7d35b0220f261a",
+  "clocks": [
+    {
+      "step_count": 8000,
+      "generated": 0.008511490342943058,
+      "fractional_shell_cumulative_shares": [
+        0.5902034764999688,
+        0.9730868670830655,
+        0.9733266928074831,
+        0.975229700507071
+      ],
+      "mean_q": 0.03027557225008159,
+      "gross_energy_limited": 0.0,
+      "raw_sha256": "1f4dcb1d143f85629750cee402f90ed32a31adcbab434c6815d4ed8c0d11204c"
+    },
+    {
+      "step_count": 16000,
+      "generated": 0.008511494996244911,
+      "fractional_shell_cumulative_shares": [
+        0.5902037571106896,
+        0.9730868819566211,
+        0.9733267074140152,
+        0.9752297140536902
+      ],
+      "mean_q": 0.030275556118910533,
+      "gross_energy_limited": 0.0,
+      "raw_sha256": "e3a6fea042947e1b8694245e19468b79e318a1ff0c25da48bf116b3851faf590"
+    }
+  ],
+  "relative_number_timestep_change": 5.467079350340853e-07,
+  "relative_generated_change_from_240": 0.09087956807020281,
+  "relative_number_grid_spread": 0.40099525361769095,
+  "finer_difference_vs_previous_step_abs": 0.5883798626186784
+}
