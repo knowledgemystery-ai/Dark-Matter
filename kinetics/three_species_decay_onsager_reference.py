@@ -37,10 +37,24 @@ def events(T,ne=80,na=40):
 def flow(E,W,T,eta,Ts):
     x=E/np.asarray(Ts)-np.asarray(eta)
     assert np.all(x[:,2]>0.)
-    f=expit(-x[:,:2])
-    G=f[:,0]*(1-f[:,1])/(-np.expm1(-x[:,2])) # BE 1+f_phi from thermal affinity
-    A=x[:,1]+x[:,2]-x[:,0]
-    net=np.sign(A)*(-np.expm1(-abs(A)))*np.where(A>=0,G,G*np.exp(-A))
+    if not np.all(np.isfinite(x)):
+        raise ValueError('Need finite event affinities')
+    # Evaluate each directed FD/BE weight independently in log space.
+    # G/L = exp(A); use the larger directed weight times 1-exp(-|A|).
+    # Multiplying a rounded-zero gain by exp(-A) loses finite inverse flow;
+    # subtracting an FD occupation from one also loses small vacancies.
+    x0,x1,x2=x.T
+    bose_log=-np.log(-np.expm1(-x2))
+    logG=-np.logaddexp(0.,x0)-np.logaddexp(0.,-x1)+bose_log
+    logL=-np.logaddexp(0.,x1)-np.logaddexp(0.,-x0)-x2+bose_log
+    A=x1+x2-x0
+    if not np.all(np.isfinite(A)):
+        raise ValueError('Need finite reaction affinity')
+    with np.errstate(divide='ignore',over='ignore',invalid='ignore'):
+        logmag=np.where(A>=0.,logG,logL)+np.log(-np.expm1(-abs(A)))
+        net=np.sign(A)*np.exp(logmag)
+    if not np.all(np.isfinite(net)):
+        raise ArithmeticError('Nonfinite represented net event flow')
     v=vectors(E,T)
     return (W*net)@v, np.sum(W*net*A)
 
