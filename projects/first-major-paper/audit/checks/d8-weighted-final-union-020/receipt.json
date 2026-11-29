@@ -1,0 +1,282 @@
+{
+  "source_repo": "knowledgemystery-ai/Dark-Matter",
+  "source_commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+  "inputs": [
+    {
+      "name": "fine-d8-last-upper-gap-nodes-mesh1-2026-11-28.jsonl.gz",
+      "git_blob": "1dec7b9e40e5b30812cf972d7d6368bba82d7ec1",
+      "uncompressed_bytes": 68448,
+      "crc32": "a879036a"
+    },
+    {
+      "name": "fine-d8-last-upper-gap-nodes-mesh2-2026-11-28.jsonl.gz",
+      "git_blob": "b3c1243470ca8dee27398538e1637013c4fec4f4",
+      "uncompressed_bytes": 136979,
+      "crc32": "4444ff76"
+    },
+    {
+      "name": "early-pole-native-d8-panel-sign-ledger-2026-11-28.json.gz",
+      "git_blob": "67bef27b4f7f51bab26eeb9e82eade71abb51a41",
+      "uncompressed_bytes": 49473,
+      "crc32": "66207568"
+    },
+    {
+      "name": "early-pole-cell-endpoint-fine-d8-x05-state-2026-11-28.json.gz",
+      "git_blob": "a49b0f55c1cc2fa417523c92fef63747eead3f7e",
+      "uncompressed_bytes": 100155,
+      "crc32": "a182134f"
+    },
+    {
+      "name": "early-pole-native-d8-last-upper-gap-only-2026-11-28.json",
+      "git_blob": "36a98b3de0ef8c8790a29749e1e3916bb82bfacc"
+    },
+    {
+      "name": "early-pole-native-d8-last-upper-gap-matched-2026-11-28.json",
+      "git_blob": "1feb2e969cc3ffe9920adfb9aaa7395ea6e22f8d"
+    },
+    {
+      "name": "early-pole-native-d8-complete-upper-union-2026-11-28.json",
+      "git_blob": "0773d3f3c3163b9dee83c215333410ac6a0f1588"
+    },
+    {
+      "name": "early-pole-native-d8-last-upper-gap-older-ledger-2026-11-28.json",
+      "git_blob": "92f46a4b4714af1e54a4a25c500cc8a8ab85122f"
+    },
+    {
+      "name": "early-pole-native-d8-8to10-joined-companion-2026-11-28.json",
+      "git_blob": "52c10d1ccbcb95e057e4974a64aae5a57a6d63e2"
+    },
+    {
+      "name": "early-pole-native-d8-last-upper-gap-canary-2026-11-28.json",
+      "git_blob": "328d3f5fa5fcc06c8c0c6abd4e3564b3c8e7be57"
+    },
+    {
+      "name": "d8-last-upper-gap-canary-nodes-2026-11-28/stock-linear.jsonl",
+      "git_blob": "3a3e25d68fbb3138148bc3d5d998891ed3afedff"
+    },
+    {
+      "name": "d8-last-upper-gap-canary-nodes-2026-11-28/upper-152-00.json",
+      "git_blob": "b2d93ca89446354beff556d2a8820df894799975"
+    },
+    {
+      "name": "d8-last-upper-gap-canary-nodes-2026-11-28/upper-152-01.json",
+      "git_blob": "8da5cda170861a67820a4b21770cce032b0f882e"
+    },
+    {
+      "name": "d8-last-upper-gap-canary-nodes-2026-11-28/upper-152-02.json",
+      "git_blob": "7dfac31bad04fe0549c2e9e3b5e3aaa23cb2edda"
+    },
+    {
+      "name": "d8-last-upper-gap-canary-nodes-2026-11-28/upper-152-03.json",
+      "git_blob": "208e0b4d570059755f6848a48808cab70320d976"
+    }
+  ],
+  "donor_from_actual_state": 761431766.8990946,
+  "scalar_mass_fixed": 0.0008606945751381399,
+  "common_held_n": 2.586253803697513e-9,
+  "canary": {
+    "direct_coefficients": [
+      [
+        7.550895854421468e-16,
+        1.8478703702187193e-24,
+        7.550895835942763e-16
+      ],
+      [
+        6.499480673471233e-19,
+        1.5905659398932108e-27,
+        6.499480657565572e-19
+      ],
+      [
+        4.655741376058964e-23,
+        1.139366874529641e-31,
+        4.655741364665295e-23
+      ]
+    ],
+    "relative_to_stock": 1.887379141862766e-15,
+    "relative_to_receipt": 2.220446049250313e-16,
+    "stock_receipt_match": 0
+  },
+  "meshes": [
+    {
+      "mesh": 1,
+      "node_count": 32,
+      "weighted_totals": [
+        [
+          6.038469794927831e-15,
+          1.480462947097762e-23,
+          6.038469780123204e-15
+        ],
+        [
+          5.1976550183618524e-18,
+          1.2743188356287805e-26,
+          5.197655005618666e-18
+        ],
+        [
+          3.7682373195201847e-22,
+          9.240836871366871e-31,
+          3.7682373102793495e-22
+        ]
+      ],
+      "weighted_total_max_relative_error": 1.1102230246251565e-16,
+      "raw_first_q": [
+        0.000010362713666586922,
+        0.000010363937494232775
+      ],
+      "first_q_max_relative_error": 1.1102230246251565e-16,
+      "held_net": [
+        8.1238596637850025e-25,
+        6.992666723008872e-28,
+        5.047812055779819e-32
+      ],
+      "relative_cancellation_margin": [
+        0.026704209086207374,
+        0.02670420054313992,
+        0.02658638523896043
+      ],
+      "minimum_interval_mean_separation": 1.0871989830302464e-9
+    },
+    {
+      "mesh": 2,
+      "node_count": 64,
+      "weighted_totals": [
+        [
+          6.038469794927901e-15,
+          1.4804629470977686e-23,
+          6.0384697801232734e-15
+        ],
+        [
+          5.1976550183619125e-18,
+          1.2743188356287861e-26,
+          5.197655005618726e-18
+        ],
+        [
+          3.768237319520231e-22,
+          9.240836871366915e-31,
+          3.768237310279395e-22
+        ]
+      ],
+      "weighted_total_max_relative_error": 1.1102230246251565e-16,
+      "raw_first_q": [
+        0.000010362713666586925,
+        0.000010363937494232778
+      ],
+      "first_q_max_relative_error": 0,
+      "held_net": [
+        8.123859663786149e-25,
+        6.992666723009862e-28,
+        5.047812055780555e-32
+      ],
+      "relative_cancellation_margin": [
+        0.02670420908621093,
+        0.026704200543143486,
+        0.026586385238964075
+      ],
+      "minimum_interval_mean_separation": 1.0871989830302464e-9
+    }
+  ],
+  "paired_weighted_drift": 9.825473767932635e-14,
+  "archived_weighted_drift": 9.803269307440132e-14,
+  "exact_join": [
+    {
+      "level": 2,
+      "moments": [
+        {
+          "sign": -1,
+          "exact": [
+            "-4344863201122470898289501507613131761763/24519928653854221733733552434404946937899825954937634816",
+            "-4344863201111381990567953490474835996919/24519928653854221733733552434404946937899825954937634816"
+          ],
+          "rounded": [
+            -1.7719722036954269e-16,
+            -1.7719722036909045e-16
+          ],
+          "gap_relative_to_join": 9.629847031781884e-7
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "moments": [
+        {
+          "sign": 1,
+          "exact": [
+            "216424049185086464886977015560151105947/24519928653854221733733552434404946937899825954937634816",
+            "865696196741553906282212750364841907711/98079714615416886934934209737619787751599303819750539264"
+          ],
+          "rounded": [
+            8.826455094561107e-18,
+            8.826455094573424e-18
+          ],
+          "gap_relative_to_join": 3.752158199313688e-7
+        },
+        {
+          "sign": 1,
+          "exact": [
+            "766522711931063973736322469215426872623/100433627766186892221372630771322662657637687111424552206336",
+            "383261355966067024326266140980535620913/50216813883093446110686315385661331328818843555712276103168"
+          ],
+          "rounded": [
+            7.632132075479306e-21,
+            7.63213207548996e-21
+          ],
+          "gap_relative_to_join": 3.7523867064154377e-7
+        },
+        {
+          "sign": 1,
+          "exact": [
+            "17540673233370543779137979224539119105/205688069665150755269371147819668813122841983204197482918576128",
+            "70162692933584474430361890989681895847/822752278660603021077484591278675252491367932816789931674304512"
+          ],
+          "rounded": [
+            8.527802930877726e-26,
+            8.527802930890159e-26
+          ],
+          "gap_relative_to_join": 0.0000024202869770854525
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "moments": [
+        {
+          "sign": 1,
+          "exact": [
+            "90781153198871149618976079506140034833/24519928653854221733733552434404946937899825954937634816",
+            "45390576599467725037551490130537593777/12259964326927110866866776217202473468949912977468817408"
+          ],
+          "rounded": [
+            3.702341653616578e-18,
+            3.7023416536192e-18
+          ],
+          "gap_relative_to_join": 2.1942490520417054e-7
+        },
+        {
+          "sign": 1,
+          "exact": [
+            "320044049886504296367073304687174861033/100433627766186892221372630771322662657637687111424552206336",
+            "640088099773461340486942863348960234211/200867255532373784442745261542645325315275374222849104412672"
+          ],
+          "rounded": [
+            3.1866224192516315e-21,
+            3.1866224192538854e-21
+          ],
+          "gap_relative_to_join": 2.194381951486146e-7
+        },
+        {
+          "sign": 1,
+          "exact": [
+            "60953891961754802934491534750043083221/1645504557321206042154969182557350504982735865633579863348609024",
+            "7619236495225094542838280895430245379/205688069665150755269371147819668813122841983204197482918576128"
+          ],
+          "rounded": [
+            3.7042675871396247e-26,
+            3.7042675871424176e-26
+          ],
+          "gap_relative_to_join": 0.0000013627017857195703
+        }
+      ]
+    }
+  ],
+  "scope": "Actual archived radial node coefficients and actual state bin 26; independent weighted reduction and exact rational receipt union. No angular integration, independent gap root or continuum/physical evolution.",
+  "clock_utc": "2026-11-29T16:27:34.933Z"
+}
