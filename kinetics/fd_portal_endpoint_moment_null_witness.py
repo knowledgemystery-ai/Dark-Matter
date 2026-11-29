@@ -22,6 +22,11 @@ def bump(q,a,b):
 def perturbation(q, v, f, A, bands=BANDS, amplitude=.05):
     if not 0<amplitude<1.:
         raise ValueError("Need a subunit relative variation")
+    if (q.ndim!=1 or len(q)<2 or v.shape!=q.shape or f.shape!=q.shape
+            or A.shape!=(4,len(q)) or not all(np.isfinite(x).all() for x in (q,v,f,A))
+            or q[0]<0. or np.any(np.diff(q)<=0.) or np.any(v<=0.)
+            or np.any((f<=0.)|(f>=1.))):
+        raise ValueError("Require finite ordered pivots, positive volumes and interior occupations")
     Q=np.array([f*bump(q,a,b) for a,b in bands])
     L=A@(Q*v).T
     col=np.max(abs(L),axis=0)
@@ -51,26 +56,42 @@ def run(path, radial):
     e=x["endpoint_profile"]
     if x["radial"]!=radial or x["q_max"]!=64. or x["multipliers"]!=[1.] or x["channels"]!="both":
         raise ValueError("Require canonical native charts")
-    q=np.asarray(e["comoving_pivots"])
-    v=np.asarray(e["control_volume"])
-    free=np.asarray(e["reference_grid_occupation"])
-    frozen=free+np.asarray(e["frozen_trajectory"]["cell_number_increment"])/v
-    live=free+np.asarray(e["trajectories"][0]["cell_number_increment"])/v
-    m=e["fermion_mass"]
-    p=e["dark_chart_D0"]*q*np.exp(-e["terminal_expansion"])
+    if (x.get("stop_visible_chart_temperature")!=.0098
+            or len(e["trajectories"])!=1):
+        raise ValueError("Require 9.8 MeV collision endpoint and one live trajectory")
+    m,D0,terminal,observable=(e[k] for k in ("fermion_mass","dark_chart_D0",
+                                            "terminal_expansion","observable_expansion"))
+    if (not np.isfinite([m,D0,terminal,observable]).all() or m<=0. or D0<=0.
+            or terminal<=observable):
+        raise ValueError("Require positive scales and terminal expansion after observable expansion")
+    q,v,free,fi,li=(np.asarray(a,dtype=float) for a in (
+        e["comoving_pivots"],e["control_volume"],e["reference_grid_occupation"],
+        e["frozen_trajectory"]["cell_number_increment"],
+        e["trajectories"][0]["cell_number_increment"]))
+    if (any(a.shape!=(radial+1,) or not np.isfinite(a).all() for a in (q,v,free,fi,li))
+            or q[0]!=0. or q[-1]!=x["q_max"] or np.any(np.diff(q)<=0.) or np.any(v<=0.)):
+        raise ValueError("Require canonical ordered radial grid and positive control volumes")
+    frozen=free+fi/v
+    live=free+li/v
+    if any(not np.isfinite(a).all() or np.any((a<=0.)|(a>=1.)) for a in (free,frozen,live)):
+        raise ValueError("Require finite interior reference, frozen and live occupations")
+    p=D0*q*np.exp(-terminal)
     E=np.hypot(m,p)
     K=p*p/(E+m)
     A=np.array([np.ones_like(p),K,p*p/E,p*p/E**2])
-    o=e["dark_chart_D0"]*q*np.exp(-e["observable_expansion"])
+    o=D0*q*np.exp(-observable)
     warm=o*o/(np.hypot(m,o)+m)*expit(np.log(np.maximum(q,1.e-200)/32.)/.18)
     delta,row=perturbation(q,v,live,A)
     absolute=v@(warm*delta)
     incr=v@(warm*(live-free))
     fd=v@(warm*(live-frozen))
+    full=v@(warm*live)
+    if not np.isfinite([absolute,incr,fd,full]).all() or incr==0. or fd==0. or full<=0.:
+        raise ArithmeticError("Warm ratio denominators must be finite and nonzero")
     return dict(radial=radial, input_sha256=sha256(raw).hexdigest(), bands=BANDS, **row,
                 warm_half_spread=float(absolute), warm_half_spread_over_live_increment=float(absolute/incr),
                 warm_half_spread_over_abs_live_minus_frozen=float(absolute/abs(fd)),
-                warm_half_spread_over_absolute_warm=float(absolute/(v@(warm*live))),
+                warm_half_spread_over_absolute_warm=float(absolute/full),
                 maximum_relative_entropy_per_particle=float(max(v@relative_entropy(live+s*delta,live)
                                     for s in (-1,1))/(v@live)))
 
