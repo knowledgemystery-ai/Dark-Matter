@@ -1,0 +1,66 @@
+{
+  "scope": "Continuum q/E coordinates with daughter held at its initial exact FD profile, not the finite evolving-daughter model. Fermion-number and energy budgets are not closed by design.",
+  "xi": 0.99,
+  "cuts": [
+    9.615349055793284e-05,
+    0.00025,
+    0.0005,
+    0.0007,
+    0.001,
+    0.0013,
+    0.002,
+    0.003,
+    0.01,
+    0.1,
+    1.0,
+    8.0,
+    26.00009615349056
+  ],
+  "independent_error_max": 8.165299819377697e-14,
+  "cold_initial_source": 3.821221400743303e-07,
+  "cold_source_reference": 3.8212214007435924e-07,
+  "lambda_peak": 1066.9728608920295,
+  "q_peak": 0.0008637590310583944,
+  "clocks": [
+    {
+      "tGamma": 0.005,
+      "generated_T3": 5.889038870859259e-05,
+      "scalar_mean_q": 1.0875351674432499,
+      "cold_q001_share": 0.0010622115080609659,
+      "cold_q003_share": 0.005267454620265801,
+      "cold_q0p1_share": 0.08244892714159739
+    },
+    {
+      "tGamma": 0.01,
+      "generated_T3": 0.00014214528298320213,
+      "scalar_mean_q": 0.9010227286886798,
+      "cold_q001_share": 0.08132491728365697,
+      "cold_q003_share": 0.17563774751790556,
+      "cold_q0p1_share": 0.24030289052464782
+    },
+    {
+      "tGamma": 0.01325,
+      "generated_T3": 0.0007659483316045463,
+      "scalar_mean_q": 0.22226148043832114,
+      "cold_q001_share": 0.4559589476018136,
+      "cold_q003_share": 0.797191704773594,
+      "cold_q0p1_share": 0.8132872553678611
+    },
+    {
+      "tGamma": 0.016375,
+      "generated_T3": 0.01463222441847438,
+      "scalar_mean_q": 0.015275706113697732,
+      "cold_q001_share": 0.6373033371871872,
+      "cold_q003_share": 0.9868669639248365,
+      "cold_q0p1_share": 0.9879268214030935
+    },
+    {
+      "tGamma": 0.02,
+      "generated_T3": 0.5974228267504151,
+      "scalar_mean_q": 0.0013692824804535225,
+      "cold_q001_share": 0.7093839750071909,
+      "cold_q003_share": 0.9996063000141149,
+      "cold_q0p1_share": 0.9996390399818448
+    }
+  ]
+}
