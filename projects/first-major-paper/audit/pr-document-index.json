@@ -1,0 +1,19 @@
+{
+  "scope": "Markdown document inventory for pinned PR #1 and #2; metadata navigation aid, not scientific coverage. The earlier full blob manifest remains authoritative for all file types.",
+  "p1": {
+    "head": "90c141722376dab64e4cd10422d545474817787c",
+    "all_blob_paths": 1096,
+    "markdown_paths": 399
+  },
+  "p2": {
+    "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+    "all_blob_paths": 7142,
+    "markdown_paths": 1444,
+    "portal_map": "kinetics/INDEPENDENT-PORTAL-RESEARCH-MAP-2026-11-26.md",
+    "relative_link_occurrences": 285,
+    "unique_relative_paths": 285,
+    "matched_markdown_paths": 285,
+    "unresolved_relative_paths": []
+  },
+  "note": "Index preserves duplicate paths across sources. Review statuses are tracked separately by stable claim IDs; a linked item is not a read item."
+}

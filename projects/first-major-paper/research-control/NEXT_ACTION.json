@@ -1,24 +1,25 @@
 {
   "phase": 0,
-  "id": "P0-CLAIM-INTAKE-02",
+  "id": "P0-CLAIM-INTAKE-03",
   "status": "pending",
-  "action": "Read intake PR checkpoint if not merged; refresh branch/PR heads including intake PR, preserve delta manifests; expand source-level claim map for PR #2 from portal map and history, PR #1 from kinetic state and halo checkpoints. Trace unique substantive claims, superseded versions, code/tests/results and counterevidence. Start PR #2 endpoint moment witness and low-reheat source chain; in parallel PR #1 corrected BEST and halo C22 provenance; obtain original and related full texts through authorized sources.",
+  "action": "Continue substantive PR1 and PR2 claim-family audits (especially halo C22/locality, early pole, warm portal source/recycling, conservative shell convergence and transfer). Audit unlinked documents and history, record negative/superseded versions; expand primary literature and galaxy data crosswalk. No topic lock.",
   "outputs": [
-    "audit/pr-coverage.md (expand partial register)",
-    "audit/claim-ledger.jsonl or csv",
+    "audit/claim-ledger.jsonl (incrementally expand distinct claims, assumptions, versions, sources, checks)",
+    "audit/pr-coverage.md",
     "audit/history-and-artifact-gaps.md",
-    "audit/original-idea.md (full-text crosswalk)",
+    "domain evidence notes and reproducible targeted source rechecks",
     "updated state and evidence"
   ],
-  "acceptance": "No final topic lock until all material accessible PRs substantively assessed and novelty/independent methodology gates met; explicitly separate metadata checks, source-reported results and rerun evidence.",
+  "acceptance": "Both substantive PRs must pass complete material coverage, including relevant history, full head trees and negative evidence. Source links and metadata alone do not count. Original 2021 full-text block resolved; prior art is negative novelty evidence. No main experiments or topic freeze without applicable gates.",
   "parallel_next": [
-    "Audit main near-critical/finite halo and adverse prior literature",
-    "Map cosmology CLASS benchmark dependencies/negative results",
-    "Audit SPARC and original LSB sample; compare prior publications",
-    "Reconcile reviewed findings from separate continuous-audit branch without duplicating its corrections"
+    "PR1 halo C22/locality and dynamical reference chain",
+    "PR2 full portal map linked + unlinked claim families, starting early-pole and warm source-chain provenance",
+    "Main finite-mass and HF novelty/stability; related 2019/2025 full-text and adverse literature",
+    "CLASS, galaxy data and fit assumptions; identify actual data/receipts"
   ],
   "blocked_by": [
-    "Full-text original HTML/PDF access attempts unsuccessful; pursue other authorized source or existing original LaTeX. This blocks full original-claim/novelty gate, not other intake.",
-    "Risk agreement and independent methodology review pending before main paper-specific experiments; reversible corpus audit permitted."
+    "Risk/uncertainty agreement and independent methodology review pending before main paper-specific experiments.",
+    "2019 primary full text and 2025 original PDF unavailable in current retrieval; alternative authorized sources to pursue; partial crosswalk allowed.",
+    "BEST raw artifact lists empty; logs and retained JSON available; do not count as new execution."
   ]
 }

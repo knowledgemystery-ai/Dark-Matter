@@ -24,3 +24,7 @@
 
 ## Open gates
 Historical commits, PR discussion/review, run and artifact availability, original/related publications, and substantive claim intake are pending. No scientific calculation was rerun, no originality or independent PASS established, no topic locked. Refresh again before selection, accounting for this intake PR as administrative (not independent scientific evidence). The separate continuous-audit workstream can contribute reviewed evidence when available; Paper I still owns its publication decision. No parallel research branches changed.
+
+## Round 2 delta
+
+See [exact ref delta](source-refresh-2026-11-29.json), [document index](pr-document-index.json) and [claim-level coverage](pr-coverage.md). Original pinned manifest is not rewritten. PR #3 is this administrative audit proposal; 17 changed paths at round start, all in Paper I. One parallel audit branch changed five control-only blobs. Both scientific PR heads unchanged; neither is fully reviewed. Original primary 2021 full-text gap resolved; some related full texts and historical raw artifacts remain unavailable. New independent arithmetic checks are bounded to their stated evidence scope, not new physical runs or independent reviewer PASS.

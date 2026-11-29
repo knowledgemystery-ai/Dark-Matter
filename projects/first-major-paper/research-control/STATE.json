@@ -2,7 +2,7 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "pinned_tree_manifest_readback_pass_pr_intake_partial",
+  "phase_status": "primary_full_text_accessed_prior_art_match_found_pr_claim_audit_partial",
   "assigned_by": "owner",
   "assignment_channel": "direct request; continuation requested by owner in current chat",
   "assignment_evidence": "archive/CHRONOLOGY.md records initial owner assignment and scope; current-chat direct request not publicly linked; chat ID unverified",
@@ -16,22 +16,22 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Pinned 10 distinct complete tree responses and 12 logical source refs; committed 8308 unique blob SHAs, 12311 occurrences and verified all shard readback; began PR1/2 contribution matrix and original abstract-level claim map; no scientific PASS.",
-  "next_action": "Refresh refs including intake PR; classify distinct claim families and relevant historical versions, trace P1/P2 source-code/receipt/test dependencies; audit original/related primary full texts.",
+  "last_verified_action": "Full original 2021 preprint and 2022 prior-art local cusp coefficients checked; independent existing PR2 four-moment witness arithmetic replay on both archived profiles; exact seven-case count inventory replay; PR1 two archived BEST job log triples matched and occupation-convergence limitation identified; full PR markdown path indexes and exact ref deltas recorded. Both scientific PRs still PARTIAL; no independent reviewer or topic selection.",
+  "next_action": "Continue substantive PR1 and PR2 claim-family audits (especially halo C22/locality, early pole, warm portal source/recycling, conservative shell convergence and transfer). Audit unlinked documents and history, record negative/superseded versions; expand primary literature and galaxy data crosswalk. No topic lock.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-intake-20261129",
-    "partial_clock_start_utc": "2026-11-29T09:12:43.704Z",
-    "partial_clock_end_utc": "2026-11-29T09:16:18.840Z",
-    "partial_elapsed_seconds": 215,
+    "run_id": "paper-i-phase0-claim-intake-02-20261129",
+    "partial_clock_start_utc": "2026-11-29T09:17:03.069Z",
+    "partial_clock_end_utc": "2026-11-29T09:22:51.607Z",
+    "partial_elapsed_seconds": 349,
     "active_seconds": null,
     "cumulative_active_seconds": null,
-    "method": "Available runtime UTC clock sampled after run began and before checkpoint publication; no trustworthy active-vs-idle timer; elapsed is partial, not active time.",
+    "method": "Runtime UTC clock sampled at round start and checkpoint preparation. No trustworthy active-vs-idle timer; elapsed is not measured active work. Previous round elapsed 215 s not added as active time.",
     "target_minimum_active_minutes": 20,
     "target_status": "not demonstrated",
-    "stop_reason": "Available chat execution round ending; remaining substantive tasks recorded, not a general HOLD."
+    "stop_reason": "Available chat execution round ending; next substantive tasks recorded; not a project HOLD."
   },
   "handoff_status": "NOT_REQUIRED",
-  "handoff_note": "No independent review assignment or ready-for-audit ticket; PR is checkpoint delivery, not evidence another agent received work. No Mayak notice.",
+  "handoff_note": "No independent review ticket assigned or ready. PR checkpoint only, no evidence of other-agent receipt. No Mayak notice.",
   "corpus_scope": {
     "all_branches": true,
     "all_pull_requests": true,
@@ -48,7 +48,14 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "partial_both_prs",
-    "refresh_before_selection": true
+    "all_pr_coverage": "partial_both_scientific_prs; administrative_PR3_accounted",
+    "refresh_before_selection": true,
+    "administrative_pr": {
+      "number": 3,
+      "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
+      "round_start_head": "960f6415cd9ba7c5cda8ee2e5418da88c82c599d",
+      "scope": "Paper I audit and control only",
+      "refresh_before_selection": true
+    }
   }
 }

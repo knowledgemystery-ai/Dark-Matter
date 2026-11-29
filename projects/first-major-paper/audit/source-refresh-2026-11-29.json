@@ -1,0 +1,146 @@
+{
+  "as_of_round_start": "2026-11-29T09:17:03.069Z",
+  "original_manifest": "source-manifest-index.json",
+  "unchanged_scientific_PRs": [
+    {
+      "number": 1,
+      "head": "90c141722376dab64e4cd10422d545474817787c"
+    },
+    {
+      "number": 2,
+      "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7"
+    }
+  ],
+  "changed_branch": {
+    "name": "research/continuous-scientific-audit-20261129",
+    "previous": "57a788c9af4508017f98c5bbc778df0097b703a5",
+    "current": "60434c7482af26ce71e584e4218155e403672325",
+    "previous_paths": 243,
+    "current_paths": 243,
+    "changes": [
+      {
+        "path": "projects/continuous-scientific-audit/CONTINUE.md",
+        "before": "b9890758fdadbb0cc107652e20eb5b0aa22b09b9",
+        "after": "e0d65ffeb1d9ade1d449fd8e6aabd952eacab04f"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/GOAL.md",
+        "before": "d88dd1bf1bd40161e4b94db0196fff3153ea40bf",
+        "after": "0c03c2f9c791ac2ff7a8809a42dc8f72bcf8e38e"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/README.md",
+        "before": "34456b307b10f641fe06472e267b0293f5a60067",
+        "after": "69beee9dfd8d027566f2a41313bfb5bf6c9dec09"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/archive/CHRONOLOGY.md",
+        "before": "99b854158fc191002920a665beb07302376e6a14",
+        "after": "41894dc45743c1fbf244db81e5a3f6d165a2725e"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/research-control/STATE.json",
+        "before": "7a0c022c88994ae60ca70b04df31e0996610d2b2",
+        "after": "54ed4ced56985da30a955c189fc4e61f9086d286"
+      }
+    ],
+    "interpretation": "Control and administrative changes only; no newly reviewed scientific result"
+  },
+  "new_PR3": {
+    "number": 3,
+    "head": "960f6415cd9ba7c5cda8ee2e5418da88c82c599d",
+    "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
+    "head_paths": 253,
+    "base_paths": 240,
+    "changes": [
+      {
+        "path": "projects/first-major-paper/archive/CHRONOLOGY.md",
+        "before": "e465d430dacf834155a5bdc7b3d4aecb088a5a4d",
+        "after": "b05ef3ab77baa5b6be83e4f0d0d83ae0ec9b247a"
+      },
+      {
+        "path": "projects/first-major-paper/audit/coverage.md",
+        "before": null,
+        "after": "fb8110de19ade32656129d840080bce46df340ea"
+      },
+      {
+        "path": "projects/first-major-paper/audit/manifest-readback.json",
+        "before": null,
+        "after": "a6fbd582803ccb2a85abf4bd2c66d296f9c8dcdf"
+      },
+      {
+        "path": "projects/first-major-paper/audit/original-idea.md",
+        "before": null,
+        "after": "28ab3ac87859771ae232729a9b362a7c12b90b55"
+      },
+      {
+        "path": "projects/first-major-paper/audit/pr-coverage.md",
+        "before": null,
+        "after": "0ddc3c2b018052da4159a04759e64c98889bbffd"
+      },
+      {
+        "path": "projects/first-major-paper/audit/source-manifest-0.jsonl",
+        "before": null,
+        "after": "9a80efe965babc4ae24163ee6be794abf41ecc20"
+      },
+      {
+        "path": "projects/first-major-paper/audit/source-manifest-1.jsonl",
+        "before": null,
+        "after": "8898fa3084acd2f5a2ae86c1e3534d99646a0ea1"
+      },
+      {
+        "path": "projects/first-major-paper/audit/source-manifest-2.jsonl",
+        "before": null,
+        "after": "c865af290870f700316cb71f3f105dec51d7980e"
+      },
+      {
+        "path": "projects/first-major-paper/audit/source-manifest-3.jsonl",
+        "before": null,
+        "after": "6fa1dad3e7923a5b45108255dbbc3ebfb465feea"
+      },
+      {
+        "path": "projects/first-major-paper/audit/source-manifest-4.jsonl",
+        "before": null,
+        "after": "5627bd99633c9640301a747fb2c50120a6052c00"
+      },
+      {
+        "path": "projects/first-major-paper/audit/source-manifest-5.jsonl",
+        "before": null,
+        "after": "76d971dea0d3876f33638969f597fd6f95d7e11f"
+      },
+      {
+        "path": "projects/first-major-paper/audit/source-manifest-6.jsonl",
+        "before": null,
+        "after": "50d9f3594916dc09e5dc834f84458bbf05eed212"
+      },
+      {
+        "path": "projects/first-major-paper/audit/source-manifest-7.jsonl",
+        "before": null,
+        "after": "196e7c2bb4154b2cccfa6af4557ba08e496189ab"
+      },
+      {
+        "path": "projects/first-major-paper/audit/source-manifest-index.json",
+        "before": null,
+        "after": "ff251358eef16bb5de8f35162ef14e2dc3b22497"
+      },
+      {
+        "path": "projects/first-major-paper/research-control/EVIDENCE.md",
+        "before": "0d626392e980a3688dfbc40b5a0cf4d8eb4d03f4",
+        "after": "792642cbb8d8ec95cd1afdbe51c23e0ccca7d510"
+      },
+      {
+        "path": "projects/first-major-paper/research-control/NEXT_ACTION.json",
+        "before": "bac179d6901e56bdf3cb0056cf41abf5327098b4",
+        "after": "4b137eddb6f34681792e3c6282cf99c11ccb68d2"
+      },
+      {
+        "path": "projects/first-major-paper/research-control/STATE.json",
+        "before": "f9a5a95ace99317c118003476d67dae5080f70e5",
+        "after": "93a6006b231092ccd25cee00628fe6f8e219bd79"
+      }
+    ],
+    "interpretation": "Paper I intake and control changes only; do not recursively count its evidence pointers as new independent science; reconcile current PR3 head at subsequent checkpoint"
+  },
+  "unchanged_other_branch_tips": 7,
+  "tree_responses_complete": true
+}
