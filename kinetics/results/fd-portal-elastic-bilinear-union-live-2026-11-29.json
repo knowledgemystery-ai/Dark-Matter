@@ -1,0 +1,69 @@
+{
+  "scope": "Re-evolved single continuous frozen-heat-null witness; not a measured uncertainty.",
+  "witness_sha256": "c91a1fa3133d01ac836eb98be246fcbada0b75643410ffba64d8311f173bfdc3",
+  "frozen_128_panel_prediction": 1.3942501840110774e-16,
+  "cases": {
+    "512": {
+      "files": {
+        "minus": "fd-portal-elastic-bilinear-union-live-512-minus-2026-11-29.json.gz",
+        "plus": "fd-portal-elastic-bilinear-union-live-512-plus-2026-11-29.json.gz"
+      },
+      "reference": "fd-portal-nonthermal-endpoint-profile-512-32-2026-11-29.json.gz",
+      "frozen_odd": [
+        0.0,
+        4.129440714229568e-22,
+        1.394246971704184e-16
+      ],
+      "live_odd": [
+        -4.2471588551535206e-20,
+        -4.811044880201199e-18,
+        1.387324318784381e-16
+      ],
+      "live_even": [
+        8.271806125530277e-25,
+        -5.772531603489588e-21,
+        -4.788401345691901e-22
+      ],
+      "live_over_old_feedback": [
+        -1.0108076039625005e-07,
+        -0.00021300831036145755,
+        0.5698452443793895
+      ],
+      "frozen_heat_relative_to_original": [
+        -7.971401316808624e-14,
+        7.949196856316121e-14
+      ]
+    },
+    "1024": {
+      "files": {
+        "minus": "fd-portal-elastic-bilinear-union-live-1024-minus-2026-11-29.json.gz",
+        "plus": "fd-portal-elastic-bilinear-union-live-1024-plus-2026-11-29.json.gz"
+      },
+      "reference": "fd-portal-nonthermal-endpoint-profile-1024-32-2026-11-29.json.gz",
+      "frozen_odd": [
+        0.0,
+        4.129440714229568e-22,
+        1.394246971704184e-16
+      ],
+      "live_odd": [
+        -4.1178705254114824e-20,
+        -4.796593026773526e-18,
+        1.3873474216894833e-16
+      ],
+      "live_even": [
+        1.3234889800848443e-23,
+        -5.740349107782447e-21,
+        -4.750453223400681e-22
+      ],
+      "live_over_old_feedback": [
+        -9.800779938500851e-08,
+        -0.0002125332736817177,
+        0.5706886126694426
+      ],
+      "frozen_heat_relative_to_original": [
+        -7.971401316808624e-14,
+        7.949196856316121e-14
+      ]
+    }
+  }
+}
