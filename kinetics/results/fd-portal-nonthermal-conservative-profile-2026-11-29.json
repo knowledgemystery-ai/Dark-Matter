@@ -1,0 +1,348 @@
+{
+  "scope": "Static finite-volume profile reconstruction; preserve each cell number and interior energy, explicit terminal relaxation, no re-evolved history.",
+  "source_files": {
+    "256-16": "fd-portal-nonthermal-endpoint-profile-256-16-2026-11-29.json.gz",
+    "512-32": "fd-portal-nonthermal-endpoint-profile-512-32-2026-11-29.json.gz",
+    "1024-32": "fd-portal-nonthermal-endpoint-profile-1024-32-2026-11-29.json.gz"
+  },
+  "compressed_source_sha256": {
+    "256-16": "c98cbed4887e0d27333ffac58eaf61c44f25b0a96ad7ec652cac8286c0a210f1",
+    "512-32": "758d275058506841f2552cc02da871bcdd43a8febc35bd5f864ce2cc684d91e8",
+    "1024-32": "9c7f451f25ead5151f7378b9c8109e9c1e2b6fc2859044acad40df67c076103f"
+  },
+  "cases": {
+    "256-16": {
+      "radial": 256,
+      "segments": 16,
+      "frozen": {
+        "reconstructed": [
+          5.318697481850345e-09,
+          1.7018414025434184e-10,
+          8.304440595175544e-13
+        ],
+        "pivots": [
+          5.3186974818503586e-09,
+          1.701841961964146e-10,
+          8.301865965461447e-13
+        ],
+        "events": [
+          5.318697481850156e-09,
+          1.7018350942009293e-10,
+          8.296670024072966e-13
+        ],
+        "reconstructed_relative_to_events": [
+          3.552713678800501e-14,
+          3.7067883431607385e-06,
+          0.0009365891472159493
+        ],
+        "normalized_total_variation_number_error": 6.483531032484306e-16,
+        "normalized_total_variation_kinetic_error": 6.483082681541793e-16,
+        "sampled_minimum": 2.961961764064439e-20,
+        "sampled_maximum": 0.3479170899826331,
+        "attempted_affine_minimum": -5.924030199665657e-20,
+        "monotonic_background_interval_lower": 2.961961764064439e-20,
+        "monotonic_background_interval_upper": 0.3479170899826331,
+        "fallback_changes_terminal_energy": true,
+        "fallback_normalized_number_defect": 6.483531032370851e-16,
+        "fallback_normalized_kinetic_defect": 3.4138674422509476e-15,
+        "violated_cell_count": 1,
+        "violated_pivots": [
+          64.0
+        ],
+        "upper_feasibility_margin_in_full_kinetic_range": [
+          3.814138008682562e-09
+        ],
+        "lower_feasibility_margin_in_full_kinetic_range": [
+          0.999999996185862
+        ],
+        "endpoint_signed_mass_fraction": 5.94413506690196e-14,
+        "endpoint_warm_share_of_absolute_increment": 1.4093212046496513e-10
+      },
+      "finite": [
+        {
+          "reconstructed": [
+            5.318275251513302e-09,
+            1.7016146417923226e-10,
+            8.301990138796862e-13
+          ],
+          "pivots": [
+            5.318275251513293e-09,
+            1.7016152011731195e-10,
+            8.299416222257292e-13
+          ],
+          "events": [
+            5.318275251513076e-09,
+            1.701608333746219e-10,
+            8.294221719663124e-13
+          ],
+          "reconstructed_relative_to_events": [
+            4.241051954068098e-14,
+            3.7071081391282235e-06,
+            0.0009366061574314077
+          ],
+          "normalized_total_variation_number_error": 6.40586818934908e-16,
+          "normalized_total_variation_kinetic_error": 6.544140792190335e-16,
+          "sampled_minimum": 2.9584967640861883e-20,
+          "sampled_maximum": 0.3479170900946656,
+          "attempted_affine_minimum": -5.917100074851893e-20,
+          "monotonic_background_interval_lower": 2.9584967640861883e-20,
+          "monotonic_background_interval_upper": 0.3479170900946656,
+          "fallback_changes_terminal_energy": true,
+          "fallback_normalized_number_defect": 6.40586818923579e-16,
+          "fallback_normalized_kinetic_defect": 3.417109267550391e-15,
+          "violated_cell_count": 1,
+          "violated_pivots": [
+            64.0
+          ],
+          "upper_feasibility_margin_in_full_kinetic_range": [
+            3.8186051381575935e-09
+          ],
+          "lower_feasibility_margin_in_full_kinetic_range": [
+            0.9999999961813949
+          ],
+          "endpoint_signed_mass_fraction": 5.937652789534609e-14,
+          "endpoint_warm_share_of_absolute_increment": 1.408088053992715e-10
+        }
+      ],
+      "contrast": [
+        {
+          "multiplier": 1,
+          "signed_correction_error_over_abs_event_correction": {
+            "reconstructed": [
+              8.6199270294214e-11,
+              -1.3070424236837688e-06,
+              -0.0008789629390373888
+            ],
+            "pivots": [
+              3.33042635227645e-11,
+              -1.4831339435140533e-06,
+              -0.0005876696976578408
+            ]
+          }
+        }
+      ]
+    },
+    "512-32": {
+      "radial": 512,
+      "segments": 32,
+      "frozen": {
+        "reconstructed": [
+          5.318694169626106e-09,
+          1.70183617531339e-10,
+          8.298618456708022e-13
+        ],
+        "pivots": [
+          5.318694169626087e-09,
+          1.7018363151954215e-10,
+          8.29797497077626e-13
+        ],
+        "events": [
+          5.318694169625704e-09,
+          1.7018345963628593e-10,
+          8.296676561522474e-13
+        ],
+        "reconstructed_relative_to_events": [
+          7.549516567451064e-14,
+          9.277931791729088e-07,
+          0.00023405699512912825
+        ],
+        "normalized_total_variation_number_error": 6.204230583197861e-16,
+        "normalized_total_variation_kinetic_error": 5.785073931516632e-16,
+        "sampled_minimum": 2.7027087954567512e-20,
+        "sampled_maximum": 0.3479149742253216,
+        "attempted_affine_minimum": -5.405449422510031e-20,
+        "monotonic_background_interval_lower": 2.7027087954567512e-20,
+        "monotonic_background_interval_upper": 0.3479149742253216,
+        "fallback_changes_terminal_energy": true,
+        "fallback_normalized_number_defect": 6.204230583134928e-16,
+        "fallback_normalized_kinetic_defect": 1.2171392577214633e-15,
+        "violated_cell_count": 1,
+        "violated_pivots": [
+          64.0
+        ],
+        "upper_feasibility_margin_in_full_kinetic_range": [
+          3.5698573905458305e-09
+        ],
+        "lower_feasibility_margin_in_full_kinetic_range": [
+          0.9999999964301426
+        ],
+        "endpoint_signed_mass_fraction": 2.73177868732293e-14,
+        "endpoint_warm_share_of_absolute_increment": 6.476885460966702e-11
+      },
+      "finite": [
+        {
+          "reconstructed": [
+            5.318271904950194e-09,
+            1.701609469589224e-10,
+            8.296175740781215e-13
+          ],
+          "pivots": [
+            5.3182719049501845e-09,
+            1.7016096094612623e-10,
+            8.295532432770193e-13
+          ],
+          "events": [
+            5.318271904949808e-09,
+            1.701607890716086e-10,
+            8.294234384979277e-13
+          ],
+          "reconstructed_relative_to_events": [
+            7.260858581048524e-14,
+            9.278713073435085e-07,
+            0.00023406088034527706
+          ],
+          "normalized_total_variation_number_error": 6.110616647598805e-16,
+          "normalized_total_variation_kinetic_error": 5.733417829054174e-16,
+          "sampled_minimum": 2.7013150818873932e-20,
+          "sampled_maximum": 0.3479149743686029,
+          "attempted_affine_minimum": -5.4026619789288456e-20,
+          "monotonic_background_interval_lower": 2.7013150818873932e-20,
+          "monotonic_background_interval_upper": 0.3479149743686029,
+          "fallback_changes_terminal_energy": true,
+          "fallback_normalized_number_defect": 6.110616647535822e-16,
+          "fallback_normalized_kinetic_defect": 1.2117300950016628e-15,
+          "violated_cell_count": 1,
+          "violated_pivots": [
+            64.0
+          ],
+          "upper_feasibility_margin_in_full_kinetic_range": [
+            3.5717296982994084e-09
+          ],
+          "lower_feasibility_margin_in_full_kinetic_range": [
+            0.9999999964282703
+          ],
+          "endpoint_signed_mass_fraction": 2.7305867714288526e-14,
+          "endpoint_warm_share_of_absolute_increment": 6.47545159495175e-11
+        }
+      ],
+      "contrast": [
+        {
+          "multiplier": 1,
+          "signed_correction_error_over_abs_event_correction": {
+            "reconstructed": [
+              -3.7219385223628255e-11,
+              -3.413790974140692e-07,
+              -0.00022086184170887484
+            ],
+            "pivots": [
+              -1.5671320094159264e-11,
+              -3.8545993932359406e-07,
+              -0.0001480084928383661
+            ]
+          }
+        }
+      ]
+    },
+    "1024-32": {
+      "radial": 1024,
+      "segments": 32,
+      "frozen": {
+        "reconstructed": [
+          5.318694169626129e-09,
+          1.7018349912169022e-10,
+          8.297162180087688e-13
+        ],
+        "pivots": [
+          5.318694169626086e-09,
+          1.7018350261891002e-10,
+          8.297001319348245e-13
+        ],
+        "events": [
+          5.318694169625704e-09,
+          1.7018345963628593e-10,
+          8.296676561522474e-13
+        ],
+        "reconstructed_relative_to_events": [
+          7.993605777301127e-14,
+          2.320166976321758e-07,
+          5.853169779657108e-05
+        ],
+        "normalized_total_variation_number_error": 6.492464695850878e-16,
+        "normalized_total_variation_kinetic_error": 6.337181542498408e-16,
+        "sampled_minimum": 2.5840972219475804e-20,
+        "sampled_maximum": 0.34791486379217057,
+        "attempted_affine_minimum": -5.168205595314968e-20,
+        "monotonic_background_interval_lower": 2.5840972219475804e-20,
+        "monotonic_background_interval_upper": 0.34791489509990114,
+        "fallback_changes_terminal_energy": true,
+        "fallback_normalized_number_defect": 6.492464695791703e-16,
+        "fallback_normalized_kinetic_defect": 7.873003005795285e-16,
+        "violated_cell_count": 1,
+        "violated_pivots": [
+          64.0
+        ],
+        "upper_feasibility_margin_in_full_kinetic_range": [
+          3.4524924628139143e-09
+        ],
+        "lower_feasibility_margin_in_full_kinetic_range": [
+          0.9999999965475075
+        ],
+        "endpoint_signed_mass_fraction": 1.3107288349259182e-14,
+        "endpoint_warm_share_of_absolute_increment": 3.1076604314974456e-11
+      },
+      "finite": [
+        {
+          "reconstructed": [
+            5.318271922360249e-09,
+            1.7016084608742458e-10,
+            8.294723434485314e-13
+          ],
+          "pivots": [
+            5.318271922360273e-09,
+            1.701608495843937e-10,
+            8.294562618165309e-13
+          ],
+          "events": [
+            5.3182719223598805e-09,
+            1.701608066041763e-10,
+            8.294237950138975e-13
+          ],
+          "reconstructed_relative_to_events": [
+            6.927791673660977e-14,
+            2.3203491483769767e-07,
+            5.853272467670756e-05
+          ],
+          "normalized_total_variation_number_error": 6.546844470864177e-16,
+          "normalized_total_variation_kinetic_error": 6.283681105587732e-16,
+          "sampled_minimum": 2.5834462807479787e-20,
+          "sampled_maximum": 0.3479148639141035,
+          "attempted_affine_minimum": -5.166903710093698e-20,
+          "monotonic_background_interval_lower": 2.5834462807479787e-20,
+          "monotonic_background_interval_upper": 0.34791489507551454,
+          "fallback_changes_terminal_energy": true,
+          "fallback_normalized_number_defect": 6.546844470805019e-16,
+          "fallback_normalized_kinetic_defect": 7.819321786308485e-16,
+          "violated_cell_count": 1,
+          "violated_pivots": [
+            64.0
+          ],
+          "upper_feasibility_margin_in_full_kinetic_range": [
+            3.453298983097192e-09
+          ],
+          "lower_feasibility_margin_in_full_kinetic_range": [
+            0.999999996546701
+          ],
+          "endpoint_signed_mass_fraction": 1.310502698581293e-14,
+          "endpoint_warm_share_of_absolute_increment": 3.1077910647860993e-11
+        }
+      ],
+      "contrast": [
+        {
+          "multiplier": 1,
+          "signed_correction_error_over_abs_event_correction": {
+            "reconstructed": [
+              -1.3321171315076294e-10,
+              -9.51757984005169e-08,
+              -5.503905886797001e-05
+            ],
+            "pivots": [
+              2.5466945161175268e-11,
+              -1.0624219442109327e-07,
+              -3.682400515504201e-05
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
