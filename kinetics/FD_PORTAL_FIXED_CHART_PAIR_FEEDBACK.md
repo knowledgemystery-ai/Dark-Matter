@@ -29,11 +29,11 @@ increment is -2.704e-5 for the total number, -2.434e-5 for total endpoint
 kinetic energy, and -3.359e-5 for the smooth q>32 endpoint kinetic band
 (512 radial intervals and 128 time panels). These fractions are of the
 *linear perturbation*, not of the total initial particle count or energy.
-Doubling the coupling multiplier from 1 up to 8 multiplies the correction
+Doubling the collision-rate multiplier from 1 up to 8 multiplies the correction
 by about four, and the analytic quadratic term tracks the finite result.
 Holding the time resolution fixed while doubling the radial resolution, or
 holding the radial resolution fixed while doubling the time resolution,
-moves these fractional corrections by less than 0.11% of their sizes.
+moves these fractional corrections by less than 0.06% of their sizes.
 The finest same-case SSP and DOP estimates agree within 7e-8 **relative
 to the small correction**. The exact analytic time-polynomial ledgers
 reproduce the independently evolved linear and tangent vectors to
