@@ -16,7 +16,7 @@ from sm_dark_entropy_exchange_reference import StandardModel
 from timelike_portal_onsager_coverage_reference import mchi
 
 
-def event_arrays(portal, T, D, by_flavor=False):
+def event_arrays(portal, T, D, by_flavor=False, spin_l2=True):
     """Positive bath-side event measures before dark Pauli factors."""
     E, q, k, W, vi = portal.geometry(max(T,D))
     z, w = rule(portal.orders[2])
@@ -36,7 +36,9 @@ def event_arrays(portal, T, D, by_flavor=False):
         amp = W[use]*((1+2*m*m/E[use]**2)*np.sqrt(fv))[:,None]
         for i, f1, f2 in ((0, -va,-vb),(1,va,vb)):
             vis = expit(f1)*expit(f2)
-            ang = (vis@w)[:,:,None] + sp*(vis@(w*L2))[:,:,None]*L2
+            ang = (vis@w)[:,:,None]
+            if spin_l2:
+                ang = ang + sp*(vis@(w*L2))[:,:,None]*L2
             field=amp[:,:,None]*ang*w
             gross[i,use] += field
             if by_flavor:

@@ -77,7 +77,7 @@ def resolve_rates(rate_one,rates):
     return tuple(rates)
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False,elastic_witness=None,witness_strength=0.,contact_mode="none",linear_transfer_mode="none",mediator_scale=1.,quadratic_transfer_mode="none"):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False,elastic_witness=None,witness_strength=0.,contact_mode="none",linear_transfer_mode="none",mediator_scale=1.,quadratic_transfer_mode="none",pair_no_spin_l2=False):
     if contact_mode not in ("none","pair","elastic","both"):
         raise ValueError("Unknown contact control")
     if linear_transfer_mode not in ("none","pair","elastic","both"):
@@ -202,7 +202,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             return occupation_at_events(mapq(E,x),dark(E,x),q,profile,E.shape,interpolation)
         groups=np.zeros((6,nobs)) if flavor_audit else None
         if channels!="elastic":
-            events=event_arrays(portal,T,D,by_flavor=flavor_audit)
+            events=event_arrays(portal,T,D,by_flavor=flavor_audit,spin_l2=not pair_no_spin_l2)
             ea,eb,U,R=events[:4]
             f,g=actual(ea),actual(eb)
             keep=(ea<=piv[-1])&(eb<=piv[-1])
@@ -344,6 +344,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         result.update(quadratic_transfer_mode=quadratic_transfer_mode)
     if mediator_scale!=1.:
         result.update(mediator_scale=mediator_scale,mediator_normalization="fixed zero transfer and width/mass")
+    if pair_no_spin_l2:
+        result.update(pair_spin_l2_enabled=False)
     if box is not None:
         result.update(elastic_witness_sha256=box[2],witness_strength=witness_strength)
         if box[3]!="bins":
@@ -391,6 +393,7 @@ if __name__=='__main__':
     p.add_argument('--contact-mode',choices=('none','pair','elastic','both'),default='none')
     p.add_argument('--linear-transfer-mode',choices=('none','pair','elastic','both'),default='none')
     p.add_argument('--mediator-scale',type=float,default=1.)
+    p.add_argument('--pair-no-spin-l2',action='store_true')
     p.add_argument('--quadratic-transfer-mode',choices=('none','pair','elastic','both'),default='none')
     p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--pair-refine',action='store_true')
