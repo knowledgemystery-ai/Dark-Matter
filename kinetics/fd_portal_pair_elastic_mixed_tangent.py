@@ -24,7 +24,7 @@ from timelike_portal_onsager_coverage_reference import V as mediator,mchi,gprod
 ELASTIC_PIN='5b47d453cbd8c6d335bdf86c7902daa40c75b83c5a898228cc00d1fe6f623784'
 
 
-def elastic_rows(T,D,flavor,n,cut):
+def elastic_rows(T,D,flavor,n,cut,*,visible_classical=False):
     """Yield exact incoming/outgoing dark energies and positive visible half weights."""
     M,u0=mchi/T,flavor/T
     r,w=roots_legendre(n)
@@ -46,8 +46,12 @@ def elastic_rows(T,D,flavor,n,cut):
         L=u+z*z
         P=np.sqrt((L-u)*(L+u))
         E=(L[:,None]*(s+M*M-u0*u0)/(2*u)+P[:,None]*np.sqrt(p2)*r)/u
-        v=expit(E-L[:,None])
-        W=pref*(d_u*dz*P*p2/u)[:,None,None]*am*v[:,:,None]*(1-v)[:,None,:]
+        offset=E-L[:,None]
+        if visible_classical:
+            W=pref*(d_u*dz*P*p2/u)[:,None,None]*am*np.exp(offset)[:,:,None]
+        else:
+            v=expit(offset)
+            W=pref*(d_u*dz*P*p2/u)[:,None,None]*am*v[:,:,None]*(1-v)[:,None,:]
         if np.any(W<0):
             raise ArithmeticError('Visible-phase directed weights must stay positive')
         yield E*T,W

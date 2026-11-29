@@ -1,6 +1,6 @@
 """Finite late bath and momentum feedback with an exactly redshifting scalar spectator."""
 import argparse
-from functools import lru_cache
+from functools import lru_cache, partial
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -77,7 +77,7 @@ def resolve_rates(rate_one,rates):
     return tuple(rates)
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False,elastic_witness=None,witness_strength=0.,contact_mode="none",linear_transfer_mode="none",mediator_scale=1.,quadratic_transfer_mode="none",pair_no_spin_l2=False,pair_visible_classical=False):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False,elastic_witness=None,witness_strength=0.,contact_mode="none",linear_transfer_mode="none",mediator_scale=1.,quadratic_transfer_mode="none",pair_no_spin_l2=False,pair_visible_classical=False,elastic_visible_classical=False):
     if contact_mode not in ("none","pair","elastic","both"):
         raise ValueError("Unknown contact control")
     if linear_transfer_mode not in ("none","pair","elastic","both"):
@@ -91,6 +91,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         raise ValueError("Declared comparison is confined to a ±5% mass interval")
     if mediator_scale!=1. and selected:
         raise ValueError("Vary the exact mass or change the propagator approximation, not both")
+    if elastic_visible_classical and (selected or mediator_scale!=1. or channels=="pair" or elastic_witness is not None):
+        raise ValueError("Classical elastic control requires unmodified elastic propagator and retained elastic events")
     box=None
     if elastic_witness is not None:
         if q_max!=64. or channels=="pair":
@@ -138,6 +140,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         kernel=QuadraticTransferPortal
     if quadratic_transfer_mode in ("elastic","both"):
         eps_elastic=elastic_rows_quadratic_transfer
+    if elastic_visible_classical:
+        eps_elastic=partial(elastic_rows,visible_classical=True)
     if mediator_scale!=1.:
         portal=ContactMatchedMassPortal(orders,tail=pc,mass_scale=mediator_scale)
         def eps_elastic(T,D,m,eo,ec):
@@ -351,6 +355,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         result.update(pair_spin_l2_enabled=False)
     if pair_visible_classical:
         result.update(pair_visible_statistics="classical only in pair visible leg; inverse product 1")
+    if elastic_visible_classical:
+        result.update(elastic_visible_statistics="classical in elastic visible leg; retain Boltzmann incoming weight")
     if box is not None:
         result.update(elastic_witness_sha256=box[2],witness_strength=witness_strength)
         if box[3]!="bins":
@@ -400,6 +406,7 @@ if __name__=='__main__':
     p.add_argument('--mediator-scale',type=float,default=1.)
     p.add_argument('--pair-no-spin-l2',action='store_true')
     p.add_argument('--pair-visible-classical',action='store_true')
+    p.add_argument('--elastic-visible-classical',action='store_true')
     p.add_argument('--quadratic-transfer-mode',choices=('none','pair','elastic','both'),default='none')
     p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--pair-refine',action='store_true')
