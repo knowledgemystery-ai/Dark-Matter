@@ -1,0 +1,321 @@
+{
+  "scope": "Synthetic correlation and finite stress directions, no measured covariance or statistical optimality.",
+  "exact_inputs": [
+    "6d9a9d788547fa33e56126a020da59aa386aa567d4031e8398abfc58e7babbb9",
+    "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a"
+  ],
+  "strength_rule": "Smallest generalized conditional Gram eigenvalue for each covariance.",
+  "rule_tail_ratio_maximum_difference": 9.002798506685394e-12,
+  "rules": [
+    {
+      "order": 152,
+      "rows": [
+        {
+          "prescribed_correlation": -0.9,
+          "weak_generalized_gram": 10.151075709802171,
+          "nominal": 0.9544675566246025,
+          "common_corners": [
+            0.807754168186704,
+            1.1013121760487559
+          ],
+          "opposed_corners": [
+            0.7638013535912158,
+            1.145378685124553
+          ],
+          "samples": [
+            {
+              "relative_errors": [
+                0.0,
+                0.0
+              ],
+              "tail_over_direct": 0.9544675566246025
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                -0.01
+              ],
+              "tail_over_direct": 1.1013121760487559
+            },
+            {
+              "relative_errors": [
+                0.01,
+                0.01
+              ],
+              "tail_over_direct": 0.807754168186704
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                0.01
+              ],
+              "tail_over_direct": 1.145378685124553
+            },
+            {
+              "relative_errors": [
+                0.01,
+                -0.01
+              ],
+              "tail_over_direct": 0.7638013535912158
+            }
+          ]
+        },
+        {
+          "prescribed_correlation": 0.0,
+          "weak_generalized_gram": 13.565436465109087,
+          "nominal": 0.9512423578684356,
+          "common_corners": [
+            0.807167525178511,
+            1.0954537999382536
+          ],
+          "opposed_corners": [
+            0.764381856451115,
+            1.138358425861247
+          ],
+          "samples": [
+            {
+              "relative_errors": [
+                0.0,
+                0.0
+              ],
+              "tail_over_direct": 0.9512423578684356
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                -0.01
+              ],
+              "tail_over_direct": 1.0954537999382536
+            },
+            {
+              "relative_errors": [
+                0.01,
+                0.01
+              ],
+              "tail_over_direct": 0.807167525178511
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                0.01
+              ],
+              "tail_over_direct": 1.138358425861247
+            },
+            {
+              "relative_errors": [
+                0.01,
+                -0.01
+              ],
+              "tail_over_direct": 0.764381856451115
+            }
+          ]
+        },
+        {
+          "prescribed_correlation": 0.9,
+          "weak_generalized_gram": 20.42291690645652,
+          "nominal": 0.9449683603812139,
+          "common_corners": [
+            0.8060830208857174,
+            1.084000158407945
+          ],
+          "opposed_corners": [
+            0.7655994466423218,
+            1.124612346552473
+          ],
+          "samples": [
+            {
+              "relative_errors": [
+                0.0,
+                0.0
+              ],
+              "tail_over_direct": 0.9449683603812139
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                -0.01
+              ],
+              "tail_over_direct": 1.084000158407945
+            },
+            {
+              "relative_errors": [
+                0.01,
+                0.01
+              ],
+              "tail_over_direct": 0.8060830208857174
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                0.01
+              ],
+              "tail_over_direct": 1.124612346552473
+            },
+            {
+              "relative_errors": [
+                0.01,
+                -0.01
+              ],
+              "tail_over_direct": 0.7655994466423218
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 224,
+      "rows": [
+        {
+          "prescribed_correlation": -0.9,
+          "weak_generalized_gram": 10.151075709263523,
+          "nominal": 0.9544675566286025,
+          "common_corners": [
+            0.8077541681864032,
+            1.1013121760556932
+          ],
+          "opposed_corners": [
+            0.7638013535897051,
+            1.1453786851333476
+          ],
+          "samples": [
+            {
+              "relative_errors": [
+                0.0,
+                0.0
+              ],
+              "tail_over_direct": 0.9544675566286025
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                -0.01
+              ],
+              "tail_over_direct": 1.1013121760556932
+            },
+            {
+              "relative_errors": [
+                0.01,
+                0.01
+              ],
+              "tail_over_direct": 0.8077541681864032
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                0.01
+              ],
+              "tail_over_direct": 1.1453786851333476
+            },
+            {
+              "relative_errors": [
+                0.01,
+                -0.01
+              ],
+              "tail_over_direct": 0.7638013535897051
+            }
+          ]
+        },
+        {
+          "prescribed_correlation": 0.0,
+          "weak_generalized_gram": 13.565436464388767,
+          "nominal": 0.951242357872029,
+          "common_corners": [
+            0.807167525178651,
+            1.0954537999458678
+          ],
+          "opposed_corners": [
+            0.7643818564500844,
+            1.1383584258702497
+          ],
+          "samples": [
+            {
+              "relative_errors": [
+                0.0,
+                0.0
+              ],
+              "tail_over_direct": 0.951242357872029
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                -0.01
+              ],
+              "tail_over_direct": 1.0954537999458678
+            },
+            {
+              "relative_errors": [
+                0.01,
+                0.01
+              ],
+              "tail_over_direct": 0.807167525178651
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                0.01
+              ],
+              "tail_over_direct": 1.1383584258702497
+            },
+            {
+              "relative_errors": [
+                0.01,
+                -0.01
+              ],
+              "tail_over_direct": 0.7643818564500844
+            }
+          ]
+        },
+        {
+          "prescribed_correlation": 0.9,
+          "weak_generalized_gram": 20.42291690537172,
+          "nominal": 0.9449683603840454,
+          "common_corners": [
+            0.806083020884881,
+            1.0840001584152426
+          ],
+          "opposed_corners": [
+            0.7655994466398124,
+            1.124612346560751
+          ],
+          "samples": [
+            {
+              "relative_errors": [
+                0.0,
+                0.0
+              ],
+              "tail_over_direct": 0.9449683603840454
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                -0.01
+              ],
+              "tail_over_direct": 1.0840001584152426
+            },
+            {
+              "relative_errors": [
+                0.01,
+                0.01
+              ],
+              "tail_over_direct": 0.806083020884881
+            },
+            {
+              "relative_errors": [
+                -0.01,
+                0.01
+              ],
+              "tail_over_direct": 1.124612346560751
+            },
+            {
+              "relative_errors": [
+                0.01,
+                -0.01
+              ],
+              "tail_over_direct": 0.7655994466398124
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
