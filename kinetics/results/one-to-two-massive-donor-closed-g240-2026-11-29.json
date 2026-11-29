@@ -1,0 +1,82 @@
+{
+  "scope": "Massive .9 two receiving charts, held vs closed parent, fixed width; no physical abundance.",
+  "anchors": [
+    "b02683955fc92c3a2dad01edd9ae6a02eef8b4560d3b85f5e0cb8a432c00a32f",
+    "f8bc152f0be0290cca9e4c6a93150041de67ccc030b802e8b90779547b3108da"
+  ],
+  "two_time_late_relative_change": 9.572600826235345e-06,
+  "cases": [
+    {
+      "steps": 8000,
+      "raw_sha256": "c174b3f1e65bc6f258f0290bc9f4bbcb3b379e0e34c8f69fd6a35ba2d481ae5c",
+      "recomputed_late_direct_cold_rate": -0.006132742572974523,
+      "late_total_rate": 0.004986896579835937,
+      "clocks": [
+        {
+          "tGamma": 0.01,
+          "N_closed_180": 0.004747242602051429,
+          "N_held_180": 0.009508557797038127,
+          "N_closed_240": 0.005041351173821915,
+          "N_held_240": 0.010057876260972395,
+          "cold_N_closed_180": 0.004620145895295706,
+          "cold_N_closed_240": 0.004914306933914826,
+          "closed_over_held_180_240": [
+            0.49926000381784225,
+            0.5012341614684487
+          ],
+          "multiplicative_chart_closure_interaction": 1.0039541674388295
+        },
+        {
+          "tGamma": 0.02,
+          "N_closed_180": 0.004794611079069341,
+          "N_held_180": 0.009555611091183573,
+          "N_closed_240": 0.005085869898063355,
+          "N_held_240": 0.010105261244436559,
+          "cold_N_closed_180": 0.004551889343370757,
+          "cold_N_closed_240": 0.004843240053257772,
+          "closed_over_held_180_240": [
+            0.5017587083983629,
+            0.503289303961674
+          ],
+          "multiplicative_chart_closure_interaction": 1.0030504613825177
+        }
+      ]
+    },
+    {
+      "steps": 16000,
+      "raw_sha256": "4e636ac8c16261caab523d97572cf70a4eebe1cb3263fa0ecd0d255579a97baa",
+      "recomputed_late_direct_cold_rate": -0.006126027271054865,
+      "late_total_rate": 0.004993586317286249,
+      "clocks": [
+        {
+          "tGamma": 0.01,
+          "N_closed_180": 0.004747222602796822,
+          "N_held_180": 0.009508559246692895,
+          "N_closed_240": 0.005041352785451046,
+          "N_held_240": 0.010057875303130601,
+          "cold_N_closed_180": 0.004620125947897724,
+          "cold_N_closed_240": 0.0049143086288496955,
+          "closed_over_held_180_240": [
+            0.4992578244120338,
+            0.5012343694380343
+          ],
+          "multiplicative_chart_closure_interaction": 1.003958966548653
+        },
+        {
+          "tGamma": 0.02,
+          "N_closed_180": 0.004794553230005043,
+          "N_held_180": 0.009555639486503197,
+          "N_closed_240": 0.005085918583065743,
+          "N_held_240": 0.01010528782088046,
+          "cold_N_closed_180": 0.00455183165028401,
+          "cold_N_closed_240": 0.004843288954735952,
+          "closed_over_held_180_240": [
+            0.5017511634649967,
+            0.5032927981088038
+          ],
+          "multiplicative_chart_closure_interaction": 1.0030725083588463
+        }
+      ]
+    }
+  ]
+}
