@@ -31,15 +31,22 @@ def integrated_area(e,r,M,m,b,order):
     out,qe,qr,ve,vr=(np.zeros_like(L) for _ in range(5))
     z,w=roots_legendre(order)
     for low,high in zip(pts[:-1],pts[1:]):
-        d=high-low
+        # p = sqrt((E-m)(E+m)); dE = p/E dp.  The on-shell
+        # support opens as sqrt(E-m), so the p chart removes the
+        # square-root endpoint in energy-space quadrature.
+        pl=np.sqrt((low-m)*(low+m))
+        ph=np.sqrt((high-m)*(high+m))
+        dp=ph-pl
         for x,y in zip(z,w):
-            q=low+d*(x+1)/2
-            f,g=bounds(q,m,b,K,D)
+            p=pl+dp*(x+1)/2
+            q=np.hypot(p,m)
+            f=b*b*q/(K+D)+D/(q+p)
+            g=(K*q+D*p)/(m*m)
             l=np.minimum(rhi,np.maximum(rlo,f))
             h=np.maximum(l,np.minimum(rhi,g))
             dr=h-l
             k=np.exp(-q-l)
-            wq=d*y/2
+            wq=dp*y/2*p/q
             vac=np.log1p(k*(-np.expm1(-dr))/(1+k*np.exp(-dr)))
             out+=wq*vac
             qe+=wq*vac*q
