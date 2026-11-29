@@ -1,0 +1,48 @@
+{
+  "scope": "Finite refined receiver only, no continuum or physical conclusion.",
+  "kind": "taper",
+  "receiving_shells": 285,
+  "exact_original_150_180_240_receipt": "f56068612c53e1f2b30df7ca89a58f78e01c63f25bb49970cf7d35b0220f261a",
+  "cuts": [
+    0.001,
+    0.003,
+    0.01,
+    0.1
+  ],
+  "records": [
+    {
+      "step_count": 8000,
+      "generated": 0.008802008201779312,
+      "fractional_shell_cumulative_shares": [
+        0.6069099039381337,
+        0.9739843370306738,
+        0.9742112627122872,
+        0.9760519105379667
+      ],
+      "mean_q": 0.02929903050314367,
+      "gross_energy_limited": 0.0,
+      "raw_sha256": "36163812444e99100704e4923d94ea92d577699626fe40fe201bdd46480c9bd3"
+    },
+    {
+      "step_count": 16000,
+      "generated": 0.008802012146530761,
+      "fractional_shell_cumulative_shares": [
+        0.6069102038575687,
+        0.9739843488471146,
+        0.9742112742939327,
+        0.9760519212751507
+      ],
+      "mean_q": 0.029299017692261828,
+      "gross_energy_limited": 0.0,
+      "raw_sha256": "94df4e87fe5ac8b9c0d60687c6da4b47be77ce6c34894bfb949b670c04a807d1"
+    }
+  ],
+  "relative_timestep_change": 4.481647358778318e-07,
+  "relative_difference_from_adapted_G240": 0.12811382874481203,
+  "differences_from_adapted_G240_fractions": [
+    0.028578807205066004,
+    0.00334553987107844,
+    0.003307796966081855,
+    0.003071503425103872
+  ]
+}
