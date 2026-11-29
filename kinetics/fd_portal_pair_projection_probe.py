@@ -16,8 +16,10 @@ from sm_dark_entropy_exchange_reference import StandardModel
 from timelike_portal_onsager_coverage_reference import mchi
 
 
-def event_arrays(portal, T, D, by_flavor=False, spin_l2=True):
+def event_arrays(portal, T, D, by_flavor=False, spin_l2=True, visible_classical=False):
     """Positive bath-side event measures before dark Pauli factors."""
+    if visible_classical and spin_l2:
+        raise ValueError("Classical visible statistics has no spin quadrupole; set spin_l2=False")
     E, q, k, W, vi = portal.geometry(max(T,D))
     z, w = rule(portal.orders[2])
     z, w = (z+1)/2, w/2
@@ -35,10 +37,13 @@ def event_arrays(portal, T, D, by_flavor=False, spin_l2=True):
         sp = ((2/3)*v*fv/(3-v-fv+v*fv/3))[:,None,None]
         amp = W[use]*((1+2*m*m/E[use]**2)*np.sqrt(fv))[:,None]
         for i, f1, f2 in ((0, -va,-vb),(1,va,vb)):
-            vis = expit(f1)*expit(f2)
-            ang = (vis@w)[:,:,None]
-            if spin_l2:
-                ang = ang + sp*(vis@(w*L2))[:,:,None]*L2
+            if visible_classical:
+                ang = np.exp(-q[use,:,None]/T) if i == 0 else 1.
+            else:
+                vis = expit(f1)*expit(f2)
+                ang = (vis@w)[:,:,None]
+                if spin_l2:
+                    ang = ang + sp*(vis@(w*L2))[:,:,None]*L2
             field=amp[:,:,None]*ang*w
             gross[i,use] += field
             if by_flavor:
