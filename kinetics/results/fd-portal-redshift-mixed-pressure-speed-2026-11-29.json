@@ -1,0 +1,54 @@
+{
+  "scope": "Finite mixture of candidate third moments for this specific prescribed perturbation.",
+  "exact_inputs": [
+    "130ea0c14bc47b1adec78fd5245c5e187e28633c54ab6f091dc6acd9760db824",
+    "9a2ed5bec6fbe2b4b77e8a2b747a41cb702c1c611671318d4339f5985c83fff7",
+    "cb755d504ed453b5693068e30572ae3015c9736c336a0d33636d9fe74fe92058",
+    "c4b07b87abe29d0bdde587d27b7286c31d9afacf1efa6a72777c6ff049f813cd",
+    "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a"
+  ],
+  "cross_rule_difference": 1.0818457241157375e-11,
+  "exact_number_pressure_speed_increments": [
+    0.0006344820028571868,
+    9.192577677941572e-06,
+    0.0005082559067415965
+  ],
+  "exact_q8_kinetic_increment": 1.171019130117363e-05,
+  "rows": [
+    {
+      "pressure_remainder_weight": 0.0,
+      "held_tail_ratio": 0.8669449465882619,
+      "pressure_ratio": 1.005715812800876,
+      "speed_ratio": 0.9999999999998863,
+      "fit_tail_number": 0.00027032781170925873
+    },
+    {
+      "pressure_remainder_weight": 0.25,
+      "held_tail_ratio": 0.8156760821373817,
+      "pressure_ratio": 1.0113632257651448,
+      "speed_ratio": 1.0247108553386082,
+      "fit_tail_number": 0.0002633575857850339
+    },
+    {
+      "pressure_remainder_weight": 0.5,
+      "held_tail_ratio": 1.009930898135775,
+      "pressure_ratio": 0.9959248413565178,
+      "speed_ratio": 0.9734140662672394,
+      "fit_tail_number": 0.00027248813591874656
+    },
+    {
+      "pressure_remainder_weight": 0.75,
+      "held_tail_ratio": 0.9429951075029238,
+      "pressure_ratio": 0.9985722116308061,
+      "speed_ratio": 0.9720557478008195,
+      "fit_tail_number": 0.00027695168952443755
+    },
+    {
+      "pressure_remainder_weight": 1.0,
+      "held_tail_ratio": 0.9260573641246088,
+      "pressure_ratio": 0.9999999999994464,
+      "speed_ratio": 0.9771015806576382,
+      "fit_tail_number": 0.00027600516246497307
+    }
+  ]
+}

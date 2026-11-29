@@ -1,0 +1,62 @@
+{
+  "scope": "Positive moment closure on a prescribed first-order perturbation, not transport.",
+  "inputs": [
+    "130ea0c14bc47b1adec78fd5245c5e187e28633c54ab6f091dc6acd9760db824",
+    "9a2ed5bec6fbe2b4b77e8a2b747a41cb702c1c611671318d4339f5985c83fff7",
+    "f95f8ff30348e8e14d2df1eea3814a4da784a35f908276df4aca6cfbb962d5d8",
+    "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a"
+  ],
+  "physical_exact_increments": [
+    0.0006344820028571868,
+    2.0298663228327636e-05,
+    9.192577677941572e-06
+  ],
+  "exact_speed_numerator": 0.0005082559067415965,
+  "exact_tail_kinetic": 1.171019130117363e-05,
+  "speed_fit_tail_kinetic": 1.0152091172133215e-05,
+  "rules": [
+    {
+      "order": 152,
+      "pressure_fit_before": [
+        0.9611913916057495,
+        2.0558068244201855,
+        -3.6220105723419054
+      ],
+      "pressure_fit_after": [
+        0.9597267706495144,
+        2.059520132515192,
+        -3.6450382393264587
+      ],
+      "physical_increments": [
+        0.0006344820028576896,
+        2.029866322833838e-05,
+        9.192577677947601e-06
+      ],
+      "pressure_fit_tail_kinetic": 1.084430888976374e-05,
+      "pressure_fit_speed_numerator": 0.0004966176498564762,
+      "speed_fit_pressure": 9.245120731108281e-06
+    },
+    {
+      "order": 224,
+      "pressure_fit_before": [
+        0.9611913916057637,
+        2.055806824420168,
+        -3.622010572341824
+      ],
+      "pressure_fit_after": [
+        0.9597267706495209,
+        2.0595201325151877,
+        -3.645038239326436
+      ],
+      "physical_increments": [
+        0.0006344820028580255,
+        2.0298663228335357e-05,
+        9.192577677945385e-06
+      ],
+      "pressure_fit_tail_kinetic": 1.0844308889769973e-05,
+      "pressure_fit_speed_numerator": 0.0004966176498561806,
+      "speed_fit_pressure": 9.245120731108386e-06
+    }
+  ],
+  "maximum_rule_difference": 2.9566193243679706e-16
+}

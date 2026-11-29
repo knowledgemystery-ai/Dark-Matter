@@ -1,0 +1,77 @@
+{
+  "scope": "First-order elastic scattering on a fixed redshifted fermion and visible chart, no nonlinear feedback.",
+  "prior_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+  "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+  "start_x": 3.4560000000000004,
+  "end_x": 5.041088894253462,
+  "smooth_thresholds_in_restart_p_over_dark_T": [
+    1.0,
+    2.0,
+    4.0,
+    8.0,
+    16.0,
+    32.0
+  ],
+  "log_transition_scale": 0.18,
+  "moments": [
+    "dark number",
+    "kinetic energy redshifted to endpoint",
+    "local dark energy",
+    "endpoint pressure moment p^2/(3E)"
+  ],
+  "spectrum_net_per_original_count": [
+    [
+      -3.337180745614776e-06,
+      -4.318585504980288e-09,
+      -1.0700053846316341e-07,
+      -2.7331144797819858e-09
+    ],
+    [
+      -1.4766853145629145e-05,
+      -5.055276106518276e-08,
+      -7.03641899052342e-07,
+      -3.075906036865423e-08
+    ],
+    [
+      -2.6753607149103142e-05,
+      -1.502047798840926e-07,
+      -1.6675616644778267e-06,
+      -9.065056663339241e-08
+    ],
+    [
+      1.4552709352772689e-05,
+      6.26069427004603e-07,
+      3.208538736365743e-06,
+      2.817894307511311e-07
+    ],
+    [
+      2.6452779895657275e-05,
+      1.1501002788357839e-06,
+      5.769855992974422e-06,
+      5.020744031242605e-07
+    ],
+    [
+      3.725360955798818e-06,
+      2.2611123535096208e-07,
+      1.0434919090743553e-06,
+      9.36961330565282e-08
+    ],
+    [
+      1.267908361182769e-07,
+      9.037874817368994e-09,
+      4.011390660278511e-08,
+      3.6580400285310805e-09
+    ]
+  ],
+  "activity_per_original_count": 0.0003157763401228882,
+  "local_heat_integral_per_original_count": 7.583796443023972e-06,
+  "fd_reference_disagreement": 6.661338147750939e-16,
+  "maximum_local_conservation_defect": 8.537526751495532e-17,
+  "cross_rule_disagreement": [
+    1.2649400004135037e-06,
+    9.033620507207522e-08,
+    1.7062040287116725e-06,
+    5.999157347584716e-08
+  ],
+  "gross_activity_order_disagreement": 3.194840070275262e-07
+}
