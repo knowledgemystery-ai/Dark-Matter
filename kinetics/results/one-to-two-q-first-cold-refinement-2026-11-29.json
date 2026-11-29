@@ -1,0 +1,167 @@
+{
+  "scope": "Static receiving-band intervention; common pure remapping and adapted events shown separately. Not finite convergence.",
+  "nominal_receiving_shells": 180,
+  "requested_band": [
+    0.0004,
+    0.0021
+  ],
+  "common_anchor_event_sha256": "1feea64b87da4bc5c98cd19ece1649db4c52030cf50bf64621a786d8baac480f",
+  "comparison": [
+    {
+      "receiving_shells": 180,
+      "direct_event_count": 45598,
+      "event_digest": "b429ca5402784b7cc199bae36863db1069e209fc3923bb16e706e022b7dca1ca",
+      "initial_direct_cold_source_rel_error": -4.549697568134725e-06,
+      "static_quantum_and_moment_gates": {
+        "common_T_all_events_max_relative_gross_residual": 2.7105705019219268e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 1.9590805344686076e-16,
+          "relative_gross_paired_count_defect": 2.152955463166995e-16,
+          "blocked_mixed_fermion_stencils": 15036
+        }
+      },
+      "peak_q": 0.000859708095145329,
+      "peak_relative_height_error": -0.10958919047973814,
+      "subdivisions_of_existing_cells": 1,
+      "on_common_refined_anchor": {
+        "receiving_shells": 180,
+        "direct_event_count": 77982,
+        "event_digest": "1feea64b87da4bc5c98cd19ece1649db4c52030cf50bf64621a786d8baac480f",
+        "initial_direct_cold_source_rel_error": -4.526338920340933e-06,
+        "static_quantum_and_moment_gates": {
+          "common_T_all_events_max_relative_gross_residual": 2.729536366366117e-15,
+          "physical_boundary_min_scalar_empty": 0.0,
+          "physical_boundary_min_fermion_empty": 0.0,
+          "physical_boundary_max_fermion_full": 0.0,
+          "random_fixture_paired_checks": {
+            "relative_gross_energy_defect": 0.0,
+            "relative_gross_paired_count_defect": 0.0,
+            "blocked_mixed_fermion_stencils": 25732
+          }
+        },
+        "peak_q": 0.000859708095145329,
+        "peak_relative_height_error": -0.1095884127477117
+      }
+    },
+    {
+      "receiving_shells": 201,
+      "direct_event_count": 50178,
+      "event_digest": "914873ac6f2a1e3d55b15b92175ed325900124ceb4e6885d0176c30a6e80c770",
+      "initial_direct_cold_source_rel_error": -4.532328875761493e-06,
+      "static_quantum_and_moment_gates": {
+        "common_T_all_events_max_relative_gross_residual": 2.7105705019219268e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 1.93627295619721e-16,
+          "relative_gross_paired_count_defect": 2.124830794863213e-16,
+          "blocked_mixed_fermion_stencils": 16534
+        }
+      },
+      "peak_q": 0.000876454288813128,
+      "peak_relative_height_error": -0.11435605166643248,
+      "subdivisions_of_existing_cells": 2,
+      "on_common_refined_anchor": {
+        "receiving_shells": 201,
+        "direct_event_count": 77982,
+        "event_digest": "1feea64b87da4bc5c98cd19ece1649db4c52030cf50bf64621a786d8baac480f",
+        "initial_direct_cold_source_rel_error": -4.526338920340933e-06,
+        "static_quantum_and_moment_gates": {
+          "common_T_all_events_max_relative_gross_residual": 2.729536366366117e-15,
+          "physical_boundary_min_scalar_empty": 0.0,
+          "physical_boundary_min_fermion_empty": 0.0,
+          "physical_boundary_max_fermion_full": 0.0,
+          "random_fixture_paired_checks": {
+            "relative_gross_energy_defect": 1.936272666206613e-16,
+            "relative_gross_paired_count_defect": 0.0,
+            "blocked_mixed_fermion_stencils": 25676
+          }
+        },
+        "peak_q": 0.000876454288813128,
+        "peak_relative_height_error": -0.11433977677872487
+      }
+    },
+    {
+      "receiving_shells": 243,
+      "direct_event_count": 59458,
+      "event_digest": "1c4c49a44e6995f8e2879117e6296b029f01927eb21864837d24da92f75e2eeb",
+      "initial_direct_cold_source_rel_error": -4.527790863906311e-06,
+      "static_quantum_and_moment_gates": {
+        "common_T_all_events_max_relative_gross_residual": 2.7105705019219268e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 3.806981839443075e-16,
+          "relative_gross_paired_count_defect": 0.0,
+          "blocked_mixed_fermion_stencils": 19572
+        }
+      },
+      "peak_q": 0.000885283449183832,
+      "peak_relative_height_error": -0.11556325474536444,
+      "subdivisions_of_existing_cells": 4,
+      "on_common_refined_anchor": {
+        "receiving_shells": 243,
+        "direct_event_count": 77982,
+        "event_digest": "1feea64b87da4bc5c98cd19ece1649db4c52030cf50bf64621a786d8baac480f",
+        "initial_direct_cold_source_rel_error": -4.526338920340933e-06,
+        "static_quantum_and_moment_gates": {
+          "common_T_all_events_max_relative_gross_residual": 2.729536366366117e-15,
+          "physical_boundary_min_scalar_empty": 0.0,
+          "physical_boundary_min_fermion_empty": 0.0,
+          "physical_boundary_max_fermion_full": 0.0,
+          "random_fixture_paired_checks": {
+            "relative_gross_energy_defect": 3.806981437082616e-16,
+            "relative_gross_paired_count_defect": 0.0,
+            "blocked_mixed_fermion_stencils": 25648
+          }
+        },
+        "peak_q": 0.000885283449183832,
+        "peak_relative_height_error": -0.11554645881154013
+      }
+    },
+    {
+      "receiving_shells": 327,
+      "direct_event_count": 77982,
+      "event_digest": "1feea64b87da4bc5c98cd19ece1649db4c52030cf50bf64621a786d8baac480f",
+      "initial_direct_cold_source_rel_error": -4.526338920340933e-06,
+      "static_quantum_and_moment_gates": {
+        "common_T_all_events_max_relative_gross_residual": 2.729536366366117e-15,
+        "physical_boundary_min_scalar_empty": 0.0,
+        "physical_boundary_min_fermion_empty": 0.0,
+        "physical_boundary_max_fermion_full": 0.0,
+        "random_fixture_paired_checks": {
+          "relative_gross_energy_defect": 1.8647540217210295e-16,
+          "relative_gross_paired_count_defect": 0.0,
+          "blocked_mixed_fermion_stencils": 25634
+        }
+      },
+      "peak_q": 0.0022224751262770316,
+      "peak_relative_height_error": 0.022825906464333467,
+      "subdivisions_of_existing_cells": 8,
+      "on_common_refined_anchor": {
+        "receiving_shells": 327,
+        "direct_event_count": 77982,
+        "event_digest": "1feea64b87da4bc5c98cd19ece1649db4c52030cf50bf64621a786d8baac480f",
+        "initial_direct_cold_source_rel_error": -4.526338920340933e-06,
+        "static_quantum_and_moment_gates": {
+          "common_T_all_events_max_relative_gross_residual": 2.729536366366117e-15,
+          "physical_boundary_min_scalar_empty": 0.0,
+          "physical_boundary_min_fermion_empty": 0.0,
+          "physical_boundary_max_fermion_full": 0.0,
+          "random_fixture_paired_checks": {
+            "relative_gross_energy_defect": 1.8647540217210295e-16,
+            "relative_gross_paired_count_defect": 0.0,
+            "blocked_mixed_fermion_stencils": 25634
+          }
+        },
+        "peak_q": 0.0022224751262770316,
+        "peak_relative_height_error": 0.022825906464333467
+      }
+    }
+  ]
+}

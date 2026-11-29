@@ -1,0 +1,55 @@
+{
+  "scope": "Static normalized hat-volume diagnostic. No renormalization is applied to the conservative solver.",
+  "peak_q": 0.0008637590310583944,
+  "peak_coefficient": 1066.9728608920295,
+  "comparison": [
+    {
+      "refinement": 1,
+      "maximum_on_raw_projection_at_q": 0.000859708095145329,
+      "nearest_true_peak_q": 0.000859708095145329,
+      "reported_peak_ratio": 0.8904108095202619,
+      "reported_ratio_at_nearest_true_peak": 0.8904108095202619,
+      "original_continuum_ratio_at_reported_peak": 0.9999670327229968,
+      "analytic_hat_volume_over_cell_at_reported_peak": 1.0104280872548574,
+      "analytic_hat_volume_over_cell_at_nearest_true_peak": 1.0104280872548574,
+      "direct_exact_donor_receiver_ratio_at_reported_peak": 1.008697648175695,
+      "direct_exact_donor_divided_by_hat_volume_at_reported_peak": 0.9982874198560102
+    },
+    {
+      "refinement": 2,
+      "maximum_on_raw_projection_at_q": 0.000876454288813128,
+      "nearest_true_peak_q": 0.000876454288813128,
+      "reported_peak_ratio": 0.8856439483335675,
+      "reported_ratio_at_nearest_true_peak": 0.8856439483335675,
+      "original_continuum_ratio_at_reported_peak": 0.9996845195590517,
+      "analytic_hat_volume_over_cell_at_reported_peak": 1.0025993238159852,
+      "analytic_hat_volume_over_cell_at_nearest_true_peak": 1.0025993238159852,
+      "direct_exact_donor_receiver_ratio_at_reported_peak": 1.0018137491173869,
+      "direct_exact_donor_divided_by_hat_volume_at_reported_peak": 0.9992164619704628
+    },
+    {
+      "refinement": 4,
+      "maximum_on_raw_projection_at_q": 0.000885283449183832,
+      "nearest_true_peak_q": 0.0008670565321224042,
+      "reported_peak_ratio": 0.8844367452546356,
+      "reported_ratio_at_nearest_true_peak": 0.8836083276419722,
+      "original_continuum_ratio_at_reported_peak": 0.9991054901329895,
+      "analytic_hat_volume_over_cell_at_reported_peak": 1.000649350685712,
+      "analytic_hat_volume_over_cell_at_nearest_true_peak": 1.0006493506857113,
+      "direct_exact_donor_receiver_ratio_at_reported_peak": 0.9996303611014553,
+      "direct_exact_donor_divided_by_hat_volume_at_reported_peak": 0.998981671667944
+    },
+    {
+      "refinement": 8,
+      "maximum_on_raw_projection_at_q": 0.0022224751262770316,
+      "nearest_true_peak_q": 0.0008624770948794629,
+      "reported_peak_ratio": 1.0228259064643335,
+      "reported_ratio_at_nearest_true_peak": 0.8828391524519289,
+      "original_continuum_ratio_at_reported_peak": 0.38046982969336396,
+      "analytic_hat_volume_over_cell_at_reported_peak": 2.9788643941417767,
+      "analytic_hat_volume_over_cell_at_nearest_true_peak": 1.000162307668183,
+      "direct_exact_donor_receiver_ratio_at_reported_peak": 1.107515025126246,
+      "direct_exact_donor_divided_by_hat_volume_at_reported_peak": 0.37179101784702945
+    }
+  ]
+}
