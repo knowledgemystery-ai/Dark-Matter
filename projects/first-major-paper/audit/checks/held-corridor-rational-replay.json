@@ -1,0 +1,90 @@
+{
+  "scope": "Independent exact-rational arithmetic replay of finite held receipts, not raw angular quadrature or live evolution; assumes the recorded positive affine slopes and fixed chart definitions.",
+  "source_commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+  "sources": [
+    {
+      "name": "early-pole-native-full-cold-support",
+      "blob": "6b368a00c918e4146e4fe13d23cc46e6c0fc54c6"
+    },
+    {
+      "name": "early-pole-native-d8-local-global-witness",
+      "blob": "02803afbf44c87b7cf5fd6b7cf13c4028a838c8c"
+    },
+    {
+      "name": "early-pole-native-d8-full-held-corridor",
+      "blob": "929e9300a191cb0433fc5e25f7c89ee617d9e1f5"
+    },
+    {
+      "name": "early-pole-native-d8-all-bands-corridor",
+      "blob": "93a4ba3bb18801ede1aee2dc2060fb1e9255e679"
+    }
+  ],
+  "support_sums": [
+    {
+      "level": 2,
+      "moment": 0,
+      "sums_match": true,
+      "sign_match": true,
+      "sign": -1
+    },
+    {
+      "level": 4,
+      "moment": 0,
+      "sums_match": true,
+      "sign_match": true,
+      "sign": 1
+    },
+    {
+      "level": 4,
+      "moment": 1,
+      "sums_match": true,
+      "sign_match": true,
+      "sign": 1
+    },
+    {
+      "level": 4,
+      "moment": 2,
+      "sums_match": true,
+      "sign_match": true,
+      "sign": 1
+    },
+    {
+      "level": 8,
+      "moment": 0,
+      "sums_match": true,
+      "sign_match": true,
+      "sign": 1
+    },
+    {
+      "level": 8,
+      "moment": 1,
+      "sums_match": true,
+      "sign_match": true,
+      "sign": 1
+    },
+    {
+      "level": 8,
+      "moment": 2,
+      "sums_match": true,
+      "sign_match": true,
+      "sign": 1
+    }
+  ],
+  "witnesses": [
+    {
+      "factor": "93/100",
+      "reversed": 6,
+      "unchanged": 29,
+      "whole_unchanged": 7,
+      "exact_reversal_identity": true
+    },
+    {
+      "factor": "26/25",
+      "reversed": 6,
+      "unchanged": 29,
+      "whole_unchanged": 7,
+      "exact_reversal_identity": true
+    }
+  ],
+  "pass": true
+}
