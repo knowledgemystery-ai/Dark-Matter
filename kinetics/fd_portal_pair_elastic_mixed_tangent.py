@@ -24,8 +24,17 @@ from timelike_portal_onsager_coverage_reference import V as mediator,mchi,gprod
 ELASTIC_PIN='5b47d453cbd8c6d335bdf86c7902daa40c75b83c5a898228cc00d1fe6f623784'
 
 
-def elastic_rows(T,D,flavor,n,cut,*,visible_classical=False):
+def _retained_polar_fraction(center, spread, upper):
+    """Fraction of [-1, 1] below the same kinematic ceiling on each leg."""
+    positive=spread>0.
+    return np.clip(np.divide(upper-center+spread,2*spread,
+                           out=(center<=upper).astype(float),where=positive),0.,1.)
+
+
+def elastic_rows(T,D,flavor,n,cut,*,visible_classical=False,energy_ceiling=None):
     """Yield exact incoming/outgoing dark energies and positive visible half weights."""
+    if energy_ceiling is not None and (not np.isfinite(energy_ceiling) or energy_ceiling<=mchi):
+        raise ValueError("Require a finite dark elastic ceiling above mass")
     M,u0=mchi/T,flavor/T
     r,w=roots_legendre(n)
     z=(1+r)*np.sqrt(cut*max(1.,D/T))/2
@@ -52,6 +61,27 @@ def elastic_rows(T,D,flavor,n,cut,*,visible_classical=False):
         else:
             v=expit(offset)
             W=pref*(d_u*dz*P*p2/u)[:,None,None]*am*v[:,:,None]*(1-v)[:,None,:]
+        if energy_ceiling is not None:
+            center=L*(s+M*M-u0*u0)/(2*u*u)
+            spread=P*np.sqrt(p2)/u
+            fraction=_retained_polar_fraction(center,spread,energy_ceiling/T)
+            W[fraction==0.]=0.
+            for j in np.flatnonzero((fraction>0.)&(fraction<1.)):
+                frac=fraction[j]
+                rr=frac*(r+1.)-1.
+                st=np.sqrt(np.maximum(0.,1.-rr*rr))
+                c=rr[:,None,None]*rr[None,:,None]+st[:,None,None]*st[None,:,None]*np.cos(phi)
+                tt=-2*p2*(1-c)
+                numerator=2*g*g*(t0*t0+(t0+tt)**2+2*(M*M+u0*u0)*tt)
+                mat=(numerator/(1-tt/(mediator/T)**2)**2).mean(axis=2)*omega
+                E[j]=center[j]+spread[j]*rr
+                o=E[j]-L[j]
+                if visible_classical:
+                    vis=np.exp(o)[:,None]
+                else:
+                    v=expit(o)
+                    vis=v[:,None]*(1.-v)[None,:]
+                W[j]=pref*(d_u*dz[j]*P[j]*p2/u)*frac*frac*mat*vis
         if np.any(W<0):
             raise ArithmeticError('Visible-phase directed weights must stay positive')
         yield E*T,W
