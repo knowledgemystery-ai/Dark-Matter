@@ -52,3 +52,8 @@ python -W error early_pole_scalar_condensate_capacity_reference.py results/early
 ~~~
 
 [Raw capacity results](results/early-pole-scalar-condensate-capacity-2026-11-26.json).
+
+
+## Numerical domain warning (audit 2026-11-29)
+
+The pinned scalar_capacity implementation (blob 14448ed907b16af83c968cbde5d57e2afe72ffc2) integrates y=p/T only to 52, with the same domain at all quadrature orders. In the nonrelativistic limit the typical y scales as sqrt(m/T); order refinement alone does not resolve this missing support. In manufactured inputs n=1e-6, m0=1, lambda=1e-18, the independent energy-coordinate saturation temperature is 0.0003311797935, versus 0.0004584308418 in the stock solver. At the stock temperature the untruncated number is 1.62880 times the requested number. At n=1e-9 the corresponding factor is 8.50171; the reported saturated energy above n*m0 is only 3.346% of the untruncated reference. These checks use u=(E-m)/T with p=sqrt(T*u*(T*u+2*m)), d^3p/(2pi)^3=T*E*p du/(2pi^2), and the Hartree gap. Refining the original quadrature from 96 to 384 nodes does not remove the discrepancy. An input energy between the two saturation thresholds is classified on the normal side by the truncated code even though it is below the untruncated saturated reference. This does not prove global interacting-branch monotonicity or actual condensation. All five archived capacity cases reproduce in their stated regime. Do not extend this solver as a uniform massive/NR capacity gate without a reviewed integration-domain and error contract. See [D014, audit round 008](https://github.com/IskanderAbdullin/Dark-Matter/pull/4). Documentation mitigation only, not a numerical repair.
