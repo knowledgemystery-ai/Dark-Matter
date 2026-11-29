@@ -1,0 +1,144 @@
+{
+  "mass_ratio": 0.5,
+  "widths": {
+    "scalar": {
+      "width_ratio": 1.6875,
+      "rest_frame_unit_coupling_trace_over_M2": [
+        2.25,
+        2.25,
+        2.25
+      ]
+    },
+    "pseudoscalar": {
+      "width_ratio": 0.1875,
+      "rest_frame_unit_coupling_trace_over_M2": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "massless_reference_N": [
+    0.00012510398930020282,
+    0.006597274919925768
+  ],
+  "largest_original_time_refinement_N_or_cold_relative_change": 2.0842262783205e-05,
+  "selected_time_pair_N_or_cold_max_relative_change": 2.0842262783205e-05,
+  "replays": [
+    {
+      "steps": 8000,
+      "source_raw_sha256": "f52fb89a9e4440e9951603e2e82899401fc96e486c82b43a61d71f2ff1fc7ec9",
+      "exact_endpoint_bitwise_match": true,
+      "cases": [
+        {
+          "kind": "scalar",
+          "clocks": [
+            {
+              "reference_tGamma0": 0.01,
+              "massive_tGamma": 0.016875,
+              "local_partial_step": 2.4999999999990308e-06,
+              "N": 0.008950330570244813,
+              "cold_N_q003": 0.008740964138461883,
+              "ratio_to_massless": 71.54312680443279,
+              "max_absolute_count_energy_residual_over_gross": 6.029668245106256e-17,
+              "limited_gross_fraction": 0.0
+            },
+            {
+              "reference_tGamma0": 0.02,
+              "massive_tGamma": 0.03375,
+              "local_partial_step": 2.5000000000025002e-06,
+              "N": 0.009277040344691553,
+              "cold_N_q003": 0.008863806957941799,
+              "ratio_to_massless": 1.4061927776682586,
+              "max_absolute_count_energy_residual_over_gross": 9.309913923985322e-17,
+              "limited_gross_fraction": 0.0
+            }
+          ]
+        },
+        {
+          "kind": "pseudoscalar",
+          "clocks": [
+            {
+              "reference_tGamma0": 0.01,
+              "massive_tGamma": 0.001875,
+              "local_partial_step": 2.4999999999996813e-06,
+              "N": 2.352001092790875e-05,
+              "cold_N_q003": 8.985973547942988e-08,
+              "ratio_to_massless": 0.18800368445061744,
+              "max_absolute_count_energy_residual_over_gross": 1.0470102795860127e-11,
+              "limited_gross_fraction": 0.0
+            },
+            {
+              "reference_tGamma0": 0.02,
+              "massive_tGamma": 0.00375,
+              "local_partial_step": 2.4999999999994645e-06,
+              "N": 4.8714814888445704e-05,
+              "cold_N_q003": 1.8653976160528297e-06,
+              "ratio_to_massless": 0.0073840813790118425,
+              "max_absolute_count_energy_residual_over_gross": 1.8999555601951365e-12,
+              "limited_gross_fraction": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "steps": 16000,
+      "source_raw_sha256": "714114008ef01a708ce75559b12c9f4a3c5745ef39e2c2eeb31279110a536373",
+      "exact_endpoint_bitwise_match": true,
+      "cases": [
+        {
+          "kind": "scalar",
+          "clocks": [
+            {
+              "reference_tGamma0": 0.01,
+              "massive_tGamma": 0.016875,
+              "local_partial_step": 1.2500000000012501e-06,
+              "N": 0.00895032968547951,
+              "cold_N_q003": 0.00874096325531109,
+              "ratio_to_massless": 71.54311973219386,
+              "max_absolute_count_energy_residual_over_gross": 2.7300379190166334e-17,
+              "limited_gross_fraction": 0.0
+            },
+            {
+              "reference_tGamma0": 0.02,
+              "massive_tGamma": 0.03375,
+              "local_partial_step": 1.2500000000012501e-06,
+              "N": 0.009277040022553652,
+              "cold_N_q003": 0.008863806635753728,
+              "ratio_to_massless": 1.4061927288393246,
+              "max_absolute_count_energy_residual_over_gross": 1.4187771478545046e-16,
+              "limited_gross_fraction": 0.0
+            }
+          ]
+        },
+        {
+          "kind": "pseudoscalar",
+          "clocks": [
+            {
+              "reference_tGamma0": 0.01,
+              "massive_tGamma": 0.001875,
+              "local_partial_step": 1.2499999999997322e-06,
+              "N": 2.3520011416675282e-05,
+              "cold_N_q003": 8.986022233109894e-08,
+              "ratio_to_massless": 0.1880036883574995,
+              "max_absolute_count_energy_residual_over_gross": 5.998837055288383e-12,
+              "limited_gross_fraction": 0.0
+            },
+            {
+              "reference_tGamma0": 0.02,
+              "massive_tGamma": 0.00375,
+              "local_partial_step": 1.2499999999995154e-06,
+              "N": 4.87148537726892e-05,
+              "cold_N_q003": 1.8654364951601385e-06,
+              "ratio_to_massless": 0.00738408727299746,
+              "max_absolute_count_energy_residual_over_gross": 3.301211337118432e-13,
+              "limited_gross_fraction": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "short_refinements": []
+}
