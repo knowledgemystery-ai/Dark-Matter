@@ -62,7 +62,7 @@ def q_grid(n,limit):
     return np.r_[q,new,limit]
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False):
     if interpolation not in ("occupation","logit"):
         raise ValueError("Unknown interpolation")
     if min(n,segments)<2:
@@ -88,6 +88,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
     original_n=n
     q=q_grid(n,q_max)
     n=len(q)-1
+    budget_size=18 if flavor_audit else 0
     edge=np.r_[0.,(q[:-1]+q[1:])/2,q_max]
     volume=2*D0**3/(3*np.pi**2)*np.diff(edge**3)
     base_occ=expit(e0-np.hypot(mchi,D0*q)/D0)
@@ -121,28 +122,44 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             return ans
         def actual(E):
             return occupation_at_events(mapq(E,x),dark(E,x),q,profile,E.shape,interpolation)
-        ea,eb,U,R=event_arrays(portal,T,D)
+        events=event_arrays(portal,T,D,by_flavor=flavor_audit)
+        ea,eb,U,R=events[:4]
         f,g=actual(ea),actual(eb)
+        groups=np.zeros((6,3)) if flavor_audit else None
         keep=(ea<=piv[-1])&(eb<=piv[-1])
         w=(U*(1-f)*(1-g)-R*f*g)*keep
         jout=depo(ea,w)+depo(eb,w)
-        obs=w@(observ(ea,x)+observ(eb,x))
+        measure=observ(ea,x)+observ(eb,x)
+        obs=w@measure
+        if flavor_audit:
+            for flavor,(UF,RF) in enumerate(events[4]):
+                contribution=(UF*(1-f)*(1-g)-RF*f*g)*keep
+                groups[flavor]=contribution@measure
         source=abs(w@(ea+eb))
         direct=w@(ea+eb)
-        for m in leptons:
+        for flavor,m in enumerate(leptons):
             for E,W in elastic_rows(T,D,m,eo,ec):
                 h=actual(E)
                 keep=E<=piv[-1]
                 z=redistrib(W*h[:,:,None]*(1-h[:,None,:])*(keep[:,:,None]&keep[:,None,:]))
                 jout+=depo(E,z)
-                obs+=np.einsum('ij,ijk->k',z,observ(E,x))
+                d_obs=np.einsum('ij,ijk->k',z,observ(E,x))
+                obs+=d_obs
+                if flavor_audit:
+                    if abs(d_obs[0])>5e-14*max(abs(z).sum(),1e-290):
+                        raise ArithmeticError("Elastic flavor changed dark number")
+                    groups[3+flavor]+=d_obs
                 v=np.sum(z*E)
                 direct+=v
                 source+=abs(v)
         if abs(jout@piv-direct)>8e-13*max(source,1e-290):
             raise ArithmeticError('Direct collision heat does not match projected energy')
         scale=np.exp(3*x)/H
-        return jout*scale,obs*scale,(jout@piv)*scale
+        if flavor_audit:
+            scale_check=np.maximum(abs(groups).sum(axis=0),1e-290)
+            if np.max(abs(groups.sum(axis=0)-obs)/scale_check)>2e-11:
+                raise ArithmeticError("Direct independent total does not reclose flavor budget")
+        return jout*scale,obs*scale,(jout@piv)*scale,scale*groups.ravel() if flavor_audit else []
 
     @lru_cache(maxsize=256)
     def frozen(x):
@@ -165,23 +182,27 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
                 if np.any((f<=0.)|(f>=1.)):
                     raise ArithmeticError("Logit interpolation needs strictly interior knot occupations")
                 profile=logit(f)-base_logits
-            j,o,Q=local(x,T,D,H,profile)
+            j,o,Q,audit=local(x,T,D,H,profile)
             Ws=3*np.exp(3*x)*(vh[1]-vis[1])
             Wd=y[:n+1]@((D0*q*np.exp(-x))**2/e)
         else:
-            T=T0; j,o,Q=frozen(x)
+            T=T0; j,o,Q,audit=frozen(x)
             Ws=Wd=0.
-        return np.r_[lam*j,-lam*Q/T,lam*o,Ws,Wd,lam*Q]
+        return np.r_[lam*j,-lam*Q/T,lam*o,lam*np.asarray(audit),Ws,Wd,lam*Q]
 
     def trajectory(lam,feedback):
-        y=np.zeros(n+8)
+        y=np.zeros(n+8+budget_size)
+        history=[]
         minimum=1.; maximum=0.; ndef=0.
         x=np.linspace(0,end,segments+1)
-        for a,b in zip(x[:-1],x[1:],strict=True):
+        for step,(a,b) in enumerate(zip(x[:-1],x[1:],strict=True),start=1):
             h=b-a
             y1=y+h*rhs(a,y,lam,feedback)
             y2=.75*y+.25*(y1+h*rhs(b,y1,lam,feedback))
             y=y/3+2*(y2+h*rhs((a+b)/2,y2,lam,feedback))/3
+            if flavor_audit and step in (segments//2,segments):
+                history.append(dict(x=b,total=y[n+2:n+5].tolist(),
+                       groups=y[n+5:-3].reshape(6,3).tolist()))
             if feedback:
                 f=base_occ+y[:n+1]/volume
                 if np.any((f<0.)|(f>1.)):
@@ -200,19 +221,24 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
             error=np.zeros(2)
             T1=T
         return y[n+2:n+5],error.tolist(),T1/T-1,dict(
-            min_grid_occupation=minimum,max_grid_occupation=maximum,number_ledger_relative=ndef)
-    base,_,_,_=trajectory(1.,False)
+            min_grid_occupation=minimum,max_grid_occupation=maximum,number_ledger_relative=ndef),history
+    base,_,_,_,base_history=trajectory(1.,False)
     multipliers=(1,) if rate_one else (1,2,4)
     all_=[trajectory(x,True) for x in multipliers]
-    diff=np.stack([(z-x*base)/(x*x*base) for x,(z,_,__,___) in zip(multipliers,all_,strict=True)])
-    return dict(scope='Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.',
+    diff=np.stack([(z-x*base)/(x*x*base) for x,(z,_,__,___,____) in zip(multipliers,all_,strict=True)])
+    result=dict(scope='Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.',
                 eos_sha256=EOS,restart_sha256=PIN,segments=segments,radial=n,original_radial=original_n,q_max=q_max,pair_orders=list(orders),elastic_order=eo,
                 interpolation=interpolation,multipliers=list(multipliers),columns=['number','endpoint kinetic','smooth q>32 endpoint kinetic'],
-                frozen_increment=base.tolist(),finite_increment=[z.tolist() for z,_,__,___ in all_],
+                frozen_increment=base.tolist(),finite_increment=[z.tolist() for z,_,__,___,____ in all_],
                 relative_response_over_rate_squared=diff.tolist(),
-                endpoint_visible_relative_temperature_change=[t for _,__,t,___ in all_],
-                energy_closure_relative_to_transferred_heat=[e for _,e,__,___ in all_],
-                final_and_accepted_state_checks=[v for _,__,___,v in all_] )
+                endpoint_visible_relative_temperature_change=[t for _,__,t,___,____ in all_],
+                energy_closure_relative_to_transferred_heat=[e for _,e,__,___,____ in all_],
+                final_and_accepted_state_checks=[v for _,__,___,v,____ in all_] )
+    if flavor_audit:
+        result.update(flavor_labels=['pair_e','pair_mu','pair_tau','elastic_e','elastic_mu','elastic_tau'],
+                      frozen_flavor_history=base_history,
+                      finite_flavor_history=[h for _,__,___,____,h in all_])
+    return result
 
 
 if __name__=='__main__':
@@ -226,5 +252,6 @@ if __name__=='__main__':
     p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--pair-refine',action='store_true')
     p.add_argument('--elastic-refine',action='store_true')
+    p.add_argument('--flavor-audit',action='store_true')
     p.add_argument('--interpolation',choices=('occupation','logit'),default='occupation')
     print(json.dumps(run(**vars(p.parse_args())),indent=2,allow_nan=False))

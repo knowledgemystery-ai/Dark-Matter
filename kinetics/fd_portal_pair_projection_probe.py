@@ -16,7 +16,7 @@ from sm_dark_entropy_exchange_reference import StandardModel
 from timelike_portal_onsager_coverage_reference import mchi
 
 
-def event_arrays(portal, T, D):
+def event_arrays(portal, T, D, by_flavor=False):
     """Positive bath-side event measures before dark Pauli factors."""
     E, q, k, W, vi = portal.geometry(max(T,D))
     z, w = rule(portal.orders[2])
@@ -25,7 +25,8 @@ def event_arrays(portal, T, D):
     offset = k[:,:,None]*np.sqrt(vi)[:,None,None]*z/2
     ea, eb = q[:,:,None]/2-offset, q[:,:,None]/2+offset
     gross = np.zeros((2,*ea.shape))
-    for m in leptons:
+    components = np.zeros((len(leptons),2,*ea.shape)) if by_flavor else None
+    for flavor, m in enumerate(leptons):
         use = E > 2*m
         fv = 1-4*m*m/E[use]**2
         v = vi[use]
@@ -36,10 +37,14 @@ def event_arrays(portal, T, D):
         for i, f1, f2 in ((0, -va,-vb),(1,va,vb)):
             vis = expit(f1)*expit(f2)
             ang = (vis@w)[:,:,None] + sp*(vis@(w*L2))[:,:,None]*L2
-            gross[i,use] += amp[:,:,None]*ang*w
+            field=amp[:,:,None]*ang*w
+            gross[i,use] += field
+            if by_flavor:
+                components[flavor,i,use]=field
     if np.any(gross < 0) or np.any(ea < mchi) or np.any(eb < mchi):
         raise ArithmeticError('Expected positive quadrature and admissible daughter energies')
-    return ea.ravel(),eb.ravel(),*[x.ravel() for x in gross]
+    out=(ea.ravel(),eb.ravel(),*[x.ravel() for x in gross])
+    return (*out,components.reshape(len(leptons),2,-1)) if by_flavor else out
 
 
 def probe(portal, T, D, D0, dx, occupation, cells, upper=64.):
