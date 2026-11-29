@@ -1,0 +1,258 @@
+{
+  "scope": "Matched held and closed dual-mass numerical branches, fixed rest width and bath start.",
+  "held_reference_sha256": "086632d423b42cb5f9f70b6466de938e02d199c0258db34a0cce8d85285b063b",
+  "rows": [
+    {
+      "scalar_over_M": 0.001,
+      "largest_relative_count_change": 1.0001868536169134e-05,
+      "cases": [
+        {
+          "steps": 8000,
+          "raw_sha256": "e65b95a407f853d07a3038c8a74298f26ae1bfb8e76af1f1a8f2905658d3932a",
+          "rows": [
+            {
+              "clock": 0.01,
+              "closed": {
+                "tGamma": 0.01,
+                "scalar_N": 0.005039025108843728,
+                "donor_N": 0.0050390251088438184,
+                "mother_deficit_N": 0.0050390251088439355,
+                "energy_absolute_residual": 1.271444033082117e-16,
+                "entropy_increase": 0.00047129048129468387,
+                "cold_N_q003": 0.00491197545673288,
+                "cold_rate_q003": -0.008636406003038905,
+                "direct_cold_rate_q003": -0.008636420049316442,
+                "total_N_rate": 0.00341430983605652,
+                "limiter_fraction": 0.0
+              },
+              "held": {
+                "tGamma": 0.01,
+                "N": 0.010053619910887235,
+                "cold_N_q003": 0.009925186415408814,
+                "total_N_rate": 0.0037537969176018367,
+                "direct_cold_rate_q003": -0.008449651417513193,
+                "ledger_relative_over_gross": 2.7590983339481763e-19,
+                "limiter_fraction": 0.0
+              },
+              "closed_over_held": 0.5012150005180604,
+              "closed_over_held_cold_N": 0.4949000705021577
+            },
+            {
+              "clock": 0.02,
+              "closed": {
+                "tGamma": 0.02,
+                "scalar_N": 0.005082387491167358,
+                "donor_N": 0.005082387491167188,
+                "mother_deficit_N": 0.00508238749116738,
+                "energy_absolute_residual": 3.340903235801786e-16,
+                "entropy_increase": 0.0007092222069826626,
+                "cold_N_q003": 0.004839741694242398,
+                "cold_rate_q003": -0.006238654059445773,
+                "direct_cold_rate_q003": -0.006238644035589351,
+                "total_N_rate": 0.004882194487924069,
+                "limiter_fraction": 0.0
+              },
+              "held": {
+                "tGamma": 0.02,
+                "N": 0.010099579872895436,
+                "cold_N_q003": 0.009853954365554298,
+                "total_N_rate": 0.0052277456932933695,
+                "direct_cold_rate_q003": -0.00605788707483616,
+                "ledger_relative_over_gross": 5.07849259235126e-20,
+                "limiter_fraction": 0.0
+              },
+              "closed_over_held": 0.5032276149235795,
+              "closed_over_held_cold_N": 0.4911471592724547
+            }
+          ]
+        },
+        {
+          "steps": 16000,
+          "raw_sha256": "f3a926c258a341a7a587190d864b8183b0314dbb685bdf866f25ad2027bc7c56",
+          "rows": [
+            {
+              "clock": 0.01,
+              "closed": {
+                "tGamma": 0.01,
+                "scalar_N": 0.005039027638752093,
+                "donor_N": 0.005039027638751801,
+                "mother_deficit_N": 0.005039027638751918,
+                "energy_absolute_residual": 8.168746774742352e-16,
+                "entropy_increase": 0.00047129016140257107,
+                "cold_N_q003": 0.004911978072065204,
+                "cold_rate_q003": -0.008635545332985994,
+                "direct_cold_rate_q003": -0.00863555938078271,
+                "total_N_rate": 0.0034151653978450637,
+                "limiter_fraction": 0.0
+              },
+              "held": {
+                "tGamma": 0.01,
+                "N": 0.01005362159553459,
+                "cold_N_q003": 0.009925188062756744,
+                "total_N_rate": 0.003753451643553383,
+                "direct_cold_rate_q003": -0.008449987748193288,
+                "ledger_relative_over_gross": 1.7742092710339933e-18,
+                "limiter_fraction": 0.0
+              },
+              "closed_over_held": 0.5012151681728526,
+              "closed_over_held_cold_N": 0.4949002518649395
+            },
+            {
+              "clock": 0.02,
+              "closed": {
+                "tGamma": 0.02,
+                "scalar_N": 0.005082435687033489,
+                "donor_N": 0.005082435687032986,
+                "mother_deficit_N": 0.00508243568703208,
+                "energy_absolute_residual": 3.829854626931099e-15,
+                "entropy_increase": 0.0007092214849873102,
+                "cold_N_q003": 0.004839790101186733,
+                "cold_rate_q003": -0.006231606984978235,
+                "direct_cold_rate_q003": -0.006231596958077394,
+                "total_N_rate": 0.004889216390075935,
+                "limiter_fraction": 0.0
+              },
+              "held": {
+                "tGamma": 0.02,
+                "N": 0.010099607183143986,
+                "cold_N_q003": 0.0098539817210952,
+                "total_N_rate": 0.005233130169930794,
+                "direct_cold_rate_q003": -0.006052491141123282,
+                "ledger_relative_over_gross": 1.3271450150313353e-18,
+                "limiter_fraction": 0.0
+              },
+              "closed_over_held": 0.5032310262042625,
+              "closed_over_held_cold_N": 0.49115070822851337
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scalar_over_M": 0.05,
+      "largest_relative_count_change": 7.564099124834911e-09,
+      "cases": [
+        {
+          "steps": 8000,
+          "raw_sha256": "d0f981152237d994549df06df186d3f199e7ccf71a5875af60346e272ed357fe",
+          "rows": [
+            {
+              "clock": 0.01,
+              "closed": {
+                "tGamma": 0.01,
+                "scalar_N": 0.00013278797115146089,
+                "donor_N": 0.00013278797115094453,
+                "mother_deficit_N": 0.00013278797115126115,
+                "energy_absolute_residual": 4.3770299684925976e-16,
+                "entropy_increase": 0.00038708458443714733,
+                "cold_N_q003": 2.3424238304294576e-08,
+                "cold_rate_q003": 1.1902057944266904e-06,
+                "direct_cold_rate_q003": 1.1817317701915591e-06,
+                "total_N_rate": 0.01285555991840605,
+                "limiter_fraction": 0.0
+              },
+              "held": {
+                "tGamma": 0.01,
+                "N": 0.00013293678187034964,
+                "cold_N_q003": 2.5681774661641435e-08,
+                "total_N_rate": 0.012892592082578588,
+                "direct_cold_rate_q003": 1.6746392472202152e-06,
+                "ledger_relative_over_gross": 4.041585311320632e-12,
+                "limiter_fraction": 0.0
+              },
+              "closed_over_held": 0.9988805903317722,
+              "closed_over_held_cold_N": 0.9120957804867458
+            },
+            {
+              "clock": 0.02,
+              "closed": {
+                "tGamma": 0.02,
+                "scalar_N": 0.00025726802228917534,
+                "donor_N": 0.00025726802228792243,
+                "mother_deficit_N": 0.00025726802228856385,
+                "energy_absolute_residual": 2.2051461473831037e-15,
+                "entropy_increase": 0.0006289306788085369,
+                "cold_N_q003": 2.780503016213579e-08,
+                "cold_rate_q003": -1.4971469531726113e-08,
+                "direct_cold_rate_q003": -1.583787032986442e-08,
+                "total_N_rate": 0.01205511239749617,
+                "limiter_fraction": 0.0
+              },
+              "held": {
+                "tGamma": 0.02,
+                "N": 0.00025803309939455006,
+                "cold_N_q003": 3.502658016463247e-08,
+                "total_N_rate": 0.012139431266822914,
+                "direct_cold_rate_q003": 3.5583925623909796e-07,
+                "ledger_relative_over_gross": 2.3090000257894296e-12,
+                "limiter_fraction": 0.0
+              },
+              "closed_over_held": 0.9970349652537992,
+              "closed_over_held_cold_N": 0.7938265748881609
+            }
+          ]
+        },
+        {
+          "steps": 16000,
+          "raw_sha256": "09c7c707ba62646c8cda32fffac9ae43059c26ef64b3d74ab8384c1221113cc2",
+          "rows": [
+            {
+              "clock": 0.01,
+              "closed": {
+                "tGamma": 0.01,
+                "scalar_N": 0.00013278797116611507,
+                "donor_N": 0.00013278797116598253,
+                "mother_deficit_N": 0.00013278797116659757,
+                "energy_absolute_residual": 1.7314445430011647e-15,
+                "entropy_increase": 0.00038708458443625915,
+                "cold_N_q003": 2.3424238481477838e-08,
+                "cold_rate_q003": 1.1902057741563577e-06,
+                "direct_cold_rate_q003": 1.181731750011268e-06,
+                "total_N_rate": 0.012855559917873379,
+                "limiter_fraction": 0.0
+              },
+              "held": {
+                "tGamma": 0.01,
+                "N": 0.00013293678188157796,
+                "cold_N_q003": 2.5681774777583977e-08,
+                "total_N_rate": 0.012892592082277521,
+                "direct_cold_rate_q003": 1.6746392383203284e-06,
+                "ledger_relative_over_gross": 1.0612887690114982e-11,
+                "limiter_fraction": 0.0
+              },
+              "closed_over_held": 0.9988805903576374,
+              "closed_over_held_cold_N": 0.9120957832681953
+            },
+            {
+              "clock": 0.02,
+              "closed": {
+                "tGamma": 0.02,
+                "scalar_N": 0.0002572680223120622,
+                "donor_N": 0.000257268022311402,
+                "mother_deficit_N": 0.00025726802231305386,
+                "energy_absolute_residual": 7.76043372587678e-15,
+                "entropy_increase": 0.0006289306788058724,
+                "cold_N_q003": 2.7805030281187932e-08,
+                "cold_rate_q003": -1.497148982431857e-08,
+                "direct_cold_rate_q003": -1.5837890517444107e-08,
+                "total_N_rate": 0.012055112396614652,
+                "limiter_fraction": 0.0
+              },
+              "held": {
+                "tGamma": 0.02,
+                "N": 0.0002580330994131566,
+                "cold_N_q003": 3.502658028710464e-08,
+                "total_N_rate": 0.012139431266268833,
+                "direct_cold_rate_q003": 3.558392427580513e-07,
+                "ledger_relative_over_gross": 5.4160583868290924e-12,
+                "limiter_fraction": 0.0
+              },
+              "closed_over_held": 0.9970349652706013,
+              "closed_over_held_cold_N": 0.7938265755114156
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
