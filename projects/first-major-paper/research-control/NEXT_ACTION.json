@@ -1,0 +1,19 @@
+{
+  "phase": 0,
+  "id": "P0-CORPUS-MANIFEST-01",
+  "status": "pending",
+  "action": "Construct a pinned, deduplicated corpus manifest from all seven discovered ref trees and relevant history/PR evidence. Find actual latest branch/PR-specific checkpoints rather than assuming paths. Map research domains and claim-bearing files; verify original paper and related 2019/2025 publications.",
+  "outputs": [
+    "audit/source-manifest.json or csv",
+    "audit/coverage.md",
+    "audit/original-idea.md",
+    "updated source snapshot and checkpoint"
+  ],
+  "acceptance": "All accessible relevant refs accounted for, blobs deduplicated by hash with origin mapping, substantive sources distinguished from generated artifacts, exclusions and missing artifacts reported. No topic locked or claim upgraded.",
+  "parallel_next": [
+    "Audit finite-mass and near-critical halo claims",
+    "Audit cosmology/CLASS and kinetic PR claims",
+    "Audit SPARC and related publications"
+  ],
+  "blocked_by": []
+}

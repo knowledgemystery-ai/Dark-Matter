@@ -1,0 +1,22 @@
+{
+  "project_id": "dark-matter-first-major-paper-20261129",
+  "status": "active",
+  "phase": 0,
+  "phase_status": "source_ref_discovery_complete_initial_audit_pending",
+  "assigned_by": "owner",
+  "assignment_channel": "direct request",
+  "chat_id": null,
+  "branch": "research/first-major-paper-20261129",
+  "baseline_commit": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+  "risk_profile": "not_agreed",
+  "methodology_review": "not_reviewed",
+  "scientific_audit_complete": false,
+  "topic_selected": false,
+  "manuscript_started": false,
+  "source_snapshot": "docs/SOURCE-SNAPSHOT.md",
+  "last_verified_action": "Read six existing branch trees, the additional open PR #2 head tree, PR list and selected summaries; established initial sources and candidates, not scientific verification.",
+  "next_action": "Build deduplicated immutable source manifest and claim inventory across all discovered refs and relevant history, beginning with PR #2 and PR #1 checkpoints and original publications.",
+  "time_accounting": "not measured",
+  "handoff_status": "NOT_REQUIRED",
+  "handoff_note": "Project setup only; next research phase can resume from this checkpoint. No independent ticket audit assigned."
+}
