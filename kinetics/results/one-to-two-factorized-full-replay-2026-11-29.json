@@ -1,0 +1,15 @@
+{
+  "scope": "Full .01-to-.02 finite endpoint continuation on q/E G180. Same event rule, arithmetic reorder only.",
+  "initial_archive_sha256": "63f60b7f1172bde9fde6d88d8be3e102905c6969c6f2a817ea1d8904fbb5599f",
+  "accepted_terminal_archive_sha256": "b64aca07d61b38a08c937eba8a39256e1c4dd2588b14802faae89968cf4ae39d",
+  "stage_source_sha256": "32208dafb49da178b5466ffdbcc8aa137f8c3ffbd8f6df6e945e94c3d5d4eeda",
+  "steps": 8000,
+  "step_width": 1.25e-06,
+  "generated": 0.00659727491992577,
+  "generated_relative_difference": 4.440892098500626e-16,
+  "normalized_terminal_distance": 2.0538588210069486e-15,
+  "energy_budget_relative_to_gross": 1.073359047462828e-15,
+  "paired_count_relative_error": 2.6163073080124783e-14,
+  "integrated_limiter_fraction": 0.0,
+  "original_trace_sha256": "e652219037dd2818b31a840ce23239f2d5e81f349f91ec253c4214b2cfdf9aed"
+}
