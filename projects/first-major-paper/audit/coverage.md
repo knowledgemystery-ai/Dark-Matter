@@ -36,3 +36,7 @@ See [exact ref delta](source-refresh-2026-11-29.json), [document index](pr-docum
 ## Round 004
 
 [Ref delta](source-refresh-round-004.json): new PR6 and updated PR4 round002 at start; latest observed refs saved separately, next reconcile changes. [Mixing audit](halo-formation-mixing-audit.md) integrates PR1 and PR2 distinct assumptions, not whole-corpus completion. Both substantive scientific PRs remain PARTIAL.
+
+## Round 005
+
+[Ref delta](source-refresh-round-005.json), [observational evidence](observational-sparc-audit.md) and [scalar transfer audit](scalar-count-transfer-audit.md) record further partial coverage; original material PRs remain partial. No final topic lock.

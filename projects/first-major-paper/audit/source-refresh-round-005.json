@@ -1,0 +1,152 @@
+{
+  "round_start_utc": "2026-11-29T09:35:46.954Z",
+  "pinned_start_PR_heads": {
+    "1": "90c141722376dab64e4cd10422d545474817787c",
+    "2": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+    "3": "c5a42b96881999d2c79201c950610062dab909a5",
+    "4": "e36314042ac057d34b9d80be600313eff9fc2157",
+    "5": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102",
+    "6": "d21a6c412c133e1b17bd6afa9f08787965313efd"
+  },
+  "p4_delta": {
+    "prior": "61a98704784d7dcfc4f66ad6a478b7d573d4852d",
+    "head": "e36314042ac057d34b9d80be600313eff9fc2157",
+    "prior_count": 255,
+    "head_count": 259,
+    "paths": [
+      {
+        "path": "projects/continuous-scientific-audit/rounds/003/probe_fixedbath_mesh.py",
+        "before": null,
+        "after": "5670ef6b8bd61a7be77b3302c9b73b8feec97924"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/rounds/003/probe_geometry.json.gz",
+        "before": null,
+        "after": "77bc0b73474e39d06ffe9a262b4ec4ecfd010d87"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/rounds/003/probe_geometry.py",
+        "before": null,
+        "after": "f3fabfd8c98e2a4b8c264b69ea0aa42aaf21a426"
+      },
+      {
+        "path": "projects/continuous-scientific-audit/rounds/003/probe_shells.py",
+        "before": null,
+        "after": "59b97e1e0139ee9ce431ffc0a5f2d7c990b2726f"
+      }
+    ],
+    "scope": "Ongoing parallel shell/geometry/fixed-bath probes, not reviewed as finished evidence. Avoid duplicate execution."
+  },
+  "latest_observed": {
+    "utc": "2026-11-29T09:41:14.125Z",
+    "prs": [
+      {
+        "number": 7,
+        "head": "faa8a13f58ad0d612474fd7549c2bceed0642102",
+        "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+        "state": "open",
+        "draft": true,
+        "repo": "IskanderAbdullin/Dark-Matter"
+      },
+      {
+        "number": 6,
+        "head": "d21a6c412c133e1b17bd6afa9f08787965313efd",
+        "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+        "state": "open",
+        "draft": true,
+        "repo": "IskanderAbdullin/Dark-Matter"
+      },
+      {
+        "number": 5,
+        "head": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102",
+        "base": "90c141722376dab64e4cd10422d545474817787c",
+        "state": "open",
+        "draft": true,
+        "repo": "IskanderAbdullin/Dark-Matter"
+      },
+      {
+        "number": 4,
+        "head": "57f696368663b72d03f34403dc0d1141d84f5544",
+        "base": "60434c7482af26ce71e584e4218155e403672325",
+        "state": "open",
+        "draft": true,
+        "repo": "IskanderAbdullin/Dark-Matter"
+      },
+      {
+        "number": 3,
+        "head": "9ccfa7cfef8bd4c389c38dd3f381f76b12c555cf",
+        "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
+        "state": "open",
+        "draft": true,
+        "repo": "knowledgemystery-ai/Dark-Matter"
+      },
+      {
+        "number": 2,
+        "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+        "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+        "state": "open",
+        "draft": false,
+        "repo": "knowledgemystery-ai/Dark-Matter"
+      },
+      {
+        "number": 1,
+        "head": "90c141722376dab64e4cd10422d545474817787c",
+        "base": "ea6ec461997600d5f00bf244ea808607d40ef8dd",
+        "state": "open",
+        "draft": true,
+        "repo": "IskanderAbdullin/Dark-Matter"
+      }
+    ],
+    "branches": [
+      {
+        "name": "archive/research-history-20261122",
+        "head": "16f2228dc17220e5f4a2a90652d69ed184bd6e17"
+      },
+      {
+        "name": "audit/best-execution-status-20261129",
+        "head": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102"
+      },
+      {
+        "name": "audit/class-transfer-guard-20261129",
+        "head": "d21a6c412c133e1b17bd6afa9f08787965313efd"
+      },
+      {
+        "name": "audit/full-audit-round-001-20261129",
+        "head": "57f696368663b72d03f34403dc0d1141d84f5544"
+      },
+      {
+        "name": "audit/two-mass-geometry-domain-20261129",
+        "head": "faa8a13f58ad0d612474fd7549c2bceed0642102"
+      },
+      {
+        "name": "docs/living-research-plan-20261122",
+        "head": "d1cea08159a5c1e622a2abbac5f48fcc70ae9fc4"
+      },
+      {
+        "name": "main",
+        "head": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca"
+      },
+      {
+        "name": "research/continuous-scientific-audit-20261129",
+        "head": "60434c7482af26ce71e584e4218155e403672325"
+      },
+      {
+        "name": "research/early-bootstrap-20261125",
+        "head": "0da1f070547706bf860715f222ccef92438176d7"
+      },
+      {
+        "name": "research/first-major-paper-20261129",
+        "head": "5366fa1e4e173c652b44ea06651023f7def9cbf4"
+      },
+      {
+        "name": "research/kinetic-equilibrium-audit-20261121",
+        "head": "90c141722376dab64e4cd10422d545474817787c"
+      },
+      {
+        "name": "research/two-mass-20261125",
+        "head": "acb06cfa971a3cd26f025307a63e06b3c4feba2f"
+      }
+    ]
+  },
+  "scope": "All upstream branch/PR heads refreshed at start; final refs observed before checkpoint. PR1/2 unchanged at start. New/advanced heads after start are recorded for next round, not presumed reviewed."
+}

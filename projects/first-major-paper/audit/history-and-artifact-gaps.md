@@ -13,3 +13,7 @@ Halo Antonov source table and code accessible; original eigenvectors/raw late co
 ## Round 004
 
 PR1 original small-F ratio not reproduced to all digits (direct normalized deficit alternative, sign robust); PR2 absolute mass closure residual stored without sign, use direct deficit common normalization instead of inferring a physical discrepancy. Source PR2 unchanged. Dehnen primary arXiv PDF accessed and theorem page visually checked; journal full HTML and arXiv HTML inaccessible (500/disabled), Madsen abstract only. No new primary 2019/2025 retrieval attempted. Standalone wrappers not separately run, algorithms executed in JS runtime. PR6 mocked tests from parallel audit, not real CLASS execution or accepted repair.
+
+## Round 005
+
+Exact SPARC source algorithm replay with pinned full mirror text, official origin display checked but bytewise origin hash missing. Official original 2001 angular signed data and separate hybrid release located, original full fit not reproduced; exact Fig4 score aggregation unresolved. Versioned 2021 PDF URL failed, unversioned returned v2 and Table I/Fig4 inspected. Metadata parsing first attempt used wrong fixed-width positions, discarded before commit; corrected whitespace parse matches 175 and all archived counts. PR2 thermal shape replay in JS; no standalone Node wrapper run or real CLASS/production solver. Other historic primary/artifact gaps remain.

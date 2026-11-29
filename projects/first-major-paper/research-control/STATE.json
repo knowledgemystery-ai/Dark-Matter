@@ -2,7 +2,7 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "phase_space_mixing_replayed_cross_pr_normalization_defect_identified_audit_partial",
+  "phase_status": "sparc_pilot_replayed_selection_sensitivity_thermal_count_audited_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
   "assignment_channel": "direct current chat continuation by user through Info/continue.md; original project owner assignment retained",
   "assignment_evidence": "archive/CHRONOLOGY.md; user-provided https://github.com/IskanderAbdullin/Info/blob/main/continue.md (source blob b02847726a0587a5d545e1bbdddf7e7012b896da); chat URL/ID not verified",
@@ -16,27 +16,28 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round 004: direct two-resolution PR1 excess-mass replays (5 critical families), independent two-tier PR2 consistent direct deficits (4 bounded families), exact low-F support and near-max asymptotic screening, finite-cap local curvature bound; normalization defect in PR2 archived small-F output confirmed without changing its sampled decision. New PR4 round002 and PR6 guard proposal reconciled at start; 35 ledger rows. No topic lock.",
-  "next_action": "Audit observational/SPARC and original normalization/fit evidence, compare finite halo parameters and actual rotation-curve datasets; trace unreviewed PR2 cold-production/CLASS inputs to actual scalar count and transfer provenance without duplicating parallel massive-shell/projection audit. Reconcile latest refs and new audit proposals. Revisit prior-art gaps. No topic choice before all-PR coverage.",
+  "last_verified_action": "Round005: exact SPARC 20-galaxy archived algorithm replay and 175/3391 data metadata audit, train-only sample eligibility sensitivity, original raw 2001 data found, Table I/figure aggregation question and F583-4 normalization, PR2 15 thermal shapes and count/72 transfer-ratio arithmetic. 43 claim rows; original source fit and all-corpus audit still partial. No topic selection.",
+  "next_action": "Trace remaining PR2 actual early-pole scalar production and anchor channel/rate dependencies, including retained source spectra and negative controls, distinguish original source count vs imposed transfer. Audit untouched two-mass/bootstrap and relevant history/PR material. Reconcile parallel audit changes. Recover exact original H-alpha folding/weighting and prior-art gaps as independent tasks; no final topic ranking before all-PR gate.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-04-20261129",
-    "partial_clock_start_utc": "2026-11-29T09:29:33.778Z",
-    "partial_clock_end_utc": "2026-11-29T09:34:17.816Z",
-    "partial_elapsed_seconds": 284,
+    "run_id": "paper-i-phase0-claim-intake-05-20261129",
+    "partial_clock_start_utc": "2026-11-29T09:35:46.954Z",
+    "partial_clock_end_utc": "2026-11-29T09:41:14.125Z",
+    "partial_elapsed_seconds": 327,
     "active_seconds": null,
     "cumulative_active_seconds": null,
     "previous_partial_elapsed_seconds": [
       215,
       349,
+      284,
       284
     ],
-    "method": "UTC clock sampled at round start and checkpoint preparation. No reliable segmented active-vs-idle timer; elapsed includes tool waits and excludes final readback, not active or cumulative active time.",
+    "method": "UTC tool clock at round start and checkpoint preparation. Elapsed includes tool waits, excludes final save/readback; no reliable segmented active/idle clock, so active and cumulative active time not measured.",
     "target_minimum_active_minutes": 20,
     "target_status": "not demonstrated",
-    "stop_reason": "Bounded interactive round concluded at saved checkpoint; substantive remaining work recorded, not global HOLD."
+    "stop_reason": "Bounded interactive round ending with checkpoint, useful remaining tasks recorded; not a project HOLD or background promise."
   },
   "handoff_status": "NOT_REQUIRED",
-  "handoff_note": "Intermediate Paper I audit; no method or result ticket assigned/ready for independent review; source numerical issue recorded for future authorized correction, no cross-agent launch or Mayak notice.",
+  "handoff_note": "Intermediate Paper I audit, no selected-method ticket ready/assigned for independent review; no direct agent transfer or Mayak notice. GitHub checkpoint only.",
   "corpus_scope": {
     "all_branches": true,
     "all_pull_requests": true,
@@ -53,7 +54,7 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_partial; PR3_self_control; PR4_5_6_proposals_reconciled_at_round_start; checkpoint_ref_delta_refresh_pending_next_round",
+    "all_pr_coverage": "PR1_2_partial; PR3_self_control; PR4_5_6_proposals_reconciled_at_start; latest_new_or_advanced_refs_pending_next_round",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
@@ -62,12 +63,12 @@
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
     },
-    "latest_ref_refresh": "audit/source-refresh-round-004.json",
+    "latest_ref_refresh": "audit/source-refresh-round-005.json",
     "additional_audit_prs": [
       {
         "number": 4,
-        "head": "61a98704784d7dcfc4f66ad6a478b7d573d4852d",
-        "status": "parallel round002 evidence and control, no independent PASS"
+        "head": "e36314042ac057d34b9d80be600313eff9fc2157",
+        "status": "ongoing parallel probe files, no new completed evidence claimed"
       },
       {
         "number": 5,

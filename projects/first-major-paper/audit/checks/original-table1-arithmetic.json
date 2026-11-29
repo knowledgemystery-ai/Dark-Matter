@@ -267,5 +267,12 @@
       "mass_from_rounded_parameters": 59.63159414326314
     }
   ],
-  "limits": "Mean of rounded per-galaxy reduced chi-square is not total ordinary chi-square or a population likelihood. Fig4 caption calls it total reduced residual sum, visual ordinate matches mean of rounded table values near 86 and IS baseline. Name matches are provisional, not identical data/epochs; source original long slit angular positions differ from SPARC circular speed. Rounded table R/V0/nu cannot reproduce all exact fit masses."
+  "limits": "Unweighted mean of rounded individual reduced chi-square values is not total ordinary chi-square or population likelihood. Figure 4 visually shows a minimum near 0.265 and IS dashed line near 0.32, whereas simple means of the 20 retained rounded Table I rows give 0.2928 and 0.3468; differences exceed rounding-only tolerance. Exact aggregate weighting/normalization not recovered, so not evidence of an erroneous fit. Name matching uses only deterministic string aliases and is not a verified exhaustive cross-identification of astronomical objects. Rounded R/V0/nu cannot reproduce all exact fit masses.",
+  "figure4_aggregation_question": {
+    "estimated_plot_minimum": 0.265,
+    "estimated_IS_baseline": 0.32,
+    "table_mean_fixed86": 0.2928,
+    "table_mean_IS": 0.3468,
+    "scope": "Approximate visual plot read, exact weights and unrounded residuals unknown; unresolved provenance, not confirmed source defect."
+  }
 }

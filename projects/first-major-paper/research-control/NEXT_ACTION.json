@@ -1,25 +1,24 @@
 {
   "phase": 0,
-  "id": "P0-CLAIM-INTAKE-05",
+  "id": "P0-CLAIM-INTAKE-06",
   "status": "pending",
-  "action": "Audit observational/SPARC and original normalization/fit evidence, compare finite halo parameters and actual rotation-curve datasets; trace unreviewed PR2 cold-production/CLASS inputs to actual scalar count and transfer provenance without duplicating parallel massive-shell/projection audit. Reconcile latest refs and new audit proposals. Revisit prior-art gaps. No topic choice before all-PR coverage.",
+  "action": "Trace remaining PR2 actual early-pole scalar production and anchor channel/rate dependencies, including retained source spectra and negative controls, distinguish original source count vs imposed transfer. Audit untouched two-mass/bootstrap and relevant history/PR material. Reconcile parallel audit changes. Recover exact original H-alpha folding/weighting and prior-art gaps as independent tasks; no final topic ranking before all-PR gate.",
   "outputs": [
-    "observational/source fit crosswalk, actual galaxy data and inference limitations",
-    "PR2 physical-source vs imposed transfer evidence chain",
-    "updated claim ledger and source coverage",
-    "refresh pending PRs, checkpoint and evidence"
+    "actual source/anchor dependency crosswalk with pinned spectrum/receipts and conditional claims",
+    "remaining branch and PR claim-family coverage, prior art and original Halpha protocol gaps",
+    "updated ledger, ref delta, checkpoint"
   ],
-  "acceptance": "Material scientific PRs still partial, no selection until substantive all-PR gate. New mixing replay supports only scoped conditional tests. Small-F deficit normalization correction not accepted in source PR2. Independent methodology/risk approval required before main experiments.",
+  "acceptance": "Full accessible material evidence across branches and PRs before topic selection, no new primary fit or physical solver before applicable method/risk gate. Exact pilot replay does not establish global mass. Thermal and imposed transfer controls not physical source bridge.",
   "parallel_next": [
-    "Original 2021 LSB model fit and SPARC data provenance, normalization and baryon assumptions",
-    "PR2 cold-occupation phase capacity, actual production/cosmological source history, CLASS transfer limits and conditional inputs",
-    "2019/2025 primary text access and external prior art, exact overlap with candidate claims",
-    "Integrate new independently checked audit evidence without duplicating parallel massive-shell/pair projection audit"
+    "PR2 early-pole scalar cold-band and real production count/rate evidence",
+    "Two-mass and early-bootstrap branch scientific contribution and supersession",
+    "Original Halpha data folding/distance/score aggregation and literature crosswalk, 2019/2025 primary texts",
+    "Reconcile parallel audit, avoid duplicate shell/geometry tests"
   ],
   "blocked_by": [
-    "Independent method/risk approval for selected main experiments pending",
-    "2019 full text/2025 original PDF gaps, missing raw BEST and late halo records remain",
-    "No actual physical matched primordial scalar spectrum demonstrated for bounded halo or near-packed input; exact critical dynamical domain open",
-    "PR2 low-threshold source normalization defect documented; proposed alternative in Paper I, no source correction authorization or independent acceptance"
+    "Independent risk/methodology review pending for selected-paper main experiments",
+    "Raw full original Halpha fit inputs/aggregation not recovered; official SPARC bytewise comparison still open",
+    "No actual viable matched primordial scalar spectrum demonstrated; independent scientific PR coverage incomplete",
+    "Previous missing source artifacts, normalization and singular-domain limits remain"
   ]
 }

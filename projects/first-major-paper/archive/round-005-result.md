@@ -1,0 +1,7 @@
+# Round 005 — Paper I checkpoint
+
+- Assignment: direct current-chat user continuation via Info/continue.md blob b02847726a0587a5d545e1bbdddf7e7012b896da; original assignment recorded as owner, identity/chat ID not independently verified. No new agent assignment.
+- Exact archived selected20 SPARC pilot replay; all scores and counts matched. 175 galaxy metadata and all 3391 observations parsed. Holdout-dependent eligibility identified; targeted training-only sensitivity swaps one galaxy, reduces PIS advantage, reverses Bose/Burkert ranking but PIS remains best. Original 2001 H-alpha data links found, original fit not rerun. Source Table I/Fig4 aggregation unresolved; F583-4 normalization and sampling checked. No new global mass claim.
+- Independent quadrature reproduces 15 ideal thermal cases and four hypothetical condensate-count limits; arithmetic of 72 stored CLASS ratios and anchor count limits checked. No source integration or real CLASS solver. 43 distinct claims, partial PR1/2; parallel PR4 delta recorded, no duplicate probes. Topic not selected.
+- Start 2026-11-29T09:35:46.954Z; checkpoint prepared 2026-11-29T09:41:14.125Z; elapsed 327s; active and cumulative active time not measured (no segmented timer), 20min target not demonstrated. Bounded interactive round ends, useful work remains. No general HOLD.
+- Handoff not required: no independent review ticket ready/assigned, no direct agent transfer or Mayak notice. Checkpoint only in draft PR3; no merge or external submission.
