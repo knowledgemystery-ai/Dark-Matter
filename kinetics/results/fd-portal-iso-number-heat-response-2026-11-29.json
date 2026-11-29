@@ -1,0 +1,552 @@
+{
+  "scope": "Vacuum charged-lepton full-FD heat at zero net number; local finite derivative, not an equilibrium transport law.",
+  "input_sha256": "b01ec16d8e9f7d9d6b126ebee0d104f8679ca0ed96fe8cbdfc6a201ed60fe52a",
+  "tests": [
+    {
+      "visible_T": 0.05,
+      "ratio": 0.8,
+      "mesh_error": 1.2875168708958995e-08,
+      "rules": [
+        {
+          "refined": false,
+          "eta": 1.0062439736393367,
+          "beta": -4.9999999999999964,
+          "timelike_Q": -9.60148398198135e-31,
+          "elastic_Q": -1.5881558171783488e-30,
+          "heat_normalizer": 6.6560685243597e-30,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": -0.0962580795475136,
+              "timelike_derivative_over_positive_energy_scale": -1.3432799522051637,
+              "elastic_derivative_over_positive_energy_scale": -2.2377272439101796,
+              "total_derivative_over_positive_energy_scale": -3.581007196115343,
+              "fixed_secant_kernel_heat_derivative": 0.14425157954492354,
+              "actual_over_frozen_secant": -9.312064078902047,
+              "conditional_over_fixed_eta_timelike": 1.1129553414183488,
+              "analytic_eta_disagreement": 8.426659370286416e-11,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                1.468708213455136e-09,
+                4.35481214376219e-09
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -4.663255316858319,
+              "timelike_derivative_over_positive_energy_scale": 0.5481490615315402,
+              "elastic_derivative_over_positive_energy_scale": 0.9414485371335671,
+              "total_derivative_over_positive_energy_scale": 1.4895975986651073,
+              "fixed_secant_kernel_heat_derivative": 0.7212578977246181,
+              "actual_over_frozen_secant": 0.7599903768968196,
+              "conditional_over_fixed_eta_timelike": 0.07663456869534814,
+              "analytic_eta_disagreement": 8.426659370286416e-11,
+              "analytic_dark_disagreement": 9.938716516444401e-12,
+              "root_derivative_control": [
+                1.6806933622603992e-10,
+                4.342171067150957e-11
+              ]
+            }
+          ]
+        },
+        {
+          "refined": true,
+          "eta": 1.0062439736393367,
+          "beta": -4.9999999999999964,
+          "timelike_Q": -9.601483981981114e-31,
+          "elastic_Q": -1.5881558116980947e-30,
+          "heat_normalizer": 6.656068518879388e-30,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": -0.09625807948521069,
+              "timelike_derivative_over_positive_energy_scale": -1.3432799532887105,
+              "elastic_derivative_over_positive_energy_scale": -2.237727238237534,
+              "total_derivative_over_positive_energy_scale": -3.5810071915262447,
+              "fixed_secant_kernel_heat_derivative": 0.144251579663691,
+              "actual_over_frozen_secant": -9.3120640787466,
+              "conditional_over_fixed_eta_timelike": 1.112955341339081,
+              "analytic_eta_disagreement": 8.426126463234596e-11,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                1.4844416619430796e-09,
+                4.351284211843818e-09
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -4.66325531685831,
+              "timelike_derivative_over_positive_energy_scale": 0.5481490619828172,
+              "elastic_derivative_over_positive_energy_scale": 0.9414485242583984,
+              "total_derivative_over_positive_energy_scale": 1.4895975862412156,
+              "fixed_secant_kernel_heat_derivative": 0.7212578983184554,
+              "actual_over_frozen_secant": 0.7599903768967728,
+              "conditional_over_fixed_eta_timelike": 0.0766345686953429,
+              "analytic_eta_disagreement": 8.426126463234596e-11,
+              "analytic_dark_disagreement": 1.4878542842211573e-11,
+              "root_derivative_control": [
+                1.705887653358218e-10,
+                3.947431270745483e-11
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "visible_T": 0.05,
+      "ratio": 1.2,
+      "mesh_error": 2.9699102483657643e-09,
+      "rules": [
+        {
+          "refined": false,
+          "eta": -0.7837728695972028,
+          "beta": 3.333333333333332,
+          "timelike_Q": 1.0319172065699078e-30,
+          "elastic_Q": 1.618621379064223e-30,
+          "heat_normalizer": 7.97047183361462e-30,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": 0.06603691404060825,
+              "timelike_derivative_over_positive_energy_scale": 1.2200614022604073,
+              "elastic_derivative_over_positive_energy_scale": 1.9269263647538253,
+              "total_derivative_over_positive_energy_scale": 3.1469877670142328,
+              "fixed_secant_kernel_heat_derivative": -0.12946751812351157,
+              "actual_over_frozen_secant": -9.423687268774804,
+              "conditional_over_fixed_eta_timelike": 1.1059686599028131,
+              "analytic_eta_disagreement": 5.3611559636124184e-11,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                1.4891552027832644e-09,
+                4.428522997866385e-09
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -4.230305328101693,
+              "timelike_derivative_over_positive_energy_scale": 0.7968965156956063,
+              "elastic_derivative_over_positive_energy_scale": 1.2279422813180152,
+              "total_derivative_over_positive_energy_scale": 2.0248387970136212,
+              "fixed_secant_kernel_heat_derivative": 0.6473375906175581,
+              "actual_over_frozen_secant": 1.2310369847908404,
+              "conditional_over_fixed_eta_timelike": 0.09617956935305065,
+              "analytic_eta_disagreement": 5.3611559636124184e-11,
+              "analytic_dark_disagreement": 1.2400303006643298e-11,
+              "root_derivative_control": [
+                6.813292431097219e-11,
+                6.71136048760196e-11
+              ]
+            }
+          ]
+        },
+        {
+          "refined": true,
+          "eta": -0.7837728695972028,
+          "beta": 3.333333333333332,
+          "timelike_Q": 1.031917206569896e-30,
+          "elastic_Q": 1.618621377058563e-30,
+          "heat_normalizer": 7.970471831608884e-30,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": 0.06603691405794389,
+              "timelike_derivative_over_positive_energy_scale": 1.220061402587129,
+              "elastic_derivative_over_positive_energy_scale": 1.9269263628497824,
+              "total_derivative_over_positive_energy_scale": 3.1469877654369114,
+              "fixed_secant_kernel_heat_derivative": -0.12946751815608962,
+              "actual_over_frozen_secant": -9.423687268927093,
+              "conditional_over_fixed_eta_timelike": 1.1059686599316856,
+              "analytic_eta_disagreement": 6.683764652848367e-11,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                1.504039099095491e-09,
+                4.428523002176403e-09
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -4.230305328101692,
+              "timelike_derivative_over_positive_energy_scale": 0.7968965158961308,
+              "elastic_derivative_over_positive_energy_scale": 1.2279422776711368,
+              "total_derivative_over_positive_energy_scale": 2.024838793567268,
+              "fixed_secant_kernel_heat_derivative": 0.6473375907804484,
+              "actual_over_frozen_secant": 1.2310369847908413,
+              "conditional_over_fixed_eta_timelike": 0.09617956935305048,
+              "analytic_eta_disagreement": 6.683764652848367e-11,
+              "analytic_dark_disagreement": 8.43414227347239e-12,
+              "root_derivative_control": [
+                1.413689559963551e-10,
+                6.353414287173392e-11
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "visible_T": 0.3,
+      "ratio": 0.8,
+      "mesh_error": 2.21337344008532e-08,
+      "rules": [
+        {
+          "refined": false,
+          "eta": 0.9858703881703959,
+          "beta": -0.8333333333333335,
+          "timelike_Q": -1.451884615899485e-23,
+          "elastic_Q": -2.0439291522577668e-23,
+          "heat_normalizer": 8.339786969814222e-23,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": 0.09671693342770009,
+              "timelike_derivative_over_positive_energy_scale": -1.7280590321507792,
+              "elastic_derivative_over_positive_energy_scale": -2.2219246258792618,
+              "total_derivative_over_positive_energy_scale": -3.9499836580300407,
+              "fixed_secant_kernel_heat_derivative": 0.17409133124783205,
+              "actual_over_frozen_secant": -9.926163581865875,
+              "conditional_over_fixed_eta_timelike": 0.9281775738346038,
+              "analytic_eta_disagreement": 2.1007640071957212e-11,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                2.0055892131882923e-09,
+                6.293805323678599e-09
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -4.50831687042717,
+              "timelike_derivative_over_positive_energy_scale": 0.6211924258107465,
+              "elastic_derivative_over_positive_energy_scale": 0.9601045934485242,
+              "total_derivative_over_positive_energy_scale": 1.5812970192592708,
+              "fixed_secant_kernel_heat_derivative": 0.8704566562391601,
+              "actual_over_frozen_secant": 0.7136396986090395,
+              "conditional_over_fixed_eta_timelike": 0.0906291089518154,
+              "analytic_eta_disagreement": 2.1007640071957212e-11,
+              "analytic_dark_disagreement": 1.6856738227488677e-11,
+              "root_derivative_control": [
+                9.037914860954288e-11,
+                1.250932690766149e-10
+              ]
+            }
+          ]
+        },
+        {
+          "refined": true,
+          "eta": 0.9858703881703959,
+          "beta": -0.8333333333333335,
+          "timelike_Q": -1.451884615910847e-23,
+          "elastic_Q": -2.0439291422970723e-23,
+          "heat_normalizer": 8.339786959876897e-23,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": 0.09671693198892027,
+              "timelike_derivative_over_positive_energy_scale": -1.7280590323754894,
+              "elastic_derivative_over_positive_energy_scale": -2.2219246175417404,
+              "total_derivative_over_positive_energy_scale": -3.94998364991723,
+              "fixed_secant_kernel_heat_derivative": 0.1740913314547161,
+              "actual_over_frozen_secant": -9.92616357136073,
+              "conditional_over_fixed_eta_timelike": 0.9281775747553949,
+              "analytic_eta_disagreement": 7.764122678111107e-12,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                2.028167602362125e-09,
+                6.288197603047083e-09
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -4.508316870431683,
+              "timelike_derivative_over_positive_energy_scale": 0.6211924265560742,
+              "elastic_derivative_over_positive_energy_scale": 0.9601045713147898,
+              "total_derivative_over_positive_energy_scale": 1.581296997870864,
+              "fixed_secant_kernel_heat_derivative": 0.8704566572735803,
+              "actual_over_frozen_secant": 0.7136396986172241,
+              "conditional_over_fixed_eta_timelike": 0.09062910895222996,
+              "analytic_eta_disagreement": 7.764122678111107e-12,
+              "analytic_dark_disagreement": 1.6324053220273527e-11,
+              "root_derivative_control": [
+                3.965927586335738e-11,
+                1.1099832164518375e-10
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "visible_T": 0.3,
+      "ratio": 1.2,
+      "mesh_error": 6.8004705100935556e-09,
+      "rules": [
+        {
+          "refined": false,
+          "eta": -0.8089113046680037,
+          "beta": 0.5555555555555558,
+          "timelike_Q": 2.3190752647792007e-23,
+          "elastic_Q": 1.975553970254612e-23,
+          "heat_normalizer": 1.0307572681321062e-22,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": -0.4091279143843112,
+              "timelike_derivative_over_positive_energy_scale": 3.271146840048653,
+              "elastic_derivative_over_positive_energy_scale": 1.6406908117083239,
+              "total_derivative_over_positive_energy_scale": 4.9118376517569775,
+              "fixed_secant_kernel_heat_derivative": -0.22498752484973786,
+              "actual_over_frozen_secant": -14.539236529818043,
+              "conditional_over_fixed_eta_timelike": 0.803935786290536,
+              "analytic_eta_disagreement": 5.737366137736899e-11,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                6.168467057740067e-09,
+                1.8805509481058134e-08
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -4.662891341960907,
+              "timelike_derivative_over_positive_energy_scale": 2.2303117688198406,
+              "elastic_derivative_over_positive_energy_scale": 1.0544844337131116,
+              "total_derivative_over_positive_energy_scale": 3.2847962025329522,
+              "fixed_secant_kernel_heat_derivative": 1.1249376242486888,
+              "actual_over_frozen_secant": 1.982609276055992,
+              "conditional_over_fixed_eta_timelike": 0.1969787656299482,
+              "analytic_eta_disagreement": 5.737366137736899e-11,
+              "analytic_dark_disagreement": 4.590239299773202e-11,
+              "root_derivative_control": [
+                2.226472504137513e-09,
+                6.681763075837954e-09
+              ]
+            }
+          ]
+        },
+        {
+          "refined": true,
+          "eta": -0.8089113046680037,
+          "beta": 0.5555555555555558,
+          "timelike_Q": 2.3190752629775487e-23,
+          "elastic_Q": 1.9755539646774892e-23,
+          "heat_normalizer": 1.0307572675318592e-22,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": -0.40912791356840156,
+              "timelike_derivative_over_positive_energy_scale": 3.2711468385720557,
+              "elastic_derivative_over_positive_energy_scale": 1.6406908079163032,
+              "total_derivative_over_positive_energy_scale": 4.911837646488359,
+              "fixed_secant_kernel_heat_derivative": -0.22498752485423695,
+              "actual_over_frozen_secant": -14.53923652296428,
+              "conditional_over_fixed_eta_timelike": 0.8039357864706181,
+              "analytic_eta_disagreement": 5.520028878436278e-11,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                6.208609511096826e-09,
+                1.8798754911422072e-08
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -4.662891341382294,
+              "timelike_derivative_over_positive_energy_scale": 2.2303117676966697,
+              "elastic_derivative_over_positive_energy_scale": 1.0544844265421214,
+              "total_derivative_over_positive_energy_scale": 3.2847961942387913,
+              "fixed_secant_kernel_heat_derivative": 1.1249376242711842,
+              "actual_over_frozen_secant": 1.9826092750179163,
+              "conditional_over_fixed_eta_timelike": 0.19697876550658774,
+              "analytic_eta_disagreement": 5.520028878436278e-11,
+              "analytic_dark_disagreement": 4.603206704700824e-11,
+              "root_derivative_control": [
+                2.2795219997452112e-09,
+                6.681443498783162e-09
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "visible_T": 0.6882487043,
+      "ratio": 0.8,
+      "mesh_error": 1.1824471714272367e-09,
+      "rules": [
+        {
+          "refined": false,
+          "eta": 1.9689855009980228,
+          "beta": -0.36324078554462136,
+          "timelike_Q": -2.3634307269991156e-18,
+          "elastic_Q": -7.572183750200224e-20,
+          "heat_normalizer": 6.745283291707103e-17,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": -1.6522207598530925,
+              "timelike_derivative_over_positive_energy_scale": -0.4144490420774766,
+              "elastic_derivative_over_positive_energy_scale": -0.008490587744183039,
+              "total_derivative_over_positive_energy_scale": -0.42293962982165967,
+              "fixed_secant_kernel_heat_derivative": 0.0350382722976922,
+              "actual_over_frozen_secant": -11.828466842092965,
+              "conditional_over_fixed_eta_timelike": -0.1450960529845811,
+              "analytic_eta_disagreement": 6.448963585370393e-11,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                1.3954057909160156e-09,
+                4.2148826651100535e-09
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -9.681170907253009,
+              "timelike_derivative_over_positive_energy_scale": 0.22444615304048313,
+              "elastic_derivative_over_positive_energy_scale": 0.008421024305602381,
+              "total_derivative_over_positive_energy_scale": 0.2328671773460855,
+              "fixed_secant_kernel_heat_derivative": 0.1751913614884611,
+              "actual_over_frozen_secant": 1.2811485174471124,
+              "conditional_over_fixed_eta_timelike": 0.011575464086795434,
+              "analytic_eta_disagreement": 6.448963585370393e-11,
+              "analytic_dark_disagreement": 3.6205705100655905e-11,
+              "root_derivative_control": [
+                1.2975537311277208e-10,
+                4.04157068922828e-10
+              ]
+            }
+          ]
+        },
+        {
+          "refined": true,
+          "eta": 1.9689855009980228,
+          "beta": -0.36324078554462136,
+          "timelike_Q": -2.3634307197963464e-18,
+          "elastic_Q": -7.572184120244657e-20,
+          "heat_normalizer": 6.745283278300539e-17,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": -1.6522207600595376,
+              "timelike_derivative_over_positive_energy_scale": -0.41444904220636664,
+              "elastic_derivative_over_positive_energy_scale": -0.008490588131012769,
+              "total_derivative_over_positive_energy_scale": -0.4229396303373794,
+              "fixed_secant_kernel_heat_derivative": 0.03503827232704818,
+              "actual_over_frozen_secant": -11.828466835861313,
+              "conditional_over_fixed_eta_timelike": -0.14509605302182207,
+              "analytic_eta_disagreement": 6.47577547141509e-11,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                1.4058551545126363e-09,
+                4.211456405833758e-09
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -9.681170906945159,
+              "timelike_derivative_over_positive_energy_scale": 0.2244461533225316,
+              "elastic_derivative_over_positive_energy_scale": 0.008421025488049553,
+              "total_derivative_over_positive_energy_scale": 0.23286717881058114,
+              "fixed_secant_kernel_heat_derivative": 0.17519136163524104,
+              "actual_over_frozen_secant": 1.2811485179836777,
+              "conditional_over_fixed_eta_timelike": 0.011575464101973028,
+              "analytic_eta_disagreement": 6.47577547141509e-11,
+              "analytic_dark_disagreement": 3.500288947577701e-11,
+              "root_derivative_control": [
+                9.822118118840706e-11,
+                4.254284702298605e-10
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "visible_T": 0.6882487043,
+      "ratio": 1.2,
+      "mesh_error": 3.5692393485220464e-11,
+      "rules": [
+        {
+          "refined": false,
+          "eta": -1.346760880175991,
+          "beta": 0.2421605236964144,
+          "timelike_Q": 1.5154011807845503e-18,
+          "elastic_Q": 1.8811233014596308e-20,
+          "heat_normalizer": 6.990205025566804e-17,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": 1.1872700106013894,
+              "timelike_derivative_over_positive_energy_scale": 0.3454615763059558,
+              "elastic_derivative_over_positive_energy_scale": 0.0026512398588699475,
+              "total_derivative_over_positive_energy_scale": 0.34811281616482576,
+              "fixed_secant_kernel_heat_derivative": -0.021678923225311893,
+              "actual_over_frozen_secant": -15.935366010365383,
+              "conditional_over_fixed_eta_timelike": -0.16718647519946345,
+              "analytic_eta_disagreement": 6.25808294074659e-11,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                1.3546331278924129e-09,
+                4.082700233443148e-09
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -6.808675288206135,
+              "timelike_derivative_over_positive_energy_scale": 0.12259734485150979,
+              "elastic_derivative_over_positive_energy_scale": 0.0008539008953236877,
+              "total_derivative_over_positive_energy_scale": 0.12345124574683347,
+              "fixed_secant_kernel_heat_derivative": 0.10839461612655948,
+              "actual_over_frozen_secant": 1.1310279904342064,
+              "conditional_over_fixed_eta_timelike": 0.008786106542935811,
+              "analytic_eta_disagreement": 6.25808294074659e-11,
+              "analytic_dark_disagreement": 2.4270141452120697e-11,
+              "root_derivative_control": [
+                6.461744195093962e-12,
+                4.4841517453299616e-11
+              ]
+            }
+          ]
+        },
+        {
+          "refined": true,
+          "eta": -1.346760880175991,
+          "beta": 0.2421605236964144,
+          "timelike_Q": 1.515401177154428e-18,
+          "elastic_Q": 1.8811232852230586e-20,
+          "heat_normalizer": 6.990205011011601e-17,
+          "modes": [
+            {
+              "mode": "common",
+              "eta_derivative": 1.1872700106155412,
+              "timelike_derivative_over_positive_energy_scale": 0.3454615763416482,
+              "elastic_derivative_over_positive_energy_scale": 0.002651239832641542,
+              "total_derivative_over_positive_energy_scale": 0.34811281617428974,
+              "fixed_secant_kernel_heat_derivative": -0.021678923230501686,
+              "actual_over_frozen_secant": -15.935366008196969,
+              "conditional_over_fixed_eta_timelike": -0.16718647521748942,
+              "analytic_eta_disagreement": 6.247813377768807e-11,
+              "analytic_dark_disagreement": null,
+              "root_derivative_control": [
+                1.363526180853114e-09,
+                4.080496052161209e-09
+              ]
+            },
+            {
+              "mode": "dark_only",
+              "eta_derivative": -6.808675288189009,
+              "timelike_derivative_over_positive_energy_scale": 0.12259734486562003,
+              "elastic_derivative_over_positive_energy_scale": 0.0008539008675378672,
+              "total_derivative_over_positive_energy_scale": 0.1234512457331579,
+              "fixed_secant_kernel_heat_derivative": 0.10839461615250848,
+              "actual_over_frozen_secant": 1.1310279902936202,
+              "conditional_over_fixed_eta_timelike": 0.008786106543968575,
+              "analytic_eta_disagreement": 6.247813377768807e-11,
+              "analytic_dark_disagreement": 1.914068903374755e-11,
+              "root_derivative_control": [
+                7.0942279828400956e-12,
+                4.565681777078123e-11
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

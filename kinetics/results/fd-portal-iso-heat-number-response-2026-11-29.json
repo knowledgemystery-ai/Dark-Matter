@@ -1,0 +1,360 @@
+{
+  "scope": "Vacuum FD rate control at zero timelike or combined net energy exchange; no physical thermal history.",
+  "input_sha256": "b01ec16d8e9f7d9d6b126ebee0d104f8679ca0ed96fe8cbdfc6a201ed60fe52a",
+  "results": [
+    {
+      "T_visible": 0.05,
+      "T_ratio": 0.8,
+      "refinement_error": 3.3909824179660876e-09,
+      "rules": [
+        [
+          {
+            "kind": "heat_eta",
+            "eta": 1.099863869013681,
+            "number_rate_over_positive_number_scale": 0.1879719166417181,
+            "dark_log_temperature_eta_slope": -5.080718896944937,
+            "conditional_number_response": -0.8372484578687766,
+            "conditional_over_fixed_eta_number": -0.08198746563881003,
+            "direct_errors": [
+              4.1487924207217475e-11,
+              5.828670879282072e-11
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": 1.2533081959230474,
+            "number_rate_over_positive_number_scale": 0.4952917240470604,
+            "dark_log_temperature_eta_slope": -5.776384450964553,
+            "conditional_number_response": -2.5270733590971077,
+            "conditional_over_fixed_eta_number": -0.2162025971818089,
+            "direct_errors": [
+              2.920307023854693e-11,
+              1.1257870652470604e-10
+            ]
+          }
+        ],
+        [
+          {
+            "kind": "heat_eta",
+            "eta": 1.099863869013681,
+            "number_rate_over_positive_number_scale": 0.18797191664172094,
+            "dark_log_temperature_eta_slope": -5.080718896944886,
+            "conditional_number_response": -0.8372484578687521,
+            "conditional_over_fixed_eta_number": -0.08198746563880722,
+            "direct_errors": [
+              1.0932366123483916e-11,
+              1.0200174038743626e-10
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": 1.2533081959230474,
+            "number_rate_over_positive_number_scale": 0.4952917240470678,
+            "dark_log_temperature_eta_slope": -5.7763844474823705,
+            "conditional_number_response": -2.5270733505278464,
+            "conditional_over_fixed_eta_number": -0.2162025964486698,
+            "direct_errors": [
+              6.994800599748955e-11,
+              1.2301283096120338e-10
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "T_visible": 0.05,
+      "T_ratio": 1.2,
+      "refinement_error": 1.6814696166733515e-09,
+      "rules": [
+        [
+          {
+            "kind": "heat_eta",
+            "eta": -0.8626197007285156,
+            "number_rate_over_positive_number_scale": -0.16216527816974738,
+            "dark_log_temperature_eta_slope": -4.671242595581789,
+            "conditional_number_response": -0.8611801406220589,
+            "conditional_over_fixed_eta_number": -0.10709908290934614,
+            "direct_errors": [
+              1.9012902363613193e-11,
+              4.232725281383409e-11
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": -0.9862473109745451,
+            "number_rate_over_positive_number_scale": -0.416243200181164,
+            "dark_log_temperature_eta_slope": -5.347256545708026,
+            "conditional_number_response": -1.928073302321706,
+            "conditional_over_fixed_eta_number": -0.27253203361847195,
+            "direct_errors": [
+              6.287515959486722e-11,
+              1.1804308465559674e-10
+            ]
+          }
+        ],
+        [
+          {
+            "kind": "heat_eta",
+            "eta": -0.8626197007285156,
+            "number_rate_over_positive_number_scale": -0.16216527816974724,
+            "dark_log_temperature_eta_slope": -4.67124259558179,
+            "conditional_number_response": -0.8611801406220607,
+            "conditional_over_fixed_eta_number": -0.10709908290934632,
+            "direct_errors": [
+              1.9014678720452594e-11,
+              4.163336342344337e-11
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": -0.9862473109745451,
+            "number_rate_over_positive_number_scale": -0.4162432001811639,
+            "dark_log_temperature_eta_slope": -5.347256543782414,
+            "conditional_number_response": -1.9280732990797094,
+            "conditional_over_fixed_eta_number": -0.2725320331602176,
+            "direct_errors": [
+              2.644875662520279e-10,
+              1.1948263466937628e-10
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "T_visible": 0.3,
+      "T_ratio": 0.8,
+      "refinement_error": 3.926770618023937e-09,
+      "rules": [
+        [
+          {
+            "kind": "heat_eta",
+            "eta": 1.0996566091116446,
+            "number_rate_over_positive_number_scale": 0.22807243572140284,
+            "dark_log_temperature_eta_slope": -5.000668440518287,
+            "conditional_number_response": -0.9839977788640133,
+            "conditional_over_fixed_eta_number": -0.09805062362390299,
+            "direct_errors": [
+              2.922473374411538e-11,
+              8.049116928532385e-11
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": 1.2582195910666565,
+            "number_rate_over_positive_number_scale": 0.5448326953888276,
+            "dark_log_temperature_eta_slope": -5.730910428701697,
+            "conditional_number_response": -2.7737277823770294,
+            "conditional_over_fixed_eta_number": -0.24077416571024257,
+            "direct_errors": [
+              1.0129750011649258e-10,
+              1.7611610408878541e-10
+            ]
+          }
+        ],
+        [
+          {
+            "kind": "heat_eta",
+            "eta": 1.0996566091116446,
+            "number_rate_over_positive_number_scale": 0.22807243571883828,
+            "dark_log_temperature_eta_slope": -5.000668440525592,
+            "conditional_number_response": -0.9839977788689019,
+            "conditional_over_fixed_eta_number": -0.09805062362440246,
+            "direct_errors": [
+              4.3827830253917455e-11,
+              7.216449660063518e-11
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": 1.2582195910666565,
+            "number_rate_over_positive_number_scale": 0.5448326953862325,
+            "dark_log_temperature_eta_slope": -5.730910433074444,
+            "conditional_number_response": -2.7737277932688222,
+            "conditional_over_fixed_eta_number": -0.2407741666557167,
+            "direct_errors": [
+              2.7430723526310858e-11,
+              1.8912467921633056e-10
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "T_visible": 0.3,
+      "T_ratio": 1.2,
+      "refinement_error": 2.847201047440241e-09,
+      "rules": [
+        [
+          {
+            "kind": "heat_eta",
+            "eta": -0.9395384800147635,
+            "number_rate_over_positive_number_scale": -0.2729272546420359,
+            "dark_log_temperature_eta_slope": -5.784018793954794,
+            "conditional_number_response": -2.108335167672934,
+            "conditional_over_fixed_eta_number": -0.24712160001406566,
+            "direct_errors": [
+              5.248563285271071e-10,
+              1.5955602392797906e-09
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": -1.0512288646509365,
+            "number_rate_over_positive_number_scale": -0.5059276017239998,
+            "dark_log_temperature_eta_slope": -6.25517476253401,
+            "conditional_number_response": -2.6905852125643115,
+            "conditional_over_fixed_eta_number": -0.3550173968851151,
+            "direct_errors": [
+              3.2531895125383644e-10,
+              1.0809063657924363e-09
+            ]
+          }
+        ],
+        [
+          {
+            "kind": "heat_eta",
+            "eta": -0.9395384800147635,
+            "number_rate_over_positive_number_scale": -0.2729272546972775,
+            "dark_log_temperature_eta_slope": -5.784018792350468,
+            "conditional_number_response": -2.108335165682951,
+            "conditional_over_fixed_eta_number": -0.24712159982229948,
+            "direct_errors": [
+              6.946372086480707e-10,
+              1.5949020063630171e-09
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": -1.0512288646509365,
+            "number_rate_over_positive_number_scale": -0.50592760177559,
+            "dark_log_temperature_eta_slope": -6.255174757372073,
+            "conditional_number_response": -2.6905852049036745,
+            "conditional_over_fixed_eta_number": -0.35501739593387965,
+            "direct_errors": [
+              6.570960384325708e-10,
+              1.0791314793828128e-09
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "T_visible": 0.6882487043,
+      "T_ratio": 0.8,
+      "refinement_error": 1.519878445321865e-09,
+      "rules": [
+        [
+          {
+            "kind": "heat_eta",
+            "eta": 1.9863807718492403,
+            "number_rate_over_positive_number_scale": 0.03505956810800843,
+            "dark_log_temperature_eta_slope": -9.795237254213966,
+            "conditional_number_response": -0.23134393639819714,
+            "conditional_over_fixed_eta_number": -0.011653072171969838,
+            "direct_errors": [
+              1.4373902068598454e-10,
+              4.711508960753008e-10
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": 1.9869356395759674,
+            "number_rate_over_positive_number_scale": 0.036177855608709834,
+            "dark_log_temperature_eta_slope": -9.799458118055913,
+            "conditional_number_response": -0.24004838486118857,
+            "conditional_over_fixed_eta_number": -0.012084883744944968,
+            "direct_errors": [
+              1.6253923207365517e-10,
+              4.6265075104301445e-10
+            ]
+          }
+        ],
+        [
+          {
+            "kind": "heat_eta",
+            "eta": 1.9863807718492403,
+            "number_rate_over_positive_number_scale": 0.03505956817464811,
+            "dark_log_temperature_eta_slope": -9.79523725405375,
+            "conditional_number_response": -0.23134393670490314,
+            "conditional_over_fixed_eta_number": -0.011653072187387486,
+            "direct_errors": [
+              1.326299070569803e-10,
+              4.760081218080359e-10
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": 1.9869356395759674,
+            "number_rate_over_positive_number_scale": 0.036177855675351596,
+            "dark_log_temperature_eta_slope": -9.799458118486896,
+            "conditional_number_response": -0.240048386381067,
+            "conditional_over_fixed_eta_number": -0.012084883821428428,
+            "direct_errors": [
+              1.6193160701227782e-10,
+              4.5709963591988867e-10
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "T_visible": 0.6882487043,
+      "T_ratio": 1.2,
+      "refinement_error": 1.3597539760823452e-11,
+      "rules": [
+        [
+          {
+            "kind": "heat_eta",
+            "eta": -1.3575482394968812,
+            "number_rate_over_positive_number_scale": -0.02167921832083316,
+            "dark_log_temperature_eta_slope": -6.868980513809919,
+            "conditional_number_response": -0.11999234796831623,
+            "conditional_over_fixed_eta_number": -0.008864395186596256,
+            "direct_errors": [
+              6.1563649560139915e-12,
+              4.6872265322924304e-11
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": -1.3576821904783505,
+            "number_rate_over_positive_number_scale": -0.021948417829698797,
+            "dark_log_temperature_eta_slope": -6.869396884454656,
+            "conditional_number_response": -0.12080515262455876,
+            "conditional_over_fixed_eta_number": -0.008925639034791323,
+            "direct_errors": [
+              1.251941605939777e-11,
+              4.606133076023149e-11
+            ]
+          }
+        ],
+        [
+          {
+            "kind": "heat_eta",
+            "eta": -1.3575482394968812,
+            "number_rate_over_positive_number_scale": -0.021679218332843128,
+            "dark_log_temperature_eta_slope": -6.868980513799793,
+            "conditional_number_response": -0.11999234798170959,
+            "conditional_over_fixed_eta_number": -0.00886439518764979,
+            "direct_errors": [
+              6.01426117784384e-12,
+              4.768040782856225e-11
+            ]
+          },
+          {
+            "kind": "combined_heat_eta",
+            "eta": -1.3576821904783505,
+            "number_rate_over_positive_number_scale": -0.021948417841709107,
+            "dark_log_temperature_eta_slope": -6.869396884430954,
+            "conditional_number_response": -0.12080515261096123,
+            "conditional_over_fixed_eta_number": -0.008925639033851228,
+            "direct_errors": [
+              1.4841253226371975e-11,
+              4.606133076039042e-11
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}
