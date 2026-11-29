@@ -1,0 +1,43 @@
+{
+  "scope": "Strict entropy maximum on the active constraints of the closed finite Minkowski fixture. No boundary stationary state, dynamical accessibility or physical equilibrium inferred.",
+  "comparison": [
+    {
+      "parent_shells": 144,
+      "active_shell_count": [
+        152,
+        152,
+        125
+      ],
+      "temperature_over_initial": 0.9145759029129408,
+      "mu_scalar_over_finalT": -0.3504660075639788,
+      "mu_donor_over_finalT": 0.4449402190489321,
+      "mu_parent_over_finalT": 0.09447421148495333,
+      "independent_root_delta": 1.176836406102666e-14,
+      "relative_invariant_error": 2.220446049250313e-16,
+      "event_stationary_gross_error": 5.17919738151478e-15,
+      "increasing_entropy_gap": 0.07621679555393923,
+      "stationary_N_scalar": 0.06068280826575738,
+      "stationary_N_below_q003": 1.0772565681044928e-09,
+      "stationary_scalar_mean_q": 2.5882020872907887
+    },
+    {
+      "parent_shells": 216,
+      "active_shell_count": [
+        152,
+        152,
+        195
+      ],
+      "temperature_over_initial": 0.9145985001278413,
+      "mu_scalar_over_finalT": -0.35033945134886163,
+      "mu_donor_over_finalT": 0.44489235640051067,
+      "mu_parent_over_finalT": 0.09455290505164904,
+      "independent_root_delta": 2.220446049250313e-15,
+      "relative_invariant_error": 2.220446049250313e-16,
+      "event_stationary_gross_error": 5.91002151442467e-15,
+      "increasing_entropy_gap": 0.0762266297682439,
+      "stationary_N_scalar": 0.06069607550885402,
+      "stationary_N_below_q003": 1.0777154116086784e-09,
+      "stationary_scalar_mean_q": 2.5882393141125073
+    }
+  ]
+}
