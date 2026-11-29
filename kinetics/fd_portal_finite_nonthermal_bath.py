@@ -72,7 +72,9 @@ def resolve_rates(rate_one,rates):
     return tuple(rates)
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False):
+    if not .0098<=stop_temperature<=.0107 or extra_panels<2:
+        raise ValueError("Continuation requires 9.8–10.7 MeV and at least two appended panels")
     thresholds=(32.,) if warm_thresholds is None else tuple(warm_thresholds)
     if not thresholds or any(not 0<t<=q_max for t in thresholds):
         raise ValueError("Require warm thresholds inside or at the edge of the retained support")
@@ -101,7 +103,14 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
     bg=CombinedExpansion(sm,portal,nodes)
     D0=np.exp(l0)
     s0=sm.state(T0)[2]
-    end=np.log(s0/sm.state(.0107)[2])/3
+    original_end=np.log(s0/sm.state(.0107)[2])/3
+    end=np.log(s0/sm.state(stop_temperature)[2])/3
+    observable_end=end if observe_at_stop else original_end
+    extension=(stop_temperature<.0107)
+    checkpoint={}
+    time_grid=np.linspace(0,original_end,segments+1)
+    if extension:
+        time_grid=np.r_[time_grid,np.linspace(original_end,end,extra_panels+1)[1:]]
     original_n=n
     q=q_grid(n,q_max)
     n=len(q)-1
@@ -123,7 +132,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
 
     def observ(E,x):
         qq=mapq(E,x)
-        p=D0*qq*np.exp(-end)
+        p=D0*qq*np.exp(-observable_end)
         K=p*p/(np.hypot(mchi,p)+mchi)
         return np.stack((np.ones_like(E),K,*(K*expit(np.log(np.maximum(qq,1e-200)/t)/warm_width)
             for t in thresholds)),axis=-1)
@@ -220,13 +229,16 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         y=np.zeros(end_obs+budget_size+3)
         history=[]
         minimum=1.; maximum=0.; ndef=0.
-        x=np.linspace(0,end,segments+1)
+        x=time_grid
         for step,(a,b) in enumerate(zip(x[:-1],x[1:],strict=True),start=1):
             h=b-a
             y1=y+h*rhs(a,y,lam,feedback)
             y2=.75*y+.25*(y1+h*rhs(b,y1,lam,feedback))
             y=y/3+2*(y2+h*rhs((a+b)/2,y2,lam,feedback))/3
-            if flavor_audit and step in (segments//2,segments):
+            if extension and step==segments:
+                checkpoint[lam,feedback]=dict(x=float(b),original_observables=y[n+2:end_obs].tolist(),
+                    visible_entropy_shift=float(y[n+1]),transferred_heat=float(y[-1]))
+            if flavor_audit and step in (segments//2,segments,len(x)-1):
                 history.append(dict(x=b,total=y[n+2:end_obs].tolist(),
                        groups=y[end_obs:-3].reshape(6,nobs).tolist()))
             if feedback:
@@ -269,6 +281,11 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
                 endpoint_visible_relative_temperature_change=[t for _,__,t,___,____ in all_],
                 energy_closure_relative_to_transferred_heat=[e for _,e,__,___,____ in all_],
                 final_and_accepted_state_checks=[v for _,__,___,v,____ in all_] )
+    if extension:
+        result.update(stop_visible_chart_temperature=stop_temperature,appended_time_panels=extra_panels,
+            observable_terminal_redshift=observable_end, original_end_redshift=original_end,
+            frozen_at_original_checkpoint=checkpoint[1.,False],
+            finite_at_original_checkpoint=[checkpoint[x,True] for x in multipliers])
     if warm_thresholds is not None or warm_width!=.18:
         result.update(warm_thresholds=list(thresholds),warm_width=warm_width)
     if flavor_audit:
@@ -289,6 +306,9 @@ if __name__=='__main__':
     p.add_argument('--rates',type=float,nargs='+')
     p.add_argument('--warm-thresholds',type=float,nargs='+')
     p.add_argument('--warm-width',type=float,default=.18)
+    p.add_argument('--stop-temperature',type=float,default=.0107)
+    p.add_argument('--extra-panels',type=int,default=12)
+    p.add_argument('--observe-at-stop',action='store_true')
     p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--pair-refine',action='store_true')
     p.add_argument('--elastic-refine',action='store_true')
