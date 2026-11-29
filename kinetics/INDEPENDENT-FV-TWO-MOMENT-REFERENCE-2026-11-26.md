@@ -57,3 +57,12 @@ python -W error kinetics/paired_two_moment_fv_reference.py
 python -W error kinetics/frw_two_moment_pressure_bounds_reference.py
 python -W error kinetics/prescribed_frw_two_moment_split_reference.py
 ```
+
+
+## Follow-up audit (2026-11-29): finite precision of FD realizability and pressure bounds
+
+The mathematical extremal-shell construction remains valid, but its original floating implementation (`cell_number_energy_realizability_reference.py`, blob `fe286f108f6b01dbf2d4b362814a70fbeddc7f88`) is not an exact realizability gate at arbitrarily small fill or near-full/narrow-shell limits. The cube-root cuts can round to the shell endpoints before integration. A finite example: for massless q in [1,2] and fill 1e-17, both source kinetic bounds are zero, whereas the high-precision extrema are approximately 2.3333333333333336e-17 and 4.666666666666667e-17; a constant occupation gives 3.75e-17 and is physically admissible. At fill 1e-16 the source bounds reverse. The same issue reproduces for nonzero masses at artificially tiny fill on actual paired-model shell grids. Do not use failure of this gate in unresolved limits as proof that the distribution is impossible. The [91-case receipt and numerical method proposal](https://github.com/IskanderAbdullin/Dark-Matter/tree/91167fdd9365a54a1eec51aaa5bb190b70d8d5e3/projects/continuous-scientific-audit/rounds/004) are preserved in the separate audit project. Consequential numerical correction awaits independent method review.
+
+The original 40-case LP, FD/BE inversion, single-step gate and 50-case pressure-bound results reproduce on the pinned source. An independent volume-coordinate quadrature of 27 archived paired/FRW final states (432 shells per species) found no support violations; minimum FD fill was 6.08405e-8, minimum margin to an FD kinetic-energy limit was 7.889% of the stored kinetic moment. This is not a replay of every intermediate stage, not a proof of all normal BE shape realizability, and does not demonstrate a historical evolution error from the tiny-fill defect.
+
+The pressure-bound helper also needs explicit treatment of empty shells and the massless q=0 endpoint; see [the isolated local correction proposal](https://github.com/knowledgemystery-ai/Dark-Matter/pull/1). All 50 original positive-mass chart outputs were byte-identical after that proposed change. Neither this annotation nor the local helper correction validates a physical relic, a full FRW closure, or independently approves a numerical repair.
