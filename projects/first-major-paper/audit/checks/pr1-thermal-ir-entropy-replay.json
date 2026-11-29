@@ -1,0 +1,118 @@
+{
+  "source_commit": "90c141722376dab64e4cd10422d545474817787c",
+  "sources": [
+    {
+      "path": "kinetics/results/phi-bose-near-rest-thermal-absolute-bound-2026-11-24.json",
+      "blob": "a6fa5b164e563a671ab8844037cb8fce9f822a37"
+    },
+    {
+      "path": "kinetics/results/phi-bose-dark-SM-entropy-split-2026-11-24.json",
+      "blob": "5a02899cbf7b7a884a6a9ce9393c39a80026c7d5"
+    }
+  ],
+  "ir": {
+    "scope": "Preliminary independent analytic audit, not a frozen paper method or a dynamical rate. Critical BE integrable bound only for the continuum excited state and fixed thermal FD parents in vacuum, mu_phi<=m_phi. Not an exclusion of nonthermal BEC or other processes.",
+    "width_GeV": 2.7501974166242444e-9,
+    "rest_energy_GeV": 0.04800000000003699,
+    "rows": [
+      {
+        "K_GeV": 8.61e-8,
+        "rest_parent_p_GeV": 55813.95348832552,
+        "pa": 53186.48326493459,
+        "pb": 58571.22360354974,
+        "Ea": 53186.4832650286,
+        "Eb": 58571.22360363511,
+        "old_log10": -23093.30618586115,
+        "archived_log10": -23093.306185861147,
+        "old_log_abs_error": 3.637978807091713e-12,
+        "tight_subcritical_log10": -23111.766869387073,
+        "critical_continuous_log10": -23104.800176155775,
+        "subcritical_improvement_log10": 18.460683525921922,
+        "critical_heat_log10": -23111.86517300432,
+        "scope": "Pointwise FD thermal parents and thermal BE excited-state distribution; finite near-rest energy interval; no delta mode or in-medium occupation/width."
+      },
+      {
+        "K_GeV": 8.7e-8,
+        "rest_parent_p_GeV": 55813.95348832552,
+        "pa": 47926.69782279161,
+        "pb": 64999.20807219254,
+        "Ea": 47926.697822895934,
+        "Eb": 64999.208072269466,
+        "old_log10": -20808.50474362544,
+        "archived_log10": -20808.50474362544,
+        "old_log_abs_error": 0,
+        "tight_subcritical_log10": -20826.47107587341,
+        "critical_continuous_log10": -20820.00325002571,
+        "subcritical_improvement_log10": 17.966332247971877,
+        "critical_heat_log10": -20827.063730773094,
+        "scope": "Pointwise FD thermal parents and thermal BE excited-state distribution; finite near-rest energy interval; no delta mode or in-medium occupation/width."
+      },
+      {
+        "K_GeV": 9.6e-8,
+        "rest_parent_p_GeV": 55813.95348832552,
+        "pa": 34616.684900692664,
+        "pb": 89991.21125928985,
+        "Ea": 34616.6849008371,
+        "Eb": 89991.2112593454,
+        "old_log10": -15027.485812870133,
+        "archived_log10": -15027.485812870134,
+        "old_log_abs_error": 1.8189894035458565e-12,
+        "tight_subcritical_log10": -15045.005909758374,
+        "critical_continuous_log10": -15039.027071268247,
+        "subcritical_improvement_log10": 17.520096888241824,
+        "critical_heat_log10": -15046.044800035208,
+        "scope": "Pointwise FD thermal parents and thermal BE excited-state distribution; finite near-rest energy interval; no delta mode or in-medium occupation/width."
+      },
+      {
+        "K_GeV": 1.86e-7,
+        "rest_parent_p_GeV": 55813.95348832552,
+        "pa": 13678.16656031018,
+        "pb": 227749.63224965605,
+        "Ea": 13678.166560675723,
+        "Eb": 227749.632249678,
+        "old_log10": -5933.128347903696,
+        "archived_log10": -5933.128347903696,
+        "old_log_abs_error": 0,
+        "tight_subcritical_log10": -5950.522935357165,
+        "critical_continuous_log10": -5944.956848109014,
+        "subcritical_improvement_log10": 17.394587453469285,
+        "critical_heat_log10": -5951.6873351647955,
+        "scope": "Pointwise FD thermal parents and thermal BE excited-state distribution; finite near-rest energy interval; no delta mode or in-medium occupation/width."
+      }
+    ],
+    "checks": {
+      "max_relative_energy_width_identity_error": 8.069100942975638e-13,
+      "max_relative_boost_edge_error": 1.1102230246251565e-15,
+      "max_old_log10_abs_error": 3.637978807091713e-12
+    }
+  },
+  "entropy": {
+    "scope": "Fixed equilibrium entropy integral, not actual decoupling or cosmology",
+    "rows": [
+      {
+        "panels": 4096,
+        "gfd1": 3.4919916233959185,
+        "gfd2": 3.4996791714932023,
+        "gd": 7.991670794889121,
+        "xi_no_transfer": 0.5583722596874462,
+        "xi_all_to_scalar": 1.1167445193748924,
+        "xi_all_to_scalar_finite_initial": 1.1163568183687653,
+        "massless_error": 0.0010422357632906554
+      },
+      {
+        "panels": 8192,
+        "gfd1": 3.491991623395915,
+        "gfd2": 3.4996791715737063,
+        "gd": 7.991670794969622,
+        "xi_no_transfer": 0.5583722596874462,
+        "xi_all_to_scalar": 1.1167445193748924,
+        "xi_all_to_scalar_finite_initial": 1.1163568183725137,
+        "massless_error": 0.0010422357532071658
+      }
+    ],
+    "reported_xi": [
+      0.5583722596874463,
+      1.1167445193748926
+    ]
+  }
+}
