@@ -36,29 +36,57 @@ def network(n=24):
 
 def heun(rhs,bounds,start,tend,tol,max_step=np.inf):
     """Global adaptive update; reject out-of-domain candidates without clipping."""
-    t,h,u=0.,tend,start.copy()
+    u=np.asarray(start,dtype=float).copy()
+    bounds=np.asarray(bounds,dtype=float)
+    if (u.ndim!=1 or bounds.ndim!=1 or len(u)!=len(bounds)+1
+            or len(bounds)==0 or np.any(np.isnan(bounds)) or np.any(bounds<0)):
+        raise ValueError("invalid state/bounds shape or capacity")
+    if (not np.isfinite(tend) or tend<0 or not np.isfinite(tol) or tol<=0
+            or not max_step>0):
+        raise ValueError("invalid integration time, tolerance or maximum step")
+    t,h=0.,tend
     accepted, rejected_bounds, rejected_tol=0,0,0
     def valid(y):
-        return np.all(y[:-1]>=0) and np.all(y[:-1]<=bounds)
-    while tend-t > 8*np.spacing(tend):
-        h=min(h,tend-t,max_step)
-        assert h>0 and t+h>t
-        x=u+h*rhs(u)
+        # The last component is the signed bath-energy ledger, not an
+        # occupation. It has no positivity bound but must remain finite.
+        return (np.all(np.isfinite(y)) and np.all(y[:-1]>=0)
+                and np.all(y[:-1]<=bounds))
+    def derivative(y):
+        dy=np.asarray(rhs(y),dtype=float)
+        if dy.shape!=u.shape or not np.all(np.isfinite(dy)):
+            raise ValueError("nonfinite or malformed RHS, including bath ledger")
+        return dy
+    if not valid(u):
+        raise ValueError("invalid initial state or bath ledger")
+    # Do not silently skip a positive requested interval near zero.
+    while t<tend:
+        remaining=tend-t
+        h=min(h,remaining,max_step)
+        if not h>0 or not t+h>t:
+            raise FloatingPointError("step cannot advance represented time")
+        with np.errstate(over="ignore",invalid="ignore"):
+            x=u+h*derivative(u)
         if not valid(x):
             h*=.5
             rejected_bounds+=1
             continue
-        y=(u+x+h*rhs(x))/2
+        with np.errstate(over="ignore",invalid="ignore"):
+            y=(u+x+h*derivative(x))/2
         if not valid(y):
             h*=.5
             rejected_bounds+=1
             continue
-        error=np.max(abs(y-x)/(1+np.maximum(abs(y),abs(u))))
+        with np.errstate(over="ignore",invalid="ignore"):
+            error=np.max(abs(y-x)/(1+np.maximum(abs(y),abs(u))))
+        if not np.isfinite(error):
+            h*=.5
+            rejected_tol+=1
+            continue
         if error>tol:
             h*=max(.2,.85*np.sqrt(tol/error))
             rejected_tol+=1
             continue
-        t,u=t+h,y
+        t,u=(tend if h==remaining else t+h),y
         accepted+=1
         h*=min(2.,max(.3,.85*np.sqrt(tol/max(error,1e-300))))
     return u,(accepted,rejected_bounds,rejected_tol)
