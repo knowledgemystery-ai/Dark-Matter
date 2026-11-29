@@ -42,7 +42,9 @@ def integrate(Ts,Td,eta,m,*,n=20,cut=29.,linear=False,return_eta_tangent=False,r
         W=L[:,None]-E
         fa=expit(eta-E/eps)
         fb=expit(-W)
-        fwd=(fa*fb)[:,:,None]*((1-fa)*(1-fb))[:,None,:]
+        vac_a=expit(E/eps-eta)
+        vac_b=expit(W)
+        fwd=(fa*fb)[:,:,None]*(vac_a*vac_b)[:,None,:]
         d=E[:,None,:]-E[:,:,None]
         if linear:
             signed=fwd*d*d
