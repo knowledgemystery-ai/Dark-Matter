@@ -1,0 +1,81 @@
+{
+  "scope": "Continuum initial instantaneous fixed-fermion gain only. r=1 is a rescaled limit, not a physical open channel at r=1.",
+  "model": {
+    "parent_M_over_T": 0.1,
+    "max_parent_momentum_over_T": 26.0,
+    "fermion_seed_T_over_bath_T": 0.99,
+    "multiplicity": 4.0
+  },
+  "rows": [
+    {
+      "mass_ratio": 0.0,
+      "delta": 1.0,
+      "J_scaled_peak": 1066.9728608920202,
+      "x_peak": 0.0008637589919248682,
+      "q_peak": 0.0008637589919248682,
+      "prescribed_width_peak": 1066.9728608920202,
+      "scalar_peak_per_reference_width": 1066.9728608920202,
+      "pseudoscalar_peak_per_reference_width": 1066.9728608920202,
+      "initial_seeded_total_number_slope_per_width": 0.011728139665291692,
+      "initial_seeded_number_slope_q001": 3.8212214007432065e-07,
+      "initial_seeded_number_slope_q003": 8.943354727387005e-06,
+      "Fermi_difference_quadrature_relative_residual": 4.107825191113079e-15
+    },
+    {
+      "mass_ratio": 0.5,
+      "delta": 0.75,
+      "J_scaled_peak": 1072.8940777640842,
+      "x_peak": 0.0008666151422336228,
+      "q_peak": 0.0006499613566752171,
+      "prescribed_width_peak": 2543.156332477829,
+      "scalar_peak_per_reference_width": 4291.576311056337,
+      "pseudoscalar_peak_per_reference_width": 476.84181233959293,
+      "initial_seeded_total_number_slope_per_width": 0.012515984548458092,
+      "initial_seeded_number_slope_q001": 1.0902335725646942e-06,
+      "initial_seeded_number_slope_q003": 1.5580960171549653e-05,
+      "Fermi_difference_quadrature_relative_residual": 2.3314683517128287e-15
+    },
+    {
+      "mass_ratio": 0.9,
+      "delta": 0.18999999999999995,
+      "J_scaled_peak": 1086.2788739959442,
+      "x_peak": 0.0008730766139033645,
+      "q_peak": 0.0001658845566416392,
+      "prescribed_width_peak": 158372.7764974406,
+      "scalar_peak_per_reference_width": 108627.88739959447,
+      "pseudoscalar_peak_per_reference_width": 300.90827534513693,
+      "initial_seeded_total_number_slope_per_width": 0.013700939627291782,
+      "initial_seeded_number_slope_q001": 2.4983472151045313e-05,
+      "initial_seeded_number_slope_q003": 0.00011743175307435119,
+      "Fermi_difference_quadrature_relative_residual": 4.218847493575595e-15
+    },
+    {
+      "mass_ratio": 0.99,
+      "delta": 0.01990000000000002,
+      "J_scaled_peak": 1090.377798144909,
+      "x_peak": 0.0008750568416996178,
+      "q_peak": 1.7413631149822412e-05,
+      "prescribed_width_peak": 138362299.38167214,
+      "scalar_peak_per_reference_width": 10903777.981449071,
+      "pseudoscalar_peak_per_reference_width": 275.3409757695283,
+      "initial_seeded_total_number_slope_per_width": 0.013945427089918267,
+      "initial_seeded_number_slope_q001": 0.0004468608586983339,
+      "initial_seeded_number_slope_q003": 0.0014016858465349575,
+      "Fermi_difference_quadrature_relative_residual": 4.884981308350689e-15
+    },
+    {
+      "mass_ratio": 1.0,
+      "delta": 0.0,
+      "J_scaled_peak": 1090.8583468839668,
+      "x_peak": 0.0008752889918168275,
+      "q_peak": null,
+      "prescribed_width_peak": null,
+      "scalar_peak_per_reference_width": null,
+      "pseudoscalar_peak_per_reference_width": 272.7145867209917,
+      "initial_seeded_total_number_slope_per_width": 0.013971515268954592,
+      "initial_seeded_number_slope_q001": null,
+      "initial_seeded_number_slope_q003": null,
+      "Fermi_difference_quadrature_relative_residual": 0.0
+    }
+  ]
+}
