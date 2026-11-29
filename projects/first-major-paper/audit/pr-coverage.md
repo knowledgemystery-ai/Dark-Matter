@@ -133,3 +133,7 @@ Round014: 132 scoped ledger rows; [audit](reservoir-live-witness-ris-014.md), [m
 
 ## Round021 delta
 164 scoped ledger rows. [Native fine azimuth audit](native-fine-azimuth-audit-021.md) confirms 22 rational envelope rows, 275 synthetic controls, two archived four-node panel reductions and eight archived signed interval signs (not constructed from full archive). PR35/36 actual patches and empty discussions screened; parallel regressions not rerun. [Ref refresh](source-refresh-round-021.json): 44 upstream branches, 38 upstream PRs, 10 fork branches, 6 nested fork PRs. Both primary PRs remain PARTIAL; no selection or independent acceptance.
+
+## Round022 update
+
+See [actual recovered third-chart evidence](native-third-recovery-audit-022.md) and [ref refresh](source-refresh-round-022.json). PR2 third recovery raw 672-panel reduction confirmed within original paired gate; not fresh physical computation, outer-axis/continuum convergence or independent review. PR37/39 same shape defect, independent arithmetic demonstrates fixed-total CDF ambiguity; PR38 two archived EOS identities, no independent nonlinear run; PR40 nine scaled Pauli extrema checks against normalized LP vertices, optional artificial repair remains separate. Do not double-count PR35/36/37 with supplemental reports. 170 scoped claim rows; both primary PRs PARTIAL; no selection.

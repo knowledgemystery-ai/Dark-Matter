@@ -2,7 +2,7 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "native_fine_azimuth_bound_and_two_panel_receipts_replayed_corpus_partial",
+  "phase_status": "third_chart_recovered_raw_ledger_replayed_and_pr37_40_screened_corpus_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
   "assignment_channel": "Direct current user continuation via Info/continue-first-major-paper.md",
   "assignment_evidence": "Direct user continuation via Info/continue-first-major-paper.md; read blob 9124cc2f6b0938df0dec8910c117d0e79f59b385.",
@@ -16,20 +16,19 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round021: rational 22 bound rows, 275 synthetic continuous angular controls, two original four-node panel ledgers and eight signed receipt checks; actual PR35/36 patches screened. Evidence commit a7321bc958bd1343dacbb9ab45d3223d8597b472",
-  "next_action": "Third native chart and signed/outer-axis error provenance; remaining PR1 continuum/chemical, original distances/point memberships, all delta trees/history/discussions. No topic lock.",
+  "last_verified_action": "Round022: 672 original recovered N34 members and geometry/admission hashes independently replayed, exact aggregate agreement; scoped conditional signed-angle check; PR37–40 actual patches screened, independent shape/EOS/Pauli arithmetic. Evidence commits d5fe5879338b16bc616bf1c6ed98b0e94dd738f6 and f4817959e1d84ec0a2c30c679abb2c219821bec1.",
+  "next_action": "Trace separate outer-axis convergence controls and fine full signed raw archives; review remaining PR1 continuum/chemical and small-density Pauli transfer domain, original distances and point membership, delta trees/history/reviews. No topic lock.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-21-20261129-1634z",
+    "run_id": "paper-i-phase0-claim-intake-22-20261129-1644z",
     "target_active_minutes": 30,
-    "start_utc_platform_minute": "2026-11-29T16:34Z",
-    "first_exact_clock_utc": "2026-11-29T16:35:12Z",
-    "end_of_measured_work_interval_utc": "2026-11-29T16:38:07Z",
-    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T16:38:07Z",
-    "measured_interval_seconds": 175,
+    "start_utc_platform_minute": "2026-11-29T16:44Z",
+    "first_exact_clock_utc": "2026-11-29T16:45:19Z",
+    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T16:49:42.769Z",
+    "measured_interval_seconds": 263,
     "active_seconds": null,
-    "method": "Confirmed clock bounds; 175 seconds elapsed between exact readings, not active time. Start has minute precision; final checkpoint write/readback after last clock.",
+    "method": "Confirmed clock bounds, elapsed duration only; active intervals not separately instrumented; final publication/readback after recorded cutoff.",
     "target_status": "30-minute target not demonstrated",
-    "stop_reason": "Bounded synchronous turn; scoped independent numerical and patch intake completed and saved. Initial combined write exceeded tool call limit; split evidence and checkpoint commits. No background execution after reply."
+    "stop_reason": "Bounded synchronous turn; selected independent raw archive and patch intake completed and published. Direct container DNS failed; connector byte replay succeeded."
   },
   "handoff_status": "NOT_REQUIRED",
   "handoff_note": "Intermediate Paper I audit; no selected method ticket ready, no transfer or Mayak notification.",
@@ -49,16 +48,16 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_summaries_screened; PR5_36_patch_or_report_screened_at_recorded_heads; nested fork1_6_screened; any new/changed refs metadata only; delta_trees_history_reviews_pending",
+    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_summaries_screened; PR5_40_patch_or_report_screened_at_recorded_heads; nested fork1_6_screened; new or changed refs require refresh; delta trees/history/reviews pending",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
       "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
-      "round_start_head": "81cc8d840009f6dcfd74272648c4f2c4f9a0f422",
+      "round_start_head": "ef7907479169ced1ebdfd0a1626720f9ef8b9175",
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
     },
-    "latest_ref_refresh": "audit/source-refresh-round-021.json",
+    "latest_ref_refresh": "audit/source-refresh-round-022.json",
     "additional_audit_prs": [
       {
         "number": 4,
@@ -226,14 +225,24 @@
         "status": "Actual two-file patch and empty discussion screened; homogeneous zero-denominator reporting, no solver rerun or acceptance."
       },
       {
-        "number": 38,
-        "head": "76ebd6256399d2ecf50f779e587dddfac74c9f76",
-        "status": "New or changed metadata only; substantive review pending."
-      },
-      {
         "number": 37,
         "head": "7a83c9b93c816db5db7c8b5c5209c270522163f7",
-        "status": "New or changed metadata only; substantive review pending."
+        "status": "Actual two-file patch, empty discussion and independent swapped-bin arithmetic; no solver/regression rerun or acceptance."
+      },
+      {
+        "number": 38,
+        "head": "76ebd6256399d2ecf50f779e587dddfac74c9f76",
+        "status": "Actual patch/report screened; two archived EOS JSON identity checks; parallel nonlinear replay not independently rerun, no fit or acceptance."
+      },
+      {
+        "number": 39,
+        "head": "edc710f19cca39fa0f7ad7982a199fe584343a93",
+        "status": "Actual supplemental patch/report screened; same PR37 defect, no duplicate scientific result or acceptance."
+      },
+      {
+        "number": 40,
+        "head": "4150c5a2ca754c49c4a1c4bd0273944f1dad6e4d",
+        "status": "Actual two-file patch/source and empty discussion; nine analytic LP vertex controls; no Python test or independent acceptance."
       }
     ],
     "fork_audit_prs": [
