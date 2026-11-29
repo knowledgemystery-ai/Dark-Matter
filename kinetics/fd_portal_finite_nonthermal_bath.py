@@ -45,7 +45,24 @@ def occupation_at_events(q,baseline,pivots,profile,shape,interpolation="occupati
     return f
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation"):
+def q_grid(n,limit):
+    """Change the edge at fixed asinh(q/3) spacing below the common edge."""
+    if not np.isfinite(limit) or not 32<=limit<=112:
+        raise ValueError("Support sweep is allowed only on 32 <= q_max <= 112")
+    a=np.arcsinh(64/3)
+    q=3*np.sinh(np.linspace(0,a,n+1))
+    if limit==64:
+        return q
+    if limit<64:
+        return np.r_[q[q<limit],limit]
+    h=a/n
+    amax=np.arcsinh(limit/3)
+    extra=a+h*np.arange(1,int(np.floor((amax-a)/h))+1)
+    new=3*np.sinh(extra[extra<amax-1e-13])
+    return np.r_[q,new,limit]
+
+
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.):
     if interpolation not in ("occupation","logit"):
         raise ValueError("Unknown interpolation")
     if min(n,segments)<2:
@@ -61,8 +78,10 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
     D0=np.exp(l0)
     s0=sm.state(T0)[2]
     end=np.log(s0/sm.state(.0107)[2])/3
-    q=3*np.sinh(np.linspace(0,np.arcsinh(64/3),n+1))
-    edge=np.r_[0.,(q[:-1]+q[1:])/2,64.]
+    original_n=n
+    q=q_grid(n,q_max)
+    n=len(q)-1
+    edge=np.r_[0.,(q[:-1]+q[1:])/2,q_max]
     volume=2*D0**3/(3*np.pi**2)*np.diff(edge**3)
     base_occ=expit(e0-np.hypot(mchi,D0*q)/D0)
 
@@ -180,8 +199,9 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
     all_=[trajectory(x,True) for x in multipliers]
     diff=np.stack([(z-x*base)/(x*x*base) for x,(z,_,__,___) in zip(multipliers,all_,strict=True)])
     return dict(scope='Finite visible entropy, Friedmann rate and Pauli evolution over retained shells with a free scalar spectator.',
-                eos_sha256=EOS,restart_sha256=PIN,segments=segments,radial=n,pair_orders=list(orders),elastic_order=eo,
+                eos_sha256=EOS,restart_sha256=PIN,segments=segments,radial=n,original_radial=original_n,q_max=q_max,pair_orders=list(orders),elastic_order=eo,
                 interpolation=interpolation,multipliers=list(multipliers),columns=['number','endpoint kinetic','smooth q>32 endpoint kinetic'],
+                frozen_increment=base.tolist(),finite_increment=[z.tolist() for z,_,__,___ in all_],
                 relative_response_over_rate_squared=diff.tolist(),
                 endpoint_visible_relative_temperature_change=[t for _,__,t,___ in all_],
                 energy_closure_relative_to_transferred_heat=[e for _,e,__,___ in all_],
@@ -196,5 +216,6 @@ if __name__=='__main__':
     p.add_argument('--segments',type=int,default=16)
     p.add_argument('--fine',action='store_true')
     p.add_argument('--rate-one',action='store_true')
+    p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--interpolation',choices=('occupation','logit'),default='occupation')
     print(json.dumps(run(**vars(p.parse_args())),indent=2,allow_nan=False))

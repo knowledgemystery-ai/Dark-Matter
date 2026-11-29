@@ -94,3 +94,41 @@ python -W error kinetics/fd_portal_finite_nonthermal_bath.py "$EOS_FILE" \
   --n 512 --segments 64 --fine --rate-one
 ~~~
 [Matched interpolation and time-panel evidence](results/fd-portal-nonthermal-interpolation-time-2026-11-29.json).
+
+## Retained radial support, at fixed collision quadrature
+
+Keep the original 512-interval mesh below q=64, the original 32 time
+panels, fine pair/elastic quadratures, the rate-one multiplier and
+occupation interpolation. At q=80 or 96 append knots on the same
+asinh(q/3) grid, splitting off the short terminal interval where
+needed. Recalculate the old terminal shell's control volume instead of
+silently freezing a truncated volume. Changing the edge can also
+reinstate events connecting a shell below the edge to one above it.
+The free background and original-event observable remain unchanged.
+
+Extending from q=64 to q=96 changes the absolute frozen and finite
+warm increments by less than 4.7e-10 **relative** to their q=64 values.
+The finite warm correction changes by less than 6.7e-10 **relative to
+that correction**, not to the full warm increment. The largest absolute
+number-ledger mismatch remains below 1e-13 relative to the number
+increment, including the wider runs. This isolates the post-quadrature
+radial mask; it does not test the fixed pair boost, angular, elastic
+momentum quadratures, or unresolved reactions outside this model.
+
+The deliberately narrowed q=48 run is a control. It changes only the
+edge and uses the unchanged knots below that edge. It lowers the
+absolute finite warm increment by 2.1871e-6 relative to q=64,
+several thousand times the upward extension contrast. Report the absolute
+frozen and finite source increments as well as the finite correction:
+a stable ratio alone could hide changes in both numerator and
+denominator.
+
+~~~sh
+for edge in 48 64 80 96; do
+  python -W error kinetics/fd_portal_finite_nonthermal_bath.py "$EOS_FILE" \
+    kinetics/results/fd-portal-post-transition-direct-2026-11-29.json \
+    --n 512 --segments 32 --fine --rate-one --q-max "$edge"
+done
+python -W error -m unittest -v test_fd_portal_nonthermal_support
+~~~
+[Matched radial-mask sensitivity](results/fd-portal-nonthermal-radial-support-2026-11-29.json).
