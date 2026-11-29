@@ -15,3 +15,5 @@ Priority is provisional and may change immediately after evidence. There are no 
 - P1 D-001: local regression repair submitted as draft; next: historical upper join replay and independent review. Continue independent PR #1 or main work if blocked.
 
 - Historical upper arithmetic replay now complete; raw node verification / independent review remain. Do not repeat receipt arithmetic without changes.
+
+- Final-gap stored-node hashes and moment aggregation now checked; keep PR #4 independent review and original angular recomputation separate. Prioritize PR #1 actual BEST gate / FRW evidence; avoid repeating this replay.

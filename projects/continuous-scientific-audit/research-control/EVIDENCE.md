@@ -12,3 +12,5 @@ Add only exact observed evidence, commands, results, immutable paths and correct
 - [Bounded receipt check and provenance defect](../findings/DM-AUDIT-001/REPORT.md): seven exact moment sums reproduced, one synthetic sign-changing input-substitution regression reproduced and repaired in draft correction PR. Not a raw-node or physics replay.
 
 - [DM-AUDIT-002](../findings/DM-AUDIT-002/REPORT.md): actual intermediate [3,15] receipts, all four input digests and seven exact rational sums match. Neither raw-node replay nor independent reviewer approval is claimed.
+
+- [DM-AUDIT-003](../findings/DM-AUDIT-003/REPORT.md): actual 32+64 archived nodes verified, 10 source hashes, plan/canary/state/prior hashes; raw and weighted matrix aggregation reproduced to rounding, three positive held D8 net bounds. No fresh angular calculation or independent review.

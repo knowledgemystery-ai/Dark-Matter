@@ -35,20 +35,20 @@
     "mode": "separate independent review for complex methodology or major conclusions",
     "risk_assumption": "conservative: isolated reversible work; no new risk acceptance, final scientific claims or merge inferred"
   },
-  "last_completed": "Two bounded arithmetic claims checked on immutable actual receipts (14 moment rows across nested joins; no independent reviewer certification). P1 integrity defect corrected in draft fork PR #4; all four historical upper receipt hashes and exact sums confirmed; local regression passes, raw-node replay and independent review pending.",
+  "last_completed": "DM-AUDIT-003: 96/96 raw-node manifest hashes and embedded hashes, frozen state and preceding receipt hashes, 10 source files plus plan/canary verified. Raw and weighted frozen panel aggregation reproduced to binary64 roundoff; three D8 net signs positive. Full angular rerun and independent review pending.",
   "scientific_work": {
-    "claims_reviewed": 2,
+    "claims_reviewed": 3,
     "confirmed_defects": 1,
     "verified_fixes": 0,
     "inventory_complete": false,
-    "claims_mapped": 2,
+    "claims_mapped": 3,
     "locally_regression_tested_fixes": 1
   },
   "next_action_file": "research-control/NEXT_ACTION.json",
   "handoff_status": "READY",
-  "handoff_note": "Check raw-node archive identities and numerical replay as available; independent reviewer gate remains for consequential work. Switch to PR #1 actual BEST run/FRW if blocked. No background execution.",
+  "handoff_note": "C-003 nested bounded raw-node receipt replay complete. PR #1 actual BEST execution and FRW convergence next; consequential independent review still pending.",
   "project_name": "Полный аудит",
-  "last_finding": "findings/DM-AUDIT-002/REPORT.md",
+  "last_finding": "findings/DM-AUDIT-003/REPORT.md",
   "pending_correction_pr": {
     "url": "https://github.com/knowledgemystery-ai/Dark-Matter/pull/4",
     "head": "c5fceeb67d688e5a698f322213e3dd4e4cd9222e",

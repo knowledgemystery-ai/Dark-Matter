@@ -1,14 +1,12 @@
 {
   "status": "pending",
-  "operation_id": "DM-AUDIT-ROUND-003-RAW-NODE-PROVENANCE",
-  "action": "Refresh refs, then verify actual high-gap raw node archive contents (32/64 records, exact identities and SHA-256 matching the final-gap receipt) and attempt original high-gap numerical replay only where executable in an isolated environment. If blocked by unavailable node data or dependencies, inspect PR #1 actual BEST gate and FRW claims; record source and evidence without claiming an unrun experiment.",
+  "operation_id": "DM-AUDIT-ROUND-004-BEST-EXTERNAL-GATE",
+  "action": "Refresh source refs, audit PR #1 actual external BEST execution receipts versus fixtures and FRW timestep/grid convergence; locate precise claim, inputs, source and observed gate status. Do not claim independent solver execution without actual evidence. Continue useful separate checks while awaiting PR #4 independent review. Raw-node replay is complete for final-gap stored angular records; do not repeat absent changed bytes.",
   "source": {
-    "pr": 2,
-    "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
-    "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
-    "head_repo": "knowledgemystery-ai/Dark-Matter",
-    "correction_pr": "https://github.com/knowledgemystery-ai/Dark-Matter/pull/4"
+    "pr": 1,
+    "head": "90c141722376dab64e4cd10422d545474817787c",
+    "base": "ea6ec461997600d5f00bf244ea808607d40ef8dd"
   },
-  "expected_evidence": "Raw-node hash/identity results, clear raw numerical replay status, independent review status for PR #4, or a new pinned claim/defect in PR #1.",
-  "stop_or_switch": "Mandatory independent review or inaccessible nodes: retain provisional result and move to independent unblocked work."
+  "expected_evidence": "Pinned actual BEST gate evidence/absence, exact convergence limitations, or reproducible scoped defect and safe correction if authorized.",
+  "stop_or_switch": "Separate method review required for substantive new experiments; switch to independent read-only diagnostics meanwhile."
 }
