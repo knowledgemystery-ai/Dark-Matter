@@ -1,12 +1,12 @@
 {
-  "id": "P0-CLAIM-INTAKE-13",
+  "id": "P0-CLAIM-INTAKE-14",
   "phase": 0,
   "status": "pending",
-  "action": "Audit PR1 chemical strong deposition and nonthermal elastic source, PR2 alternate live conservative representation and RIS/medium scope; reconcile delta trees/history, Halpha and raw CLASS. Raw scalar endpoint arithmetic completed at fixed receipt mass; do not repeat.",
+  "action": "Audit PR2 alternate live conservative representations and RIS/medium scope, reconcile new delta trees/history, Halpha and raw CLASS. Continue substantive PR1/2 audit without repeating the closed synthetic time replay.",
   "priority": [
-    "PR1 chemical strong deposition/nonthermal elastic source: actual code, receipt and independent bounded checks",
-    "PR2 alternate live conservative representations and RIS/medium scope",
-    "Delta manifests/history/discussions; original Halpha aggregation and raw CLASS"
+    "PR2 alternate live conservative representations and RIS/medium scope: actual code, receipts, bounded independent controls",
+    "Reconcile delta manifests/history/discussions; all PRs remain partial except self-control",
+    "Original Halpha aggregation and raw CLASS; remaining PR1 chemical/continuum source claims"
   ],
   "gates": {
     "all_pr_coverage": "open",

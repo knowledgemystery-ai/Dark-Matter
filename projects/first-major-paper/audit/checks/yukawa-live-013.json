@@ -1,0 +1,425 @@
+{
+  "scope": "Independent JS live replay of the archived three-population isolated synthetic Yukawa semi-discrete algorithm, not full Dirac network/SM/FRW or independently derived amplitude.",
+  "source_receipts": [
+    {
+      "repo": "IskanderAbdullin/Dark-Matter",
+      "ref": "90c141722376dab64e4cd10422d545474817787c",
+      "path": "kinetics/results/yukawa-three-species-pauli-bose-time-2026-11-22.json",
+      "sha": "a56c77ddee4d904bb36e628e9e39bb4d9d1ef6d3"
+    },
+    {
+      "repo": "IskanderAbdullin/Dark-Matter",
+      "ref": "90c141722376dab64e4cd10422d545474817787c",
+      "path": "kinetics/results/yukawa-bose-pauli-temporal-tolerance-2026-11-22.json",
+      "sha": "11d5cf33ab73840cb4c56c0859463698f6779fac"
+    }
+  ],
+  "out": {
+    "width": 2.74969609751892e-9,
+    "rows": [
+      {
+        "T": 0.9,
+        "bins": 16,
+        "atol": 0.000001,
+        "t": 50000000,
+        "accepted": 79,
+        "rejected": 31,
+        "initial_rate": -2.6579248124353095e-11,
+        "initial_entropy": 7.41982949114932e-12,
+        "initial_nodal_entropy": 7.419829491149331e-12,
+        "initial_number_residuals": [
+          -3.2311742677852644e-27,
+          9.693522803355793e-27
+        ],
+        "initial_energy_residual": 1.6155871338926322e-27,
+        "dN": [
+          0.0012198136679131277,
+          -0.0012198136679131832,
+          -0.001219813667914016
+        ],
+        "dS": 0.0003464047199153164,
+        "dE": 0,
+        "number_residuals": [
+          -5.551115123125783e-17,
+          -8.881784197001252e-16
+        ],
+        "maxerr": 9.622118477548014e-7,
+        "minS": 0.0000023177653161177147,
+        "min_fermion": 0.0000016281924955523266,
+        "max_fermion": 0.4799446807035044,
+        "min_bose": 0.000006141669964017605
+      },
+      {
+        "T": 1.1,
+        "bins": 16,
+        "atol": 0.000001,
+        "t": 50000000,
+        "accepted": 75,
+        "rejected": 30,
+        "initial_rate": 2.737842123319367e-11,
+        "initial_entropy": 6.934085404536337e-12,
+        "initial_nodal_entropy": 6.9340854045363475e-12,
+        "initial_number_residuals": [
+          -3.2311742677852644e-27,
+          0
+        ],
+        "initial_energy_residual": 3.2311742677852644e-27,
+        "dN": [
+          -0.001275658739444352,
+          0.0012756587394446295,
+          0.0012756587394440189
+        ],
+        "dS": 0.0003283152093587205,
+        "dE": 4.440892098500626e-16,
+        "number_residuals": [
+          2.7755575615628914e-16,
+          -3.3306690738754696e-16
+        ],
+        "maxerr": 9.61435923596543e-7,
+        "minS": 0.0000023786004064163535,
+        "min_fermion": 0.000006144643919295054,
+        "max_fermion": 0.5084089398481855,
+        "min_bose": 0.000006141745434595234
+      },
+      {
+        "T": 0.9,
+        "bins": 32,
+        "atol": 0.000001,
+        "t": 50000000,
+        "accepted": 133,
+        "rejected": 50,
+        "initial_rate": -2.6579248124353082e-11,
+        "initial_entropy": 7.419829491149316e-12,
+        "initial_nodal_entropy": 7.419829491149312e-12,
+        "initial_number_residuals": [
+          6.462348535570529e-27,
+          -1.2924697071141057e-26
+        ],
+        "initial_energy_residual": -1.7771458472818954e-26,
+        "dN": [
+          0.0011941647515018028,
+          -0.0011941647515018583,
+          -0.0011941647515018305
+        ],
+        "dS": 0.0003371649412362565,
+        "dE": 0,
+        "number_residuals": [
+          -5.551115123125783e-17,
+          -2.7755575615628914e-17
+        ],
+        "maxerr": 9.5948745104657e-7,
+        "minS": 0.0000010124378841958048,
+        "min_fermion": 0.0000016267548808201376,
+        "max_fermion": 0.47776857839963954,
+        "min_bose": 0.00000614169056206841
+      },
+      {
+        "T": 1.1,
+        "bins": 32,
+        "atol": 0.000001,
+        "t": 50000000,
+        "accepted": 127,
+        "rejected": 48,
+        "initial_rate": 2.737842123319367e-11,
+        "initial_entropy": 6.934085404536339e-12,
+        "initial_nodal_entropy": 6.934085404536341e-12,
+        "initial_number_residuals": [
+          -3.2311742677852644e-27,
+          -9.693522803355793e-27
+        ],
+        "initial_energy_residual": -1.6155871338926322e-26,
+        "dN": [
+          -0.0012685176274797594,
+          0.0012685176274796484,
+          0.0012685176274797594
+        ],
+        "dS": 0.00032454123442349214,
+        "dE": -8.881784197001252e-16,
+        "number_residuals": [
+          -1.1102230246251565e-16,
+          0
+        ],
+        "maxerr": 9.59098609698561e-7,
+        "minS": 9.97388191592563e-7,
+        "min_fermion": 0.000006143926845337056,
+        "max_fermion": 0.5098984294430512,
+        "min_bose": 0.00000614169056206841
+      },
+      {
+        "T": 0.9,
+        "bins": 64,
+        "atol": 0.000001,
+        "t": 50000000,
+        "accepted": 206,
+        "rejected": 76,
+        "initial_rate": -2.6579248124353062e-11,
+        "initial_entropy": 7.41982949114931e-12,
+        "initial_nodal_entropy": 7.419829491149326e-12,
+        "initial_number_residuals": [
+          9.693522803355793e-27,
+          6.462348535570529e-27
+        ],
+        "initial_energy_residual": 2.1002632740604218e-26,
+        "dN": [
+          0.0011115869229216258,
+          -0.0011115869229214037,
+          -0.001111586922921598
+        ],
+        "dS": 0.0003109907253122657,
+        "dE": 0,
+        "number_residuals": [
+          2.220446049250313e-16,
+          2.7755575615628914e-17
+        ],
+        "maxerr": 9.73504852286311e-7,
+        "minS": 3.501240835035446e-7,
+        "min_fermion": 0.000001627820166900548,
+        "max_fermion": 0.4819596225870377,
+        "min_bose": 0.00000614169056206841
+      },
+      {
+        "T": 1.1,
+        "bins": 64,
+        "atol": 0.000001,
+        "t": 50000000,
+        "accepted": 174,
+        "rejected": 64,
+        "initial_rate": 2.7378421233193643e-11,
+        "initial_entropy": 6.934085404536332e-12,
+        "initial_nodal_entropy": 6.934085404536328e-12,
+        "initial_number_residuals": [
+          -1.6155871338926322e-26,
+          -9.693522803355793e-27
+        ],
+        "initial_energy_residual": -3.2311742677852644e-27,
+        "dN": [
+          -0.0012419952746169916,
+          0.0012419952746166585,
+          0.0012419952746168805
+        ],
+        "dS": 0.0003142314261781465,
+        "dE": 4.440892098500626e-16,
+        "number_residuals": [
+          -3.3306690738754696e-16,
+          -1.1102230246251565e-16
+        ],
+        "maxerr": 9.945794016141818e-7,
+        "minS": 3.554135936667535e-7,
+        "min_fermion": 0.000006141615122269145,
+        "max_fermion": 0.5052133795042391,
+        "min_bose": 0.00000614169056206841
+      }
+    ],
+    "tolerance": [
+      {
+        "T": 1.1,
+        "bins": 32,
+        "atol": 0.00001,
+        "t": 50000000,
+        "accepted": 40,
+        "rejected": 15,
+        "initial_rate": 2.737842123319367e-11,
+        "initial_entropy": 6.934085404536339e-12,
+        "initial_nodal_entropy": 6.934085404536341e-12,
+        "initial_number_residuals": [
+          -3.2311742677852644e-27,
+          -9.693522803355793e-27
+        ],
+        "initial_energy_residual": -1.6155871338926322e-26,
+        "dN": [
+          -0.001269153467497508,
+          0.001269153467497286,
+          0.001269153467497286
+        ],
+        "dS": 0.0003246107181507085,
+        "dE": -1.3322676295501878e-15,
+        "number_residuals": [
+          -2.220446049250313e-16,
+          -2.220446049250313e-16
+        ],
+        "maxerr": 0.00000998199927404464,
+        "minS": 0.00000313631250925539,
+        "min_fermion": 0.000006143926531159469,
+        "max_fermion": 0.5099407129630313,
+        "min_bose": 0.00000614169056206841
+      },
+      {
+        "T": 1.1,
+        "bins": 32,
+        "atol": 1e-7,
+        "t": 50000000,
+        "accepted": 396,
+        "rejected": 140,
+        "initial_rate": 2.737842123319367e-11,
+        "initial_entropy": 6.934085404536339e-12,
+        "initial_nodal_entropy": 6.934085404536341e-12,
+        "initial_number_residuals": [
+          -3.2311742677852644e-27,
+          -9.693522803355793e-27
+        ],
+        "initial_energy_residual": -1.6155871338926322e-26,
+        "dN": [
+          -0.0012683177470612095,
+          0.0012683177470613205,
+          0.0012683177470611262
+        ],
+        "dS": 0.0003245193512446676,
+        "dE": -4.440892098500626e-16,
+        "number_residuals": [
+          1.1102230246251565e-16,
+          -8.326672684688674e-17
+        ],
+        "maxerr": 9.73639385781766e-8,
+        "minS": 2.978511739470946e-7,
+        "min_fermion": 0.0000061439269441946,
+        "max_fermion": 0.5098851365189063,
+        "min_bose": 0.00000614169056206841
+      }
+    ],
+    "eq": {
+      "rate": 6.0180228157490956e-27,
+      "eventEntropy": 9.882813234993469e-42,
+      "nodalEntropy": 3.587324068671532e-42,
+      "number_residuals": [
+        1.4349296274686127e-42,
+        5.0222536961401444e-42
+      ],
+      "energy_residual": 2.8698592549372254e-42,
+      "max_rhs": 3.011829174382039e-23
+    }
+  },
+  "comparisons": [
+    {
+      "bins": 16,
+      "T": 0.9,
+      "deltaN_relative": 1.8207657603852567e-13,
+      "deltaS_relative": -8.97393270804514e-12,
+      "initial_rate_relative": -1.7646994976416863e-12,
+      "initial_H_relative": -9.170442183403793e-14,
+      "step_counts": [
+        79,
+        31
+      ],
+      "recorded_counts": [
+        79,
+        31
+      ]
+    },
+    {
+      "bins": 16,
+      "T": 1.1,
+      "deltaN_relative": -1.7408297026122455e-13,
+      "deltaS_relative": -1.3526291198218132e-11,
+      "initial_rate_relative": -2.311484337269576e-13,
+      "initial_H_relative": -5.28355137419112e-13,
+      "step_counts": [
+        75,
+        30
+      ],
+      "recorded_counts": [
+        75,
+        30
+      ]
+    },
+    {
+      "bins": 32,
+      "T": 0.9,
+      "deltaN_relative": -1.6264767310758543e-13,
+      "deltaS_relative": 0,
+      "initial_rate_relative": -1.7651435868515364e-12,
+      "initial_H_relative": -9.214851104388799e-14,
+      "step_counts": [
+        133,
+        50
+      ],
+      "recorded_counts": [
+        133,
+        50
+      ]
+    },
+    {
+      "bins": 32,
+      "T": 1.1,
+      "deltaN_relative": 1.7497114868092467e-13,
+      "deltaS_relative": -2.736699755701011e-12,
+      "initial_rate_relative": -2.311484337269576e-13,
+      "initial_H_relative": -5.280220705117245e-13,
+      "step_counts": [
+        127,
+        48
+      ],
+      "recorded_counts": [
+        127,
+        48
+      ]
+    },
+    {
+      "bins": 64,
+      "T": 0.9,
+      "deltaN_relative": 9.992007221626409e-14,
+      "deltaS_relative": 1.4279688542728763e-12,
+      "initial_rate_relative": -1.765920742968774e-12,
+      "initial_H_relative": -9.29256671611256e-14,
+      "step_counts": [
+        206,
+        76
+      ],
+      "recorded_counts": [
+        206,
+        76
+      ]
+    },
+    {
+      "bins": 64,
+      "T": 1.1,
+      "deltaN_relative": -2.2315482794965646e-14,
+      "deltaS_relative": 0,
+      "initial_rate_relative": -2.3214763444912023e-13,
+      "initial_H_relative": -5.290212712338871e-13,
+      "step_counts": [
+        174,
+        64
+      ],
+      "recorded_counts": [
+        174,
+        64
+      ]
+    }
+  ],
+  "tolerance_receipt": {
+    "schema_version": 1,
+    "date_utc": "2026-11-22",
+    "scope": "same χ1χ2φ toy closed system, fixed bins32,nr12,nangle12,end_time5e7,T1=1.1, local time truncation scan",
+    "order": 1,
+    "rows": [
+      {
+        "atol": 0.00001,
+        "accepted": 40,
+        "rejected": 15,
+        "dNphi": 0.0012691534674972027,
+        "entropy_gain": 0.0003246107181524849,
+        "first_f1": 0.48151220618307233,
+        "max_local_error": 0.00000998199927404464
+      },
+      {
+        "atol": 0.000001,
+        "accepted": 127,
+        "rejected": 48,
+        "dNphi": 0.0012685176274795373,
+        "entropy_gain": 0.0003245412344243803,
+        "first_f1": 0.4815027870137749,
+        "max_local_error": 9.59098609698561e-7
+      },
+      {
+        "atol": 1e-7,
+        "accepted": 396,
+        "rejected": 140,
+        "dNphi": 0.0012683177470609597,
+        "entropy_gain": 0.00032451935124555575,
+        "first_f1": 0.4814998412128955,
+        "max_local_error": 9.73639385781766e-8
+      }
+    ],
+    "negative": "Step-doubling local tolerance does not certify global first-order error or finite-grid physical Γ/Ω."
+  }
+}

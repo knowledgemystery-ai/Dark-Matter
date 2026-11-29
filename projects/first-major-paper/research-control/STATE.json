@@ -2,7 +2,7 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "raw_scalar_endpoint_arithmetic_replayed_partial",
+  "phase_status": "shared_pauli_and_closed_yukawa_live_replayed_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
   "assignment_channel": "Direct current user continuation via Info/continue-first-major-paper.md",
   "assignment_evidence": "User-provided https://github.com/IskanderAbdullin/Info/blob/main/continue-first-major-paper.md ; read blob 894a86a026b1b1fa9599d0e91d52cb6a0e871e64. Chat ID and identity not independently verified.",
@@ -16,16 +16,16 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round012: 123 scoped claims; actual seven gzip inputs recovered, five scalar endpoint histograms reconstructed and 125 band moments plus 24 primary distance values reproduced; S1 metadata-only ambiguity distinguished by adverse count control. PR24 and new PR25 actual patches and empty discussions screened; PR25 finite-coupling guard arithmetic checked. No live solver, gap-mass replay, full coverage or independent PASS.",
-  "next_action": "Audit PR1 chemical strong deposition and nonthermal elastic source, PR2 alternate live conservative representation and RIS/medium scope; reconcile delta trees/history, Halpha and raw CLASS. Raw scalar endpoint arithmetic completed at fixed receipt mass; do not repeat.",
+  "last_verified_action": "Round013: 128 scoped claims; independently replayed 36 finite-grid Pauli weak/strong instantaneous values and eight isolated three-population live Yukawa runs; preserved negative cutoff/radial/finite-grid results; screened PR4 round013 and new fork PR5 actual patch + nine arithmetic controls. No full physical solver or independent PASS.",
+  "next_action": "Audit PR2 alternate live conservative representations and RIS/medium scope, reconcile new delta trees/history, Halpha and raw CLASS. Continue substantive PR1/2 audit without repeating the closed synthetic time replay.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-12-20261129",
+    "run_id": "paper-i-phase0-claim-intake-13-20261129",
     "target_active_minutes": 10,
     "active_seconds": null,
     "cumulative_active_seconds": null,
     "target_status": "not measured or demonstrated",
     "method": "No reliable segmented active-work clock; no fabricated duration.",
-    "stop_reason": "Bounded interactive checkpoint; substantial work remains."
+    "stop_reason": "Bounded interactive material checkpoint; substantial work remains."
   },
   "handoff_status": "NOT_REQUIRED",
   "handoff_note": "Intermediate Paper I audit; no selected method ticket ready, no transfer or Mayak notification.",
@@ -45,21 +45,21 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_012_summary_screened; PR5_25_patch_screened; fork1_4_patch_screened; delta_trees_history_reviews_pending",
+    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_013_summary_screened; PR5_25_patch_screened; fork1_5_patch_screened; delta_trees_history_reviews_pending",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
       "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
-      "round_start_head": "2201f01f775f087cdae81304c82a6cdc9dd25d27",
+      "round_start_head": "601553ab3084f5c4235a4b6e1784ce53746279c5",
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
     },
-    "latest_ref_refresh": "audit/source-refresh-round-012.json",
+    "latest_ref_refresh": "audit/source-refresh-round-013.json",
     "additional_audit_prs": [
       {
         "number": 4,
-        "head": "b0611938630702ed92c14852b4be404d6b0fb12e",
-        "status": "round005–012 result summaries screened; full evidence intake pending"
+        "head": "3446fcb1c51e7daba3d2b5e2a24449788266a661",
+        "status": "round005–013 result summaries screened; full evidence intake pending"
       },
       {
         "number": 5,
@@ -191,6 +191,12 @@
         "number": 4,
         "head": "c5fceeb67d688e5a698f322213e3dd4e4cd9222e",
         "status": "Actual patch and empty discussion screened; parallel reports read; independent acceptance pending"
+      },
+      {
+        "repo": "knowledgemystery-ai/Dark-Matter",
+        "number": 5,
+        "head": "baf4634c80bff3756226585286b967462585be3c",
+        "status": "actual two-file patch and empty discussion screened; nine finite directed-weight controls independently evaluated; no acceptance"
       }
     ]
   }
