@@ -21,7 +21,9 @@ from fd_portal_tabulated_entropy_split_expansion import hubble
 from sm_dark_entropy_exchange_reference import StandardModel
 from fd_portal_nonthermal_extended_eos import ExtendedEOS,recover_with_safe_bracket
 from fd_portal_elastic_reciprocal_box import load_witness,elastic_factors
-from fd_portal_contact_reference import (ContactPortal,elastic_rows_contact,LinearTransferPortal,elastic_rows_linear_transfer,QuadraticTransferPortal,elastic_rows_quadratic_transfer)
+from fd_portal_contact_reference import (ContactPortal,elastic_rows_contact,LinearTransferPortal,
+    elastic_rows_linear_transfer,ContactMatchedMassPortal,elastic_rows_mass_scaled,mediator,
+    QuadraticTransferPortal,elastic_rows_quadratic_transfer)
 
 
 def recover_visible_temperature(sm,T,entropy_shift_density):
@@ -75,15 +77,20 @@ def resolve_rates(rate_one,rates):
     return tuple(rates)
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False,elastic_witness=None,witness_strength=0.,contact_mode="none",linear_transfer_mode="none",quadratic_transfer_mode="none"):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False,elastic_witness=None,witness_strength=0.,contact_mode="none",linear_transfer_mode="none",mediator_scale=1.,quadratic_transfer_mode="none"):
     if contact_mode not in ("none","pair","elastic","both"):
         raise ValueError("Unknown contact control")
     if linear_transfer_mode not in ("none","pair","elastic","both"):
         raise ValueError("Unknown linear transfer control")
     if quadratic_transfer_mode not in ("none","pair","elastic","both"):
         raise ValueError("Unknown quadratic transfer control")
-    if sum(x!="none" for x in (contact_mode,linear_transfer_mode,quadratic_transfer_mode))>1:
+    selected=sum(x!="none" for x in (contact_mode,linear_transfer_mode,quadratic_transfer_mode))
+    if selected>1:
         raise ValueError("Choose a single alternative propagator approximation")
+    if not .95<=mediator_scale<=1.05:
+        raise ValueError("Declared comparison is confined to a ±5% mass interval")
+    if mediator_scale!=1. and selected:
+        raise ValueError("Vary the exact mass or change the propagator approximation, not both")
     box=None
     if elastic_witness is not None:
         if q_max!=64. or channels=="pair":
@@ -129,10 +136,17 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         kernel=QuadraticTransferPortal
     if quadratic_transfer_mode in ("elastic","both"):
         eps_elastic=elastic_rows_quadratic_transfer
-    portal=kernel(orders,tail=pc)
+    if mediator_scale!=1.:
+        portal=ContactMatchedMassPortal(orders,tail=pc,mass_scale=mediator_scale)
+        def eps_elastic(T,D,m,eo,ec):
+            return elastic_rows_mass_scaled(T,D,m,eo,ec,mediator_scale)
+    else:
+        portal=kernel(orders,tail=pc)
     bg=CombinedExpansion(sm,portal,nodes)
     upper_bg=CombinedExpansion(sm.original,portal,nodes) if extend_eos else bg
     D0=np.exp(l0)
+    if mediator_scale!=1. and 2*np.hypot(mchi,D0*q_max)>=mediator*min(1.,mediator_scale):
+        raise ValueError("Retained pair support must stay below both finite masses")
     s0=sm.state(T0)[2]
     old_bracket_end=np.log(s0/sm.state(.0098)[2])/3
     original_end=np.log(s0/sm.state(.0107)[2])/3
@@ -328,6 +342,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         result.update(linear_transfer_mode=linear_transfer_mode)
     if quadratic_transfer_mode!="none":
         result.update(quadratic_transfer_mode=quadratic_transfer_mode)
+    if mediator_scale!=1.:
+        result.update(mediator_scale=mediator_scale,mediator_normalization="fixed zero transfer and width/mass")
     if box is not None:
         result.update(elastic_witness_sha256=box[2],witness_strength=witness_strength)
         if box[3]!="bins":
@@ -374,6 +390,7 @@ if __name__=='__main__':
     p.add_argument('--witness-strength',type=float,default=0.)
     p.add_argument('--contact-mode',choices=('none','pair','elastic','both'),default='none')
     p.add_argument('--linear-transfer-mode',choices=('none','pair','elastic','both'),default='none')
+    p.add_argument('--mediator-scale',type=float,default=1.)
     p.add_argument('--quadratic-transfer-mode',choices=('none','pair','elastic','both'),default='none')
     p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--pair-refine',action='store_true')

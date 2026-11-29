@@ -1,0 +1,42 @@
+{
+  "scope": "Sub-pole pair rate width sensitivity at fixed zero-transfer normalization and frozen reference only.",
+  "q_max": 64.0,
+  "max_pair_center_of_mass_energy_GeV": 3.876715200070903,
+  "max_s_over_mass_squared": 0.15028920742460777,
+  "mediator_mass_GeV": 10.0,
+  "reference_width_GeV": 0.005305164626087453,
+  "retained_signed_labels": [
+    "pair net",
+    "warm net",
+    "heat net"
+  ],
+  "frozen_gross_over_abs_signed": [
+    1.0348824261928262,
+    1.0014663323595876,
+    1.0215238713989567
+  ],
+  "provenance_sha256": {
+    "profile": "e4f8bbfe2d94e4da43dc57e6e88df64f83067e17c3009b264d1cbebe999b349d",
+    "pair_cap_tape": "329037e3d1fa7f2e7b016d83b458e14b0ed972534e91550e49afc4adc8bcc119"
+  },
+  "results": [
+    {
+      "width_scale": 0.5,
+      "pointwise_rate_ratio_error_bound": 8.127335442616375e-08,
+      "discrete_frozen_signal_relative_error_bound": [
+        8.410836621337781e-08,
+        8.139252817573107e-08,
+        8.302267165499433e-08
+      ]
+    },
+    {
+      "width_scale": 2.0,
+      "pointwise_rate_ratio_error_bound": 3.250929424851822e-07,
+      "discrete_frozen_signal_relative_error_bound": [
+        3.364329730572303e-07,
+        3.255696367866218e-07,
+        3.320902011719417e-07
+      ]
+    }
+  ]
+}

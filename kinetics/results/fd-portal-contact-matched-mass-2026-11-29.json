@@ -1,0 +1,147 @@
+{
+  "scope": "Paired 9.5/10.5 GeV kernel contrast with prescribed zero-transfer and width fraction held.",
+  "cases": {
+    "512": {
+      "reference_file": "fd-portal-nonthermal-endpoint-profile-512-32-2026-11-29.json.gz",
+      "upper_bound_on_retained_cm_energy_GeV": 3.876715200070903,
+      "odd_over_reference": [
+        -0.00016979345597532939,
+        -0.00018737380943576156,
+        -0.00030965320685217673
+      ],
+      "even_over_reference": [
+        1.2760799080596195e-05,
+        1.4093352476957244e-05,
+        2.3350090980289747e-05
+      ],
+      "odd_over_abs_feedback": [
+        -2.1455531878342526,
+        -1.4090908326874203,
+        -1.0527395963335988
+      ],
+      "cases": {
+        "minus": {
+          "file": "fd-portal-mass-scan-512-minus-2026-11-29.json.gz",
+          "sha256_raw": "610a90242972243998508f7c9ba6aaf99261380e3940e87630000dceeeee7358",
+          "mediator_scale": 0.95,
+          "live_delta_over_live": [
+            0.00018255425505600347,
+            0.00020146716191271882,
+            0.0003330032978325275
+          ],
+          "live_delta_over_exact_feedback": [
+            2.30680188254738,
+            1.515075835804525,
+            1.1321237745337687
+          ],
+          "feedback_change_over_exact_feedback": [
+            -0.0003921220632517611,
+            -0.00036281673900567736,
+            -0.0005503997941148971
+          ],
+          "live": [
+            5.310404668486401e-09,
+            1.698871188705549e-10,
+            8.279632194146957e-13
+          ]
+        },
+        "plus": {
+          "file": "fd-portal-mass-scan-512-plus-2026-11-29.json.gz",
+          "sha256_raw": "4619c9f15b51bf08bbb66f1312d0f38e681957750aebf85d34826de81e84c0cf",
+          "mediator_scale": 1.05,
+          "live_delta_over_live": [
+            -0.0001570326568946553,
+            -0.0001732804569588043,
+            -0.000286303115871826
+          ],
+          "live_delta_over_exact_feedback": [
+            -1.9843044931211256,
+            -1.3031058295703153,
+            -0.973355418133429
+          ],
+          "feedback_change_over_exact_feedback": [
+            0.0003372141634307156,
+            0.00031196273914035064,
+            0.0004730149448510861
+          ],
+          "live": [
+            5.30860165371184e-09,
+            1.6982346690106287e-10,
+            8.274506271775063e-13
+          ]
+        }
+      }
+    },
+    "1024": {
+      "reference_file": "fd-portal-nonthermal-endpoint-profile-1024-32-2026-11-29.json.gz",
+      "upper_bound_on_retained_cm_energy_GeV": 3.876715200070903,
+      "odd_over_reference": [
+        -0.00016979345711890095,
+        -0.00018737377268219065,
+        -0.00030965305087727674
+      ],
+      "even_over_reference": [
+        1.2760799172206027e-05,
+        1.4093349722749883e-05,
+        2.335007931975403e-05
+      ],
+      "odd_over_abs_feedback": [
+        -2.1456419160239286,
+        -1.4101842827177837,
+        -1.0542800113026312
+      ],
+      "cases": {
+        "minus": {
+          "file": "fd-portal-mass-scan-1024-minus-2026-11-29.json.gz",
+          "sha256_raw": "aa78bc95cc02d3e46644f59dc9626e4360c1f7d7c2c7c1e1c9b5aeeba23d5dc3",
+          "mediator_scale": 0.95,
+          "live_delta_over_live": [
+            0.0001825542562910291,
+            0.00020146712240494053,
+            0.0003330031301970308
+          ],
+          "live_delta_over_exact_feedback": [
+            2.3068972791590827,
+            1.5162515299390695,
+            1.1337803482746192
+          ],
+          "feedback_change_over_exact_feedback": [
+            -0.00039211512097565707,
+            -0.00036323929828326675,
+            -0.0005512886652278117
+          ],
+          "live": [
+            5.3104046858673074e-09,
+            1.6988713638268986e-10,
+            8.279635751279074e-13
+          ]
+        },
+        "plus": {
+          "file": "fd-portal-mass-scan-1024-plus-2026-11-29.json.gz",
+          "sha256_raw": "3f590cb5f308f8c35754c73c07ef8bb832346a705159fc455a7e3970173d0829",
+          "mediator_scale": 1.05,
+          "live_delta_over_live": [
+            -0.0001570326579467728,
+            -0.00017328042295944077,
+            -0.00028630297155752274
+          ],
+          "live_delta_over_exact_feedback": [
+            -1.9843865528887747,
+            -1.304117035496498,
+            -0.9747796743306434
+          ],
+          "feedback_change_over_exact_feedback": [
+            0.0003372083175625136,
+            0.00031232624995668613,
+            0.00047377951254640475
+          ],
+          "live": [
+            5.308601671074704e-09,
+            1.698234844191194e-10,
+            8.274509829286071e-13
+          ]
+        }
+      }
+    }
+  }
+}
