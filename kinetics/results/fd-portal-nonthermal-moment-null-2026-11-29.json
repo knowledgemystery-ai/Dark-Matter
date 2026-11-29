@@ -1,0 +1,215 @@
+{
+  "scope": "Static finite-dimensional stress preserving archived N/E and optionally pressure; not reachable distributions or physics uncertainty.",
+  "source_files": {
+    "512": "fd-portal-nonthermal-endpoint-profile-512-32-2026-11-29.json.gz",
+    "1024": "fd-portal-nonthermal-endpoint-profile-1024-32-2026-11-29.json.gz"
+  },
+  "witness_file": "fd-portal-nonthermal-moment-null-witnesses-2026-11-29.json.gz",
+  "witness_uncompressed_sha256": "5372b7f5fdb03f42514bf32f3afad8fbc1b17eac8b2a33e82dc5828c477f2b70",
+  "cases": {
+    "512": {
+      "radial": 512,
+      "feedback_abs": 2.4421765431973e-16,
+      "results": [
+        {
+          "pressure_held": false,
+          "variation_fraction_of_retained_collision": 0.001,
+          "bound": "min",
+          "absolute_warm_change": -5.666368920397872e-14,
+          "relative_to_absolute_event_warm_feedback": -232.0212654642672,
+          "moment_defect_over_variation_budget": 5.734206756131827e-16,
+          "witness_projection_over_budget": 2.7239761994359985e-18,
+          "dimensionless_primal_dual_gap": 3.469446951953614e-17,
+          "budget_over_total_retained_number": 5.554057090340852e-07,
+          "relative_to_event_warm_increment": -0.06831696160720481
+        },
+        {
+          "pressure_held": false,
+          "variation_fraction_of_retained_collision": 0.001,
+          "bound": "max",
+          "absolute_warm_change": 2.807433125051827e-13,
+          "relative_to_absolute_event_warm_feedback": 1149.5619073371054,
+          "moment_defect_over_variation_budget": 3.762241435100876e-17,
+          "witness_projection_over_budget": 7.054202690814142e-18,
+          "dimensionless_primal_dual_gap": 0.0,
+          "budget_over_total_retained_number": 5.554057090340852e-07,
+          "relative_to_event_warm_increment": 0.33848008083012976
+        },
+        {
+          "pressure_held": true,
+          "variation_fraction_of_retained_collision": 0.001,
+          "bound": "min",
+          "absolute_warm_change": -4.310078738048221e-14,
+          "relative_to_absolute_event_warm_feedback": -176.4851419138381,
+          "moment_defect_over_variation_budget": 2.5427244010901e-16,
+          "witness_projection_over_budget": 2.7239761994359985e-18,
+          "dimensionless_primal_dual_gap": 4.5102810375396984e-17,
+          "budget_over_total_retained_number": 5.554057090340852e-07,
+          "relative_to_event_warm_increment": -0.051964756938310104
+        },
+        {
+          "pressure_held": true,
+          "variation_fraction_of_retained_collision": 0.001,
+          "bound": "max",
+          "absolute_warm_change": 1.5512960238720355e-13,
+          "relative_to_absolute_event_warm_feedback": 635.2104348038152,
+          "moment_defect_over_variation_budget": 1.881120717550438e-16,
+          "witness_projection_over_budget": 2.3514008969380475e-18,
+          "dimensionless_primal_dual_gap": 3.469446951953614e-16,
+          "budget_over_total_retained_number": 5.554057090340852e-07,
+          "relative_to_event_warm_increment": 0.1870330583714161
+        },
+        {
+          "pressure_held": false,
+          "variation_fraction_of_retained_collision": 0.01,
+          "bound": "min",
+          "absolute_warm_change": -2.2061971888532682e-13,
+          "relative_to_absolute_event_warm_feedback": -903.3733433394264,
+          "moment_defect_over_variation_budget": 3.4768618950713015e-17,
+          "witness_projection_over_budget": 2.3516879331803494e-18,
+          "dimensionless_primal_dual_gap": 6.938893903907228e-18,
+          "budget_over_total_retained_number": 5.554057090340852e-06,
+          "relative_to_event_warm_increment": -0.26599166197288265
+        },
+        {
+          "pressure_held": false,
+          "variation_fraction_of_retained_collision": 0.01,
+          "bound": "max",
+          "absolute_warm_change": 2.6354723680171675e-12,
+          "relative_to_absolute_event_warm_feedback": 10791.489973803467,
+          "moment_defect_over_variation_budget": 3.009793148080701e-17,
+          "witness_projection_over_budget": 2.3514008969380475e-18,
+          "dimensionless_primal_dual_gap": 5.551115123125783e-17,
+          "budget_over_total_retained_number": 5.554057090340852e-06,
+          "relative_to_event_warm_increment": 3.1774751540539596
+        },
+        {
+          "pressure_held": true,
+          "variation_fraction_of_retained_collision": 0.01,
+          "bound": "min",
+          "absolute_warm_change": -1.7238546093874932e-13,
+          "relative_to_absolute_event_warm_feedback": -705.8681380710589,
+          "moment_defect_over_variation_budget": 9.496448191232702e-17,
+          "witness_projection_over_budget": 2.3516879331803494e-18,
+          "dimensionless_primal_dual_gap": 5.898059818321144e-17,
+          "budget_over_total_retained_number": 5.554057090340852e-06,
+          "relative_to_event_warm_increment": -0.2078377013928333
+        },
+        {
+          "pressure_held": true,
+          "variation_fraction_of_retained_collision": 0.01,
+          "bound": "max",
+          "absolute_warm_change": 1.3957665703519421e-12,
+          "relative_to_absolute_event_warm_feedback": 5715.256639573661,
+          "moment_defect_over_variation_budget": 1.3544069166363154e-16,
+          "witness_projection_over_budget": 2.3514008969380475e-18,
+          "dimensionless_primal_dual_gap": 2.636779683484747e-16,
+          "budget_over_total_retained_number": 5.554057090340852e-06,
+          "relative_to_event_warm_increment": 1.682815442109585
+        }
+      ]
+    },
+    "1024": {
+      "radial": 1024,
+      "feedback_abs": 2.438611383498574e-16,
+      "results": [
+        {
+          "pressure_held": false,
+          "variation_fraction_of_retained_collision": 0.001,
+          "bound": "min",
+          "absolute_warm_change": -5.666848752700132e-14,
+          "relative_to_absolute_event_warm_feedback": -232.3801484339067,
+          "moment_defect_over_variation_budget": 2.874158815288678e-16,
+          "witness_projection_over_budget": 1.743416316770548e-18,
+          "dimensionless_primal_dual_gap": 2.0816681711721685e-17,
+          "budget_over_total_retained_number": 5.555575689317522e-07,
+          "relative_to_event_warm_increment": -0.06832271737037855
+        },
+        {
+          "pressure_held": false,
+          "variation_fraction_of_retained_collision": 0.001,
+          "bound": "max",
+          "absolute_warm_change": 2.8080786245061415e-13,
+          "relative_to_absolute_event_warm_feedback": 1151.5072239503404,
+          "moment_defect_over_variation_budget": 7.522732435577661e-17,
+          "witness_projection_over_budget": 1.1754269430590096e-18,
+          "dimensionless_primal_dual_gap": 2.7755575615628914e-17,
+          "budget_over_total_retained_number": 5.555575689317522e-07,
+          "relative_to_event_warm_increment": 0.33855776038582186
+        },
+        {
+          "pressure_held": true,
+          "variation_fraction_of_retained_collision": 0.001,
+          "bound": "min",
+          "absolute_warm_change": -4.310799375361246e-14,
+          "relative_to_absolute_event_warm_feedback": -176.772707801303,
+          "moment_defect_over_variation_budget": 7.931732470554316e-17,
+          "witness_projection_over_budget": 1.743416316770548e-18,
+          "dimensionless_primal_dual_gap": 1.6653345369377348e-16,
+          "budget_over_total_retained_number": 5.555575689317522e-07,
+          "relative_to_event_warm_increment": -0.051973423010959266
+        },
+        {
+          "pressure_held": true,
+          "variation_fraction_of_retained_collision": 0.001,
+          "bound": "max",
+          "absolute_warm_change": 1.551642042476894e-13,
+          "relative_to_absolute_event_warm_feedback": 636.2809806336662,
+          "moment_defect_over_variation_budget": 7.522732435577661e-17,
+          "witness_projection_over_budget": 1.1754269430590096e-18,
+          "dimensionless_primal_dual_gap": 4.0245584642661925e-16,
+          "budget_over_total_retained_number": 5.555575689317522e-07,
+          "relative_to_event_warm_increment": 0.18707469592802015
+        },
+        {
+          "pressure_held": false,
+          "variation_fraction_of_retained_collision": 0.01,
+          "bound": "min",
+          "absolute_warm_change": -2.2064595499990678e-13,
+          "relative_to_absolute_event_warm_feedback": -904.8016280616031,
+          "moment_defect_over_variation_budget": 2.3455404709233137e-16,
+          "witness_projection_over_budget": 4.738475888648427e-19,
+          "dimensionless_primal_dual_gap": 1.734723475976807e-18,
+          "budget_over_total_retained_number": 5.555575689317521e-06,
+          "relative_to_event_warm_increment": -0.2660231793762436
+        },
+        {
+          "pressure_held": false,
+          "variation_fraction_of_retained_collision": 0.01,
+          "bound": "max",
+          "absolute_warm_change": 2.6359846663899926e-12,
+          "relative_to_absolute_event_warm_feedback": 10809.367512294048,
+          "moment_defect_over_variation_budget": 3.0090929742310644e-16,
+          "witness_projection_over_budget": 4.701707772236038e-19,
+          "dimensionless_primal_dual_gap": 5.551115123125783e-17,
+          "budget_over_total_retained_number": 5.555575689317521e-06,
+          "relative_to_event_warm_increment": 3.1780914440076136
+        },
+        {
+          "pressure_held": true,
+          "variation_fraction_of_retained_collision": 0.01,
+          "bound": "min",
+          "absolute_warm_change": -1.7240069730007766e-13,
+          "relative_to_absolute_event_warm_feedback": -706.9625708576066,
+          "moment_defect_over_variation_budget": 1.2653710981539638e-16,
+          "witness_projection_over_budget": 4.738475888648427e-19,
+          "dimensionless_primal_dual_gap": 1.0408340855860843e-17,
+          "budget_over_total_retained_number": 5.555575689317521e-06,
+          "relative_to_event_warm_increment": -0.2078559818713532
+        },
+        {
+          "pressure_held": true,
+          "variation_fraction_of_retained_collision": 0.01,
+          "bound": "max",
+          "absolute_warm_change": 1.3960191452112405e-12,
+          "relative_to_absolute_event_warm_feedback": 5724.6478658212045,
+          "moment_defect_over_variation_budget": 1.5045464871155322e-16,
+          "witness_projection_over_budget": 4.701707772236038e-19,
+          "dimensionless_primal_dual_gap": 0.0,
+          "budget_over_total_retained_number": 5.555575689317521e-06,
+          "relative_to_event_warm_increment": 1.6831192372384847
+        }
+      ]
+    }
+  }
+}
