@@ -1,0 +1,97 @@
+{
+  "scope": "Initial frozen-fermi diagnostic. Kinematic permission and integrated event share are not finite-time amplification.",
+  "cases": [
+    {
+      "scalar_over_M": 0.001,
+      "critical_seed_temperature_ratio": 0.9999940341043111,
+      "rows": [
+        {
+          "xi": 0.995,
+          "positive_gain_allowed_by_parent_cutoff": true,
+          "q_peak": 0.0001477336535221617,
+          "sampled_refined_positive_local_gain_peak_per_width": 79883.35584417905,
+          "spontaneous_total": 0.013687387091795752,
+          "spontaneous_share_in_event_positive_gain_region": 0.024974027195358364
+        },
+        {
+          "xi": 0.99,
+          "positive_gain_allowed_by_parent_cutoff": true,
+          "q_peak": 0.0001486566788343052,
+          "sampled_refined_positive_local_gain_peak_per_width": 159676.8523011431,
+          "spontaneous_total": 0.01370093878147333,
+          "spontaneous_share_in_event_positive_gain_region": 0.05163507414573243
+        },
+        {
+          "xi": 0.985,
+          "positive_gain_allowed_by_parent_cutoff": true,
+          "q_peak": 0.00014928019999585715,
+          "sampled_refined_positive_local_gain_peak_per_width": 238652.31946141392,
+          "spontaneous_total": 0.0137145383695922,
+          "spontaneous_share_in_event_positive_gain_region": 0.07839935149437964
+        },
+        {
+          "xi": 0.98,
+          "positive_gain_allowed_by_parent_cutoff": true,
+          "q_peak": 0.00014982952571434137,
+          "sampled_refined_positive_local_gain_peak_per_width": 316812.0403206867,
+          "spontaneous_total": 0.013728185924439739,
+          "spontaneous_share_in_event_positive_gain_region": 0.10518941015382113
+        },
+        {
+          "xi": 0.95,
+          "positive_gain_allowed_by_parent_cutoff": true,
+          "q_peak": 0.00015283292168075414,
+          "sampled_refined_positive_local_gain_peak_per_width": 768803.1640848166,
+          "spontaneous_total": 0.013811081937647568,
+          "spontaneous_share_in_event_positive_gain_region": 0.2657066489453943
+        }
+      ]
+    },
+    {
+      "scalar_over_M": 0.05,
+      "critical_seed_temperature_ratio": 0.9859933124417055,
+      "rows": [
+        {
+          "xi": 0.995,
+          "positive_gain_allowed_by_parent_cutoff": false,
+          "q_peak": null,
+          "sampled_refined_positive_local_gain_peak_per_width": 0.0,
+          "spontaneous_total": 0.013685262506821942,
+          "spontaneous_share_in_event_positive_gain_region": 0.0
+        },
+        {
+          "xi": 0.99,
+          "positive_gain_allowed_by_parent_cutoff": false,
+          "q_peak": null,
+          "sampled_refined_positive_local_gain_peak_per_width": 0.0,
+          "spontaneous_total": 0.013698823515223677,
+          "spontaneous_share_in_event_positive_gain_region": 0.0
+        },
+        {
+          "xi": 0.985,
+          "positive_gain_allowed_by_parent_cutoff": true,
+          "q_peak": null,
+          "sampled_refined_positive_local_gain_peak_per_width": 0.0,
+          "spontaneous_total": 0.013712432500955513,
+          "spontaneous_share_in_event_positive_gain_region": 0.0048484443422802045
+        },
+        {
+          "xi": 0.98,
+          "positive_gain_allowed_by_parent_cutoff": true,
+          "q_peak": null,
+          "sampled_refined_positive_local_gain_peak_per_width": 0.0,
+          "spontaneous_total": 0.013726089532496554,
+          "spontaneous_share_in_event_positive_gain_region": 0.03514508835787032
+        },
+        {
+          "xi": 0.95,
+          "positive_gain_allowed_by_parent_cutoff": true,
+          "q_peak": 2.1770980993844652e-10,
+          "sampled_refined_positive_local_gain_peak_per_width": 38.57968697485378,
+          "spontaneous_total": 0.013809044076173607,
+          "spontaneous_share_in_event_positive_gain_region": 0.22027359815152564
+        }
+      ]
+    }
+  ]
+}
