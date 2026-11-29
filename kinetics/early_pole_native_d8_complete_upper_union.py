@@ -11,6 +11,7 @@ LEVELS=(2,4,8)
 UPPER_SHA='c50b451b64c868eb6872d5e48f85271186982dbc7db27560cf79d044cb20e472'
 OLDER_GAP_SHA='1c0088a431984f709778eee6e17e7646ad61a77eae77fe5c4e9ec91a7f301287'
 LOWER_JOIN_SHA='42bd6214d346c40ae2a2643a8b366658d5e5dad2d6464824f4bd2639ee59ace1'
+NEW_GAP_SHA='70a30cfd353cf221886cc1201e7089b15c3dc0d5869471e3d6fc081e6a6e0b7b'
 EXPECTED=[3e-6,1e-5,1.0689130895889085e-5,1.5e-5]
 
 
@@ -39,8 +40,8 @@ def run(lower,older_gap,new_gap,upper):
     if data[3][:2]==b'\x1f\x8b':
         data[3]=gzip.decompress(data[3])
     h=[sha256(b).hexdigest() for b in data]
-    if h[0]!=LOWER_JOIN_SHA or h[1]!=OLDER_GAP_SHA or h[3]!=UPPER_SHA:
-        raise ArithmeticError('Use the three exact immutable earlier weighted ledgers')
+    if h!=[LOWER_JOIN_SHA,OLDER_GAP_SHA,NEW_GAP_SHA,UPPER_SHA]:
+        raise ArithmeticError('Use the four exact immutable weighted ledgers')
     lower,old,new,top=map(json.loads,data)
     T=check_spans(lower,old,new,top)
     n=lower['fixed_occupation']
