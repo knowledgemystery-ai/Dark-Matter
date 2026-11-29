@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "scope": "Static closed massless-daughter fixed Minkowski 1<->2 check; no finite parent trajectory here.",
+      "daughter_scalar_shells": 180,
+      "parent_shells": 96,
+      "positive_events": 45598,
+      "source_held_parent_max_relative_gross_difference": 3.105928447347561e-15,
+      "equilibrium_relative_gross_residual": 4.58989134131975e-15,
+      "signed_boundary_relative_moment_defects": [
+        1.2965359913614484e-16,
+        1.053435492981177e-16,
+        1.918984118101303e-16
+      ],
+      "limited_step_fraction": 0.34011136954939936,
+      "limited_step_absolute_moment_defects": [
+        1.716031830523157e-14,
+        4.528929314906449e-15,
+        5.858597589881427e-13
+      ],
+      "seed_parent_number_rel_error": -0.0041898113870527665,
+      "seed_parent_energy_rel_error": -0.004189003558544235,
+      "source_parent_momentum_range": [
+        0.004993985737072711,
+        25.99746892927714
+      ]
+    },
+    {
+      "scope": "Static closed massless-daughter fixed Minkowski 1<->2 check; no finite parent trajectory here.",
+      "daughter_scalar_shells": 180,
+      "parent_shells": 144,
+      "positive_events": 45598,
+      "source_held_parent_max_relative_gross_difference": 3.2080817887776596e-15,
+      "equilibrium_relative_gross_residual": 5.512084266951636e-15,
+      "signed_boundary_relative_moment_defects": [
+        1.5148815188650484e-17,
+        1.5148815188650484e-17,
+        1.755653104577186e-17
+      ],
+      "limited_step_fraction": 0.32669697192649055,
+      "limited_step_absolute_moment_defects": [
+        1.47684598925113e-14,
+        3.1941680203595446e-15,
+        2.462001769474682e-13
+      ],
+      "seed_parent_number_rel_error": -0.0015785158607484195,
+      "seed_parent_energy_rel_error": -0.001578210923811607,
+      "source_parent_momentum_range": [
+        0.004993985737072711,
+        25.99746892927714
+      ]
+    },
+    {
+      "scope": "Static closed massless-daughter fixed Minkowski 1<->2 check; no finite parent trajectory here.",
+      "daughter_scalar_shells": 180,
+      "parent_shells": 216,
+      "positive_events": 45598,
+      "source_held_parent_max_relative_gross_difference": 3.105928447347561e-15,
+      "equilibrium_relative_gross_residual": 5.3381761501261485e-15,
+      "signed_boundary_relative_moment_defects": [
+        1.5977308858086483e-17,
+        1.5977308858086483e-17,
+        1.0932002931212121e-17
+      ],
+      "limited_step_fraction": 0.33291420941260697,
+      "limited_step_absolute_moment_defects": [
+        6.566145197006712e-15,
+        8.856847547034086e-16,
+        5.030047559029249e-15
+      ],
+      "seed_parent_number_rel_error": -0.0006324694262292985,
+      "seed_parent_energy_rel_error": -0.0006323471609049891,
+      "source_parent_momentum_range": [
+        0.004993985737072711,
+        25.99746892927714
+      ]
+    }
+  ]
+}
