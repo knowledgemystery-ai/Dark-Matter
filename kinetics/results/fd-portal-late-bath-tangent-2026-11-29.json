@@ -1,0 +1,1867 @@
+{
+ "scope": "First control with visible entropy and Hubble response linearly driven by fixed-chart fermion transfer. Scalar background unchanged; no live coupled bath.",
+ "preferred": "both-512-32",
+ "native_sha256": {
+  "both-256-16": "2d3695fdc0ae373e38b79d32177ebb32ea8a21ee847ffaf4717386eeddc87e99",
+  "both-256-32": "2daa3b48af00f1bbb4cc227bd2b7c2a641021d4be774dbe1d0c3d62151beeb4f",
+  "both-512-32": "de6dce9e325782bdcd00db83a6aa0e96dc53e941442c259184c9a93f2492446a",
+  "both-256-32-analytic": "065aa2338817a9d9af1bca676f675fd0455b4dd8404f89ebc8a4a5946e7ffbf3"
+ },
+ "direct_first_order_relative_errors": [
+  [
+   -1.6697811511257044e-07,
+   -1.6027115201655562e-07,
+   -1.731485292921775e-07
+  ],
+  [
+   1.548463681722012e-07,
+   2.9777590326851566e-07
+  ]
+ ],
+ "max_relative_temperature_inversion_nonlinearity_at_tested_endpoints": 1.3134074171361476e-05,
+ "analytic_vs_centered_temperature_term_relative": [
+  -8.36638371914944e-08,
+  -1.0889385870793689e-07,
+  -2.7837419780407657e-07
+ ],
+ "independent_held_derivative_checks": [
+  {
+   "T": 0.047669416024755995,
+   "analytic": [
+    [
+     5.119099548690975e-30,
+     2.9908614015668544e-32
+    ],
+    [
+     3.631464543085364e-31,
+     2.359212427741163e-33
+    ]
+   ],
+   "centered": [
+    [
+     5.119100332607944e-30,
+     2.990862445132393e-32
+    ],
+    [
+     3.6314646741869765e-31,
+     2.3592127945649914e-33
+    ]
+   ],
+   "relative": [
+    [
+     -1.5313569134978167e-07,
+     -3.4891793176949903e-07
+    ],
+    [
+     -3.610157994771157e-08,
+     -1.554856896568424e-07
+    ]
+   ]
+  },
+  {
+   "T": 0.02307808394181141,
+   "analytic": [
+    [
+     1.1068130294796061e-32,
+     1.0597064475355066e-34
+    ],
+    [
+     7.540731155136847e-34,
+     6.054278200891542e-36
+    ]
+   ],
+   "centered": [
+    [
+     1.1068132203522994e-32,
+     1.059706841555432e-34
+    ],
+    [
+     7.540733170141669e-34,
+     6.05427964044825e-36
+    ]
+   ],
+   "relative": [
+    [
+     -1.7245248773445354e-07,
+     -3.7181974277267216e-07
+    ],
+    [
+     -2.672160355210451e-07,
+     -2.3777506064082132e-07
+    ]
+   ]
+  },
+  {
+   "T": 0.0107,
+   "analytic": [
+    [
+     1.6186974067560376e-35,
+     1.328645987838158e-37
+    ],
+    [
+     1.7291227150805117e-36,
+     1.5460860614528925e-38
+    ]
+   ],
+   "centered": [
+    [
+     1.618697667561345e-35,
+     1.328646480119831e-37
+    ],
+    [
+     1.729117841496763e-36,
+     1.5460760738956343e-38
+    ]
+   ],
+   "relative": [
+    [
+     -1.6112045653216e-07,
+     -3.705136621956484e-07
+    ],
+    [
+     2.818537656379405e-06,
+     6.459939084990651e-06
+    ]
+   ]
+  }
+ ],
+ "cases": {
+  "both-256-16": {
+   "scope": "First control with visible entropy and Hubble response linearly driven by fixed-chart fermion transfer. Scalar background unchanged; no live coupled bath.",
+   "radial": 256,
+   "segments": 16,
+   "pair_orders": [
+    17,
+    44,
+    32
+   ],
+   "elastic_order": 22,
+   "columns": [
+    "number",
+    "endpoint kinetic",
+    "smooth q>32 endpoint kinetic"
+   ],
+   "feedback_tags": [
+    "visible T derivative",
+    "expansion log H correction",
+    "sum"
+   ],
+   "rate_channels": [
+    "pair",
+    "elastic"
+   ],
+   "linear_per_original_dark_count": [
+    [
+     0.0006344817084688536,
+     1.8492417279894068e-05,
+     8.989305445119097e-08
+    ],
+    [
+     0.0,
+     1.8062416972712785e-06,
+     9.037875776961364e-09
+    ]
+   ],
+   "derivative_feedback_per_original_dark_count": [
+    [
+     [
+      -3.2540417158546095e-08,
+      -1.1040145467715687e-09,
+      -8.647154472833955e-12
+     ],
+     [
+      0.0,
+      -7.460004420209523e-11,
+      -5.550357445928382e-13
+     ]
+    ],
+    [
+     [
+      1.298786460534731e-10,
+      3.884944956354862e-12,
+      2.2113123485573554e-14
+     ],
+     [
+      0.0,
+      3.923519964900512e-13,
+      2.073142419594654e-15
+     ]
+    ],
+    [
+     [
+      -3.241053851249262e-08,
+      -1.1001296018152132e-09,
+      -8.625041349348381e-12
+     ],
+     [
+      0.0,
+      -7.420769220560514e-11,
+      -5.529626021732436e-13
+     ]
+    ]
+   ],
+   "derivative_feedback_relative_to_combined_linear": [
+    [
+     -5.128661192940204e-05,
+     -5.8063667767389354e-05,
+     -9.30163114427905e-05
+    ],
+    [
+     2.0470037878144565e-07,
+     2.1071820348608205e-07,
+     2.444762810719598e-07
+    ],
+    [
+     -5.10819115506206e-05,
+     -5.785294956390323e-05,
+     -9.277183516171852e-05
+    ]
+   ],
+   "max_pressure_work_ledger_relative_error": 9.527948050844446e-06,
+   "max_anchor_energy_conservation_defect": 4.801000902974041e-15,
+   "largest_elastic_gross_outside_fraction": 5.634744502612285e-14,
+   "relative_derivative_rule_spread": 1.537387327458274e-10,
+   "rows": [
+    {
+     "dx": 0.09906805589084132,
+     "T": 0.043536107471947076,
+     "relative_temperature_change": -2.897762479251957e-06,
+     "relative_H_change": -2.2747996792313803e-08,
+     "deposited_dark_comoving_energy": 2.768768287824513e-10,
+     "visible_comoving_energy_shift": -2.779468759562491e-10,
+     "ledger_relative_error": [
+      4.3588249412368693e-07,
+      7.63891760399725e-07
+     ]
+    },
+    {
+     "dx": 0.19813611178168264,
+     "T": 0.03977286043958063,
+     "relative_temperature_change": -5.0906455019128896e-06,
+     "relative_H_change": -8.40626980919159e-08,
+     "deposited_dark_comoving_energy": 4.4370159755475435e-10,
+     "visible_comoving_energy_shift": -4.4731228934158925e-10,
+     "ledger_relative_error": [
+      4.370903325816052e-07,
+      2.281552884086505e-07
+     ]
+    },
+    {
+     "dx": 0.29720416767252394,
+     "T": 0.03634197166194631,
+     "relative_temperature_change": -6.7480575430701645e-06,
+     "relative_H_change": -1.73680013875492e-07,
+     "deposited_dark_comoving_energy": 5.3577516334037e-10,
+     "visible_comoving_energy_shift": -5.425859818722363e-10,
+     "ledger_relative_error": [
+      4.381602217678146e-07,
+      2.2168173317289112e-06
+     ]
+    },
+    {
+     "dx": 0.3962722235633653,
+     "T": 0.03320890076228579,
+     "relative_temperature_change": -8.004126646033733e-06,
+     "relative_H_change": -2.813174913195004e-07,
+     "deposited_dark_comoving_energy": 5.778459623693499e-10,
+     "visible_comoving_energy_shift": -5.87914811514179e-10,
+     "ledger_relative_error": [
+      4.3897836043421493e-07,
+      4.476966613991257e-06
+     ]
+    },
+    {
+     "dx": 0.4953402794542066,
+     "T": 0.03034209862192464,
+     "relative_temperature_change": -8.964342119775703e-06,
+     "relative_H_change": -3.9637679418826247e-07,
+     "deposited_dark_comoving_energy": 5.872000837660754e-10,
+     "visible_comoving_energy_shift": -6.0014301905122e-10,
+     "ledger_relative_error": [
+      4.3947462988174194e-07,
+      4.788197300684753e-06
+     ]
+    },
+    {
+     "dx": 0.5944083353450479,
+     "T": 0.027713719916668475,
+     "relative_temperature_change": -9.710363739409378e-06,
+     "relative_H_change": -5.082451548295753e-07,
+     "deposited_dark_comoving_energy": 5.758344497566008e-10,
+     "visible_comoving_energy_shift": -5.909662109832631e-10,
+     "ledger_relative_error": [
+      4.396107436608323e-07,
+      5.252035542371994e-07
+     ]
+    },
+    {
+     "dx": 0.6934763912358892,
+     "T": 0.025299339070131936,
+     "relative_temperature_change": -1.0304147270452201e-05,
+     "relative_H_change": -6.06348453892582e-07,
+     "deposited_dark_comoving_energy": 5.519914878154874e-10,
+     "visible_comoving_energy_shift": -5.684403047108029e-10,
+     "ledger_relative_error": [
+      4.3940418629962596e-07,
+      6.379363126384959e-06
+     ]
+    },
+    {
+     "dx": 0.7925444471267306,
+     "T": 0.02307808394181141,
+     "relative_temperature_change": -1.0789941412213917e-05,
+     "relative_H_change": -6.805208328287944e-07,
+     "deposited_dark_comoving_energy": 5.21248110147785e-10,
+     "visible_comoving_energy_shift": -5.380565307982717e-10,
+     "ledger_relative_error": [
+      4.3891482088244244e-07,
+      7.421510949322658e-06
+     ]
+    },
+    {
+     "dx": 0.8916125030175719,
+     "T": 0.021032766877974136,
+     "relative_temperature_change": -1.1197867640315363e-05,
+     "relative_H_change": -7.216358880031834e-07,
+     "deposited_dark_comoving_energy": 4.873004904342963e-10,
+     "visible_comoving_energy_shift": -5.035166473591785e-10,
+     "ledger_relative_error": [
+      4.382250328899065e-07,
+      5.62805454308656e-06
+     ]
+    },
+    {
+     "dx": 0.9906805589084132,
+     "T": 0.019149026990926497,
+     "relative_temperature_change": -1.1544000707439563e-05,
+     "relative_H_change": -7.214426738084181e-07,
+     "deposited_dark_comoving_energy": 4.5253238475242775e-10,
+     "visible_comoving_energy_shift": -4.672712957325859e-10,
+     "ledger_relative_error": [
+      4.374240597538901e-07,
+      2.878880116622382e-06
+     ]
+    },
+    {
+     "dx": 1.0897486147992546,
+     "T": 0.017415340317428963,
+     "relative_temperature_change": -1.1838316048394567e-05,
+     "relative_H_change": -6.732614190822617e-07,
+     "deposited_dark_comoving_energy": 4.184285477807124e-10,
+     "visible_comoving_energy_shift": -4.3092570820047535e-10,
+     "ledger_relative_error": [
+      4.3658480699610754e-07,
+      2.821857007559064e-07
+     ]
+    },
+    {
+     "dx": 1.1888166706900958,
+     "T": 0.015822325766557357,
+     "relative_temperature_change": -1.2083287644763283e-05,
+     "relative_H_change": -5.720555314610405e-07,
+     "deposited_dark_comoving_energy": 3.858733085907347e-10,
+     "visible_comoving_energy_shift": -3.955164650107996e-10,
+     "ledger_relative_error": [
+      4.357564874747869e-07,
+      3.2981107779786723e-06
+     ]
+    },
+    {
+     "dx": 1.2878847265809372,
+     "T": 0.014361824489621764,
+     "relative_temperature_change": -1.2280146149842519e-05,
+     "relative_H_change": -4.139497341761923e-07,
+     "deposited_dark_comoving_energy": 3.553593924180863e-10,
+     "visible_comoving_energy_shift": -3.616943051994613e-10,
+     "ledger_relative_error": [
+      4.349663980777768e-07,
+      5.754112327167788e-06
+     ]
+    },
+    {
+     "dx": 1.3869527824717784,
+     "T": 0.013026326702942435,
+     "relative_temperature_change": -1.2430313029749475e-05,
+     "relative_H_change": -1.9582860229583887e-07,
+     "deposited_dark_comoving_energy": 3.2712916496765904e-10,
+     "visible_comoving_energy_shift": -3.2984942939258054e-10,
+     "ledger_relative_error": [
+      4.342262837605057e-07,
+      7.501512731051367e-06
+     ]
+    },
+    {
+     "dx": 1.48602083836262,
+     "T": 0.011808291144667799,
+     "relative_temperature_change": -1.2539421241601377e-05,
+     "relative_H_change": 8.569534493828809e-08,
+     "deposited_dark_comoving_energy": 3.012668777542771e-10,
+     "visible_comoving_energy_shift": -3.00186365454092e-10,
+     "ledger_relative_error": [
+      4.3354039628461515e-07,
+      8.642107953950784e-06
+     ]
+    },
+    {
+     "dx": 1.5850888942534611,
+     "T": 0.0107,
+     "relative_temperature_change": -1.261439134662657e-05,
+     "relative_H_change": 4.3486734350716095e-07,
+     "deposited_dark_comoving_energy": 2.777575458408432e-10,
+     "visible_comoving_energy_shift": -2.7277996447452024e-10,
+     "ledger_relative_error": [
+      4.3291052935570714e-07,
+      9.527948050844446e-06
+     ]
+    }
+   ]
+  },
+  "both-256-32": {
+   "scope": "First control with visible entropy and Hubble response linearly driven by fixed-chart fermion transfer. Scalar background unchanged; no live coupled bath.",
+   "radial": 256,
+   "segments": 32,
+   "pair_orders": [
+    17,
+    44,
+    32
+   ],
+   "elastic_order": 22,
+   "columns": [
+    "number",
+    "endpoint kinetic",
+    "smooth q>32 endpoint kinetic"
+   ],
+   "feedback_tags": [
+    "visible T derivative",
+    "expansion log H correction",
+    "sum"
+   ],
+   "rate_channels": [
+    "pair",
+    "elastic"
+   ],
+   "linear_per_original_dark_count": [
+    [
+     0.0006344818969126093,
+     1.849241757497318e-05,
+     8.989298622894963e-08
+    ],
+    [
+     0.0,
+     1.8062428921797314e-06,
+     9.037876379453368e-09
+    ]
+   ],
+   "derivative_feedback_per_original_dark_count": [
+    [
+     [
+      -3.240495320888947e-08,
+      -1.0994149578414794e-09,
+      -8.610920808415322e-12
+     ],
+     [
+      0.0,
+      -7.428872125166139e-11,
+      -5.527131376960512e-13
+     ]
+    ],
+    [
+     [
+      1.2940878960251685e-10,
+      3.870861027112407e-12,
+      2.203295230736736e-14
+     ],
+     [
+      0.0,
+      3.9095232885804686e-13,
+      2.0657733016750746e-15
+     ]
+    ],
+    [
+     [
+      -3.227554441928696e-08,
+      -1.0955440968143676e-09,
+      -8.588887856107956e-12
+     ],
+     [
+      0.0,
+      -7.389776892280331e-11,
+      -5.50647364394376e-13
+     ]
+    ]
+   ],
+   "derivative_feedback_relative_to_combined_linear": [
+    [
+     -5.1073093442968285e-05,
+     -5.78217306995413e-05,
+     -9.262664556341423e-05
+    ],
+    [
+     2.039597823550528e-07,
+     2.099553989223514e-07,
+     2.43591584806373e-07
+    ],
+    [
+     -5.086913366061324e-05,
+     -5.761177530061897e-05,
+     -9.238305397860785e-05
+    ]
+   ],
+   "max_pressure_work_ledger_relative_error": 1.7825136346655523e-06,
+   "max_anchor_energy_conservation_defect": 4.801000902974041e-15,
+   "largest_elastic_gross_outside_fraction": 5.651446798804466e-14,
+   "relative_derivative_rule_spread": 1.530708826138231e-10,
+   "rows": [
+    {
+     "dx": 0.04953402794542066,
+     "T": 0.04555409524524264,
+     "relative_temperature_change": -1.5429724054730663e-06,
+     "relative_H_change": -5.889017240209606e-09,
+     "deposited_dark_comoving_energy": 1.5430553769827572e-10,
+     "visible_comoving_energy_shift": -1.5459542762236128e-10,
+     "ledger_relative_error": [
+      2.733653187067217e-08,
+      9.502231342346003e-09
+     ]
+    },
+    {
+     "dx": 0.09906805589084132,
+     "T": 0.043536107471947076,
+     "relative_temperature_change": -2.886165391356216e-06,
+     "relative_H_change": -2.2663876169789197e-08,
+     "deposited_dark_comoving_energy": 2.7576841909457153e-10,
+     "visible_comoving_energy_shift": -2.7683450930305e-10,
+     "ledger_relative_error": [
+      2.7378037481891444e-08,
+      7.007113631107424e-08
+     ]
+    },
+    {
+     "dx": 0.14860208383626197,
+     "T": 0.041610602354290156,
+     "relative_temperature_change": -4.054153707180164e-06,
+     "relative_H_change": -4.903448057714438e-08,
+     "deposited_dark_comoving_energy": 3.7005144637142017e-10,
+     "visible_comoving_energy_shift": -3.722555364932904e-10,
+     "ledger_relative_error": [
+      2.7417911930032077e-08,
+      6.344866833158104e-07
+     ]
+    },
+    {
+     "dx": 0.19813611178168264,
+     "T": 0.03977286043958063,
+     "relative_temperature_change": -5.070024752755887e-06,
+     "relative_H_change": -8.374505183392207e-08,
+     "deposited_dark_comoving_energy": 4.4190330704684517e-10,
+     "visible_comoving_energy_shift": -4.4550035517530495e-10,
+     "ledger_relative_error": [
+      2.7455596914149745e-08,
+      8.046270026122049e-07
+     ]
+    },
+    {
+     "dx": 0.2476701397271033,
+     "T": 0.03801805699736924,
+     "relative_temperature_change": -5.952884383583012e-06,
+     "relative_H_change": -1.254788102105654e-07,
+     "deposited_dark_comoving_energy": 4.953011106303876e-10,
+     "visible_comoving_energy_shift": -5.00451032865246e-10,
+     "ledger_relative_error": [
+      2.7491874235726528e-08,
+      7.421387585768993e-07
+     ]
+    },
+    {
+     "dx": 0.29720416767252394,
+     "T": 0.03634197166194631,
+     "relative_temperature_change": -6.720370498800324e-06,
+     "relative_H_change": -1.7301835982783794e-07,
+     "deposited_dark_comoving_energy": 5.335748986177601e-10,
+     "visible_comoving_energy_shift": -5.403597705507697e-10,
+     "ledger_relative_error": [
+      2.7524551750900527e-08,
+      6.71740079511813e-07
+     ]
+    },
+    {
+     "dx": 0.3467381956179446,
+     "T": 0.034740301163917485,
+     "relative_temperature_change": -7.388269412705061e-06,
+     "relative_H_change": -2.2505774072007056e-07,
+     "deposited_dark_comoving_energy": 5.595119487162263e-10,
+     "visible_comoving_energy_shift": -5.679439444349863e-10,
+     "ledger_relative_error": [
+      2.7553275859444306e-08,
+      6.418782663306509e-07
+     ]
+    },
+    {
+     "dx": 0.3962722235633653,
+     "T": 0.03320890076228579,
+     "relative_temperature_change": -7.970853610706591e-06,
+     "relative_H_change": -2.8024158483871175e-07,
+     "deposited_dark_comoving_energy": 5.754405178393358e-10,
+     "visible_comoving_energy_shift": -5.854708583937527e-10,
+     "ledger_relative_error": [
+      2.7577686910325773e-08,
+      8.533709714707758e-07
+     ]
+    },
+    {
+     "dx": 0.44580625150878594,
+     "T": 0.03174405756180615,
+     "relative_temperature_change": -8.47964076209383e-06,
+     "relative_H_change": -3.3729736854793414e-07,
+     "deposited_dark_comoving_energy": 5.833038146817976e-10,
+     "visible_comoving_energy_shift": -5.948355488256742e-10,
+     "ledger_relative_error": [
+      2.7596868716877937e-08,
+      1.6246004194429265e-06
+     ]
+    },
+    {
+     "dx": 0.4953402794542066,
+     "T": 0.03034209862192464,
+     "relative_temperature_change": -8.926572343556208e-06,
+     "relative_H_change": -3.948597043950557e-07,
+     "deposited_dark_comoving_energy": 5.847210178920866e-10,
+     "visible_comoving_energy_shift": -5.976144154764799e-10,
+     "ledger_relative_error": [
+      2.7610595502445434e-08,
+      1.7825136346655523e-06
+     ]
+    },
+    {
+     "dx": 0.5448743073996273,
+     "T": 0.028999719420761603,
+     "relative_temperature_change": -9.319616727025077e-06,
+     "relative_H_change": -4.5164440360946733e-07,
+     "deposited_dark_comoving_energy": 5.810379336448153e-10,
+     "visible_comoving_energy_shift": -5.951211384484021e-10,
+     "ledger_relative_error": [
+      2.761852744086393e-08,
+      1.3452832107687499e-06
+     ]
+    },
+    {
+     "dx": 0.5944083353450479,
+     "T": 0.027713719916668475,
+     "relative_temperature_change": -9.66892081807597e-06,
+     "relative_H_change": -5.063048076532549e-07,
+     "deposited_dark_comoving_energy": 5.733700305272749e-10,
+     "visible_comoving_energy_shift": -5.884440226441092e-10,
+     "ledger_relative_error": [
+      2.7620762345634673e-08,
+      4.5589290569387186e-07
+     ]
+    },
+    {
+     "dx": 0.6439423632904686,
+     "T": 0.02648115857478836,
+     "relative_temperature_change": -9.979932096562718e-06,
+     "relative_H_change": -5.575295165451128e-07,
+     "deposited_dark_comoving_energy": 5.626382715853261e-10,
+     "visible_comoving_energy_shift": -5.784843330273053e-10,
+     "ledger_relative_error": [
+      2.761752735328375e-08,
+      5.01667695995157e-07
+     ]
+    },
+    {
+     "dx": 0.6934763912358892,
+     "T": 0.025299339070131936,
+     "relative_temperature_change": -1.0259665641882384e-05,
+     "relative_H_change": -6.040495334489869e-07,
+     "deposited_dark_comoving_energy": 5.495999712248716e-10,
+     "visible_comoving_energy_shift": -5.65986423779698e-10,
+     "ledger_relative_error": [
+      2.7609201520794717e-08,
+      1.342758188391169e-06
+     ]
+    },
+    {
+     "dx": 0.74301041918131,
+     "T": 0.024165730366767644,
+     "relative_temperature_change": -1.0513273949886251e-05,
+     "relative_H_change": -6.445889131225372e-07,
+     "deposited_dark_comoving_energy": 5.348746974611333e-10,
+     "visible_comoving_energy_shift": -5.515614950219731e-10,
+     "ledger_relative_error": [
+      2.759636227703129e-08,
+      1.7369559467287193e-06
+     ]
+    },
+    {
+     "dx": 0.7925444471267306,
+     "T": 0.02307808394181141,
+     "relative_temperature_change": -1.0742924568718128e-05,
+     "relative_H_change": -6.779751184220206e-07,
+     "deposited_dark_comoving_energy": 5.189664225668923e-10,
+     "visible_comoving_energy_shift": -5.357119657321635e-10,
+     "ledger_relative_error": [
+      2.7579629477214415e-08,
+      1.6616142334498524e-06
+     ]
+    },
+    {
+     "dx": 0.8420784750721512,
+     "T": 0.022034408989903418,
+     "relative_temperature_change": -1.095373019420576e-05,
+     "relative_H_change": -7.031516837201817e-07,
+     "deposited_dark_comoving_energy": 5.022825884122524e-10,
+     "visible_comoving_energy_shift": -5.188497171110469e-10,
+     "ledger_relative_error": [
+      2.7559661410393668e-08,
+      8.577370462593615e-07
+     ]
+    },
+    {
+     "dx": 0.8916125030175719,
+     "T": 0.021032766877974136,
+     "relative_temperature_change": -1.1148724684323777e-05,
+     "relative_H_change": -7.189991136674271e-07,
+     "deposited_dark_comoving_energy": 4.851500095103588e-10,
+     "visible_comoving_energy_shift": -5.013069144674343e-10,
+     "ledger_relative_error": [
+      2.7537222752605034e-08,
+      3.415741854443901e-08
+     ]
+    },
+    {
+     "dx": 0.9411465309629925,
+     "T": 0.020071442345467767,
+     "relative_temperature_change": -1.1327354173967611e-05,
+     "relative_H_change": -7.245072154675402e-07,
+     "deposited_dark_comoving_energy": 4.678285169641548e-10,
+     "visible_comoving_energy_shift": -4.833533228378365e-10,
+     "ledger_relative_error": [
+      2.751301561974961e-08,
+      5.241983143341682e-07
+     ]
+    },
+    {
+     "dx": 0.9906805589084132,
+     "T": 0.019149026990926497,
+     "relative_temperature_change": -1.1493079949236186e-05,
+     "relative_H_change": -7.189113604440755e-07,
+     "deposited_dark_comoving_energy": 4.5052295830261904e-10,
+     "visible_comoving_energy_shift": -4.6521015512211766e-10,
+     "ledger_relative_error": [
+      2.7487624630743356e-08,
+      8.050382898128562e-07
+     ]
+    },
+    {
+     "dx": 1.040214586853834,
+     "T": 0.018264061528541813,
+     "relative_temperature_change": -1.1646096361609203e-05,
+     "relative_H_change": -7.013174546649533e-07,
+     "deposited_dark_comoving_energy": 4.333930863418733e-10,
+     "visible_comoving_energy_shift": -4.470511950650816e-10,
+     "ledger_relative_error": [
+      2.746162882248434e-08,
+      9.237336729440401e-07
+     ]
+    },
+    {
+     "dx": 1.0897486147992546,
+     "T": 0.017415340317428963,
+     "relative_temperature_change": -1.1785916413136226e-05,
+     "relative_H_change": -6.710662846794423e-07,
+     "deposited_dark_comoving_energy": 4.1656189870242043e-10,
+     "visible_comoving_energy_shift": -4.290183127701759e-10,
+     "ledger_relative_error": [
+      2.7435462958628313e-08,
+      9.716526944849025e-07
+     ]
+    },
+    {
+     "dx": 1.1392826427446752,
+     "T": 0.016601796946167896,
+     "relative_temperature_change": -1.1913921972173285e-05,
+     "relative_H_change": -6.276434875316806e-07,
+     "deposited_dark_comoving_energy": 4.0012281511003626e-10,
+     "visible_comoving_energy_shift": -4.1122579370436195e-10,
+     "ledger_relative_error": [
+      2.740945822525972e-08,
+      9.864607249908859e-07
+     ]
+    },
+    {
+     "dx": 1.1888166706900958,
+     "T": 0.015822325766557357,
+     "relative_temperature_change": -1.2029675238996478e-05,
+     "relative_H_change": -5.704543669662998e-07,
+     "deposited_dark_comoving_energy": 3.8414543027566463e-10,
+     "visible_comoving_energy_shift": -3.937615958201451e-10,
+     "ledger_relative_error": [
+      2.7383883186125648e-08,
+      9.882925164338559e-07
+     ]
+    },
+    {
+     "dx": 1.2383506986355164,
+     "T": 0.015075993316218464,
+     "relative_temperature_change": -1.2133458482091389e-05,
+     "relative_H_change": -4.991270935320991e-07,
+     "deposited_dark_comoving_energy": 3.6868028680578056e-10,
+     "visible_comoving_energy_shift": -3.766972768877812e-10,
+     "ledger_relative_error": [
+      2.7358904116827872e-08,
+      9.87033226155444e-07
+     ]
+    },
+    {
+     "dx": 1.2878847265809372,
+     "T": 0.014361824489621764,
+     "relative_temperature_change": -1.222556042051984e-05,
+     "relative_H_change": -4.1322241109081596e-07,
+     "deposited_dark_comoving_energy": 3.5376277774984674e-10,
+     "visible_comoving_energy_shift": -3.600865598843597e-10,
+     "ledger_relative_error": [
+      2.733463904567429e-08,
+      9.856557339267665e-07
+     ]
+    },
+    {
+     "dx": 1.3374187545263578,
+     "T": 0.013678896302374637,
+     "relative_temperature_change": -1.2305563009808704e-05,
+     "relative_H_change": -3.123719180327745e-07,
+     "deposited_dark_comoving_energy": 3.3941624097422857e-10,
+     "visible_comoving_energy_shift": -3.439707385413513e-10,
+     "ledger_relative_error": [
+      2.73111562073817e-08,
+      9.845469017427628e-07
+     ]
+    },
+    {
+     "dx": 1.3869527824717784,
+     "T": 0.013026326702942435,
+     "relative_temperature_change": -1.2374972747792432e-05,
+     "relative_H_change": -1.9627395158119378e-07,
+     "deposited_dark_comoving_energy": 3.2565447491970613e-10,
+     "visible_comoving_energy_shift": -3.283809257127241e-10,
+     "ledger_relative_error": [
+      2.7288490403595274e-08,
+      9.836326732813594e-07
+     ]
+    },
+    {
+     "dx": 1.436486810417199,
+     "T": 0.012403110441589696,
+     "relative_temperature_change": -1.243448391370336e-05,
+     "relative_H_change": -6.439348337449631e-08,
+     "deposited_dark_comoving_energy": 3.124836933598332e-10,
+     "visible_comoving_energy_shift": -3.133358950763524e-10,
+     "ledger_relative_error": [
+      2.7266671029823553e-08,
+      9.83067760913227e-07
+     ]
+    },
+    {
+     "dx": 1.48602083836262,
+     "T": 0.011808291144667799,
+     "relative_temperature_change": -1.2483515178419455e-05,
+     "relative_H_change": 8.375804352377424e-08,
+     "deposited_dark_comoving_energy": 2.999040925262048e-10,
+     "visible_comoving_energy_shift": -2.988480072005427e-10,
+     "ledger_relative_error": [
+      2.7245712499945936e-08,
+      9.834363963152776e-07
+     ]
+    },
+    {
+     "dx": 1.5355548663080405,
+     "T": 0.011240950120520796,
+     "relative_temperature_change": -1.2524834830336185e-05,
+     "relative_H_change": 2.4863279877352807e-07,
+     "deposited_dark_comoving_energy": 2.879111409699441e-10,
+     "visible_comoving_energy_shift": -2.849242735727953e-10,
+     "ledger_relative_error": [
+      2.72256230926356e-08,
+      9.854155187041013e-07
+     ]
+    },
+    {
+     "dx": 1.5850888942534611,
+     "T": 0.0107,
+     "relative_temperature_change": -1.2558076115808644e-05,
+     "relative_H_change": 4.3109429657244143e-07,
+     "deposited_dark_comoving_energy": 2.7649656979558284e-10,
+     "visible_comoving_energy_shift": -2.7156217550319616e-10,
+     "ledger_relative_error": [
+      2.7206421288601953e-08,
+      9.8241956078242e-07
+     ]
+    }
+   ]
+  },
+  "both-512-32": {
+   "scope": "First control with visible entropy and Hubble response linearly driven by fixed-chart fermion transfer. Scalar background unchanged; no live coupled bath.",
+   "radial": 512,
+   "segments": 32,
+   "pair_orders": [
+    21,
+    52,
+    40
+   ],
+   "elastic_order": 28,
+   "columns": [
+    "number",
+    "endpoint kinetic",
+    "smooth q>32 endpoint kinetic"
+   ],
+   "feedback_tags": [
+    "visible T derivative",
+    "expansion log H correction",
+    "sum"
+   ],
+   "rate_channels": [
+    "pair",
+    "elastic"
+   ],
+   "linear_per_original_dark_count": [
+    [
+     0.0006344818969125782,
+     1.849241757497163e-05,
+     8.989298622873375e-08
+    ],
+    [
+     0.0,
+     1.8062429692445825e-06,
+     9.037877508630331e-09
+    ]
+   ],
+   "derivative_feedback_per_original_dark_count": [
+    [
+     [
+      -3.240495320284141e-08,
+      -1.099414957627109e-09,
+      -8.610920806462282e-12
+     ],
+     [
+      0.0,
+      -7.428873139366956e-11,
+      -5.52713334843593e-13
+     ]
+    ],
+    [
+     [
+      1.2941048752329462e-10,
+      3.870911325152891e-12,
+      2.2033250216625345e-14
+     ],
+     [
+      0.0,
+      3.9095808502987384e-13,
+      2.0658049315000727e-15
+     ]
+    ],
+    [
+     [
+      -3.227554271531812e-08,
+      -1.0955440463019557e-09,
+      -8.588887556245657e-12
+     ],
+     [
+      0.0,
+      -7.389777330863963e-11,
+      -5.50647529912093e-13
+     ]
+    ]
+   ],
+   "derivative_feedback_relative_to_combined_linear": [
+    [
+     -5.107309343343851e-05,
+     -5.7821730969101174e-05,
+     -9.262664647943395e-05
+    ],
+    [
+     2.0396245842948832e-07,
+     2.0995815959871886e-07,
+     2.4359491303039854e-07
+    ],
+    [
+     -5.086913097500904e-05,
+     -5.761177280950244e-05,
+     -9.238305156640354e-05
+    ]
+   ],
+   "max_pressure_work_ledger_relative_error": 1.7825136358944057e-06,
+   "max_anchor_energy_conservation_defect": 6.850367584234477e-15,
+   "largest_elastic_gross_outside_fraction": 5.926866564032153e-14,
+   "relative_derivative_rule_spread": 1.5307079756665086e-10,
+   "rows": [
+    {
+     "dx": 0.04953402794542066,
+     "T": 0.04555409524524264,
+     "relative_temperature_change": -1.5429724052443436e-06,
+     "relative_H_change": -5.8890433932848655e-09,
+     "deposited_dark_comoving_energy": 1.5430553638796057e-10,
+     "visible_comoving_energy_shift": -1.545954275994448e-10,
+     "ledger_relative_error": [
+      2.733653579533543e-08,
+      9.50222954680672e-09
+     ]
+    },
+    {
+     "dx": 0.09906805589084132,
+     "T": 0.043536107471947076,
+     "relative_temperature_change": -2.886165391255502e-06,
+     "relative_H_change": -2.2663981803282605e-08,
+     "deposited_dark_comoving_energy": 2.757684141159981e-10,
+     "visible_comoving_energy_shift": -2.768345092933898e-10,
+     "ledger_relative_error": [
+      2.7378042468337155e-08,
+      7.007113684786313e-08
+     ]
+    },
+    {
+     "dx": 0.14860208383626197,
+     "T": 0.041610602354290156,
+     "relative_temperature_change": -4.054153706936784e-06,
+     "relative_H_change": -4.9034722359334404e-08,
+     "deposited_dark_comoving_energy": 3.700514354810116e-10,
+     "visible_comoving_energy_shift": -3.7225553647094305e-10,
+     "ledger_relative_error": [
+      2.7417916449092366e-08,
+      6.344866838706357e-07
+     ]
+    },
+    {
+     "dx": 0.19813611178168264,
+     "T": 0.03977286043958063,
+     "relative_temperature_change": -5.0700247524999245e-06,
+     "relative_H_change": -8.374548844811366e-08,
+     "deposited_dark_comoving_energy": 4.419032882707412e-10,
+     "visible_comoving_energy_shift": -4.455003551528136e-10,
+     "ledger_relative_error": [
+      2.7455601325810607e-08,
+      8.046270037039096e-07
+     ]
+    },
+    {
+     "dx": 0.2476701397271033,
+     "T": 0.03801805699736924,
+     "relative_temperature_change": -5.952884383272324e-06,
+     "relative_H_change": -1.2547950289754703e-07,
+     "deposited_dark_comoving_energy": 4.953010821748941e-10,
+     "visible_comoving_energy_shift": -5.00451032839127e-10,
+     "ledger_relative_error": [
+      2.7491879146181423e-08,
+      7.421387595253695e-07
+     ]
+    },
+    {
+     "dx": 0.29720416767252394,
+     "T": 0.03634197166194631,
+     "relative_temperature_change": -6.720370498355437e-06,
+     "relative_H_change": -1.730193726175658e-07,
+     "deposited_dark_comoving_energy": 5.33574858865691e-10,
+     "visible_comoving_energy_shift": -5.403597705149979e-10,
+     "ledger_relative_error": [
+      2.75245568234375e-08,
+      6.717400803734714e-07
+     ]
+    },
+    {
+     "dx": 0.3467381956179446,
+     "T": 0.034740301163917485,
+     "relative_temperature_change": -7.388269412060329e-06,
+     "relative_H_change": -2.2505914036965435e-07,
+     "deposited_dark_comoving_energy": 5.595118962275031e-10,
+     "visible_comoving_energy_shift": -5.67943944385425e-10,
+     "ledger_relative_error": [
+      2.7553281448959407e-08,
+      6.418782672900238e-07
+     ]
+    },
+    {
+     "dx": 0.3962722235633653,
+     "T": 0.03320890076228579,
+     "relative_temperature_change": -7.970853609776649e-06,
+     "relative_H_change": -2.802434411808638e-07,
+     "deposited_dark_comoving_energy": 5.754404513292708e-10,
+     "visible_comoving_energy_shift": -5.854708583254472e-10,
+     "ledger_relative_error": [
+      2.7577692734227215e-08,
+      8.533709728402486e-07
+     ]
+    },
+    {
+     "dx": 0.44580625150878594,
+     "T": 0.03174405756180615,
+     "relative_temperature_change": -8.47964076079327e-06,
+     "relative_H_change": -3.372997550240999e-07,
+     "deposited_dark_comoving_energy": 5.833037330002199e-10,
+     "visible_comoving_energy_shift": -5.948355487344416e-10,
+     "ledger_relative_error": [
+      2.7596874537871422e-08,
+      1.6246004204772966e-06
+     ]
+    },
+    {
+     "dx": 0.4953402794542066,
+     "T": 0.03034209862192464,
+     "relative_temperature_change": -8.926572341718577e-06,
+     "relative_H_change": -3.9486269863746225e-07,
+     "deposited_dark_comoving_energy": 5.847209199977329e-10,
+     "visible_comoving_energy_shift": -5.976144153534546e-10,
+     "ledger_relative_error": [
+      2.7610601497404355e-08,
+      1.7825136358944057e-06
+     ]
+    },
+    {
+     "dx": 0.5448743073996273,
+     "T": 0.028999719420761603,
+     "relative_temperature_change": -9.319616724579702e-06,
+     "relative_H_change": -4.516480877474169e-07,
+     "deposited_dark_comoving_energy": 5.810378186096352e-10,
+     "visible_comoving_energy_shift": -5.951211382922482e-10,
+     "ledger_relative_error": [
+      2.7618533005006104e-08,
+      1.3452832118237671e-06
+     ]
+    },
+    {
+     "dx": 0.5944083353450479,
+     "T": 0.027713719916668475,
+     "relative_temperature_change": -9.668920814802084e-06,
+     "relative_H_change": -5.063092689440906e-07,
+     "deposited_dark_comoving_energy": 5.73369897503963e-10,
+     "visible_comoving_energy_shift": -5.884440224448627e-10,
+     "ledger_relative_error": [
+      2.762076827071099e-08,
+      4.5589290705272854e-07
+     ]
+    },
+    {
+     "dx": 0.6439423632904686,
+     "T": 0.02648115857478836,
+     "relative_temperature_change": -9.979932092320032e-06,
+     "relative_H_change": -5.57534846896983e-07,
+     "deposited_dark_comoving_energy": 5.62638119840545e-10,
+     "visible_comoving_energy_shift": -5.78484332781379e-10,
+     "ledger_relative_error": [
+      2.7617533407008218e-08,
+      5.016676942302904e-07
+     ]
+    },
+    {
+     "dx": 0.6934763912358892,
+     "T": 0.025299339070131936,
+     "relative_temperature_change": -1.0259665636806588e-05,
+     "relative_H_change": -6.040558293785717e-07,
+     "deposited_dark_comoving_energy": 5.495998001509994e-10,
+     "visible_comoving_energy_shift": -5.659864234996858e-10,
+     "ledger_relative_error": [
+      2.760920748098445e-08,
+      1.3427581867667114e-06
+     ]
+    },
+    {
+     "dx": 0.74301041918131,
+     "T": 0.024165730366767644,
+     "relative_temperature_change": -1.0513273943819624e-05,
+     "relative_H_change": -6.445962769172834e-07,
+     "deposited_dark_comoving_energy": 5.348745065125976e-10,
+     "visible_comoving_energy_shift": -5.515614947036975e-10,
+     "ledger_relative_error": [
+      2.7596368280500978e-08,
+      1.7369559450250843e-06
+     ]
+    },
+    {
+     "dx": 0.7925444471267306,
+     "T": 0.02307808394181141,
+     "relative_temperature_change": -1.0742924561899383e-05,
+     "relative_H_change": -6.779836573927973e-07,
+     "deposited_dark_comoving_energy": 5.189662113198574e-10,
+     "visible_comoving_energy_shift": -5.357119653921366e-10,
+     "ledger_relative_error": [
+      2.7579635419783023e-08,
+      1.6616142319163528e-06
+     ]
+    },
+    {
+     "dx": 0.8420784750721512,
+     "T": 0.022034408989903418,
+     "relative_temperature_change": -1.0953730186768819e-05,
+     "relative_H_change": -7.031615107377098e-07,
+     "deposited_dark_comoving_energy": 5.022823565232218e-10,
+     "visible_comoving_energy_shift": -5.188497167587784e-10,
+     "ledger_relative_error": [
+      2.755966718856409e-08,
+      8.577370449624352e-07
+     ]
+    },
+    {
+     "dx": 0.8916125030175719,
+     "T": 0.021032766877974136,
+     "relative_temperature_change": -1.114872467658407e-05,
+     "relative_H_change": -7.190103468380201e-07,
+     "deposited_dark_comoving_energy": 4.851497567374533e-10,
+     "visible_comoving_energy_shift": -5.013069141194154e-10,
+     "ledger_relative_error": [
+      2.7537228606025115e-08,
+      3.415741982144582e-08
+     ]
+    },
+    {
+     "dx": 0.9411465309629925,
+     "T": 0.020071442345467767,
+     "relative_temperature_change": -1.132735416635979e-05,
+     "relative_H_change": -7.245199780767058e-07,
+     "deposited_dark_comoving_energy": 4.678282431611802e-10,
+     "visible_comoving_energy_shift": -4.833533225132007e-10,
+     "ledger_relative_error": [
+      2.7513021212474297e-08,
+      5.241983153947108e-07
+     ]
+    },
+    {
+     "dx": 0.9906805589084132,
+     "T": 0.019149026990926497,
+     "relative_temperature_change": -1.149307994207606e-05,
+     "relative_H_change": -7.189257809729261e-07,
+     "deposited_dark_comoving_energy": 4.505226634046463e-10,
+     "visible_comoving_energy_shift": -4.652101548322943e-10,
+     "ledger_relative_error": [
+      2.74876305372848e-08,
+      8.050382909911937e-07
+     ]
+    },
+    {
+     "dx": 1.040214586853834,
+     "T": 0.018264061528541813,
+     "relative_temperature_change": -1.1646096355360055e-05,
+     "relative_H_change": -7.013336657501085e-07,
+     "deposited_dark_comoving_energy": 4.333927703922338e-10,
+     "visible_comoving_energy_shift": -4.4705119482519965e-10,
+     "ledger_relative_error": [
+      2.746163470581489e-08,
+      9.237336741368345e-07
+     ]
+    },
+    {
+     "dx": 1.0897486147992546,
+     "T": 0.017415340317428963,
+     "relative_temperature_change": -1.1785916408245588e-05,
+     "relative_H_change": -6.710844227547781e-07,
+     "deposited_dark_comoving_energy": 4.165615618432343e-10,
+     "visible_comoving_energy_shift": -4.2901831259215217e-10,
+     "ledger_relative_error": [
+      2.7435468484707223e-08,
+      9.71652695639976e-07
+     ]
+    },
+    {
+     "dx": 1.1392826427446752,
+     "T": 0.016601796946167896,
+     "relative_temperature_change": -1.1913921968966944e-05,
+     "relative_H_change": -6.276636924965872e-07,
+     "deposited_dark_comoving_energy": 4.001224575746527e-10,
+     "visible_comoving_energy_shift": -4.112257935936905e-10,
+     "ledger_relative_error": [
+      2.7409463623415233e-08,
+      9.864607261962015e-07
+     ]
+    },
+    {
+     "dx": 1.1888166706900958,
+     "T": 0.015822325766557357,
+     "relative_temperature_change": -1.2029675237831904e-05,
+     "relative_H_change": -5.704767811184483e-07,
+     "deposited_dark_comoving_energy": 3.8414505240154276e-10,
+     "visible_comoving_energy_shift": -3.9376159578202567e-10,
+     "ledger_relative_error": [
+      2.7383888571173066e-08,
+      9.882925174513601e-07
+     ]
+    },
+    {
+     "dx": 1.2383506986355164,
+     "T": 0.015075993316218464,
+     "relative_temperature_change": -1.213345848333651e-05,
+     "relative_H_change": -4.991518605801077e-07,
+     "deposited_dark_comoving_energy": 3.6867988903558044e-10,
+     "visible_comoving_energy_shift": -3.7669727692643743e-10,
+     "ledger_relative_error": [
+      2.735890915498329e-08,
+      9.870332272008296e-07
+     ]
+    },
+    {
+     "dx": 1.2878847265809372,
+     "T": 0.014361824489621764,
+     "relative_temperature_change": -1.2225560424600084e-05,
+     "relative_H_change": -4.132496750822459e-07,
+     "deposited_dark_comoving_energy": 3.5376236063335663e-10,
+     "visible_comoving_energy_shift": -3.600865600045375e-10,
+     "ledger_relative_error": [
+      2.7334643850991537e-08,
+      9.856557348796095e-07
+     ]
+    },
+    {
+     "dx": 1.3374187545263578,
+     "T": 0.013678896302374637,
+     "relative_temperature_change": -1.2305563017112073e-05,
+     "relative_H_change": -3.1240182220156807e-07,
+     "deposited_dark_comoving_energy": 3.3941580516458524e-10,
+     "visible_comoving_energy_shift": -3.4397073874549844e-10,
+     "ledger_relative_error": [
+      2.731116089304644e-08,
+      9.845469027084555e-07
+     ]
+    },
+    {
+     "dx": 1.3869527824717784,
+     "T": 0.013026326702942435,
+     "relative_temperature_change": -1.2374972758589829e-05,
+     "relative_H_change": -1.9630663691790826e-07,
+     "deposited_dark_comoving_energy": 3.2565402117265836e-10,
+     "visible_comoving_energy_shift": -3.283809259992426e-10,
+     "ledger_relative_error": [
+      2.7288494636285255e-08,
+      9.836326741461089e-07
+     ]
+    },
+    {
+     "dx": 1.436486810417199,
+     "T": 0.012403110441589696,
+     "relative_temperature_change": -1.243448392798393e-05,
+     "relative_H_change": -6.442908708680133e-08,
+     "deposited_dark_comoving_energy": 3.1248322253000983e-10,
+     "visible_comoving_energy_shift": -3.133358954362077e-10,
+     "ledger_relative_error": [
+      2.7266675145375753e-08,
+      9.83067761794304e-07
+     ]
+    },
+    {
+     "dx": 1.48602083836262,
+     "T": 0.011808291144667799,
+     "relative_temperature_change": -1.2483515195758678e-05,
+     "relative_H_change": 8.371938961546295e-08,
+     "deposited_dark_comoving_energy": 2.999036055633242e-10,
+     "visible_comoving_energy_shift": -2.9884800761563357e-10,
+     "ledger_relative_error": [
+      2.724571616551397e-08,
+      9.834363972283274e-07
+     ]
+    },
+    {
+     "dx": 1.5355548663080405,
+     "T": 0.011240950120520796,
+     "relative_temperature_change": -1.252483484997596e-05,
+     "relative_H_change": 2.485909699501379e-07,
+     "deposited_dark_comoving_energy": 2.8791063892007275e-10,
+     "visible_comoving_energy_shift": -2.849242740195755e-10,
+     "ledger_relative_error": [
+      2.722562642103925e-08,
+      9.854155194485757e-07
+     ]
+    },
+    {
+     "dx": 1.5850888942534611,
+     "T": 0.0107,
+     "relative_temperature_change": -1.2558076136892822e-05,
+     "relative_H_change": 4.310491769926242e-07,
+     "deposited_dark_comoving_energy": 2.7649605380349486e-10,
+     "visible_comoving_energy_shift": -2.7156217595913103e-10,
+     "ledger_relative_error": [
+      2.7206424281078e-08,
+      9.824195613831895e-07
+     ]
+    }
+   ]
+  },
+  "both-256-32-analytic": {
+   "scope": "First control with visible entropy and Hubble response linearly driven by fixed-chart fermion transfer. Scalar background unchanged; no live coupled bath.",
+   "radial": 256,
+   "segments": 32,
+   "pair_orders": [
+    17,
+    44,
+    32
+   ],
+   "elastic_order": 22,
+   "columns": [
+    "number",
+    "endpoint kinetic",
+    "smooth q>32 endpoint kinetic"
+   ],
+   "feedback_tags": [
+    "visible T derivative",
+    "expansion log H correction",
+    "sum"
+   ],
+   "rate_channels": [
+    "pair",
+    "elastic"
+   ],
+   "linear_per_original_dark_count": [
+    [
+     0.0006344818969126093,
+     1.849241757497318e-05,
+     8.989298622894963e-08
+    ],
+    [
+     0.0,
+     1.8062428921797314e-06,
+     9.037876379453368e-09
+    ]
+   ],
+   "derivative_feedback_per_original_dark_count": [
+    [
+     [
+      -3.240495049776674e-08,
+      -1.0994148290634446e-09,
+      -8.610918308449064e-12
+     ],
+     [
+      0.0,
+      -7.428872222057378e-11,
+      -5.527130867430618e-13
+     ]
+    ],
+    [
+     [
+      1.2940878960251685e-10,
+      3.870861027112407e-12,
+      2.203295230736736e-14
+     ],
+     [
+      0.0,
+      3.9095232885804686e-13,
+      2.0657733016750746e-15
+     ]
+    ],
+    [
+     [
+      -3.227554170816422e-08,
+      -1.0955439680363314e-09,
+      -8.588885356141707e-12
+     ],
+     [
+      0.0,
+      -7.389776989171579e-11,
+      -5.506473134413867e-13
+     ]
+    ]
+   ],
+   "derivative_feedback_relative_to_combined_linear": [
+    [
+     -5.107308916999731e-05,
+     -5.782172440310993e-05,
+     -9.262661977854608e-05
+    ],
+    [
+     2.039597823550528e-07,
+     2.099553989223514e-07,
+     2.43591584806373e-07
+    ],
+    [
+     -5.086912938764225e-05,
+     -5.761176900418754e-05,
+     -9.238302819373981e-05
+    ]
+   ],
+   "max_pressure_work_ledger_relative_error": 1.7825136346655523e-06,
+   "max_anchor_energy_conservation_defect": 4.801000902974041e-15,
+   "largest_elastic_gross_outside_fraction": 5.651446798804466e-14,
+   "relative_derivative_rule_spread": 0.0,
+   "rows": [
+    {
+     "dx": 0.04953402794542066,
+     "T": 0.04555409524524264,
+     "relative_temperature_change": -1.5429724054730663e-06,
+     "relative_H_change": -5.889017240209606e-09,
+     "deposited_dark_comoving_energy": 1.5430553769827572e-10,
+     "visible_comoving_energy_shift": -1.5459542762236128e-10,
+     "ledger_relative_error": [
+      2.733653187067217e-08,
+      9.502231342346003e-09
+     ]
+    },
+    {
+     "dx": 0.09906805589084132,
+     "T": 0.043536107471947076,
+     "relative_temperature_change": -2.886165391356216e-06,
+     "relative_H_change": -2.2663876169789197e-08,
+     "deposited_dark_comoving_energy": 2.7576841909457153e-10,
+     "visible_comoving_energy_shift": -2.7683450930305e-10,
+     "ledger_relative_error": [
+      2.7378037481891444e-08,
+      7.007113631107424e-08
+     ]
+    },
+    {
+     "dx": 0.14860208383626197,
+     "T": 0.041610602354290156,
+     "relative_temperature_change": -4.054153707180164e-06,
+     "relative_H_change": -4.903448057714438e-08,
+     "deposited_dark_comoving_energy": 3.7005144637142017e-10,
+     "visible_comoving_energy_shift": -3.722555364932904e-10,
+     "ledger_relative_error": [
+      2.7417911930032077e-08,
+      6.344866833158104e-07
+     ]
+    },
+    {
+     "dx": 0.19813611178168264,
+     "T": 0.03977286043958063,
+     "relative_temperature_change": -5.070024752755887e-06,
+     "relative_H_change": -8.374505183392207e-08,
+     "deposited_dark_comoving_energy": 4.4190330704684517e-10,
+     "visible_comoving_energy_shift": -4.4550035517530495e-10,
+     "ledger_relative_error": [
+      2.7455596914149745e-08,
+      8.046270026122049e-07
+     ]
+    },
+    {
+     "dx": 0.2476701397271033,
+     "T": 0.03801805699736924,
+     "relative_temperature_change": -5.952884383583012e-06,
+     "relative_H_change": -1.254788102105654e-07,
+     "deposited_dark_comoving_energy": 4.953011106303876e-10,
+     "visible_comoving_energy_shift": -5.00451032865246e-10,
+     "ledger_relative_error": [
+      2.7491874235726528e-08,
+      7.421387585768993e-07
+     ]
+    },
+    {
+     "dx": 0.29720416767252394,
+     "T": 0.03634197166194631,
+     "relative_temperature_change": -6.720370498800324e-06,
+     "relative_H_change": -1.7301835982783794e-07,
+     "deposited_dark_comoving_energy": 5.335748986177601e-10,
+     "visible_comoving_energy_shift": -5.403597705507697e-10,
+     "ledger_relative_error": [
+      2.7524551750900527e-08,
+      6.71740079511813e-07
+     ]
+    },
+    {
+     "dx": 0.3467381956179446,
+     "T": 0.034740301163917485,
+     "relative_temperature_change": -7.388269412705061e-06,
+     "relative_H_change": -2.2505774072007056e-07,
+     "deposited_dark_comoving_energy": 5.595119487162263e-10,
+     "visible_comoving_energy_shift": -5.679439444349863e-10,
+     "ledger_relative_error": [
+      2.7553275859444306e-08,
+      6.418782663306509e-07
+     ]
+    },
+    {
+     "dx": 0.3962722235633653,
+     "T": 0.03320890076228579,
+     "relative_temperature_change": -7.970853610706591e-06,
+     "relative_H_change": -2.8024158483871175e-07,
+     "deposited_dark_comoving_energy": 5.754405178393358e-10,
+     "visible_comoving_energy_shift": -5.854708583937527e-10,
+     "ledger_relative_error": [
+      2.7577686910325773e-08,
+      8.533709714707758e-07
+     ]
+    },
+    {
+     "dx": 0.44580625150878594,
+     "T": 0.03174405756180615,
+     "relative_temperature_change": -8.47964076209383e-06,
+     "relative_H_change": -3.3729736854793414e-07,
+     "deposited_dark_comoving_energy": 5.833038146817976e-10,
+     "visible_comoving_energy_shift": -5.948355488256742e-10,
+     "ledger_relative_error": [
+      2.7596868716877937e-08,
+      1.6246004194429265e-06
+     ]
+    },
+    {
+     "dx": 0.4953402794542066,
+     "T": 0.03034209862192464,
+     "relative_temperature_change": -8.926572343556208e-06,
+     "relative_H_change": -3.948597043950557e-07,
+     "deposited_dark_comoving_energy": 5.847210178920866e-10,
+     "visible_comoving_energy_shift": -5.976144154764799e-10,
+     "ledger_relative_error": [
+      2.7610595502445434e-08,
+      1.7825136346655523e-06
+     ]
+    },
+    {
+     "dx": 0.5448743073996273,
+     "T": 0.028999719420761603,
+     "relative_temperature_change": -9.319616727025077e-06,
+     "relative_H_change": -4.5164440360946733e-07,
+     "deposited_dark_comoving_energy": 5.810379336448153e-10,
+     "visible_comoving_energy_shift": -5.951211384484021e-10,
+     "ledger_relative_error": [
+      2.761852744086393e-08,
+      1.3452832107687499e-06
+     ]
+    },
+    {
+     "dx": 0.5944083353450479,
+     "T": 0.027713719916668475,
+     "relative_temperature_change": -9.66892081807597e-06,
+     "relative_H_change": -5.063048076532549e-07,
+     "deposited_dark_comoving_energy": 5.733700305272749e-10,
+     "visible_comoving_energy_shift": -5.884440226441092e-10,
+     "ledger_relative_error": [
+      2.7620762345634673e-08,
+      4.5589290569387186e-07
+     ]
+    },
+    {
+     "dx": 0.6439423632904686,
+     "T": 0.02648115857478836,
+     "relative_temperature_change": -9.979932096562718e-06,
+     "relative_H_change": -5.575295165451128e-07,
+     "deposited_dark_comoving_energy": 5.626382715853261e-10,
+     "visible_comoving_energy_shift": -5.784843330273053e-10,
+     "ledger_relative_error": [
+      2.761752735328375e-08,
+      5.01667695995157e-07
+     ]
+    },
+    {
+     "dx": 0.6934763912358892,
+     "T": 0.025299339070131936,
+     "relative_temperature_change": -1.0259665641882384e-05,
+     "relative_H_change": -6.040495334489869e-07,
+     "deposited_dark_comoving_energy": 5.495999712248716e-10,
+     "visible_comoving_energy_shift": -5.65986423779698e-10,
+     "ledger_relative_error": [
+      2.7609201520794717e-08,
+      1.342758188391169e-06
+     ]
+    },
+    {
+     "dx": 0.74301041918131,
+     "T": 0.024165730366767644,
+     "relative_temperature_change": -1.0513273949886251e-05,
+     "relative_H_change": -6.445889131225372e-07,
+     "deposited_dark_comoving_energy": 5.348746974611333e-10,
+     "visible_comoving_energy_shift": -5.515614950219731e-10,
+     "ledger_relative_error": [
+      2.759636227703129e-08,
+      1.7369559467287193e-06
+     ]
+    },
+    {
+     "dx": 0.7925444471267306,
+     "T": 0.02307808394181141,
+     "relative_temperature_change": -1.0742924568718128e-05,
+     "relative_H_change": -6.779751184220206e-07,
+     "deposited_dark_comoving_energy": 5.189664225668923e-10,
+     "visible_comoving_energy_shift": -5.357119657321635e-10,
+     "ledger_relative_error": [
+      2.7579629477214415e-08,
+      1.6616142334498524e-06
+     ]
+    },
+    {
+     "dx": 0.8420784750721512,
+     "T": 0.022034408989903418,
+     "relative_temperature_change": -1.095373019420576e-05,
+     "relative_H_change": -7.031516837201817e-07,
+     "deposited_dark_comoving_energy": 5.022825884122524e-10,
+     "visible_comoving_energy_shift": -5.188497171110469e-10,
+     "ledger_relative_error": [
+      2.7559661410393668e-08,
+      8.577370462593615e-07
+     ]
+    },
+    {
+     "dx": 0.8916125030175719,
+     "T": 0.021032766877974136,
+     "relative_temperature_change": -1.1148724684323777e-05,
+     "relative_H_change": -7.189991136674271e-07,
+     "deposited_dark_comoving_energy": 4.851500095103588e-10,
+     "visible_comoving_energy_shift": -5.013069144674343e-10,
+     "ledger_relative_error": [
+      2.7537222752605034e-08,
+      3.415741854443901e-08
+     ]
+    },
+    {
+     "dx": 0.9411465309629925,
+     "T": 0.020071442345467767,
+     "relative_temperature_change": -1.1327354173967611e-05,
+     "relative_H_change": -7.245072154675402e-07,
+     "deposited_dark_comoving_energy": 4.678285169641548e-10,
+     "visible_comoving_energy_shift": -4.833533228378365e-10,
+     "ledger_relative_error": [
+      2.751301561974961e-08,
+      5.241983143341682e-07
+     ]
+    },
+    {
+     "dx": 0.9906805589084132,
+     "T": 0.019149026990926497,
+     "relative_temperature_change": -1.1493079949236186e-05,
+     "relative_H_change": -7.189113604440755e-07,
+     "deposited_dark_comoving_energy": 4.5052295830261904e-10,
+     "visible_comoving_energy_shift": -4.6521015512211766e-10,
+     "ledger_relative_error": [
+      2.7487624630743356e-08,
+      8.050382898128562e-07
+     ]
+    },
+    {
+     "dx": 1.040214586853834,
+     "T": 0.018264061528541813,
+     "relative_temperature_change": -1.1646096361609203e-05,
+     "relative_H_change": -7.013174546649533e-07,
+     "deposited_dark_comoving_energy": 4.333930863418733e-10,
+     "visible_comoving_energy_shift": -4.470511950650816e-10,
+     "ledger_relative_error": [
+      2.746162882248434e-08,
+      9.237336729440401e-07
+     ]
+    },
+    {
+     "dx": 1.0897486147992546,
+     "T": 0.017415340317428963,
+     "relative_temperature_change": -1.1785916413136226e-05,
+     "relative_H_change": -6.710662846794423e-07,
+     "deposited_dark_comoving_energy": 4.1656189870242043e-10,
+     "visible_comoving_energy_shift": -4.290183127701759e-10,
+     "ledger_relative_error": [
+      2.7435462958628313e-08,
+      9.716526944849025e-07
+     ]
+    },
+    {
+     "dx": 1.1392826427446752,
+     "T": 0.016601796946167896,
+     "relative_temperature_change": -1.1913921972173285e-05,
+     "relative_H_change": -6.276434875316806e-07,
+     "deposited_dark_comoving_energy": 4.0012281511003626e-10,
+     "visible_comoving_energy_shift": -4.1122579370436195e-10,
+     "ledger_relative_error": [
+      2.740945822525972e-08,
+      9.864607249908859e-07
+     ]
+    },
+    {
+     "dx": 1.1888166706900958,
+     "T": 0.015822325766557357,
+     "relative_temperature_change": -1.2029675238996478e-05,
+     "relative_H_change": -5.704543669662998e-07,
+     "deposited_dark_comoving_energy": 3.8414543027566463e-10,
+     "visible_comoving_energy_shift": -3.937615958201451e-10,
+     "ledger_relative_error": [
+      2.7383883186125648e-08,
+      9.882925164338559e-07
+     ]
+    },
+    {
+     "dx": 1.2383506986355164,
+     "T": 0.015075993316218464,
+     "relative_temperature_change": -1.2133458482091389e-05,
+     "relative_H_change": -4.991270935320991e-07,
+     "deposited_dark_comoving_energy": 3.6868028680578056e-10,
+     "visible_comoving_energy_shift": -3.766972768877812e-10,
+     "ledger_relative_error": [
+      2.7358904116827872e-08,
+      9.87033226155444e-07
+     ]
+    },
+    {
+     "dx": 1.2878847265809372,
+     "T": 0.014361824489621764,
+     "relative_temperature_change": -1.222556042051984e-05,
+     "relative_H_change": -4.1322241109081596e-07,
+     "deposited_dark_comoving_energy": 3.5376277774984674e-10,
+     "visible_comoving_energy_shift": -3.600865598843597e-10,
+     "ledger_relative_error": [
+      2.733463904567429e-08,
+      9.856557339267665e-07
+     ]
+    },
+    {
+     "dx": 1.3374187545263578,
+     "T": 0.013678896302374637,
+     "relative_temperature_change": -1.2305563009808704e-05,
+     "relative_H_change": -3.123719180327745e-07,
+     "deposited_dark_comoving_energy": 3.3941624097422857e-10,
+     "visible_comoving_energy_shift": -3.439707385413513e-10,
+     "ledger_relative_error": [
+      2.73111562073817e-08,
+      9.845469017427628e-07
+     ]
+    },
+    {
+     "dx": 1.3869527824717784,
+     "T": 0.013026326702942435,
+     "relative_temperature_change": -1.2374972747792432e-05,
+     "relative_H_change": -1.9627395158119378e-07,
+     "deposited_dark_comoving_energy": 3.2565447491970613e-10,
+     "visible_comoving_energy_shift": -3.283809257127241e-10,
+     "ledger_relative_error": [
+      2.7288490403595274e-08,
+      9.836326732813594e-07
+     ]
+    },
+    {
+     "dx": 1.436486810417199,
+     "T": 0.012403110441589696,
+     "relative_temperature_change": -1.243448391370336e-05,
+     "relative_H_change": -6.439348337449631e-08,
+     "deposited_dark_comoving_energy": 3.124836933598332e-10,
+     "visible_comoving_energy_shift": -3.133358950763524e-10,
+     "ledger_relative_error": [
+      2.7266671029823553e-08,
+      9.83067760913227e-07
+     ]
+    },
+    {
+     "dx": 1.48602083836262,
+     "T": 0.011808291144667799,
+     "relative_temperature_change": -1.2483515178419455e-05,
+     "relative_H_change": 8.375804352377424e-08,
+     "deposited_dark_comoving_energy": 2.999040925262048e-10,
+     "visible_comoving_energy_shift": -2.988480072005427e-10,
+     "ledger_relative_error": [
+      2.7245712499945936e-08,
+      9.834363963152776e-07
+     ]
+    },
+    {
+     "dx": 1.5355548663080405,
+     "T": 0.011240950120520796,
+     "relative_temperature_change": -1.2524834830336185e-05,
+     "relative_H_change": 2.4863279877352807e-07,
+     "deposited_dark_comoving_energy": 2.879111409699441e-10,
+     "visible_comoving_energy_shift": -2.849242735727953e-10,
+     "ledger_relative_error": [
+      2.72256230926356e-08,
+      9.854155187041013e-07
+     ]
+    },
+    {
+     "dx": 1.5850888942534611,
+     "T": 0.0107,
+     "relative_temperature_change": -1.2558076115808644e-05,
+     "relative_H_change": 4.3109429657244143e-07,
+     "deposited_dark_comoving_energy": 2.7649656979558284e-10,
+     "visible_comoving_energy_shift": -2.7156217550319616e-10,
+     "ledger_relative_error": [
+      2.7206421288601953e-08,
+      9.8241956078242e-07
+     ]
+    }
+   ],
+   "analytic_fixed_event_derivative": true
+  }
+ }
+}
