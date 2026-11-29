@@ -1,0 +1,260 @@
+{
+  "scope": "Regenerate both geometry and receiving points on G180 and G360; neither is a continuum limit.",
+  "g240_exact_receipt_sha256": "086632d423b42cb5f9f70b6466de938e02d199c0258db34a0cce8d85285b063b",
+  "dual_mass_cases": [
+    {
+      "scalar_over_M": 0.001,
+      "receivers": [
+        {
+          "receivers": 180,
+          "events": 25996,
+          "largest_time_difference_in_count": 3.0415121297089343e-06,
+          "cases": [
+            {
+              "steps": 8000,
+              "raw_sha256": "4af57b93a0b58fc4b3e65acdda0a9e043422489d7358b31443f9b06df1485ea6",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00950435395550128,
+                  "cold_N_q003": 0.00937593291614705,
+                  "total_N_rate": 0.0037394115975074842,
+                  "direct_cold_rate_q003": -0.008461988816086556,
+                  "ledger_relative_over_gross": 1.2561373417017498e-19,
+                  "limiter_fraction": 0.0
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.00955002880154685,
+                  "cold_N_q003": 0.009304439922435796,
+                  "total_N_rate": 0.005186978745844181,
+                  "direct_cold_rate_q003": -0.006095962499983978,
+                  "ledger_relative_over_gross": 5.961211582753398e-20,
+                  "limiter_fraction": 0.0
+                }
+              ],
+              "late_N_relative_to_G240": -0.05441326057764373,
+              "late_cold_relative_to_G240": -0.05576588065390253,
+              "relative_cold_change": -0.007625160541425258
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "2dd7f27633d84bc3f4dc810a3f045c8f2456f145e23911b9f9946750dc69b105",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.009504357297433326,
+                  "cold_N_q003": 0.009375936217684067,
+                  "total_N_rate": 0.003739223640262172,
+                  "direct_cold_rate_q003": -0.00846216901182562,
+                  "ledger_relative_over_gross": 6.20443077446797e-19,
+                  "limiter_fraction": 0.0
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.009550057067531781,
+                  "cold_N_q003": 0.00930446822200268,
+                  "total_N_rate": 0.005192093654612037,
+                  "direct_cold_rate_q003": -0.006090837016082776,
+                  "ledger_relative_over_gross": 9.67463738361678e-19,
+                  "limiter_fraction": 0.0
+                }
+              ],
+              "late_N_relative_to_G240": -0.05441301880823557,
+              "late_cold_relative_to_G240": -0.055765630041319625,
+              "relative_cold_change": -0.007622491666121833
+            }
+          ]
+        },
+        {
+          "receivers": 360,
+          "events": 101220,
+          "largest_time_difference_in_count": 2.517084269459957e-06,
+          "cases": [
+            {
+              "steps": 8000,
+              "raw_sha256": "2779a9fce37f9197fb4e5094fdc5bce151379395873261e817211c377119cac4",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.010447069668802532,
+                  "cold_N_q003": 0.010318627393604717,
+                  "total_N_rate": 0.0037640827710608525,
+                  "direct_cold_rate_q003": -0.008440826716263247,
+                  "ledger_relative_over_gross": 1.4457133293698565e-19,
+                  "limiter_fraction": 0.0
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.010493217587824637,
+                  "cold_N_q003": 0.010247565973543146,
+                  "total_N_rate": 0.005254168111083632,
+                  "direct_cold_rate_q003": -0.006033392578812842,
+                  "ledger_relative_over_gross": 5.921171783105365e-20,
+                  "limiter_fraction": 0.0
+                }
+              ],
+              "late_N_relative_to_G240": 0.03897565244130785,
+              "late_cold_relative_to_G240": 0.0399445332692796,
+              "relative_cold_change": -0.00688671248131445
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "cbac5b8982519a00546113501519d6423d2dbe60e5c0576380696dd5178585a0",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.010447069437562942,
+                  "cold_N_q003": 0.010318627127845379,
+                  "total_N_rate": 0.003763597275805209,
+                  "direct_cold_rate_q003": -0.008441302383860969,
+                  "ledger_relative_over_gross": 6.336160484901834e-19,
+                  "limiter_fraction": 0.0
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.010493243327391752,
+                  "cold_N_q003": 0.010247591767530258,
+                  "total_N_rate": 0.005259724264669739,
+                  "direct_cold_rate_q003": -0.006027824324928462,
+                  "ledger_relative_over_gross": 9.766931108320551e-19,
+                  "limiter_fraction": 0.0
+                }
+              ],
+              "late_N_relative_to_G240": 0.038975391528567105,
+              "late_cold_relative_to_G240": 0.03994426391033645,
+              "relative_cold_change": -0.006884187153485488
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scalar_over_M": 0.05,
+      "receivers": [
+        {
+          "receivers": 180,
+          "events": 12044,
+          "largest_time_difference_in_count": 4.550576138129259e-09,
+          "cases": [
+            {
+              "steps": 8000,
+              "raw_sha256": "948eb92dd267d51972d70235273128006f1d0748100c71a88b0321070757038b",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013290669400059518,
+                  "cold_N_q003": 2.5763003734121508e-08,
+                  "total_N_rate": 0.012887237372178386,
+                  "direct_cold_rate_q003": 1.6661348080780756e-06,
+                  "ledger_relative_over_gross": 3.4307488728561666e-12,
+                  "limiter_fraction": 0.0
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.00025793003243940795,
+                  "cold_N_q003": 3.506504967726512e-08,
+                  "total_N_rate": 0.012130384435356724,
+                  "direct_cold_rate_q003": 3.471590801541563e-07,
+                  "ledger_relative_over_gross": 2.9141022014797134e-12,
+                  "limiter_fraction": 0.0
+                }
+              ],
+              "late_N_relative_to_G240": -0.00039943307809708894,
+              "late_cold_relative_to_G240": 0.0010982948507056722,
+              "relative_cold_change": 0.3610621664749296
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "c2fa66120618dc923cb0eb116b97864634aa52b9f33b48e501d1f3aa9132a9d7",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013290669401190707,
+                  "cold_N_q003": 2.5763003851358018e-08,
+                  "total_N_rate": 0.0128872373718737,
+                  "direct_cold_rate_q003": 1.6661347990586589e-06,
+                  "ledger_relative_over_gross": 4.5016108871124234e-12,
+                  "limiter_fraction": 0.0
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.0002579300324581426,
+                  "cold_N_q003": 3.506504980047182e-08,
+                  "total_N_rate": 0.012130384434796797,
+                  "direct_cold_rate_q003": 3.4715906656091474e-07,
+                  "ledger_relative_over_gross": 2.343378188962468e-12,
+                  "limiter_fraction": 0.0
+                }
+              ],
+              "late_N_relative_to_G240": -0.00039943307757184243,
+              "late_cold_relative_to_G240": 0.0010982948678361915,
+              "relative_cold_change": 0.36106216506362365
+            }
+          ]
+        },
+        {
+          "receivers": 360,
+          "events": 46008,
+          "largest_time_difference_in_count": 4.48972192756969e-09,
+          "cases": [
+            {
+              "steps": 8000,
+              "raw_sha256": "6c4f3d336e6e0e22d564072efd2386b44289892d320641ad0ddfc407d0896382",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013295823550343817,
+                  "cold_N_q003": 2.562572386356171e-08,
+                  "total_N_rate": 0.0128964135970159,
+                  "direct_cold_rate_q003": 1.6807046937640572e-06,
+                  "ledger_relative_over_gross": 1.7571853088775394e-12,
+                  "limiter_fraction": 0.0
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.00025810666927244413,
+                  "cold_N_q003": 3.5000453126228587e-08,
+                  "total_N_rate": 0.012145894780906736,
+                  "direct_cold_rate_q003": 3.620685181351027e-07,
+                  "ledger_relative_over_gross": 1.3319984975315411e-12,
+                  "limiter_fraction": 0.0
+                }
+              ],
+              "late_N_relative_to_G240": 0.00028511798705932456,
+              "late_cold_relative_to_G240": -0.0007459203348166854,
+              "relative_cold_change": 0.3658327590112369
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "bbdd143c88ea67a488ce889a31ccbc6624f298cf1b6f68037fe13c29e2b128a5",
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013295823551460724,
+                  "cold_N_q003": 2.5625723978614084e-08,
+                  "total_N_rate": 0.012896413596717398,
+                  "direct_cold_rate_q003": 1.680704684950128e-06,
+                  "ledger_relative_over_gross": 8.006706079818498e-12,
+                  "limiter_fraction": 0.0
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.0002581066692909601,
+                  "cold_N_q003": 3.5000453248205566e-08,
+                  "total_N_rate": 0.012145894780356761,
+                  "direct_cold_rate_q003": 3.620685047326219e-07,
+                  "ledger_relative_over_gross": 3.0061082983603748e-12,
+                  "limiter_fraction": 0.0
+                }
+              ],
+              "late_N_relative_to_G240": 0.00028511798668784394,
+              "late_cold_relative_to_G240": -0.0007459203463460184,
+              "relative_cold_change": 0.3658327576389706
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
