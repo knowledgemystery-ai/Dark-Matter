@@ -1,0 +1,94 @@
+{
+  "scope": "Finite late vacuum bath control with free scalar; difference between event, mesh and state entropy ledgers.",
+  "native_sha256": {
+    "128-8": "6bcb59b351b9d3a5f8e2ee5e963d54a533c52c504cfe9b0feaa91ab27f164373",
+    "256-16": "c088968a8a94e0e7987256f8e5e2d2648d0562f45c757de922aff9359c4af982",
+    "512-32": "e94342384b979e5acf1730f9ffd75d7ff1ba65de6514138353ce533d9eb5e184"
+  },
+  "cases": {
+    "128-8": {
+      "scope": "Finite late vacuum bath control with free scalar; difference between event, mesh and state entropy ledgers.",
+      "radial": 128,
+      "segments": 8,
+      "pair_orders": [
+        17,
+        44,
+        32
+      ],
+      "elastic_order": 22,
+      "minimum_pair_event_relative": 0.0,
+      "minimum_elastic_event_relative": 0.0,
+      "maximum_independent_elastic_event_ledger_relative": 5.118365584903147e-12,
+      "independent_elastic_ledger_error_over_absolute_directed_affinity": 1.0601431153152509e-16,
+      "rate_one": {
+        "energy_closure": [
+          -0.001390199690176869,
+          0.0012626464262913172
+        ],
+        "integrated_grid_comoving_entropy": 1.5181234271510155e-08,
+        "integrated_exact_event_comoving_entropy": 1.5181097332213674e-08,
+        "cumulative_visible_plus_dark_entropy_coherent": 1.518111177692638e-08,
+        "relative_entropy_step_ledger": -8.068815854134215e-06,
+        "grid_vs_event_integrated_entropy_relative": 9.020381958269041e-06,
+        "min_grid_entropy_source_per_absolute_event": 0.9999917092096114,
+        "min_event_entropy_sign": 1.0
+      }
+    },
+    "256-16": {
+      "scope": "Finite late vacuum bath control with free scalar; difference between event, mesh and state entropy ledgers.",
+      "radial": 256,
+      "segments": 16,
+      "pair_orders": [
+        17,
+        44,
+        32
+      ],
+      "elastic_order": 22,
+      "minimum_pair_event_relative": 0.0,
+      "minimum_elastic_event_relative": 0.0,
+      "maximum_independent_elastic_event_ledger_relative": 1.4619682497764277e-11,
+      "independent_elastic_ledger_error_over_absolute_directed_affinity": 1.0378133299401103e-16,
+      "rate_one": {
+        "energy_closure": [
+          -0.00019497007867892423,
+          0.0001651652809400783
+        ],
+        "integrated_grid_comoving_entropy": 1.5181040939337557e-08,
+        "integrated_exact_event_comoving_entropy": 1.5181005892358273e-08,
+        "cumulative_visible_plus_dark_entropy_coherent": 1.51810185054203e-08,
+        "relative_entropy_step_ledger": -1.477758827417297e-06,
+        "grid_vs_event_integrated_entropy_relative": 2.3086071854194756e-06,
+        "min_grid_entropy_source_per_absolute_event": 0.9999977688339889,
+        "min_event_entropy_sign": 1.0
+      }
+    },
+    "512-32": {
+      "scope": "Finite late vacuum bath control with free scalar; difference between event, mesh and state entropy ledgers.",
+      "radial": 512,
+      "segments": 32,
+      "pair_orders": [
+        21,
+        52,
+        40
+      ],
+      "elastic_order": 28,
+      "minimum_pair_event_relative": 0.0,
+      "minimum_elastic_event_relative": 0.0,
+      "maximum_independent_elastic_event_ledger_relative": 3.664271565170928e-11,
+      "independent_elastic_ledger_error_over_absolute_directed_affinity": 1.0852586777643649e-16,
+      "rate_one": {
+        "energy_closure": [
+          -2.090319133517591e-05,
+          2.1023253835149113e-05
+        ],
+        "integrated_grid_comoving_entropy": 1.518106786969848e-08,
+        "integrated_exact_event_comoving_entropy": 1.5181058611037886e-08,
+        "cumulative_visible_plus_dark_entropy_coherent": 1.5181061805766142e-08,
+        "relative_entropy_step_ledger": -3.99440433951348e-07,
+        "grid_vs_event_integrated_entropy_relative": 6.098824087974464e-07,
+        "min_grid_entropy_source_per_absolute_event": 0.9999994829929263,
+        "min_event_entropy_sign": 1.0
+      }
+    }
+  }
+}
