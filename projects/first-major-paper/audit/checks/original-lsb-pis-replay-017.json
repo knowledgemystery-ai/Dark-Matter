@@ -1,0 +1,338 @@
+{
+  "round": 17,
+  "primary_sources": [
+    "https://astroweb.case.edu/ssm/data/RCsmooth.0701.dat",
+    "https://astroweb.case.edu/ssm/data/RCHalpha.0701.dat",
+    "https://arxiv.org/pdf/2107.06237"
+  ],
+  "input_provenance": "22 galaxy groups, manually transcribed numeric (arcsec,V,err) triples from displayed primary-origin lines 20-394. Direct container download failed; raw bytes/hash not obtained. Fits independently executed in JavaScript; saved CLI algorithm is not separately executed.",
+  "fit_method": "PIS V=A sqrt(1-atan(x)/x), x=r/R. Weighted A analytic, two log-grid steps .05/.025 plus 100 ternary refinements. N-2 reduced. No mass or Bose parameter fit.",
+  "fit_count": 22,
+  "within_print_rounding_count": 19,
+  "total_rows": 269,
+  "max_delta_grid_abs_chi2": 4.618527782440651e-14,
+  "UGC5750_drop_last_reduced": 0.019273723902695244,
+  "fits": [
+    {
+      "name": "F563-1",
+      "N": 10,
+      "published": 0.09,
+      "reduced": 0.08562773450966385,
+      "R_arcsec": 7.864988178828801,
+      "A_km_s": 121.35205866713041,
+      "chi2": 0.6850218760773108,
+      "within_print_rounding": true
+    },
+    {
+      "name": "F568-3",
+      "N": 11,
+      "published": 0.52,
+      "reduced": 0.5234292412344517,
+      "R_arcsec": 7.812450784701625,
+      "A_km_s": 130.0807906585558,
+      "chi2": 4.710863171110065,
+      "within_print_rounding": true
+    },
+    {
+      "name": "F571-8",
+      "N": 13,
+      "published": 1.52,
+      "reduced": 1.5180830961856513,
+      "R_arcsec": 9.096561923657115,
+      "A_km_s": 161.47276654854835,
+      "chi2": 16.698914058042163,
+      "within_print_rounding": true
+    },
+    {
+      "name": "F579-V1",
+      "N": 14,
+      "published": 0.03,
+      "reduced": 0.026351489787502073,
+      "R_arcsec": 1.6398735290962563,
+      "A_km_s": 119.33484773378572,
+      "chi2": 0.3162178774500249,
+      "within_print_rounding": true
+    },
+    {
+      "name": "F583-1",
+      "N": 17,
+      "published": 0.04,
+      "reduced": 0.03696128697605592,
+      "R_arcsec": 15.680806832191799,
+      "A_km_s": 103.04757359647131,
+      "chi2": 0.5544193046408388,
+      "within_print_rounding": true
+    },
+    {
+      "name": "F583-4",
+      "N": 9,
+      "published": 0.33,
+      "reduced": 0.330196399210021,
+      "R_arcsec": 4.62737984739848,
+      "A_km_s": 75.00958190258828,
+      "chi2": 2.311374794470147,
+      "within_print_rounding": true
+    },
+    {
+      "name": "F730-V1",
+      "N": 8,
+      "published": 0.1,
+      "reduced": 0.097996513078713,
+      "R_arcsec": 2.1108354570863956,
+      "A_km_s": 158.36355417090346,
+      "chi2": 0.587979078472278,
+      "within_print_rounding": true
+    },
+    {
+      "name": "UGC-4115",
+      "N": 13,
+      "published": 0.004,
+      "reduced": 0.0036556433813166034,
+      "R_arcsec": 61.15403228935006,
+      "A_km_s": 85.02976024138457,
+      "chi2": 0.04021207719448264,
+      "within_print_rounding": true
+    },
+    {
+      "name": "UGC-5750",
+      "N": 11,
+      "published": 1.25,
+      "reduced": 0.15564190632245312,
+      "R_arcsec": 15.650121257797771,
+      "A_km_s": 102.07022053394037,
+      "chi2": 1.4007771569020782,
+      "within_print_rounding": false
+    },
+    {
+      "name": "UGC-11454",
+      "N": 12,
+      "published": 0.42,
+      "reduced": 0.42282413100078936,
+      "R_arcsec": 4.430643158234271,
+      "A_km_s": 174.77538281010155,
+      "chi2": 4.228241310007894,
+      "within_print_rounding": true
+    },
+    {
+      "name": "UGC-11557",
+      "N": 10,
+      "published": 0.05,
+      "reduced": 0.05246525537557981,
+      "R_arcsec": 51.40638813277468,
+      "A_km_s": 157.53855878264454,
+      "chi2": 0.4197220430046385,
+      "within_print_rounding": true
+    },
+    {
+      "name": "UGC-11583",
+      "N": 10,
+      "published": 0.1,
+      "reduced": 0.10510716961168609,
+      "R_arcsec": 26.3179389846899,
+      "A_km_s": 51.012721317164484,
+      "chi2": 0.8408573568934887,
+      "within_print_rounding": false
+    },
+    {
+      "name": "UGC-11616",
+      "N": 13,
+      "published": 0.14,
+      "reduced": 0.13998825368576429,
+      "R_arcsec": 4.089401348286816,
+      "A_km_s": 154.281413420311,
+      "chi2": 1.5398707905434073,
+      "within_print_rounding": true
+    },
+    {
+      "name": "UGC-11648",
+      "N": 22,
+      "published": 3.81,
+      "reduced": 3.809180439134187,
+      "R_arcsec": 8.369439857282519,
+      "A_km_s": 147.3734145083115,
+      "chi2": 76.18360878268373,
+      "within_print_rounding": true
+    },
+    {
+      "name": "UGC-11819",
+      "N": 15,
+      "published": 0.3,
+      "reduced": 0.3045327153759643,
+      "R_arcsec": 10.07659639564181,
+      "A_km_s": 203.13293631287723,
+      "chi2": 3.9589252998875364,
+      "within_print_rounding": true
+    },
+    {
+      "name": "ESO-0840411",
+      "N": 9,
+      "published": 0.07,
+      "reduced": 0.06781132045577636,
+      "R_arcsec": 16.483335898328153,
+      "A_km_s": 107.60690928220224,
+      "chi2": 0.4746792431904345,
+      "within_print_rounding": true
+    },
+    {
+      "name": "ESO-1870510",
+      "N": 11,
+      "published": 0.03,
+      "reduced": 0.028547619694307167,
+      "R_arcsec": 11.13006793592828,
+      "A_km_s": 52.46718920586577,
+      "chi2": 0.2569285772487645,
+      "within_print_rounding": true
+    },
+    {
+      "name": "ESO-2060140",
+      "N": 15,
+      "published": 0.11,
+      "reduced": 0.1065939446135877,
+      "R_arcsec": 4.0038095577915715,
+      "A_km_s": 130.6824304267692,
+      "chi2": 1.38572127997664,
+      "within_print_rounding": true
+    },
+    {
+      "name": "ESO-3020120",
+      "N": 11,
+      "published": 0.04,
+      "reduced": 0.03485496893317579,
+      "R_arcsec": 5.673914931281406,
+      "A_km_s": 102.64434580440941,
+      "chi2": 0.3136947203985821,
+      "within_print_rounding": false
+    },
+    {
+      "name": "ESO-3050090",
+      "N": 16,
+      "published": 0.05,
+      "reduced": 0.04928537586266104,
+      "R_arcsec": 37.976467947326384,
+      "A_km_s": 80.23238578332459,
+      "chi2": 0.6899952620772546,
+      "within_print_rounding": true
+    },
+    {
+      "name": "ESO-4250180",
+      "N": 8,
+      "published": 0.09,
+      "reduced": 0.08801486548523861,
+      "R_arcsec": 10.477307698658045,
+      "A_km_s": 178.23859343853897,
+      "chi2": 0.5280891929114316,
+      "within_print_rounding": true
+    },
+    {
+      "name": "ESO-4880049",
+      "N": 11,
+      "published": 0.02,
+      "reduced": 0.016541110251979844,
+      "R_arcsec": 15.246518025324079,
+      "A_km_s": 120.83718109035142,
+      "chi2": 0.1488699922678186,
+      "within_print_rounding": true
+    }
+  ],
+  "pooled": [
+    {
+      "UGC5750_removed_outer_count_hypothetical": 0,
+      "N": 234,
+      "dof": 194,
+      "bose86": 0.27201030927835057,
+      "IS": 0.3247010309278351,
+      "PIS": 0.18234020618556698,
+      "bose86_with_one_extra_global_parameter": 0.273419689119171
+    },
+    {
+      "UGC5750_removed_outer_count_hypothetical": 1,
+      "N": 233,
+      "dof": 193,
+      "bose86": 0.2668911917098446,
+      "IS": 0.31985492227979284,
+      "PIS": 0.1768082901554404,
+      "bose86_with_one_extra_global_parameter": 0.2682812500000001
+    },
+    {
+      "UGC5750_removed_outer_count_hypothetical": 2,
+      "N": 232,
+      "dof": 192,
+      "bose86": 0.26171875000000006,
+      "IS": 0.3149583333333334,
+      "PIS": 0.17121874999999998,
+      "bose86_with_one_extra_global_parameter": 0.2630890052356022
+    }
+  ],
+  "published_bose86": [
+    0.22,
+    0.3,
+    3.01,
+    0.16,
+    0.01,
+    0.43,
+    0.72,
+    0.003,
+    1.26,
+    1.26,
+    0.06,
+    0.23,
+    0.34,
+    6.43,
+    0.17,
+    0.08,
+    0.18,
+    0.17,
+    0.003,
+    0.06,
+    0.13,
+    0.07
+  ],
+  "published_IS": [
+    0.24,
+    0.28,
+    3.22,
+    0.45,
+    0.02,
+    0.83,
+    0.95,
+    0.004,
+    1.26,
+    1.41,
+    0.06,
+    0.08,
+    0.47,
+    6.72,
+    0.17,
+    0.08,
+    0.05,
+    0.3,
+    0.002,
+    0.06,
+    0.13,
+    0.09
+  ],
+  "qmin": {
+    "source": "https://github.com/IskanderAbdullin/Dark-Matter/blob/90c141722376dab64e4cd10422d545474817787c/kinetics/results/best-rd-frw-qmin-real-2026-11-21.json",
+    "blob_sha": "6ff6b4f85a28e29e02a24a84352be6b76bc8c610",
+    "baseline": {
+      "ratios": [
+        7.999693192995121,
+        15.624999178602842
+      ],
+      "scatter": 0.00003840393529911336,
+      "phi_range": 0.0000013346357180571515
+    },
+    "mutant": {
+      "ratios": [
+        7.999613196063191,
+        15.62453044268956
+      ],
+      "relativeRatioErrors": [
+        0.00004835049210116793,
+        0.000030051667868180587
+      ],
+      "scatter": 0.00007840354130628672,
+      "phi10x": 2.2499995476579984
+    }
+  }
+}

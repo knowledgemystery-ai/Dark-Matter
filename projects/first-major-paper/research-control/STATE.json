@@ -2,7 +2,7 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "all_eight_alternate_raw_pairs_reduced_corpus_partial",
+  "phase_status": "original_lsb_source_discriminated_pis_19_of_22_corpus_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
   "assignment_channel": "Direct current user continuation via Info/continue-first-major-paper.md",
   "assignment_evidence": "Direct user continuation via Info/continue-first-major-paper.md; read blob 9124cc2f6b0938df0dec8910c117d0e79f59b385.",
@@ -16,20 +16,20 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round016: 140 scoped ledger rows; 14 additional raw cards, 28 new frozen/finite states at two quadrature orders; all seven original warm pairs exact, terminal interpolation and heat contrast caveats; PR27 crossed gate combinatorics.",
-  "next_action": "Audit original H-alpha aggregation with exact sample and normalization, raw CLASS inputs/outputs, remaining PR1 continuum/chemical evidence; reconcile delta trees/history/discussions.",
+  "last_verified_action": "Round017: 22 independent PIS comparator fits from displayed smoothed source rows, 19 match rounded Table I, UGC-5750 unresolved; conditional pooled Fig4 reconstruction; PR28 measured-row qmin summary guard arithmetic.",
+  "next_action": "Recover exact UGC-5750 input variant, unrounded aggregate if available; audit raw CLASS inputs/outputs and remaining PR1 continuum/chemical evidence; reconcile delta trees/history/discussions.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-16-20261129",
+    "run_id": "paper-i-phase0-claim-intake-17-20261129",
     "target_active_minutes": 30,
-    "start_utc_platform_minute": "2026-11-29T15:45Z",
-    "first_exact_clock_utc": "2026-11-29T15:45:47.559Z",
-    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T15:48:25.767Z",
-    "end_of_measured_work_interval_utc": "2026-11-29T15:48:25.767Z",
-    "measured_interval_seconds": 158.208,
+    "start_utc_platform_minute": "2026-11-29T15:54Z",
+    "first_exact_clock_utc": "2026-11-29T15:55:16.136Z",
+    "last_confirmed_utc_before_final_checkpoint": "2026-11-29T15:57:55.170Z",
+    "end_of_measured_work_interval_utc": "2026-11-29T15:57:55.170Z",
+    "measured_interval_seconds": 159.034,
     "active_seconds": null,
-    "method": "Platform start minute and first exact clock; no separate active interval instrumentation; checkpoint write/readback additional",
+    "method": "Platform start minute and later exact clock; elapsed interval only, separate active time not instrumented; write/readback additional",
     "target_status": "30-minute target not demonstrated",
-    "stop_reason": "Completed bounded seven-pair raw audit and PR27 screening within synchronous turn; further corpus work remains. No background continuation."
+    "stop_reason": "Completed bounded original observational source/comparator and PR28 receipt audit within current synchronous turn. Further corpus work remains; no background continuation."
   },
   "handoff_status": "NOT_REQUIRED",
   "handoff_note": "Intermediate Paper I audit; no selected method ticket ready, no transfer or Mayak notification.",
@@ -49,16 +49,16 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_014_summary_screened; PR5_27_patch_screened; fork1_6_patch_screened; delta_trees_history_reviews_pending",
+    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_014_summary_screened; PR5_28_patch_screened; fork1_6_patch_screened; delta_trees_history_reviews_pending",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
       "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
-      "round_start_head": "d93748c0ad77c8c7639d332f9985c04f38d3cd2b",
+      "round_start_head": "6945ad34feb558515029faed17d561620a956e20",
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
     },
-    "latest_ref_refresh": "audit/source-refresh-round-016.json",
+    "latest_ref_refresh": "audit/source-refresh-round-017.json",
     "additional_audit_prs": [
       {
         "number": 4,
@@ -179,6 +179,11 @@
         "number": 27,
         "head": "ff72bed8edbbb49def1f3a9170c97271ddc3a0a6",
         "status": "Patch-level plus independently enumerated combinatorial controls; no external BEST rerun, no acceptance"
+      },
+      {
+        "number": 28,
+        "head": "09f7b41418cde47ffe5364d63891ac9fbe4738dc",
+        "status": "Actual one-file patch and empty discussion screened; measured-row range and adverse scatter arithmetic independently reproduced; regression and BEST not rerun, no acceptance"
       }
     ],
     "fork_audit_prs": [

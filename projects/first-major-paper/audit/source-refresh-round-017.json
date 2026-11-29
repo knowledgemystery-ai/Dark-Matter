@@ -1,0 +1,34 @@
+{
+  "scope": "Round017 state=all PR lists and branch list counts; actual PR28 patch and discussion; not full delta trees",
+  "previous": "source-refresh-round-016.json",
+  "observed_at_utc": "2026-11-29T15:56:40.107Z",
+  "upstream_pr_count": 28,
+  "upstream_branch_count": 32,
+  "fork_pr_count": 6,
+  "fork_branch_count": 10,
+  "major_prs": [
+    {
+      "number": 1,
+      "head": "90c141722376dab64e4cd10422d545474817787c",
+      "snapshot_files": 1096
+    },
+    {
+      "number": 2,
+      "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "snapshot_files": 7142
+    }
+  ],
+  "new_upstream_pr": {
+    "number": 28,
+    "head": "09f7b41418cde47ffe5364d63891ac9fbe4738dc",
+    "base": "90c141722376dab64e4cd10422d545474817787c",
+    "draft": true,
+    "discussion_count": 0,
+    "patch_files": [
+      "tests/test_best_rd_frw_qmin_real_evidence.py"
+    ],
+    "status": "Patch and independent fixture arithmetic, no acceptance"
+  },
+  "pr3_self_checkpoint": "6945ad34feb558515029faed17d561620a956e20",
+  "all_coverage": "partial"
+}

@@ -116,3 +116,6 @@ Round014: 132 scoped ledger rows; [audit](reservoir-live-witness-ris-014.md), [m
 
 ## Round016 delta
 140 scoped ledger rows. [Seven remaining raw witness pairs](live-profile-reduction-016.md) complete the static reduction scope; all seven original warm contrasts exact, global-linear number sign/cancellation limitations and bounded fallback. [PR27](https://github.com/IskanderAbdullin/Dark-Matter/pull/27) actual patch and empty discussion screened; 512 synthetic subset controls, no BEST rerun or acceptance. 27 upstream/6 fork PRs, 31 upstream/10 fork branches observed. [Refresh](source-refresh-round-016.json). PR1/2 PARTIAL; no topic selection.
+
+## Round017 delta
+143 scoped claims. [Original LSB provenance audit](original-lsb-provenance-017.md) and [receipt](checks/original-lsb-pis-replay-017.json): 22 independent comparator fits from displayed primary smoothed data rows; 19 within printed rounding, UGC-5750 unresolved; conditional aggregate reconstruction. [PR28](https://github.com/IskanderAbdullin/Dark-Matter/pull/28) actual patch/empty discussion and measured-row arithmetic checked, not independently accepted. 28 upstream/6 fork PRs, 32 upstream/10 fork branches observed. [Refresh](source-refresh-round-017.json). PR1/2 PARTIAL; no topic selection.

@@ -1,12 +1,12 @@
 {
-  "id": "P0-CLAIM-INTAKE-17",
+  "id": "P0-CLAIM-INTAKE-18",
   "phase": 0,
   "status": "pending",
-  "action": "Audit original H-alpha aggregation with exact sample and normalization, raw CLASS inputs/outputs, remaining PR1 continuum/chemical evidence; reconcile delta trees/history/discussions.",
+  "action": "Recover exact UGC-5750 input variant, unrounded aggregate if available; audit raw CLASS inputs/outputs and remaining PR1 continuum/chemical evidence; reconcile delta trees/history/discussions.",
   "priority": [
-    "Original H-alpha aggregation and normalization from actual original-source data; distinguish source and pilot",
-    "Raw CLASS inputs/outputs; remaining PR1 continuum/chemical evidence",
-    "Reconcile changed trees/history/discussions; keep material PRs PARTIAL until covered"
+    "Recover UGC-5750 exact original source variant and aggregation if accessible; retain source discrepancy.",
+    "Raw CLASS inputs/outputs and remaining PR1 continuum/chemical evidence.",
+    "Reconcile changed trees/history/discussions; material PRs PARTIAL until covered."
   ],
   "gates": {
     "all_pr_coverage": "open",
