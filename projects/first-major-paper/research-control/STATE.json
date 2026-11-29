@@ -26,9 +26,11 @@
     "last_confirmed_utc_before_final_checkpoint": "2026-11-29T16:59:37.235Z",
     "measured_interval_seconds": 202.637,
     "active_seconds": null,
-    "method": "Clock bounds only, elapsed duration not exact active time; publication/readback follow checkpoint.",
+    "method": "First exact clock to confirmed closing receipt; elapsed duration only, no separately instrumented active time. Final receipt publication/readback follows.",
     "target_status": "30-minute target not demonstrated",
-    "stop_reason": "Bounded synchronous invocation; independent scoped replay and parallel intake completed. Upstream branch from latest fork checkpoint failed object lookup; preserve through isolated fork PR, no source modification."
+    "stop_reason": "Bounded synchronous invocation; independent scoped replay and parallel intake completed. Upstream branch from latest fork checkpoint failed object lookup; preserve through isolated fork PR, no source modification.",
+    "closing_verified_clock_utc": "2026-11-29T17:00:26.483Z",
+    "elapsed_seconds_first_clock_to_closing": 251.885
   },
   "handoff_status": "NOT_REQUIRED",
   "handoff_note": "Intermediate Paper I audit; no selected method ticket ready, no transfer or Mayak notification.",
@@ -56,7 +58,9 @@
       "prior_checkpoint": "9aa08a15f2148cb9d4f3d65cdb37f85d0dfe65e5",
       "proposed_branch": "paper-i/round-023-pauli-transfer-20261129",
       "scope": "Paper I control/evidence only",
-      "refresh_before_selection": true
+      "refresh_before_selection": true,
+      "current_fork_pr": 9,
+      "current_status": "open draft, unmerged, verified"
     },
     "latest_ref_refresh": "audit/source-refresh-round-023.json",
     "additional_audit_prs": [
