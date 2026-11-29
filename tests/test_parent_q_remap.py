@@ -74,3 +74,31 @@ def test_actual_resonant_parent_rebin_is_charge_conserving_but_not_class_ready()
         assert item["min_fermion_occupation"]>=0
         assert item["max_fermion_occupation"]<=1
         assert item["numerical_fermion_entropy_increase"]>=-1e-10
+
+
+@pytest.mark.parametrize("old,new",[
+    ([0.,1e-14],[2e-14,3e-14]),
+    ([0.,1e-14],[0.,5e-15]),
+    ([0.,1.],[0.,np.nextafter(1.,0.)]),
+])
+def test_remap_rejects_even_approximately_matching_global_domains(old,new):
+    with pytest.raises(ValueError,match="Shared global momentum domain"):
+        rebin(old,new,[1.])
+
+
+@pytest.mark.parametrize("edge",[1e-110,1e104])
+def test_remap_rejects_unrepresentable_cubed_cell_volumes(edge):
+    with np.errstate(all="ignore"):
+        with pytest.raises(ValueError,match="represented q-cubed cell volumes"):
+            rebin([0.,edge],[0.,edge],[.5])
+
+
+@pytest.mark.parametrize("scale",[1e-30,1e-14,1.,1e30])
+def test_remap_same_domain_conserves_number_at_each_scale(scale):
+    old=scale*np.array([0.,1.,2.])
+    new=scale*np.array([0.,.5,1.5,2.])
+    f=np.array([1.,0.])
+    mapped=rebin(old,new,f)
+    # Analytic overlap in dimensionless u=q**3, independent of scale.
+    np.testing.assert_allclose(mapped,[1.,7./26.,0.],rtol=2e-14,atol=0.)
+    assert np.isclose(number(old,f),number(new,mapped),rtol=2e-14,atol=0.)
