@@ -1,13 +1,14 @@
 {
   "status": "pending",
-  "operation_id": "DM-AUDIT-ROUND-001-INVENTORY",
-  "action": "Refresh PR #2 head; retrieve the immutable head tree/subtrees and pinned decision/evidence maps, inspect the highest-risk evidence chain, and register its first exact claim plus reproduction/falsification plan. If fork access fails, record the failure and move to PR #1 or main without blocking the whole project.",
+  "operation_id": "DM-AUDIT-ROUND-002-GAP-REPLAY",
+  "action": "Refresh PR #1/#2/main and correction PR #4 refs. Independently replay the [3,15] union using its four pinned historical receipts (verify all SHA-256 values, decompress original upper ledger, compare exact rational sum and emitted JSON; do not mistake synthetic regression for physical replay). If full node files are accessible, follow high-gap raw-node replay; otherwise record precise access limits and switch to PR #1 BEST actual-run provenance and FRW convergence.",
   "source": {
     "pr": 2,
     "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
     "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
-    "head_repo": "knowledgemystery-ai/Dark-Matter"
+    "head_repo": "knowledgemystery-ai/Dark-Matter",
+    "correction_pr": "https://github.com/knowledgemystery-ai/Dark-Matter/pull/4"
   },
-  "expected_evidence": "Exact source paths and SHAs, bounded inventory, claim ID with testable statement and risk classification; a verified defect triggers the smallest permitted repair, subject to method/review gates.",
-  "stop_or_switch": "Missing access, mandatory review, or a higher-impact independent main/PR finding. Never label an unrun experiment as passed."
+  "expected_evidence": "Independent check of archived upper union receipts, full raw-node replay only if actually performed; separate reviewer status; next exact claim/defect.",
+  "stop_or_switch": "Mandatory independent review or inaccessible nodes: retain provisional result and move to independent unblocked work."
 }

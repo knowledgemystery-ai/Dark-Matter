@@ -1,3 +1,5 @@
 # Defect register
 
-No confirmed defects yet. Initial triage leads are in [BACKLOG](BACKLOG.md) and are not findings. Add one entry per demonstrated weakness with pinned reproduction, repair path and verification per [SPEC](../docs/SPEC.md).
+| ID | Source | Severity | Status | Evidence / correction |
+|---|---|---|---|---|
+| D-001 | PR #2 head 5c75413ce8f40073cf4951ae3dec48ec89d16db7, upper-union reducer omits index-2 hash validation; C-001 upstream dependency | P1 provenance | FIXED_PENDING_CHECK | [Reproduction and exact hashes](../findings/DM-AUDIT-001/REPORT.md); [draft correction PR #4](https://github.com/knowledgemystery-ai/Dark-Matter/pull/4); 3 local tests OK, independent review and historical replay pending. No corruption of actual data demonstrated. |

@@ -10,3 +10,6 @@
 | Continuous | All in-scope sources | Refresh changed versions, rerun targeted checks, verify corrections, revisit affected downstream claims and record exact status. |
 
 Priority is provisional and may change immediately after evidence. There are no confirmed defects in this setup record.
+
+## Updated priority
+- P1 D-001: local regression repair submitted as draft; next: historical upper join replay and independent review. Continue independent PR #1 or main work if blocked.

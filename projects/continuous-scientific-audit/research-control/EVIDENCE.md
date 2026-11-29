@@ -7,3 +7,6 @@
 - No scientific calculations, tests, corrections, independent approvals or successful external solver executions were performed in setup. No claim reviewed or defect confirmed.
 
 Add only exact observed evidence, commands, results, immutable paths and correction links. Keep separate independent-review provenance. Do not claim completion based on this initialization.
+
+## Round 001 (2026-11-29)
+- [Bounded receipt check and provenance defect](../findings/DM-AUDIT-001/REPORT.md): seven exact moment sums reproduced, one synthetic sign-changing input-substitution regression reproduced and repaired in draft correction PR. Not a raw-node or physics replay.
