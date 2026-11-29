@@ -1,0 +1,87 @@
+{
+  "scope": "Unique interior stationary solution of active fixed-bath ODE at its number invariant only; no boundary uniqueness, asymptotic access or cosmology.",
+  "exact_receiving_receipt": "f56068612c53e1f2b30df7ca89a58f78e01c63f25bb49970cf7d35b0220f261a",
+  "cases": [
+    {
+      "receiving_shells": 150,
+      "positive_events": 32204,
+      "archive_sha256": "3d0d6df66127f2f299e69adffc7f0df6618353a40a2093754f3ccc985a5c8e2a",
+      "chemical_potential_donor": 0.22592022174457965,
+      "chemical_potential_scalar": -0.22592022174457965,
+      "active_scalar_shell_range": [
+        22,
+        148
+      ],
+      "active_donor_shell_range": [
+        22,
+        148
+      ],
+      "event_balance_relative_gross_max": 3.0891247903492586e-15,
+      "stationary_generated_N": 0.09150594922736986,
+      "archived_generated_N": 0.005098425901559975,
+      "stationary_cold_q003_N": 1.7788784983856643e-09,
+      "archived_cold_q003_N": 0.004869353255760312,
+      "archived_to_stationary_cold_N": 2737316.382304502,
+      "stationary_mean_q": 2.7972820147422452,
+      "initial_free_energy_gap": 0.09653441729696483,
+      "late_free_energy_gap": 0.09515549483489777,
+      "fractional_gap_dissipated": 0.014284257373462284,
+      "independent_free_energy_gap_error": 9.912903831121866e-14,
+      "archived_active_invariant_drift": -8.326672684688674e-16
+    },
+    {
+      "receiving_shells": 180,
+      "positive_events": 45598,
+      "archive_sha256": "b64aca07d61b38a08c937eba8a39256e1c4dd2588b14802faae89968cf4ae39d",
+      "chemical_potential_donor": 0.2248633323081524,
+      "chemical_potential_scalar": -0.2248633323081524,
+      "active_scalar_shell_range": [
+        26,
+        177
+      ],
+      "active_donor_shell_range": [
+        26,
+        177
+      ],
+      "event_balance_relative_gross_max": 3.2316597439588375e-15,
+      "stationary_generated_N": 0.09175904715537238,
+      "archived_generated_N": 0.006597274919925769,
+      "stationary_cold_q003_N": 1.7881183745430627e-09,
+      "archived_cold_q003_N": 0.006368173391417193,
+      "archived_to_stationary_cold_N": 3561382.446530992,
+      "stationary_mean_q": 2.796965865890651,
+      "initial_free_energy_gap": 0.09682431592720858,
+      "late_free_energy_gap": 0.09541360398969306,
+      "fractional_gap_dissipated": 0.014569810527513272,
+      "independent_free_energy_gap_error": 8.6014528832834e-14,
+      "archived_active_invariant_drift": -2.220446049250313e-16
+    },
+    {
+      "receiving_shells": 240,
+      "positive_events": 81046,
+      "archive_sha256": "666e2aea733b81d6e604eae430bf5cf424673dff1a67fce8330c9a0f5120ed92",
+      "chemical_potential_donor": 0.22381171184560247,
+      "chemical_potential_scalar": -0.22381171184560247,
+      "active_scalar_shell_range": [
+        35,
+        237
+      ],
+      "active_donor_shell_range": [
+        35,
+        237
+      ],
+      "event_balance_relative_gross_max": 2.863165153926599e-15,
+      "stationary_generated_N": 0.09201177832081431,
+      "archived_generated_N": 0.007802414900209368,
+      "stationary_cold_q003_N": 1.797444654267042e-09,
+      "archived_cold_q003_N": 0.007573326705876101,
+      "archived_to_stationary_cold_N": 4213385.200983746,
+      "stationary_mean_q": 2.79665054934139,
+      "initial_free_energy_gap": 0.09711511245667853,
+      "late_free_energy_gap": 0.09567411609930382,
+      "fractional_gap_dissipated": 0.014838023876227457,
+      "independent_free_energy_gap_error": 8.057443601217074e-14,
+      "archived_active_invariant_drift": -6.661338147750939e-16
+    }
+  ]
+}
