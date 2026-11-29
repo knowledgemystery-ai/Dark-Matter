@@ -1,0 +1,252 @@
+{
+  "scope": "Full FD charged-lepton vacuum model, exact finite combined energy null. Neither expansion nor physical decoupling.",
+  "pinned_combined_roots_sha256": "b01ec16d8e9f7d9d6b126ebee0d104f8679ca0ed96fe8cbdfc6a201ed60fe52a",
+  "rows": [
+    {
+      "T": 0.05,
+      "ratio": 0.8,
+      "eta": 1.2533081959230474,
+      "lepton_labels": [
+        "e",
+        "mu",
+        "tau"
+      ],
+      "timelike_heat": [
+        1.3524059670534376e-30,
+        6.097945443177814e-31,
+        -7.642818151137746e-53
+      ],
+      "elastic_heat": [
+        -1.2995290299758671e-30,
+        -6.626714813953386e-31,
+        -2.1664533128434438e-44
+      ],
+      "net_heat": [
+        5.287693707757052e-32,
+        -5.287693707755712e-32,
+        -2.166453320486262e-44
+      ],
+      "number": [
+        5.3877943793752685e-30,
+        2.409540515902699e-30,
+        -2.0605468514680656e-53
+      ],
+      "independently_checked_heat_zero_relative": -1.4411626683505033e-15,
+      "total_entropy": 1.9544927461217347e-29,
+      "chemical_entropy_supplied": 1.9544927461217307e-29,
+      "elastic_entropy_share": 0.5019718070749523,
+      "across_flavor_signed_heat_fraction": 0.02694777458834889,
+      "elastic_refinement_per_flavor": [
+        2.259675255510175e-09,
+        8.214801007414457e-10,
+        9.568789739516624e-08
+      ],
+      "signed_source_relative_check": 4.318808121368312e-16
+    },
+    {
+      "T": 0.05,
+      "ratio": 1.2,
+      "eta": -0.9862473109745451,
+      "lepton_labels": [
+        "e",
+        "mu",
+        "tau"
+      ],
+      "timelike_heat": [
+        -8.29578336406072e-31,
+        -5.027467061770836e-31,
+        2.6417814407275238e-48
+      ],
+      "elastic_heat": [
+        8.689467582802553e-31,
+        4.63378284302878e-31,
+        2.2771718599481125e-44
+      ],
+      "net_heat": [
+        3.936842187418333e-32,
+        -3.9368421874205664e-32,
+        2.277436038092185e-44
+      ],
+      "number": [
+        -2.942538541385206e-30,
+        -1.7234672709425007e-30,
+        7.06059503114329e-49
+      ],
+      "independently_checked_heat_zero_relative": 1.1290996817121603e-16,
+      "total_entropy": 9.2036713707996e-30,
+      "chemical_entropy_supplied": 9.203671370799599e-30,
+      "elastic_entropy_share": 0.48253390373838934,
+      "across_flavor_signed_heat_fraction": 0.029548661637311183,
+      "elastic_refinement_per_flavor": [
+        1.6797701666727731e-09,
+        1.1364763746406705e-10,
+        1.0033574705294519e-10
+      ],
+      "signed_source_relative_check": 2.0113485798846683e-16
+    },
+    {
+      "T": 0.3,
+      "ratio": 0.8,
+      "eta": 1.2582195910666565,
+      "lepton_labels": [
+        "e",
+        "mu",
+        "tau"
+      ],
+      "timelike_heat": [
+        1.3614629862365738e-23,
+        1.3632238529389802e-23,
+        -1.5431256992993938e-24
+      ],
+      "elastic_heat": [
+        -1.2808101861780206e-23,
+        -1.2525659089234058e-23,
+        -3.6998174144192826e-25
+      ],
+      "net_heat": [
+        8.065280005855324e-25,
+        1.1065794401557439e-24,
+        -1.913107440741322e-24
+      ],
+      "number": [
+        9.389810681683726e-24,
+        9.399283116506896e-24,
+        -3.1551075657209823e-25
+      ],
+      "independently_checked_heat_zero_relative": -5.883099459647486e-16,
+      "total_entropy": 4.6487648200322395e-23,
+      "chemical_entropy_supplied": 4.648764820032235e-23,
+      "elastic_entropy_share": 0.46076294255079736,
+      "across_flavor_signed_heat_fraction": 0.07021384671568981,
+      "elastic_refinement_per_flavor": [
+        4.589592763608831e-09,
+        2.7415549431362172e-09,
+        9.944090753889666e-10
+      ],
+      "signed_source_relative_check": 2.344624207671455e-16
+    },
+    {
+      "T": 0.3,
+      "ratio": 1.2,
+      "eta": -1.0512288646509365,
+      "lepton_labels": [
+        "e",
+        "mu",
+        "tau"
+      ],
+      "timelike_heat": [
+        -9.651079610827672e-24,
+        -9.663267676560416e-24,
+        3.653634311977704e-24
+      ],
+      "elastic_heat": [
+        7.778963298611887e-24,
+        7.61968455159127e-24,
+        2.62065125207349e-25
+      ],
+      "net_heat": [
+        -1.872116312215785e-24,
+        -2.043583124969146e-24,
+        3.915699437185053e-24
+      ],
+      "number": [
+        -6.058494407921135e-24,
+        -6.064413683151659e-24,
+        5.173435520730423e-25
+      ],
+      "independently_checked_heat_zero_relative": 2.082183552632516e-15,
+      "total_entropy": 2.4400208867931826e-23,
+      "chemical_entropy_supplied": 2.4400208867931755e-23,
+      "elastic_entropy_share": 0.35657055824980455,
+      "across_flavor_signed_heat_fraction": 0.20273527129450858,
+      "elastic_refinement_per_flavor": [
+        3.0094374590153086e-09,
+        2.1574361453434988e-09,
+        3.5864378473890387e-10
+      ],
+      "signed_source_relative_check": 2.739362905153382e-16
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 0.8,
+      "eta": 1.9869356395759674,
+      "lepton_labels": [
+        "e",
+        "mu",
+        "tau"
+      ],
+      "timelike_heat": [
+        7.224855704148782e-20,
+        7.229390091911131e-20,
+        -6.780290942831634e-20
+      ],
+      "elastic_heat": [
+        -3.232993216661503e-20,
+        -3.2192235606607214e-20,
+        -1.2217380759058932e-20
+      ],
+      "net_heat": [
+        3.991862487487279e-20,
+        4.01016653125041e-20,
+        -8.002029018737528e-20
+      ],
+      "number": [
+        8.756116433569808e-20,
+        8.757346596911772e-20,
+        5.375734149504763e-20
+      ],
+      "independently_checked_heat_zero_relative": 1.0004190520151948e-16,
+      "total_entropy": 9.095872327639314e-19,
+      "chemical_entropy_supplied": 9.09587232763932e-19,
+      "elastic_entropy_share": 0.030645696077442528,
+      "across_flavor_signed_heat_fraction": 0.5536109688212808,
+      "elastic_refinement_per_flavor": [
+        7.122035631476452e-08,
+        5.1612363537910125e-08,
+        1.127219469983715e-08
+      ],
+      "signed_source_relative_check": 2.53551325144187e-16
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 1.2,
+      "eta": -1.3576821904783505,
+      "lepton_labels": [
+        "e",
+        "mu",
+        "tau"
+      ],
+      "timelike_heat": [
+        -1.3459347838913315e-20,
+        -1.345644410969573e-20,
+        8.302776624545645e-21
+      ],
+      "elastic_heat": [
+        7.818198915003247e-21,
+        7.785506859653017e-21,
+        3.0093095494187547e-21
+      ],
+      "net_heat": [
+        -5.6411489239100676e-21,
+        -5.670937250042713e-21,
+        1.13120861739644e-20
+      ],
+      "number": [
+        -4.708521543022789e-20,
+        -4.7086376500209973e-20,
+        -4.223476994805349e-20
+      ],
+      "independently_checked_heat_zero_relative": 8.976517735275513e-16,
+      "total_entropy": 3.703929763807482e-19,
+      "chemical_entropy_supplied": 3.703929763807454e-19,
+      "elastic_entropy_share": 0.01216906859976211,
+      "across_flavor_signed_heat_fraction": 0.42027692127932115,
+      "elastic_refinement_per_flavor": [
+        1.0861001140737193e-08,
+        9.48921392975884e-09,
+        4.791817418388086e-10
+      ],
+      "signed_source_relative_check": 1.3159370988712986e-16
+    }
+  ]
+}
