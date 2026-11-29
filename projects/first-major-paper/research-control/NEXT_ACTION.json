@@ -1,13 +1,13 @@
 {
-  "id": "P0-CLAIM-INTAKE-10",
+  "id": "P0-CLAIM-INTAKE-11",
   "phase": 0,
   "status": "pending",
-  "action": "Continue PR2 live-source/transport and physical finite-width scope; PR1 split-lepton, nonthermal weak and chemical kernel receipts; account delta trees/history/reviews, original Halpha aggregation, raw CLASS preservation. Refresh refs before topic selection.",
+  "action": "Continue PR2 physical finite-width channels, raw histogram transport/pressure and alternate live conservative representations; PR1 chemical strong deposition and nonthermal elastic source; delta trees/history, original Halpha aggregation, raw CLASS preservation. Refresh refs before selection.",
   "priority": [
-    "PR2 live-source/transport, finite-width physical scope and remaining kinetic families",
-    "PR1 split-lepton/nonthermal weak and chemical kernels, code/results/negative controls",
-    "Delta trees/history/discussions of new refs and parallel audit updates",
-    "Resolve Halpha aggregation and prior art; preserve raw CLASS archives where authorized"
+    "PR2 physical finite-width channels, raw histogram transport/pressure and alternative live conservative representations",
+    "PR1 chemical strong deposition and nonthermal elastic source",
+    "Delta trees/history/discussions and parallel audit evidence",
+    "Original Halpha aggregation and raw CLASS preservation"
   ],
   "gates": {
     "all_pr_coverage": "open",

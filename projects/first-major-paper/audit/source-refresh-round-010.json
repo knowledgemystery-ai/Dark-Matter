@@ -1,0 +1,418 @@
+{
+  "scope": "Round010 observed refs; PR23 patch and PR4 rounds011–012 reports screened; delta full trees/history remain open.",
+  "upstream": "IskanderAbdullin/Dark-Matter",
+  "round_start_paper_head": "4f129c3f4f1405b89fb6985f3146954da71b7594",
+  "branches": [
+    {
+      "ref": "archive/research-history-20261122",
+      "head": "16f2228dc17220e5f4a2a90652d69ed184bd6e17"
+    },
+    {
+      "ref": "audit/best-execution-status-20261129",
+      "head": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102"
+    },
+    {
+      "ref": "audit/central-fugacity-domain-20261129",
+      "head": "ff859487a17f30eb9dd17d68a3efe16dba7f6812"
+    },
+    {
+      "ref": "audit/class-transfer-guard-20261129",
+      "head": "d21a6c412c133e1b17bd6afa9f08787965313efd"
+    },
+    {
+      "ref": "audit/cutoff-ladder-small-eta-domain-20261129",
+      "head": "56fc7cae6ff930715590f809847418048691c6ee"
+    },
+    {
+      "ref": "audit/cutoff-tail-diagnostic-20261129",
+      "head": "b85ef6afd347b817b72962059080de40c1e6c780"
+    },
+    {
+      "ref": "audit/excess-mass-low-threshold-scope-20261129",
+      "head": "2123e254cb96747c2d3ffab67b7fb27cb03e327e"
+    },
+    {
+      "ref": "audit/frw-ledger-validation-20261129",
+      "head": "d13157fd8fe066e61aed6e425e9e7743525e1999"
+    },
+    {
+      "ref": "audit/full-audit-round-001-20261129",
+      "head": "b0611938630702ed92c14852b4be404d6b0fb12e"
+    },
+    {
+      "ref": "audit/lowered-bose-moment-domain-20261129",
+      "head": "bce4a8faecb78560e709bd06e4084241f951168f"
+    },
+    {
+      "ref": "audit/nwa-partial-width-domain-20261129",
+      "head": "5e9e1c78043b15712e54429f384b6edecb97a428"
+    },
+    {
+      "ref": "audit/pair-threshold-and-thermal-domain-20261129",
+      "head": "73cb4f1390d4ec2494ef21d17edfa446a67ab81a"
+    },
+    {
+      "ref": "audit/portal-invariant-integral-domain-20261129",
+      "head": "f2dd06226b5f1609c8ba54a481ec37d72fcd35f5"
+    },
+    {
+      "ref": "audit/quantum-entropy-stability-20261129",
+      "head": "eaf856ff4326ff5c0fdeb47058993c5f18e832d3"
+    },
+    {
+      "ref": "audit/relic-number-validation-20261129",
+      "head": "30424b2fc3f56563de5a9137310c2ddf9ab15e80"
+    },
+    {
+      "ref": "audit/sparc-downstream-admissibility-scope-20261129",
+      "head": "1e1965a229eede204d8f50c828beb063acdac636"
+    },
+    {
+      "ref": "audit/sparc-pilot-admissibility-scope-20261129",
+      "head": "62e3fdc2e54c072d0e697c22f3a1404970fe468b"
+    },
+    {
+      "ref": "audit/two-mass-geometry-domain-20261129",
+      "head": "faa8a13f58ad0d612474fd7549c2bceed0642102"
+    },
+    {
+      "ref": "audit/u1-charge-diagnostic-20261129",
+      "head": "aff1356fac31c6b850178f4ac36815d243ee563b"
+    },
+    {
+      "ref": "audit/visible-width-nwa-normalization-20261129",
+      "head": "61467d5dd7c8f925321e9d303a0913be51015187"
+    },
+    {
+      "ref": "docs/living-research-plan-20261122",
+      "head": "d1cea08159a5c1e622a2abbac5f48fcc70ae9fc4"
+    },
+    {
+      "ref": "main",
+      "head": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca"
+    },
+    {
+      "ref": "research/continuous-scientific-audit-20261129",
+      "head": "60434c7482af26ce71e584e4218155e403672325"
+    },
+    {
+      "ref": "research/early-bootstrap-20261125",
+      "head": "0da1f070547706bf860715f222ccef92438176d7"
+    },
+    {
+      "ref": "research/first-major-paper-20261129",
+      "head": "5366fa1e4e173c652b44ea06651023f7def9cbf4"
+    },
+    {
+      "ref": "research/kinetic-equilibrium-audit-20261121",
+      "head": "90c141722376dab64e4cd10422d545474817787c"
+    },
+    {
+      "ref": "research/two-mass-20261125",
+      "head": "acb06cfa971a3cd26f025307a63e06b3c4feba2f"
+    }
+  ],
+  "upstream_prs": [
+    {
+      "number": 23,
+      "state": "open",
+      "draft": true,
+      "head": "61467d5dd7c8f925321e9d303a0913be51015187",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/visible-width-nwa-normalization-20261129",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "base_ref": "research/kinetic-equilibrium-audit-20261121",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/23"
+    },
+    {
+      "number": 22,
+      "state": "open",
+      "draft": true,
+      "head": "5e9e1c78043b15712e54429f384b6edecb97a428",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/nwa-partial-width-domain-20261129",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "base_ref": "research/kinetic-equilibrium-audit-20261121",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/22"
+    },
+    {
+      "number": 21,
+      "state": "open",
+      "draft": false,
+      "head": "62442d9d02e5633ce4ea11c9b8023b0766b9c46c",
+      "head_repo": "knowledgemystery-ai/Dark-Matter",
+      "head_ref": "dot/class-partition-censor-check",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/21"
+    },
+    {
+      "number": 20,
+      "state": "open",
+      "draft": true,
+      "head": "f2dd06226b5f1609c8ba54a481ec37d72fcd35f5",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/portal-invariant-integral-domain-20261129",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "base_ref": "research/kinetic-equilibrium-audit-20261121",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/20"
+    },
+    {
+      "number": 19,
+      "state": "open",
+      "draft": true,
+      "head": "aff1356fac31c6b850178f4ac36815d243ee563b",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/u1-charge-diagnostic-20261129",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "base_ref": "research/kinetic-equilibrium-audit-20261121",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/19"
+    },
+    {
+      "number": 18,
+      "state": "open",
+      "draft": true,
+      "head": "73cb4f1390d4ec2494ef21d17edfa446a67ab81a",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/pair-threshold-and-thermal-domain-20261129",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "base_ref": "research/kinetic-equilibrium-audit-20261121",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/18"
+    },
+    {
+      "number": 17,
+      "state": "open",
+      "draft": true,
+      "head": "30424b2fc3f56563de5a9137310c2ddf9ab15e80",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/relic-number-validation-20261129",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "base_ref": "research/kinetic-equilibrium-audit-20261121",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/17"
+    },
+    {
+      "number": 16,
+      "state": "open",
+      "draft": true,
+      "head": "1e1965a229eede204d8f50c828beb063acdac636",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/sparc-downstream-admissibility-scope-20261129",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/16"
+    },
+    {
+      "number": 15,
+      "state": "open",
+      "draft": true,
+      "head": "2123e254cb96747c2d3ffab67b7fb27cb03e327e",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/excess-mass-low-threshold-scope-20261129",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/15"
+    },
+    {
+      "number": 14,
+      "state": "open",
+      "draft": true,
+      "head": "56fc7cae6ff930715590f809847418048691c6ee",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/cutoff-ladder-small-eta-domain-20261129",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/14"
+    },
+    {
+      "number": 13,
+      "state": "open",
+      "draft": true,
+      "head": "b85ef6afd347b817b72962059080de40c1e6c780",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/cutoff-tail-diagnostic-20261129",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/13"
+    },
+    {
+      "number": 12,
+      "state": "open",
+      "draft": true,
+      "head": "62e3fdc2e54c072d0e697c22f3a1404970fe468b",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/sparc-pilot-admissibility-scope-20261129",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/12"
+    },
+    {
+      "number": 11,
+      "state": "open",
+      "draft": true,
+      "head": "bce4a8faecb78560e709bd06e4084241f951168f",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/lowered-bose-moment-domain-20261129",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/11"
+    },
+    {
+      "number": 10,
+      "state": "open",
+      "draft": true,
+      "head": "ff859487a17f30eb9dd17d68a3efe16dba7f6812",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/central-fugacity-domain-20261129",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/10"
+    },
+    {
+      "number": 9,
+      "state": "open",
+      "draft": true,
+      "head": "eaf856ff4326ff5c0fdeb47058993c5f18e832d3",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/quantum-entropy-stability-20261129",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "base_ref": "research/kinetic-equilibrium-audit-20261121",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/9"
+    },
+    {
+      "number": 8,
+      "state": "open",
+      "draft": true,
+      "head": "d13157fd8fe066e61aed6e425e9e7743525e1999",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/frw-ledger-validation-20261129",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "base_ref": "research/kinetic-equilibrium-audit-20261121",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/8"
+    },
+    {
+      "number": 7,
+      "state": "open",
+      "draft": true,
+      "head": "faa8a13f58ad0d612474fd7549c2bceed0642102",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/two-mass-geometry-domain-20261129",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/7"
+    },
+    {
+      "number": 6,
+      "state": "open",
+      "draft": true,
+      "head": "d21a6c412c133e1b17bd6afa9f08787965313efd",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/class-transfer-guard-20261129",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/6"
+    },
+    {
+      "number": 5,
+      "state": "open",
+      "draft": true,
+      "head": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/best-execution-status-20261129",
+      "base": "90c141722376dab64e4cd10422d545474817787c",
+      "base_ref": "research/kinetic-equilibrium-audit-20261121",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/5"
+    },
+    {
+      "number": 4,
+      "state": "open",
+      "draft": true,
+      "head": "b0611938630702ed92c14852b4be404d6b0fb12e",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "audit/full-audit-round-001-20261129",
+      "base": "60434c7482af26ce71e584e4218155e403672325",
+      "base_ref": "research/continuous-scientific-audit-20261129",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/4"
+    },
+    {
+      "number": 3,
+      "state": "open",
+      "draft": true,
+      "head": "4f129c3f4f1405b89fb6985f3146954da71b7594",
+      "head_repo": "knowledgemystery-ai/Dark-Matter",
+      "head_ref": "paper-i/corpus-intake-20261129",
+      "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
+      "base_ref": "research/first-major-paper-20261129",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/3"
+    },
+    {
+      "number": 2,
+      "state": "open",
+      "draft": false,
+      "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "head_repo": "knowledgemystery-ai/Dark-Matter",
+      "head_ref": "dot/massive-shell-projection-2026-11-26",
+      "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/2"
+    },
+    {
+      "number": 1,
+      "state": "open",
+      "draft": true,
+      "head": "90c141722376dab64e4cd10422d545474817787c",
+      "head_repo": "IskanderAbdullin/Dark-Matter",
+      "head_ref": "research/kinetic-equilibrium-audit-20261121",
+      "base": "ea6ec461997600d5f00bf244ea808607d40ef8dd",
+      "base_ref": "main",
+      "url": "https://github.com/IskanderAbdullin/Dark-Matter/pull/1"
+    }
+  ],
+  "fork_prs": [
+    {
+      "number": 3,
+      "state": "open",
+      "draft": true,
+      "head": "c10f7f8a237fa5f8f5f942556f393d94ba8ef375",
+      "head_repo": "knowledgemystery-ai/Dark-Matter",
+      "head_ref": "audit/scalar-capacity-domain-20261129",
+      "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "base_ref": "dot/massive-shell-projection-2026-11-26",
+      "url": "https://github.com/knowledgemystery-ai/Dark-Matter/pull/3"
+    },
+    {
+      "number": 2,
+      "state": "open",
+      "draft": true,
+      "head": "b005b130b492f57b6e97cfd043f936d54d580614",
+      "head_repo": "knowledgemystery-ai/Dark-Matter",
+      "head_ref": "audit/fd-realizability-domain-20261129",
+      "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "base_ref": "dot/massive-shell-projection-2026-11-26",
+      "url": "https://github.com/knowledgemystery-ai/Dark-Matter/pull/2"
+    },
+    {
+      "number": 1,
+      "state": "open",
+      "draft": true,
+      "head": "99d5e0ade3579d8b030432b95933e972d85bd104",
+      "head_repo": "knowledgemystery-ai/Dark-Matter",
+      "head_ref": "audit/frw-pressure-bracket-domain-20261129",
+      "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+      "base_ref": "dot/massive-shell-projection-2026-11-26",
+      "url": "https://github.com/knowledgemystery-ai/Dark-Matter/pull/1"
+    }
+  ],
+  "page_size": 100,
+  "counts": {
+    "branches": 27,
+    "upstream_prs": 23,
+    "fork_prs": 3
+  },
+  "pr4_delta": {
+    "base": "d2d761806deb436e395ae874ab8b033ca56acb7d",
+    "head": "b0611938630702ed92c14852b4be404d6b0fb12e",
+    "commits": 2,
+    "changed_paths": 13,
+    "scope": "Compare metadata and two RESULT files read; other changed evidence pending."
+  }
+}
