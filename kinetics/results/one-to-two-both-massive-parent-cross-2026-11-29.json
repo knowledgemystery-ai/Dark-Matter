@@ -1,0 +1,71 @@
+{
+  "scope": "Instantaneous parent swap on frozen daughter endpoints; not four finite histories or an actual external reset.",
+  "cases": [
+    {
+      "scalar_over_M": 0.001,
+      "source_held_sha256": "fb860c331d89e3e8694d93545cac2541038f560a6cac1a667c08b5e7b03c1eb5",
+      "source_closed_sha256": "f3a926c258a341a7a587190d864b8183b0314dbb685bdf866f25ad2027bc7c56",
+      "cases": [
+        {
+          "daughters": "held",
+          "bulk_rate_by_thermal_closed_mother": [
+            0.005233130171224319,
+            -694.6668773438254
+          ],
+          "cold_rate_by_thermal_closed_mother": [
+            -0.006052491139829757,
+            -694.6771447749805
+          ],
+          "affine_parent_effect_on_cold": -694.6710922838395,
+          "affine_relative_residual": 2.3572461997496005e-16
+        },
+        {
+          "daughters": "closed",
+          "bulk_rate_by_thermal_closed_mother": [
+            341.1815911653849,
+            0.004889216390075823
+          ],
+          "cold_rate_by_thermal_closed_mother": [
+            341.16952909233595,
+            -0.006231596958077469
+          ],
+          "affine_parent_effect_on_cold": -341.1757606892938,
+          "affine_relative_residual": 2.2960722118580043e-16
+        }
+      ]
+    },
+    {
+      "scalar_over_M": 0.05,
+      "source_held_sha256": "80a41e33e9bb26bd58bb2559d80a26dfb9a5f2ab6cf9a39f3c00b1146da123e2",
+      "source_closed_sha256": "09c7c707ba62646c8cda32fffac9ae43059c26ef64b3d74ab8384c1221113cc2",
+      "cases": [
+        {
+          "daughters": "held",
+          "bulk_rate_by_thermal_closed_mother": [
+            0.012139431266268834,
+            0.01202506170157024
+          ],
+          "cold_rate_by_thermal_closed_mother": [
+            3.558392427580595e-07,
+            -1.040530341963056e-06
+          ],
+          "affine_parent_effect_on_cold": -1.3963695847211148e-06,
+          "affine_relative_residual": 2.7074903313826094e-16
+        },
+        {
+          "daughters": "closed",
+          "bulk_rate_by_thermal_closed_mother": [
+            0.012164818461609082,
+            0.012055112396614621
+          ],
+          "cold_rate_by_thermal_closed_mother": [
+            1.0938518198990656e-06,
+            -1.58378905174441e-08
+          ],
+          "affine_parent_effect_on_cold": -1.1096897104165072e-06,
+          "affine_relative_residual": 2.6715181033766464e-16
+        }
+      ]
+    }
+  ]
+}
