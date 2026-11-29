@@ -1,0 +1,187 @@
+{
+  "scope": "Independent approximate numerical replay of previously reported projected potential Rayleigh quotients at eta=4, exact critical ideal lowered Bose models. Not a solver for linear modes or dynamical stability.",
+  "source_commit": "90c141722376dab64e4cd10422d545474817787c",
+  "source_note": "continuation-04/papers/15-global-projected-antonov-critical-halo-2026-11-25.md",
+  "source_blob": "34df1d68c45640842e06d4deee3228ae7a2495b3",
+  "algorithm": "JS RK4 in radius, direct pole-subtracted quadrature (96 Gauss nodes), cubic Hermite interpolation, independent quadrature for projected turning-point integrals, FE hat basis, tridiagonal Cholesky and power iteration; compare against rounded report, not against raw eigenvectors",
+  "rows": [
+    {
+      "model": "linear",
+      "step": 0.025,
+      "Ic": 1.0872575050355988,
+      "rt": 40.29874508413367,
+      "n": 48,
+      "ne": 128,
+      "ng": 12,
+      "radial": {
+        "quotient": 0.5577024738427354,
+        "iterations": 35,
+        "dual_residual": 9.837925789520705e-8
+      },
+      "unprojected": {
+        "quotient": 5.583014071454113,
+        "iterations": 15,
+        "dual_residual": 3.354894522135793e-8
+      },
+      "l1": {
+        "quotient": 0.9995702306757398,
+        "iterations": 25,
+        "dual_residual": 7.66879397006929e-8
+      },
+      "l2": {
+        "quotient": 0.4078885312983338,
+        "iterations": 34,
+        "dual_residual": 9.079971166906254e-8
+      },
+      "partition_constant_projection_residual": 2.9570191239190746e-15,
+      "reported": {
+        "radial": 0.557709,
+        "unprojected": 5.58302,
+        "l1": 0.99957,
+        "l2": 0.407888,
+        "rt": 40.2987556
+      },
+      "difference": {
+        "rt": -0.000010515866328830725,
+        "radial": -0.000006526157264596932,
+        "unprojected": -0.000005928545887101677,
+        "l1": 2.3067573984292267e-7,
+        "l2": 5.312983338279231e-7
+      }
+    },
+    {
+      "model": "linear",
+      "step": 0.0125,
+      "Ic": 1.0872575050355988,
+      "rt": 40.298748915568865,
+      "n": 96,
+      "ne": 256,
+      "ng": 12,
+      "radial": {
+        "quotient": 0.5588028374841468,
+        "iterations": 40,
+        "dual_residual": 9.946824503424713e-8
+      },
+      "unprojected": {
+        "quotient": 5.585869179552204,
+        "iterations": 15,
+        "dual_residual": 1.427897394215548e-7
+      },
+      "l1": {
+        "quotient": 0.9998923012296526,
+        "iterations": 25,
+        "dual_residual": 7.823122320062526e-8
+      },
+      "l2": {
+        "quotient": 0.40799990876438896,
+        "iterations": 35,
+        "dual_residual": 8.160096512001216e-8
+      },
+      "partition_constant_projection_residual": 2.106308359607796e-15,
+      "reported": {
+        "radial": 0.558805,
+        "unprojected": 5.58587,
+        "l1": 0.999892,
+        "l2": 0.408,
+        "rt": 40.2987556
+      },
+      "difference": {
+        "rt": -0.000006684431134829083,
+        "radial": -0.0000021625158531657362,
+        "unprojected": -8.204477959239398e-7,
+        "l1": 3.012296525550795e-7,
+        "l2": -9.123561101054278e-8
+      }
+    },
+    {
+      "model": "quadratic",
+      "step": 0.025,
+      "Ic": 1.0061675532083227,
+      "rt": 130.17816602141176,
+      "n": 48,
+      "ne": 128,
+      "ng": 12,
+      "radial": {
+        "quotient": 0.549915526126341,
+        "iterations": 28,
+        "dual_residual": 9.80485594851926e-8
+      },
+      "unprojected": {
+        "quotient": 5.696453268908632,
+        "iterations": 15,
+        "dual_residual": 1.1201795837961258e-7
+      },
+      "l1": {
+        "quotient": 0.998528746451035,
+        "iterations": 28,
+        "dual_residual": 1.101253337318739e-7
+      },
+      "l2": {
+        "quotient": 0.40552305762889845,
+        "iterations": 39,
+        "dual_residual": 1.0329378458797113e-7
+      },
+      "partition_constant_projection_residual": 3.876101249532197e-15,
+      "reported": {
+        "radial": 0.549932,
+        "unprojected": 5.69646,
+        "l1": 0.998528,
+        "l2": 0.405523,
+        "rt": 130.178237
+      },
+      "difference": {
+        "rt": -0.00007097858824067771,
+        "radial": -0.00001647387365899533,
+        "unprojected": -0.000006731091367839781,
+        "l1": 7.464510349830533e-7,
+        "l2": 5.762889843108354e-8
+      }
+    },
+    {
+      "model": "quadratic",
+      "step": 0.0125,
+      "Ic": 1.0061675532083227,
+      "rt": 130.17820387137903,
+      "n": 96,
+      "ne": 256,
+      "ng": 12,
+      "radial": {
+        "quotient": 0.5536447901801285,
+        "iterations": 36,
+        "dual_residual": 8.221615663879851e-8
+      },
+      "unprojected": {
+        "quotient": 5.706715378349155,
+        "iterations": 15,
+        "dual_residual": 8.82809263287586e-8
+      },
+      "l1": {
+        "quotient": 0.9996290785570756,
+        "iterations": 27,
+        "dual_residual": 8.04538184881181e-8
+      },
+      "l2": {
+        "quotient": 0.4059093935145839,
+        "iterations": 37,
+        "dual_residual": 8.311450237810833e-8
+      },
+      "partition_constant_projection_residual": 6.7264223631952595e-15,
+      "reported": {
+        "radial": 0.553651,
+        "unprojected": 5.706716,
+        "l1": 0.999629,
+        "l2": 0.405909,
+        "rt": 130.178237
+      },
+      "difference": {
+        "rt": -0.00003312862097004654,
+        "radial": -0.000006209819871538791,
+        "unprojected": -6.216508454670588e-7,
+        "l1": 7.855707562232084e-8,
+        "l2": 3.935145838629417e-7
+      }
+    }
+  ],
+  "limits": "Only largest quotients; approximate radii, eigen estimates and residuals, not rigorous enclosures. No l1 complement, no dynamical time evolution; no independent reviewer. Differences reflect changed integration; report them rather than retrofitting precision.",
+  "utc": "2026-11-29T09:25:25.006Z"
+}
