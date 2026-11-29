@@ -1,0 +1,162 @@
+{
+  "scope": "Finite closed heavy-scalar .05 comparison, receiving and event changes separated, no continuum sign claim.",
+  "exact_reference_sha256": {
+    "G240": "be6274e33188ca2b64ccd6bfd9433385ac64e88c70b51fb98a8ff020be6185b0",
+    "fixed": "f09c229a7f0b1ef331fad4fe6ed06fa5c3ee7cb956560bae1b9c433296e8cfa8",
+    "regenerated": "8d554d8da55b4631c43c7503a3b1bc792e8a5066597d17127665f7a55290a90d"
+  },
+  "cases": [
+    {
+      "mode": "fixed",
+      "event_vector_sha256": "7531ca26dc67aeef8ba3a60f3a13ad3676ba5e56dc459c91a5d1da89e711a9fa",
+      "rows": [
+        {
+          "steps": 8000,
+          "terminal_sha256": "987f0f8c6ba38b87e7012e220ec62191e1b91ea8c2dd338ced2bb44aced7408d",
+          "early_raw_sha256": "1e340a934e85184f3e07c7f1a89664eac7d3dd2af1f116f19564f5665abdc4ed",
+          "interior_raw_sha256": "d89728d806df93c0b21d6131259dce3d5a8b55b697592a59fbd6b4eeb68b7c8c",
+          "interior_tGamma": 0.015,
+          "interior_projected_direct_total_rates": [
+            3.591929149181884e-07,
+            3.6400325921057487e-07,
+            0.012442489249046548
+          ],
+          "late_projected_direct_total_rates": [
+            -9.958273132566915e-09,
+            -6.734151101322164e-09,
+            0.01205282395062425
+          ],
+          "closed_N": 0.00025724567678450005,
+          "closed_over_same_held": 0.9970324533261116,
+          "late_vs_G240_closed_N": -8.685690695819925e-05,
+          "archived_projected_cold_change": 4.352769913258088e-09,
+          "early_late_support_intervals": [
+            [
+              2.2948291858900767e-08,
+              2.5976349256683e-08
+            ],
+            [
+              2.724841788744724e-08,
+              3.0926528290975846e-08
+            ]
+          ],
+          "support_only_cold_change_interval": [
+            1.2720686307642384e-09,
+            7.97823643207508e-09
+          ]
+        },
+        {
+          "steps": 16000,
+          "terminal_sha256": "43f98705b9baaa9990bdbad6b7d7a0b3ce42573a2f04ed6cc365d621d40a1898",
+          "early_raw_sha256": "752dea753231b06546e5e7185d9c4affb0c7d66e2e744f7162584b33f4844bf5",
+          "interior_raw_sha256": "e651473a37c8c56578c4cd1ae57e5733cc604759746d1cb41a411b1eb8546ffb",
+          "interior_tGamma": 0.0175,
+          "interior_projected_direct_total_rates": [
+            1.2778336399678193e-07,
+            1.3171658017661534e-07,
+            0.01224461063879055
+          ],
+          "late_projected_direct_total_rates": [
+            -9.95829321373581e-09,
+            -6.734171217417943e-09,
+            0.012052823949737524
+          ],
+          "closed_N": 0.00025724567680742534,
+          "closed_over_same_held": 0.9970324533428984,
+          "late_vs_G240_closed_N": -8.68569068011027e-05,
+          "archived_projected_cold_change": 4.352769854610059e-09,
+          "early_late_support_intervals": [
+            [
+              2.2948292032999012e-08,
+              2.5976349452022384e-08
+            ],
+            [
+              2.7248418003368697e-08,
+              3.0926528422319535e-08
+            ]
+          ],
+          "support_only_cold_change_interval": [
+            1.2720685513463135e-09,
+            7.978236389320522e-09
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "regenerated",
+      "event_vector_sha256": "9fa15163d8860bc13074a55d3a31bfa8f2384885f835ace5cac536b7af646d28",
+      "rows": [
+        {
+          "steps": 8000,
+          "terminal_sha256": "fcfe5bd316565a1e15a0714e20b0bde26e5f6d97b6063321e08e8e44c7168ac1",
+          "early_raw_sha256": "e2aad5fd20b1df98aafdba111bdaa115f3acf273d6d854b533793be63e65a9fe",
+          "interior_raw_sha256": "969219ff6137c33f1b9c90188e0c25f825e517313d45d4f0d11502f834bafdf7",
+          "interior_tGamma": 0.015,
+          "interior_projected_direct_total_rates": [
+            3.649719163214513e-07,
+            3.6350435234821334e-07,
+            0.012449518035828557
+          ],
+          "late_projected_direct_total_rates": [
+            -1.2087901715548958e-08,
+            -1.2364449109253492e-08,
+            0.012061512317189303
+          ],
+          "closed_N": 0.00025734154122768963,
+          "closed_over_same_held": 0.9970356130397124,
+          "late_vs_G240_closed_N": 0.0002857678846368561,
+          "archived_projected_cold_change": 4.4118340542047254e-09,
+          "early_late_support_intervals": [
+            [
+              2.3139695795700517e-08,
+              2.6080097918470337e-08
+            ],
+            [
+              2.749745348775585e-08,
+              3.1105597019572775e-08
+            ]
+          ],
+          "support_only_cold_change_interval": [
+            1.4173555692855129e-09,
+            7.965901223872259e-09
+          ]
+        },
+        {
+          "steps": 16000,
+          "terminal_sha256": "3010afb1b1089c33188abd3534f9c570a82da2dfc6e104e84a6a487c6f9a1abc",
+          "early_raw_sha256": "1d6638c65e7c9d2934fb29651e4d2915e83156fff9ce09f2852fdbd5c6d23f62",
+          "interior_raw_sha256": "8abc5a41c05ae01cc59155928754685bfa8ba30203269cdd94d0853423a8f2c9",
+          "interior_tGamma": 0.0175,
+          "interior_projected_direct_total_rates": [
+            1.2927659388512807e-07,
+            1.2852534718613968e-07,
+            0.012252510587608834
+          ],
+          "late_projected_direct_total_rates": [
+            -1.2087921908139995e-08,
+            -1.2364469251134297e-08,
+            0.012061512316312317
+          ],
+          "closed_N": 0.00025734154125048455,
+          "closed_over_same_held": 0.9970356130565033,
+          "late_vs_G240_closed_N": 0.0002857678842540512,
+          "archived_projected_cold_change": 4.4118339970374395e-09,
+          "early_late_support_intervals": [
+            [
+              2.3139695970150926e-08,
+              2.608009811303713e-08
+            ],
+            [
+              2.7497453605466023e-08,
+              3.110559715212602e-08
+            ]
+          ],
+          "support_only_cold_change_interval": [
+            1.4173554924288932e-09,
+            7.965901181975094e-09
+          ]
+        }
+      ]
+    }
+  ]
+}
