@@ -1,0 +1,81 @@
+{
+  "scope": "Static hold-parent admissibility for a finite scalar and finite fermion; no evolved result.",
+  "fermion_over_M": 0.9,
+  "receiver_shells": 240,
+  "cases": [
+    {
+      "scalar_over_M": 0.001,
+      "rows": [
+        {
+          "qE_order": 2,
+          "events": 45860,
+          "excluded_q_below": 1.0330347082901178e-05,
+          "thermal_balance_relative": 3.2410775441394343e-15,
+          "affine_energy_absolute": 7.105427357601002e-15,
+          "full_and_cold_direct_source_relative_errors": [
+            -3.6213323639788797e-07,
+            -3.9289825004562573e-07
+          ],
+          "stressed_count_energy_defects": [
+            1.5780128939657523e-14,
+            3.429149325606673e-13
+          ],
+          "stressed_limiter_fraction": 0.887193558929841
+        },
+        {
+          "qE_order": 3,
+          "events": 103242,
+          "excluded_q_below": 1.0330347082901178e-05,
+          "thermal_balance_relative": 3.651699048012193e-15,
+          "affine_energy_absolute": 7.105427357601002e-15,
+          "full_and_cold_direct_source_relative_errors": [
+            -5.342393194496253e-10,
+            -2.3872517707079766e-07
+          ],
+          "stressed_count_energy_defects": [
+            3.267351667002316e-15,
+            8.578034116357713e-14
+          ],
+          "stressed_limiter_fraction": 0.8872055796697458
+        }
+      ]
+    },
+    {
+      "scalar_over_M": 0.05,
+      "rows": [
+        {
+          "qE_order": 2,
+          "events": 21012,
+          "excluded_q_below": 1.0330364702214488e-05,
+          "thermal_balance_relative": 3.0305586742045236e-15,
+          "affine_energy_absolute": 3.552713678800501e-15,
+          "full_and_cold_direct_source_relative_errors": [
+            -3.561426800136047e-07,
+            -1.115151377462098e-06
+          ],
+          "stressed_count_energy_defects": [
+            4.886065510523174e-15,
+            1.1848681757964385e-13
+          ],
+          "stressed_limiter_fraction": 0.8820667398458798
+        },
+        {
+          "qE_order": 3,
+          "events": 47397,
+          "excluded_q_below": 1.0330364702214488e-05,
+          "thermal_balance_relative": 3.174946763041725e-15,
+          "affine_energy_absolute": 7.105427357601002e-15,
+          "full_and_cold_direct_source_relative_errors": [
+            -1.1046330516961689e-10,
+            -1.1158475707873095e-06
+          ],
+          "stressed_count_energy_defects": [
+            4.771356920674208e-15,
+            1.1663239818382465e-13
+          ],
+          "stressed_limiter_fraction": 0.8820722704655669
+        }
+      ]
+    }
+  ]
+}

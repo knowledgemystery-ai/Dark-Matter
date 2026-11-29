@@ -1,0 +1,9 @@
+# Positive receiving events with two massive daughters
+
+This is a held-parent **static** admission, not a finite-clock result. Keep M/T=.1 and fermion m/M=.9. Test scalar μ/M=.001 and .05 on a 240-shell daughter chart. Each receiving cell uses its own shell mean of the *massive energy* weighted by q²dq. Interpolate linearly in those energy means, rather than in the mean momentum or in the massless scalar energy. The continuum q/E event measure supplies the factor q/sqrt(q²+μ²) to convert scalar energy to momentum.
+
+Split the q integral at the receiving scalar energy knots converted back to momenta, at the parent support kink, and at fixed cold cuts. Split each parent energy interval at the additive donor energy knots. Unlike a pure midpoint projection, every event has positive receiving weights and its deposited two-daughter energy reconstructs the actual parent energy. The chart excludes q below approximately 1.033×10⁻⁵T and events requiring daughter energies outside the available interpolation means; the independent full and q/T<.001 direct source checks quantify the net effect of these exclusions plus quadrature error. They do not constrain evolved cold-tail or onset error.
+
+Both quadrature orders and both masses conserve affine event energy to 7.2×10⁻¹⁵ absolute and common-temperature fugacity cancellation to 4×10⁻¹⁵ relative. The seeded direct source differs from a parent momentum/rest-angle integral by at most 1.12×10⁻⁶ relative. A deliberately active capacity-limited step retains positivity/Pauli capacity and its independent count/energy budgets. The tested preconditions qualify a finite experiment but are not evidence of any cosmological spectrum.
+
+Run `python -W error kinetics/one_to_two_both_massive_conservative_static.py`. The saved receipt records both q/E quadrature orders and raw budget differences.
