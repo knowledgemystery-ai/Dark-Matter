@@ -1,0 +1,313 @@
+{
+  "ratio_limits": [
+    0.6509884167538267,
+    0.6675382397562579
+  ],
+  "rbar": 0.6706002743364758,
+  "exact_rational_box": true,
+  "tail_k_cutoff": 32,
+  "rows": [
+    {
+      "n": 18,
+      "d": 8,
+      "arch": 2.485124988639459,
+      "recomputed_upper_approx": 2.485124988638855,
+      "pass": false
+    },
+    {
+      "n": 20,
+      "d": 8,
+      "arch": 0.5524035628704443,
+      "recomputed_upper_approx": 0.5524035628703433,
+      "pass": false
+    },
+    {
+      "n": 22,
+      "d": 8,
+      "arch": 0.11723208320293428,
+      "recomputed_upper_approx": 0.11723208320291739,
+      "pass": false
+    },
+    {
+      "n": 24,
+      "d": 8,
+      "arch": 0.02396840597411611,
+      "recomputed_upper_approx": 0.023968405974113285,
+      "pass": false
+    },
+    {
+      "n": 26,
+      "d": 8,
+      "arch": 0.004753165052234126,
+      "recomputed_upper_approx": 0.004753165052233651,
+      "pass": false
+    },
+    {
+      "n": 28,
+      "d": 8,
+      "arch": 0.0009190078389058561,
+      "recomputed_upper_approx": 0.0009190078389057769,
+      "pass": false
+    },
+    {
+      "n": 30,
+      "d": 8,
+      "arch": 0.00017393223893349984,
+      "recomputed_upper_approx": 0.0001739322389334866,
+      "pass": false
+    },
+    {
+      "n": 32,
+      "d": 8,
+      "arch": 0.00003232409418093558,
+      "recomputed_upper_approx": 0.00003232409418093339,
+      "pass": false
+    },
+    {
+      "n": 34,
+      "d": 8,
+      "arch": 0.0000059134955794260215,
+      "recomputed_upper_approx": 0.000005913495579425659,
+      "pass": true
+    },
+    {
+      "n": 36,
+      "d": 8,
+      "arch": 0.000001067120348355502,
+      "recomputed_upper_approx": 0.0000010671203483554415,
+      "pass": true
+    },
+    {
+      "n": 40,
+      "d": 8,
+      "arch": 3.356360637868271e-8,
+      "recomputed_upper_approx": 3.3563606378681076e-8,
+      "pass": true
+    },
+    {
+      "n": 48,
+      "d": 8,
+      "arch": 2.982706402905765e-11,
+      "recomputed_upper_approx": 2.9827064029056496e-11,
+      "pass": true
+    },
+    {
+      "n": 18,
+      "d": 2,
+      "arch": 0.02396840597411611,
+      "recomputed_upper_approx": 0.023968405974113285,
+      "pass": false
+    },
+    {
+      "n": 20,
+      "d": 2,
+      "arch": 0.004753165052234126,
+      "recomputed_upper_approx": 0.004753165052233651,
+      "pass": false
+    },
+    {
+      "n": 22,
+      "d": 2,
+      "arch": 0.0009190078389058561,
+      "recomputed_upper_approx": 0.0009190078389057769,
+      "pass": false
+    },
+    {
+      "n": 24,
+      "d": 2,
+      "arch": 0.00017393223893349984,
+      "recomputed_upper_approx": 0.0001739322389334866,
+      "pass": false
+    },
+    {
+      "n": 26,
+      "d": 2,
+      "arch": 0.00003232409418093558,
+      "recomputed_upper_approx": 0.00003232409418093339,
+      "pass": false
+    },
+    {
+      "n": 28,
+      "d": 2,
+      "arch": 0.0000059134955794260215,
+      "recomputed_upper_approx": 0.000005913495579425659,
+      "pass": true
+    },
+    {
+      "n": 30,
+      "d": 2,
+      "arch": 0.000001067120348355502,
+      "recomputed_upper_approx": 0.0000010671203483554415,
+      "pass": true
+    },
+    {
+      "n": 32,
+      "d": 2,
+      "arch": 1.902634002495795e-7,
+      "recomputed_upper_approx": 1.9026340024956959e-7,
+      "pass": true
+    },
+    {
+      "n": 34,
+      "d": 2,
+      "arch": 3.356360637868271e-8,
+      "recomputed_upper_approx": 3.3563606378681076e-8,
+      "pass": true
+    },
+    {
+      "n": 36,
+      "d": 2,
+      "arch": 5.8648330149420306e-9,
+      "recomputed_upper_approx": 5.864833014941764e-9,
+      "pass": true
+    }
+  ],
+  "harmonics": [
+    1.521500839498433e-14,
+    1.8848113280351315e-16,
+    1.855734730983643e-16
+  ],
+  "panels": [
+    {
+      "panel": 2,
+      "stock_sum_defect": 0,
+      "continuous_sum_defect": 0,
+      "between_moments": 4.4512457630619e-15,
+      "between_charged": 4.95527142322719e-15,
+      "node_count": 4
+    },
+    {
+      "panel": 227,
+      "stock_sum_defect": 0,
+      "continuous_sum_defect": 0,
+      "between_moments": 4.3975867379940584e-12,
+      "between_charged": 4.398477943254222e-12,
+      "node_count": 4
+    }
+  ],
+  "synthetic_quadratic_controls": 275,
+  "maximum_closed_vs_8192": 1.0477378964426478e-13,
+  "maximum_n34_vs_8192": 1.077837440866518e-10,
+  "signed_receipt_intervals": [
+    {
+      "charge_gross_forward": {
+        "sign": -1,
+        "interval": [
+          -0.00003291674728629175,
+          -0.00003291674502211303
+        ],
+        "relative": 3.439250723162952e-8
+      },
+      "charge_gross_inverse": {
+        "sign": -1,
+        "interval": [
+          -9.1334616544792e-8,
+          -9.133460632168348e-8
+        ],
+        "relative": 5.5965143565830014e-8
+      },
+      "charge_slope": {
+        "sign": -1,
+        "interval": [
+          -0.00003282541267997006,
+          -0.00003282541040556823
+        ],
+        "relative": 3.4643921623943005e-8
+      },
+      "charge_held_net": {
+        "sign": 1,
+        "interval": [
+          9.133427806755668e-8,
+          9.133428829068796e-8
+        ],
+        "relative": 5.596546921353508e-8
+      }
+    },
+    {
+      "charge_gross_forward": {
+        "sign": -1,
+        "interval": [
+          -0.000032916747285472246,
+          -0.000032916745021293527
+        ],
+        "relative": 3.439250723164939e-8
+      },
+      "charge_gross_inverse": {
+        "sign": -1,
+        "interval": [
+          -9.133461654702486e-8,
+          -9.133460632391633e-8
+        ],
+        "relative": 5.59651435652884e-8
+      },
+      "charge_slope": {
+        "sign": -1,
+        "interval": [
+          -0.00003282541267914833,
+          -0.0000328254104047465
+        ],
+        "relative": 3.464392162397387e-8
+      },
+      "charge_held_net": {
+        "sign": 1,
+        "interval": [
+          9.133427806978954e-8,
+          9.133428829292082e-8
+        ],
+        "relative": 5.596546921299345e-8
+      }
+    }
+  ],
+  "sigma_zero_residual_control": [
+    {
+      "sigma": 1e-200,
+      "old_loglike": "Infinity",
+      "stable_loglike": 459.5980800656045
+    },
+    {
+      "sigma": 2,
+      "old_loglike": "-1.612085713764618",
+      "stable_loglike": -1.612085713764618
+    },
+    {
+      "sigma": 1e+200,
+      "old_loglike": "-Infinity",
+      "stable_loglike": -461.4359571320138
+    }
+  ],
+  "source": [
+    {
+      "name": "native-fine-transfer-azimuth-alias-bound-2026-11-28.json",
+      "blob": "144d2b86b737bf4e3eead5ab69d26cb09ccb5af2"
+    },
+    {
+      "name": "native-fine-transfer-quadratic-azimuth-bound-2026-11-28.json",
+      "blob": "c285f84d7470e7e7930ae15ddb843dd595e0ecd2"
+    },
+    {
+      "name": "native-fine-transfer-azimuth-interpolation-2026-11-28.json",
+      "blob": "0dec64aab943d4534235d31fc09db6f415be43c3"
+    },
+    {
+      "name": "transfer-p2-az34-q4-2026-11-28.json",
+      "blob": "62aa0c50773ec5b3faa903ab59719e6d08dce9ab"
+    },
+    {
+      "name": "transfer-p227-az34-q4-2026-11-28.json",
+      "blob": "41ea5145d3bc3c80a8e0b9fed5e159ec5765b866"
+    },
+    {
+      "name": "native-fine-transfer-continuous-azimuth-panel-2-2026-11-28.json",
+      "blob": "e78dc2c435ca065894eec3fab11286a81c998ea3"
+    },
+    {
+      "name": "native-fine-transfer-continuous-azimuth-panel-227-2026-11-28.json",
+      "blob": "618f50c58bd882bcf493eb20598af1c3d20e8ded"
+    },
+    {
+      "name": "fine-native-three-node-az34-angle-budget-2026-11-28.json",
+      "blob": "c4f6fdef4550c3570b71542c229964912c50ea1a"
+    }
+  ],
+  "limits": "Exact rational majorant and stored panel arithmetic; synthetic direct angular integration. No physical spinor/outer-grid rerun, raw full candidate archive replay or independent reviewer acceptance."
+}
