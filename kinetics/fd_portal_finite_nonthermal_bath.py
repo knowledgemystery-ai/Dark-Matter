@@ -73,7 +73,7 @@ def resolve_rates(rate_one,rates):
     return tuple(rates)
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False):
     floor=.0085 if extend_eos else .0098
     if not floor<=stop_temperature<=.0107 or extra_panels<2:
         raise ValueError("Stop within the valid EOS interval and supply at least two appended panels")
@@ -113,6 +113,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
     observable_end=end if observe_at_stop else original_end
     extension=(stop_temperature<.0107)
     checkpoint={}
+    terminal_profiles={}
     time_grid=np.linspace(0,original_end,segments+1)
     if extension:
         time_grid=np.r_[time_grid,np.linspace(original_end,end,extra_panels+1)[1:]]
@@ -267,6 +268,11 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         else:
             error=np.zeros(2)
             T1=T
+        if export_profile:
+            terminal_profiles[lam,feedback]=dict(cell_number_increment=y[:n+1].tolist(),
+                reference_observables=y[n+2:end_obs].tolist(),
+                visible_entropy_shift=float(y[n+1]),transferred_heat=float(y[-1]),
+                dark_pressure_work=float(y[-2]),visible_pressure_work=float(y[-3]))
         return y[n+2:end_obs],error.tolist(),T1/T-1,dict(
             min_grid_occupation=minimum,max_grid_occupation=maximum,**({"elastic_number_absolute":ndef} if channels=="elastic" else {"number_ledger_relative":ndef})),history
     base,_,_,_,base_history=trajectory(1.,False)
@@ -287,6 +293,12 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
                 endpoint_visible_relative_temperature_change=[t for _,__,t,___,____ in all_],
                 energy_closure_relative_to_transferred_heat=[e for _,e,__,___,____ in all_],
                 final_and_accepted_state_checks=[v for _,__,___,v,____ in all_] )
+    if export_profile:
+        result.update(endpoint_profile=dict(comoving_pivots=q.tolist(),control_volume=volume.tolist(),
+            reference_grid_occupation=base_occ.tolist(),dark_chart_D0=D0,fermion_mass=mchi,initial_eta=e0,
+            terminal_expansion=end,observable_expansion=observable_end,
+            frozen_trajectory=terminal_profiles[1.,False],
+            trajectories=[terminal_profiles[x,True] for x in multipliers]))
     if extend_eos:
         result.update(lower_eos_join_temperature=sm.join,lowest_eos_temperature=float(np.exp(sm.lo)))
     if extension:
@@ -318,6 +330,7 @@ if __name__=='__main__':
     p.add_argument('--extra-panels',type=int,default=12)
     p.add_argument('--observe-at-stop',action='store_true')
     p.add_argument('--extend-eos',action='store_true')
+    p.add_argument('--export-profile',action='store_true')
     p.add_argument('--q-max',type=float,default=64.)
     p.add_argument('--pair-refine',action='store_true')
     p.add_argument('--elastic-refine',action='store_true')

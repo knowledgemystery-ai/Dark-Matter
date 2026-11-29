@@ -1,0 +1,407 @@
+{
+  "scope": "Compare original-event and independent endpoint-profile measures; restricted late fermion only, not a primordial scalar input.",
+  "case_files": [
+    "fd-portal-nonthermal-endpoint-profile-256-16-2026-11-29.json.gz",
+    "fd-portal-nonthermal-endpoint-profile-512-32-2026-11-29.json.gz",
+    "fd-portal-nonthermal-endpoint-profile-1024-32-2026-11-29.json.gz"
+  ],
+  "pivot_warm_fine_ratio": 0.2501201335195276,
+  "cases": {
+    "256-16": {
+      "scope": "Retained late perturbations at actual dark fermion endpoint, not a CLASS input.",
+      "frozen_case": {
+        "event_moments": [
+          5.318697481850156e-09,
+          1.7018350942009293e-10,
+          8.296670024072966e-13
+        ],
+        "pivot_moments": [
+          5.3186974818503586e-09,
+          1.701841961964146e-10,
+          8.301865965461447e-13
+        ],
+        "pivot_vs_events": [
+          3.8191672047105385e-14,
+          4.035504520993882e-06,
+          0.0006262682947983933
+        ],
+        "interpolated_increment_moments": [
+          5.319003180689357e-09,
+          1.702305801561082e-10,
+          8.315340039619014e-13
+        ],
+        "interpolated_vs_pivot": [
+          5.747625993790528e-05,
+          0.00027255151024752067,
+          0.0016230175497440325
+        ],
+        "cell_constant_moments": [
+          5.318697481850346e-09,
+          1.702067140618787e-10,
+          8.309331733288208e-13
+        ],
+        "cell_constant_vs_pivot": [
+          -2.3314683517128287e-15,
+          0.00013231466826746363,
+          0.0008992879260905084
+        ],
+        "dark_pressure_work_relative_residual": null,
+        "min_actual": 2.961961764064433e-20,
+        "max_actual": 0.3479151098913236
+      },
+      "matched_finite_corrections": [
+        {
+          "multiplier": 1,
+          "signed_correction_error_over_abs_event_correction": {
+            "pivot_moments": [
+              3.33042635227645e-11,
+              -1.4831339435140533e-06,
+              -0.0005876696976578408
+            ],
+            "interpolated_increment_moments": [
+              -5.085815131866075e-05,
+              -0.00024740432083563796,
+              -0.00214974957778038
+            ],
+            "cell_constant_moments": [
+              7.0526675695266e-11,
+              -0.00011990560666291157,
+              -0.0014542880535207763
+            ]
+          },
+          "normalized_correction": {
+            "event_moments": [
+              -7.938604113513653e-05,
+              -0.0001332446695235208,
+              -0.00029509482753180407
+            ],
+            "pivot_moments": [
+              -7.938604113248961e-05,
+              -0.00013324432943511913,
+              -0.0002950834444143235
+            ],
+            "interpolated_increment_moments": [
+              -7.938551577988587e-05,
+              -0.00013324078201379738,
+              -0.00029506522156920147
+            ],
+            "cell_constant_moments": [
+              -7.938604112953487e-05,
+              -0.00013324247860032901,
+              -0.0002950736627681192
+            ]
+          }
+        }
+      ],
+      "source_sha256": "b6f089b964e6935994de13fdad50045a9740af46b8aa47800d60d5fcc00fb403",
+      "radial": 256,
+      "segments": 16,
+      "cases": [
+        {
+          "event_moments": [
+            5.318275251513076e-09,
+            1.701608333746219e-10,
+            8.294221719663124e-13
+          ],
+          "pivot_moments": [
+            5.318275251513293e-09,
+            1.7016152011731195e-10,
+            8.299416222257292e-13
+          ],
+          "pivot_vs_events": [
+            4.085620730620576e-14,
+            4.035844656025134e-06,
+            0.0006262796884068944
+          ],
+          "interpolated_increment_moments": [
+            5.318580928878423e-09,
+            1.7020789850048554e-10,
+            8.3128864719678e-13
+          ],
+          "interpolated_vs_pivot": [
+            5.7476785362498006e-05,
+            0.00027255505910872557,
+            0.0016230358075528528
+          ],
+          "cell_constant_moments": [
+            5.3182752515132964e-09,
+            1.7018403529742267e-10,
+            8.306879868338511e-13
+          ],
+          "cell_constant_vs_pivot": [
+            6.661338147750939e-16,
+            0.00013231651959388913,
+            0.0008992977194230978
+          ],
+          "dark_pressure_work_relative_residual": 0.00016508211328208024,
+          "min_actual": 2.958496764086183e-20,
+          "max_actual": 0.34791510990252683
+        }
+      ]
+    },
+    "512-32": {
+      "scope": "Retained late perturbations at actual dark fermion endpoint, not a CLASS input.",
+      "frozen_case": {
+        "event_moments": [
+          5.318694169625704e-09,
+          1.7018345963628593e-10,
+          8.296676561522474e-13
+        ],
+        "pivot_moments": [
+          5.318694169626087e-09,
+          1.7018363151954215e-10,
+          8.29797497077626e-13
+        ],
+        "pivot_vs_events": [
+          7.194245199571014e-14,
+          1.0099880245473258e-06,
+          0.00015649751369206655
+        ],
+        "interpolated_increment_moments": [
+          5.3187705531499054e-09,
+          1.701952270868548e-10,
+          8.30134076921413e-13
+        ],
+        "interpolated_vs_pivot": [
+          1.4361330315626475e-05,
+          6.813562038310295e-05,
+          0.0004056168462454046
+        ],
+        "cell_constant_moments": [
+          5.3186941696261095e-09,
+          1.7018926092654713e-10,
+          8.299840285104574e-13
+        ],
+        "cell_constant_vs_pivot": [
+          4.218847493575595e-15,
+          3.307842801758554e-05,
+          0.00022479151056553626
+        ],
+        "dark_pressure_work_relative_residual": null,
+        "min_actual": 2.7027087954567467e-20,
+        "max_actual": 0.3479148983162765
+      },
+      "matched_finite_corrections": [
+        {
+          "multiplier": 1,
+          "signed_correction_error_over_abs_event_correction": {
+            "pivot_moments": [
+              -1.5671320094159264e-11,
+              -3.8545993932359406e-07,
+              -0.0001480084928383661
+            ],
+            "interpolated_increment_moments": [
+              -1.2702504078306487e-05,
+              -6.186724155787407e-05,
+              -0.0005383857363972591
+            ],
+            "cell_constant_moments": [
+              -1.0186358061203522e-10,
+              -2.999277700821349e-05,
+              -0.000364622871796485
+            ]
+          },
+          "normalized_correction": {
+            "event_moments": [
+              -7.939254682241253e-05,
+              -0.00013321250329363294,
+              -0.00029435600207960267
+            ],
+            "pivot_moments": [
+              -7.9392546823651e-05,
+              -0.00013321242009876734,
+              -0.0002943535036763565
+            ],
+            "interpolated_increment_moments": [
+              -7.939241512585844e-05,
+              -0.0001332115337820353,
+              -0.00029434900266661884
+            ],
+            "cell_constant_moments": [
+              -7.93925468304937e-05,
+              -0.000133211957717452,
+              -0.00029435108781627995
+            ]
+          }
+        }
+      ],
+      "source_sha256": "e4f8bbfe2d94e4da43dc57e6e88df64f83067e17c3009b264d1cbebe999b349d",
+      "radial": 512,
+      "segments": 32,
+      "cases": [
+        {
+          "event_moments": [
+            5.318271904949808e-09,
+            1.701607890716086e-10,
+            8.294234384979277e-13
+          ],
+          "pivot_moments": [
+            5.3182719049501845e-09,
+            1.7016096094612623e-10,
+            8.295532432770193e-13
+          ],
+          "pivot_vs_events": [
+            7.083222897108499e-14,
+            1.0100712306559956e-06,
+            0.00015650001322198293
+          ],
+          "interpolated_increment_moments": [
+            5.3183482831101906e-09,
+            1.7017255511961218e-10,
+            8.298897277837916e-13
+          ],
+          "interpolated_vs_pivot": [
+            1.4361462025824778e-05,
+            6.813650687842454e-05,
+            0.0004056213504066708
+          ],
+          "cell_constant_moments": [
+            5.3182719049501704e-09,
+            1.7016658968191661e-10,
+            8.297397218087953e-13
+          ],
+          "cell_constant_vs_pivot": [
+            -2.6645352591003757e-15,
+            3.3078890475657374e-05,
+            0.0002247939276800448
+          ],
+          "dark_pressure_work_relative_residual": 2.1012712249130766e-05,
+          "min_actual": 2.701315081887389e-20,
+          "max_actual": 0.34791489833060457
+        }
+      ]
+    },
+    "1024-32": {
+      "scope": "Retained late perturbations at actual dark fermion endpoint, not a CLASS input.",
+      "frozen_case": {
+        "event_moments": [
+          5.318694169625704e-09,
+          1.7018345963628593e-10,
+          8.296676561522474e-13
+        ],
+        "pivot_moments": [
+          5.318694169626086e-09,
+          1.7018350261891002e-10,
+          8.297001319348245e-13
+        ],
+        "pivot_vs_events": [
+          7.194245199571014e-14,
+          2.5256640201476444e-07,
+          3.914312235298034e-05
+        ],
+        "interpolated_increment_moments": [
+          5.318713265342432e-09,
+          1.701864014845926e-10,
+          8.297842598897283e-13
+        ],
+        "interpolated_vs_pivot": [
+          3.5903016297744728e-06,
+          1.7033764365903536e-05,
+          0.00010139561471156355
+        ],
+        "cell_constant_moments": [
+          5.318694169626089e-09,
+          1.7018490996708196e-10,
+          8.29746757740851e-13
+        ],
+        "cell_constant_vs_pivot": [
+          4.440892098500626e-16,
+          8.269592235876644e-06,
+          5.619597277606303e-05
+        ],
+        "dark_pressure_work_relative_residual": null,
+        "min_actual": 2.5840972219475765e-20,
+        "max_actual": 0.3479148872729685
+      },
+      "matched_finite_corrections": [
+        {
+          "multiplier": 1,
+          "signed_correction_error_over_abs_event_correction": {
+            "pivot_moments": [
+              2.5466945161175268e-11,
+              -1.0624219442109327e-07,
+              -3.682400515504201e-05
+            ],
+            "interpolated_increment_moments": [
+              -3.1752383126531485e-06,
+              -1.547836887777216e-05,
+              -0.0001344088293743426
+            ],
+            "cell_constant_moments": [
+              -4.1138911414206205e-11,
+              -7.508923981039095e-06,
+              -9.097478302195239e-05
+            ]
+          },
+          "normalized_correction": {
+            "event_moments": [
+              -7.938927344894775e-05,
+              -0.00013310948172067126,
+              -0.0002939262927047356
+            ],
+            "pivot_moments": [
+              -7.938927344692024e-05,
+              -0.00013310946224353673,
+              -0.0002939256110818961
+            ],
+            "interpolated_increment_moments": [
+              -7.938924049748516e-05,
+              -0.00013310924106738845,
+              -0.00029392449005046737
+            ],
+            "cell_constant_moments": [
+              -7.938927345220799e-05,
+              -0.00013310934685040258,
+              -0.0002939250093944647
+            ]
+          }
+        }
+      ],
+      "source_sha256": "c61b5b2b90cdbc6a749bb672bcffd087eb72937ab6e480d96ccfd55ce14f80dc",
+      "radial": 1024,
+      "segments": 32,
+      "cases": [
+        {
+          "event_moments": [
+            5.3182719223598805e-09,
+            1.701608066041763e-10,
+            8.294237950138975e-13
+          ],
+          "pivot_moments": [
+            5.318271922360273e-09,
+            1.701608495843937e-10,
+            8.294562618165309e-13
+          ],
+          "pivot_vs_events": [
+            7.394085344003543e-14,
+            2.525858817659099e-07,
+            3.914380420289021e-05
+          ],
+          "interpolated_increment_moments": [
+            5.318291016735872e-09,
+            1.7016374810185098e-10,
+            8.295403659742883e-13
+          ],
+          "interpolated_vs_pivot": [
+            3.5903345818599774e-06,
+            1.7033985575176658e-05,
+            0.00010139673618625444
+          ],
+          "cell_constant_moments": [
+            5.318271922360248e-09,
+            1.7016225676487245e-10,
+            8.29502874417287e-13
+          ],
+          "cell_constant_vs_pivot": [
+            -4.773959005888173e-15,
+            8.26970764533641e-06,
+            5.619657467414996e-05
+          ],
+          "dark_pressure_work_relative_residual": 2.1012819197513204e-05,
+          "min_actual": 2.583446280747975e-20,
+          "max_actual": 0.3479148872851618
+        }
+      ]
+    }
+  }
+}
