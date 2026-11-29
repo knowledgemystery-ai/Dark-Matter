@@ -1,0 +1,157 @@
+{
+  "scope": "Second discrete G360 experiment; event positions and weights are exactly preserved from G240.",
+  "original_receipt_sha256": "086632d423b42cb5f9f70b6466de938e02d199c0258db34a0cce8d85285b063b",
+  "regenerated_receipt_sha256": "8d554d8da55b4631c43c7503a3b1bc792e8a5066597d17127665f7a55290a90d",
+  "cases": [
+    {
+      "scalar_over_M": 0.001,
+      "fixed_event_vector_sha256": "ff345f358e4b7e7f24fa3d6e12ab6776eba0b9cf9cd9c27cce6ebd615470a0d8",
+      "maximum_timestep_count_drift": 2.3417968775252263e-06,
+      "cases": [
+        {
+          "steps": 8000,
+          "raw_sha256": "54b1d501cf0ad409633c324485f9ab3dfe14119029b317c2c2508f4465c789b4",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.010446823914627885,
+              "cold_N_q003": 0.010318418397600514,
+              "total_N_rate": 0.0037510597517899334,
+              "direct_cold_rate_q003": -0.008447409565363035,
+              "ledger_relative_over_gross": 7.55144816047997e-20,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.01049280662978888,
+              "cold_N_q003": 0.010247269042092015,
+              "total_N_rate": 0.005239341721346772,
+              "direct_cold_rate_q003": -0.006039456616705851,
+              "ledger_relative_over_gross": 1.2041166461743365e-20,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "receiver_effect_relative": {
+            "N": 0.0389349618342798,
+            "cold_N_q003": 0.03991440004153013,
+            "direct_cold_rate_q003": -0.0030423905072228807
+          },
+          "regenerated_on_same_receiver_relative": {
+            "N": 3.916569229356348e-05,
+            "cold_N_q003": 2.897664245082865e-05,
+            "direct_cold_rate_q003": -0.0010040701138965824
+          }
+        },
+        {
+          "steps": 16000,
+          "raw_sha256": "384b5cde7b0a39c35283e6afd313738c65d7ab3afdf5e252d3095e51c94175d0",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.010446822946667923,
+              "cold_N_q003": 0.010318417395477128,
+              "total_N_rate": 0.0037505276999145127,
+              "direct_cold_rate_q003": -0.008447931842150277,
+              "ledger_relative_over_gross": 6.415800017937505e-19,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.01049283057350681,
+              "cold_N_q003": 0.01024729303911466,
+              "total_N_rate": 0.005244719624377618,
+              "direct_cold_rate_q003": -0.006034066863832864,
+              "ledger_relative_over_gross": 6.324964844962569e-19,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "receiver_effect_relative": {
+            "N": 0.03893452321780444,
+            "cold_N_q003": 0.03991394840701479,
+            "direct_cold_rate_q003": -0.0030440816617202104
+          },
+          "regenerated_on_same_receiver_relative": {
+            "N": 3.93367530382438e-05,
+            "cold_N_q003": 2.9151934511695288e-05,
+            "direct_cold_rate_q003": -0.0010345491764134351
+          }
+        }
+      ]
+    },
+    {
+      "scalar_over_M": 0.05,
+      "fixed_event_vector_sha256": "7531ca26dc67aeef8ba3a60f3a13ad3676ba5e56dc459c91a5d1da89e711a9fa",
+      "maximum_timestep_count_drift": 4.539190578967123e-09,
+      "cases": [
+        {
+          "steps": 8000,
+          "raw_sha256": "831794c1eb11af58352aca49f930c9475e816f80cd5008133dfbb31a65e20163",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.00013293243420480765,
+              "cold_N_q003": 2.5424638569386775e-08,
+              "total_N_rate": 0.01289146334691161,
+              "direct_cold_rate_q003": 1.6743426481505628e-06,
+              "ledger_relative_over_gross": 2.1705672305303855e-12,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.00025801133747083713,
+              "cold_N_q003": 3.465452216621594e-08,
+              "total_N_rate": 0.012137143552359106,
+              "direct_cold_rate_q003": 3.6040710995365796e-07,
+              "ledger_relative_over_gross": 1.743606270530956e-12,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "receiver_effect_relative": {
+            "N": -8.433772164884168e-05,
+            "cold_N_q003": -0.01062216170313468,
+            "direct_cold_rate_q003": 0.01283684594790957
+          },
+          "regenerated_on_same_receiver_relative": {
+            "N": 0.0003694868703891796,
+            "cold_N_q003": 0.009982274704393168,
+            "direct_cold_rate_q003": 0.004609809672340592
+          }
+        },
+        {
+          "steps": 16000,
+          "raw_sha256": "d3d2d71ae4b7ef098b20e594ddaf0c8716d74e8190726099f79dfffa75fdb233",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.00013293243421605614,
+              "cold_N_q003": 2.5424638684794055e-08,
+              "total_N_rate": 0.012891463346607937,
+              "direct_cold_rate_q003": 1.674342639183896e-06,
+              "ledger_relative_over_gross": 2.047245928488898e-12,
+              "limiter_fraction": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.0002580113374894866,
+              "cold_N_q003": 3.465452228737115e-08,
+              "total_N_rate": 0.012137143551800258,
+              "direct_cold_rate_q003": 3.604070964351052e-07,
+              "ledger_relative_over_gross": 1.808587065411435e-13,
+              "limiter_fraction": 0.0
+            }
+          ],
+          "receiver_effect_relative": {
+            "N": -8.433772147642404e-05,
+            "cold_N_q003": -0.010622161703592536,
+            "direct_cold_rate_q003": 0.012836846328834417
+          },
+          "regenerated_on_same_receiver_relative": {
+            "N": 0.0003694868698449483,
+            "cold_N_q003": 0.009982274693207449,
+            "direct_cold_rate_q003": 0.004609810167308659
+          }
+        }
+      ]
+    }
+  ]
+}
