@@ -1,0 +1,32 @@
+# Round 022 — recovered native third-chart raw ledger replay
+
+**Scope:** independent archive arithmetic, not a new collision calculation or reviewer acceptance. Pinned PR #2 head 5c75413ce8f40073cf4951ae3dec48ec89d16db7; the third-chart recovery is distinct from the two fine candidates, and from the unavailable historical admission implementation. Read the actual [recovery validator](https://github.com/knowledgemystery-ai/Dark-Matter/blob/5c75413ce8f40073cf4951ae3dec48ec89d16db7/kinetics/finite_mass_qed_native_third_recovered_validate.py), [route](https://github.com/knowledgemystery-ai/Dark-Matter/blob/5c75413ce8f40073cf4951ae3dec48ec89d16db7/kinetics/finite_mass_qed_native_third_recovered_route.py), [legacy admission](https://github.com/knowledgemystery-ai/Dark-Matter/blob/5c75413ce8f40073cf4951ae3dec48ec89d16db7/kinetics/finite_mass_qed_native_third_candidate_admission.py), [canary](https://github.com/knowledgemystery-ai/Dark-Matter/blob/5c75413ce8f40073cf4951ae3dec48ec89d16db7/kinetics/finite_mass_qed_native_third_transfer_azimuth_canary.py) and signed-budget source. No changed scientific branch.
+
+## Actual recovered archive replay
+
+Independent JS implementation fetched binary bytes through GitHub; direct container download failed DNS. It decoded both tar.gz archives, verified gzip CRC32/ISIZE, tar headers and all 672 member SHA256 values, matched each member to the exact expected index, interval, sign, mesh, admission and evaluator hashes. It independently parsed the 336 original coarse geometry rows, checked four 84-member shards, complete contiguous q=[.0015,.004], and sign split 223/113; computed crossing q=0.0021358719432494526, identical to the stored boundary. Checked both exact admission files, both worker-source hashes, four control hashes, geometry-plan hash and raw geometry digest. Initial apparent hash mismatch was resolved: source hashes **decompressed** JSONL bytes, not the gzip container; no evidence corruption.
+
+| Metric | Independently reduced |
+|---|---:|
+| Max local gross/affine defect | 2.4274823116180256e-15 |
+| Max local centered-energy defect | 4.2362636395473165e-16 |
+| Max local charged affine defect | 2.367962270705981e-15 |
+| Max local independent charge-energy identity defect | 2.2233570208624996e-16 |
+| Paired number/scalar/centered moment drift | 4.128517248673809e-13 |
+| Paired total charge drift | 2.696536165413273e-13 |
+| Paired sign-partition charge drift | 3.3104921008786156e-12 |
+| Relative aggregate receipt discrepancy | 0 (binary64 values) |
+
+All paired drifts reproduce the archived results exactly and satisfy original 3e-5 gate. The [machine receipt](checks/native-third-recovery-022/receipt.json) pins all 13 source blobs and SHA256 values; [independent replay](checks/native-third-recovery-022/replay.cjs) accepts a path to the pinned PR2 kinetics directory (the same core algorithm executed in the connector JS runtime; standalone CLI not separately executed). SHA256 self-test, gzip and tar checks plus raw member hashes passed. The fine reclosure prerequisite itself was **not** independently recomputed. This is recovered-route receipt closure, not legacy route resurrection.
+
+## Signed transfer and limitations
+
+The two separate charge sign groups give cancellation condition numbers (forward/inverse/slope) approximately 1.02473, 1.63810, 1.02305. At the held occupation 1e-8, independently summed charged net is +8.963872221095244e-8 / +8.963872221093213e-8 on the two meshes. Neutral occupation of this ledger is approximately 0.002739695, not a stationary solution. Rechecked the third canary's rational denominator box using integer arithmetic (same bound 30800/45929, conditional on documented charged mass and pole range). Propagated the previous round's degree-two positive N34 envelope with conservative epsilon=3.35636064e-8 to both signed groups; approximate angle-only interval for mesh 1 [8.963871728253176e-8,8.963872713937336e-8] (mesh 2 likewise positive). Display endpoints are ordinary binary64, not certified outward rounding; no independent fresh spinor integration or independent verification of all physical pole inputs. Both q/cosine/radial rules changed together, so their agreement does not certify individual-axis convergence, exterior tails, continuum or physical uncertainty. Do not apply the paired error to a different fine/third/held chart or infer a population. Next: isolate raw q/cos/radial axis tests, compare outer-axis controls and full signed fine archive; retain other unresolved PR1/2 material.
+
+## New PR evidence
+
+- [PR37](https://github.com/IskanderAbdullin/Dark-Matter/pull/37) head 7a83c9b93c816db5db7c8b5c5209c270522163f7, actual two-file patch and empty discussion: per-shell identity, finite representable volumes and totals, one-state normalization. Independent synthetic swapped-shell calculation preserves total but changes CDF at q=1 from 1/27 to 7/27; corrected tolerance rejects. It does not demonstrate historic spectrum corruption or solve extreme-domain representability.
+- [PR39](https://github.com/IskanderAbdullin/Dark-Matter/pull/39) head edc710f19cca39fa0f7ad7982a199fe584343a93, actual four-file patch and empty discussion: parallel report of 12 old failures/19 corrected isolated tests, three ordinary controls. Same PR37 defect, not a second result; tests not rerun here.
+- [PR38](https://github.com/IskanderAbdullin/Dark-Matter/pull/38) head 76ebd6256399d2ecf50f779e587dddfac74c9f76, actual patch/report excerpts and empty discussion. Parallel same-code two nonlinear EOS trajectories match 28 printed fields; not independent solver convergence. Read both exact archived EOS JSONs and independently checked K+G+M+V=1, w=K-G/3-M-V, boundary-corrected w=(1-2M+virial_residual)/3 and dependent trace+virial cancellation. See [arithmetic receipt](checks/native-third-recovery-022/pr-delta-arithmetic.json). SPARC starter validation/EOS reporting fixes already PR35/36, no double counting; official catalog bytes missing. No fit, physical EOS convergence, or independent acceptance.
+
+B/E receive a stronger fixed-pole component result, not a cosmological bridge; D/E obtain limited archived EOS identity confirmation, not a nonlinear theory; no candidate selection or scientific acceptance. Both major PRs remain PARTIAL. Ref refresh at round checkpoint includes all returned upstream/fork branches and PRs; new/changed trees/history and discussions remain pending.

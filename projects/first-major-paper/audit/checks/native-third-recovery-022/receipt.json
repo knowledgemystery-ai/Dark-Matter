@@ -1,0 +1,172 @@
+{
+  "source_sha256": {
+    "recovered-native-third-N34-complete-2026-11-28.json": "e424c32517f8a1edb5bf9b0b75fa69785cf56e496aba6ae70949b5be55a3d4ff",
+    "native-third-explicit-recovered-admission-2026-11-28.json": "1da1064561633a65d1a07f5caa59bf2639003435be67839301a8ff2337bfc9b3",
+    "native-third-candidate-actual-admission-2026-11-28.json": "2e88b30c691f2fb300b0fa42d88b029f3072e5b98640e44390485fcdb6b0ce00",
+    "native-third-transfer-geometry-workplan-2026-11-28.json.gz": "fc194be5568e34128c9255e0c1d9e058761a4ed88f939f29f1c34487ea2ac779",
+    "third-transfer-bridge-0.jsonl.gz": "73af59395d73df04818fb4e1be48b697c699ced43b324e283492790a9a4b51db",
+    "recovered-native-third-N34-mesh1-2026-11-28.tar.gz": "e9bcae86e5e8f60a20b37f4d366e7bdfe651add8c6a657e8549044b29d5c5674",
+    "native-third-transfer-three-azimuth-p3-2026-11-28.json": "71adda0d52de8044c1d71feb06abd6127811b167cef77330c7d4966831a36e56",
+    "native-third-transfer-three-azimuth-p329-2026-11-28.json": "6e52a295a024c4c98131cd04b610f0e7dc0fec1d12f8acee459c2d90ce649e3e",
+    "recovered-native-third-N34-mesh2-2026-11-28.tar.gz": "cffa2406a0866cc188a87328836082caa2fb30af4ba64bfd791e1c0df2a67b9a",
+    "native-third-crossing-neighbor-p222-2026-11-28.json": "5676dc5b41763d1bf66eb7b8d72f1f2a9d71a127a560d52fe00c7ac64ba73572",
+    "native-third-crossing-neighbor-p223-2026-11-28.json": "9cf9e5d19e3512ff8f4c9f58870ba6d3ae7db9585ca59e1cd242baf4a04a8b90",
+    "finite_mass_qed_native_third_candidate_shard.py": "869d75bc37c60fdcdcb91a03ce788d040a53ced44d9de461499c0aad4997f855",
+    "finite_mass_qed_native_third_recovered_route.py": "24446215e72ca59acf9733d2b563e1473a5bfd9e661e379a8590388a632bda0a"
+  },
+  "geometry_decompressed_sha256": "be5992171dd5d7c106ba409b9b12eece877db8d57985eb3bfc7ac3a97681ac70",
+  "verified_members": 672,
+  "topology": [
+    223,
+    113
+  ],
+  "q_scope": [
+    0.0015,
+    0.004
+  ],
+  "mass": 0.0008672414471781534,
+  "omega": 0.002305223782122649,
+  "crossing": 0.0021358719432494526,
+  "crossing_boundary": 0.0021358719432494526,
+  "local_max_defects": [
+    2.4274823116180256e-15,
+    4.2362636395473165e-16,
+    2.367962270705981e-15,
+    2.2233570208624996e-16
+  ],
+  "paired_max_relative_drifts": [
+    4.128517248673809e-13,
+    2.696536165413273e-13,
+    3.3104921008786156e-12
+  ],
+  "archived_max_drifts": [
+    4.128517248673809e-13,
+    2.696536165413273e-13,
+    3.3104921008786156e-12
+  ],
+  "aggregate_relative_receipt_defect": 0,
+  "gate": 0.00003,
+  "passed": true,
+  "aggregates": [
+    [
+      [
+        [
+          0.030770781571010628,
+          0.000248851855097928,
+          0.0305219297159127
+        ],
+        [
+          0.00010374180010880708,
+          6.632982639942713e-7,
+          0.00010307850184481282
+        ],
+        [
+          0.00007705610296836097,
+          4.4748362104617615e-7,
+          0.0000766086193473148
+        ]
+      ],
+      [
+        -0.00003280826263681205,
+        -8.963904939718831e-8,
+        -0.00003271862358741486
+      ],
+      [
+        [
+          4.0572572124601956e-7,
+          2.8599425018855724e-8,
+          3.77126296227164e-7
+        ],
+        [
+          -0.00003321398835805807,
+          -1.1823847441604404e-7,
+          -0.000033095749883642026
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0.03077078157099806,
+          0.00024885185509795546,
+          0.0305219297159001
+        ],
+        [
+          0.00010374180010876926,
+          6.632982639943144e-7,
+          0.00010307850184477494
+        ],
+        [
+          0.00007705610296833406,
+          4.474836210461953e-7,
+          0.00007660861934728786
+        ]
+      ],
+      [
+        -0.00003280826263680321,
+        -8.9639049397168e-8,
+        -0.00003271862358740604
+      ],
+      [
+        [
+          4.0572572124479454e-7,
+          2.859942501887909e-8,
+          3.7712629622591555e-7
+        ],
+        [
+          -0.000033213988358048,
+          -1.1823847441604709e-7,
+          -0.000033095749883631956
+        ]
+      ]
+    ]
+  ],
+  "cancellation": [
+    {
+      "charged_sign_cancellation_condition": [
+        1.02473314272916,
+        1.6381019256938438,
+        1.023052699342293
+      ],
+      "charge_neutral_occupation": 0.0027396949984065883,
+      "held_net_at_1e_8": 8.963872221095244e-8,
+      "conditional_angle_interval_approx": [
+        8.963871728253176e-8,
+        8.963872713937336e-8
+      ],
+      "epsilon": 3.35636064e-8
+    },
+    {
+      "charged_sign_cancellation_condition": [
+        1.024733142729092,
+        1.6381019256945097,
+        1.023052699342223
+      ],
+      "charge_neutral_occupation": 0.002739694998406706,
+      "held_net_at_1e_8": 8.963872221093213e-8,
+      "conditional_angle_interval_approx": [
+        8.963871728251145e-8,
+        8.963872713935303e-8
+      ],
+      "epsilon": 3.35636064e-8
+    }
+  ],
+  "third_exact_rational_box": true,
+  "limitations": "Raw recovered panel ledger replay only. Angle interval uses degree-two bound conditional on documented third pole/charged mass domain; binary64 interval displays not outward-rounded. Not fresh spinor evaluations, fine-reclosure admission replay, continuum, outer-axis bound, population or reviewer PASS.",
+  "source_blob_sha": {
+    "recovered-native-third-N34-complete-2026-11-28.json": "9f39e307852ef709f4548b336e8df9d0704ae3bd",
+    "native-third-explicit-recovered-admission-2026-11-28.json": "c765dcc700934c1af8ae96a94e4ede6bf0919049",
+    "native-third-candidate-actual-admission-2026-11-28.json": "adff2bdf96208bd5a630ed57a203c4ea16eb25ba",
+    "native-third-transfer-geometry-workplan-2026-11-28.json.gz": "c39d040d479a7bb3910bec3e15a8e7dbea1f2ef3",
+    "third-transfer-bridge-0.jsonl.gz": "a91e20b2f86f4d06bb415d8fb2eed54a88ded853",
+    "recovered-native-third-N34-mesh1-2026-11-28.tar.gz": "f144256dafbbd2024393552daa56e090ba7aa888",
+    "native-third-transfer-three-azimuth-p3-2026-11-28.json": "f8af702da6efe6d4fa1538239795b189be12eef3",
+    "native-third-transfer-three-azimuth-p329-2026-11-28.json": "4ab4463071263accae4fd2436a461543af4a3c26",
+    "recovered-native-third-N34-mesh2-2026-11-28.tar.gz": "aa8e9deafe4e49364b632e88ec2fef688c0deaf6",
+    "native-third-crossing-neighbor-p222-2026-11-28.json": "d7ed69c515a48bd4a6f572bcbfbcb77845359ab9",
+    "native-third-crossing-neighbor-p223-2026-11-28.json": "4f8ae170df5ce935d5668561fd3c9af1b1875800",
+    "finite_mass_qed_native_third_candidate_shard.py": "090e87c7a26c1fedd943a5c7d9996c5de49ec348",
+    "finite_mass_qed_native_third_recovered_route.py": "dd45504a43603c4b9a6f7e592b6ec188a094285d"
+  },
+  "source_commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7"
+}

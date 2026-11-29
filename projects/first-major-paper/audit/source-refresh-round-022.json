@@ -1,0 +1,795 @@
+{
+  "observed_utc": "2026-11-29T16:48:27.487Z",
+  "round": 22,
+  "ref_snapshot": {
+    "IskanderAbdullin/Dark-Matter": {
+      "branches": [
+        {
+          "name": "archive/research-history-20261122",
+          "sha": "16f2228dc17220e5f4a2a90652d69ed184bd6e17"
+        },
+        {
+          "name": "audit/best-complete-2x2-gate-20261129",
+          "sha": "ff72bed8edbbb49def1f3a9170c97271ddc3a0a6"
+        },
+        {
+          "name": "audit/best-execution-status-20261129",
+          "sha": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102"
+        },
+        {
+          "name": "audit/central-fugacity-domain-20261129",
+          "sha": "ff859487a17f30eb9dd17d68a3efe16dba7f6812"
+        },
+        {
+          "name": "audit/checkpoint-class-readiness-20261129",
+          "sha": "7109eb0780bd96cb9ac9e8898cedca1b5c3edf53"
+        },
+        {
+          "name": "audit/checkpoint-energy-grid-20261129",
+          "sha": "a55636422e8fe92d349b744870b2fbc099c8615f"
+        },
+        {
+          "name": "audit/checkpoint-shape-snapshot-20261129",
+          "sha": "edc710f19cca39fa0f7ad7982a199fe584343a93"
+        },
+        {
+          "name": "audit/chiral-weight-domain-20261129",
+          "sha": "92d30f594bea0e300e0158cb8ad99dd0ee6029d0"
+        },
+        {
+          "name": "audit/class-archive-replay-20261129",
+          "sha": "b09294313a30b553a3efeaf7aba096751083d4d9"
+        },
+        {
+          "name": "audit/class-longwave-negative-control-20261129",
+          "sha": "0141d3c293dbcd3bd0cabc4b9fb50fc2e5bf92e6"
+        },
+        {
+          "name": "audit/class-readiness-report-integrity-20261129",
+          "sha": "4bac9c2d30a95b860262782985cd78cbc7b3c707"
+        },
+        {
+          "name": "audit/class-transfer-guard-20261129",
+          "sha": "d21a6c412c133e1b17bd6afa9f08787965313efd"
+        },
+        {
+          "name": "audit/cutoff-ladder-small-eta-domain-20261129",
+          "sha": "56fc7cae6ff930715590f809847418048691c6ee"
+        },
+        {
+          "name": "audit/cutoff-tail-diagnostic-20261129",
+          "sha": "b85ef6afd347b817b72962059080de40c1e6c780"
+        },
+        {
+          "name": "audit/excess-mass-low-threshold-scope-20261129",
+          "sha": "2123e254cb96747c2d3ffab67b7fb27cb03e327e"
+        },
+        {
+          "name": "audit/frw-ledger-validation-20261129",
+          "sha": "d13157fd8fe066e61aed6e425e9e7743525e1999"
+        },
+        {
+          "name": "audit/frw-qmin-summary-recompute-20261129",
+          "sha": "09f7b41418cde47ffe5364d63891ac9fbe4738dc"
+        },
+        {
+          "name": "audit/full-audit-round-001-20261129",
+          "sha": "d4b44fe3891fc9a59e7005fd5a0b0b46cc84c362"
+        },
+        {
+          "name": "audit/lattice-eos-undefined-diagnostics-20261129",
+          "sha": "a35ba6c099589130ba8b14aaa0ef0cdfd5eee397"
+        },
+        {
+          "name": "audit/lowered-bose-moment-domain-20261129",
+          "sha": "bce4a8faecb78560e709bd06e4084241f951168f"
+        },
+        {
+          "name": "audit/nwa-partial-width-domain-20261129",
+          "sha": "5e9e1c78043b15712e54429f384b6edecb97a428"
+        },
+        {
+          "name": "audit/pair-threshold-and-thermal-domain-20261129",
+          "sha": "73cb4f1390d4ec2494ef21d17edfa446a67ab81a"
+        },
+        {
+          "name": "audit/pauli-small-particle-extrema-20261129-1644",
+          "sha": "4150c5a2ca754c49c4a1c4bd0273944f1dad6e4d"
+        },
+        {
+          "name": "audit/portal-invariant-integral-domain-20261129",
+          "sha": "f2dd06226b5f1609c8ba54a481ec37d72fcd35f5"
+        },
+        {
+          "name": "audit/pr1-energy-grid-representation-20261129",
+          "sha": "e662cd6b835fdbccdcabdde1c9896aa66e3c2558"
+        },
+        {
+          "name": "audit/quantum-entropy-stability-20261129",
+          "sha": "eaf856ff4326ff5c0fdeb47058993c5f18e832d3"
+        },
+        {
+          "name": "audit/raw-gap-node-provenance-20261129",
+          "sha": "ee4cc708f9e3a617642015ad476cddb03cf2a973"
+        },
+        {
+          "name": "audit/relic-number-validation-20261129",
+          "sha": "30424b2fc3f56563de5a9137310c2ddf9ab15e80"
+        },
+        {
+          "name": "audit/round015-elastic-vacancy-20261129",
+          "sha": "87494317f236c24c773f17c01e6ea31ff1a52190"
+        },
+        {
+          "name": "audit/shape-snapshot-consistency-20261129",
+          "sha": "7a83c9b93c816db5db7c8b5c5209c270522163f7"
+        },
+        {
+          "name": "audit/sparc-downstream-admissibility-scope-20261129",
+          "sha": "1e1965a229eede204d8f50c828beb063acdac636"
+        },
+        {
+          "name": "audit/sparc-likelihood-input-contract-20261129",
+          "sha": "1aca8afed472f523539f31230493d0db87a925e8"
+        },
+        {
+          "name": "audit/sparc-pilot-admissibility-scope-20261129",
+          "sha": "62e3fdc2e54c072d0e697c22f3a1404970fe468b"
+        },
+        {
+          "name": "audit/supplemental-sparc-eos-20261129-1624z",
+          "sha": "76ebd6256399d2ecf50f779e587dddfac74c9f76"
+        },
+        {
+          "name": "audit/two-mass-geometry-domain-20261129",
+          "sha": "faa8a13f58ad0d612474fd7549c2bceed0642102"
+        },
+        {
+          "name": "audit/u1-charge-diagnostic-20261129",
+          "sha": "aff1356fac31c6b850178f4ac36815d243ee563b"
+        },
+        {
+          "name": "audit/visible-width-nwa-normalization-20261129",
+          "sha": "61467d5dd7c8f925321e9d303a0913be51015187"
+        },
+        {
+          "name": "docs/living-research-plan-20261122",
+          "sha": "d1cea08159a5c1e622a2abbac5f48fcc70ae9fc4"
+        },
+        {
+          "name": "main",
+          "sha": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca"
+        },
+        {
+          "name": "research/continuous-scientific-audit-20261129",
+          "sha": "0e73862ac673c4a04eb147be9b00243e7a161d00"
+        },
+        {
+          "name": "research/early-bootstrap-20261125",
+          "sha": "0da1f070547706bf860715f222ccef92438176d7"
+        },
+        {
+          "name": "research/first-major-paper-20261129",
+          "sha": "5366fa1e4e173c652b44ea06651023f7def9cbf4"
+        },
+        {
+          "name": "research/independent-scientific-research-20261129",
+          "sha": "af134c229f8a169d10eb174e2afbca78ceb4479f"
+        },
+        {
+          "name": "research/kinetic-equilibrium-audit-20261121",
+          "sha": "90c141722376dab64e4cd10422d545474817787c"
+        },
+        {
+          "name": "research/two-mass-20261125",
+          "sha": "acb06cfa971a3cd26f025307a63e06b3c4feba2f"
+        }
+      ],
+      "pull_requests": [
+        {
+          "number": 40,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: preserve all particles in Pauli energy extrema at small density",
+          "head": "4150c5a2ca754c49c4a1c4bd0273944f1dad6e4d",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/pauli-small-particle-extrema-20261129-1644",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 39,
+          "state": "open",
+          "draft": true,
+          "title": "Полный аудит — supplemental finite-bin shape snapshot validation",
+          "head": "edc710f19cca39fa0f7ad7982a199fe584343a93",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/checkpoint-shape-snapshot-20261129",
+          "base": "0e73862ac673c4a04eb147be9b00243e7a161d00",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/continuous-scientific-audit-20261129"
+        },
+        {
+          "number": 38,
+          "state": "open",
+          "draft": true,
+          "title": "Audit checkpoint: SPARC input validation and two reproduced scalar EOS cases",
+          "head": "76ebd6256399d2ecf50f779e587dddfac74c9f76",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/supplemental-sparc-eos-20261129-1624z",
+          "base": "0e73862ac673c4a04eb147be9b00243e7a161d00",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/continuous-scientific-audit-20261129"
+        },
+        {
+          "number": 37,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: reject inconsistent finite-bin shape snapshots",
+          "head": "7a83c9b93c816db5db7c8b5c5209c270522163f7",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/shape-snapshot-consistency-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 36,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: report undefined homogeneous EOS spectral diagnostics explicitly",
+          "head": "a35ba6c099589130ba8b14aaa0ef0cdfd5eee397",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/lattice-eos-undefined-diagnostics-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 35,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: validate SPARC likelihood inputs and catalog completeness",
+          "head": "1aca8afed472f523539f31230493d0db87a925e8",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/sparc-likelihood-input-contract-20261129",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 34,
+          "state": "open",
+          "draft": true,
+          "title": "Полный аудит — supplemental CLASS readiness receipt and exact rank",
+          "head": "7109eb0780bd96cb9ac9e8898cedca1b5c3edf53",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/checkpoint-class-readiness-20261129",
+          "base": "0e73862ac673c4a04eb147be9b00243e7a161d00",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/continuous-scientific-audit-20261129"
+        },
+        {
+          "number": 33,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: fail closed on incomplete CLASS readiness receipts",
+          "head": "4bac9c2d30a95b860262782985cd78cbc7b3c707",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/class-readiness-report-integrity-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 32,
+          "state": "open",
+          "draft": true,
+          "title": "Полный аудит — supplemental energy-grid representation finding",
+          "head": "a55636422e8fe92d349b744870b2fbc099c8615f",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/checkpoint-energy-grid-20261129",
+          "base": "0e73862ac673c4a04eb147be9b00243e7a161d00",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/continuous-scientific-audit-20261129"
+        },
+        {
+          "number": 31,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: reject unresolved total-energy nodes in conservative projection",
+          "head": "e662cd6b835fdbccdcabdde1c9896aa66e3c2558",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/pr1-energy-grid-representation-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 30,
+          "state": "open",
+          "draft": true,
+          "title": "Полный аудит — checkpoint 006: actual CLASS archive replay",
+          "head": "b09294313a30b553a3efeaf7aba096751083d4d9",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/class-archive-replay-20261129",
+          "base": "0e73862ac673c4a04eb147be9b00243e7a161d00",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/continuous-scientific-audit-20261129"
+        },
+        {
+          "number": 29,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: preserve Newtonian uniform-cold CLASS negative control",
+          "head": "0141d3c293dbcd3bd0cabc4b9fb50fc2e5bf92e6",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/class-longwave-negative-control-20261129",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 28,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: recompute historical FRW qmin summary gates from measured rows",
+          "head": "09f7b41418cde47ffe5364d63891ac9fbe4738dc",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/frw-qmin-summary-recompute-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 27,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: require a complete crossed 2x2 BEST preliminary gate",
+          "head": "ff72bed8edbbb49def1f3a9170c97271ddc3a0a6",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/best-complete-2x2-gate-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 26,
+          "state": "open",
+          "draft": true,
+          "title": "Полный аудит — supplemental round 015: reciprocal elastic vacancies and heat/entropy receipts",
+          "head": "87494317f236c24c773f17c01e6ea31ff1a52190",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/round015-elastic-vacancy-20261129",
+          "base": "d4b44fe3891fc9a59e7005fd5a0b0b46cc84c362",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "audit/full-audit-round-001-20261129"
+        },
+        {
+          "number": 25,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: reject nonfinite and subnormal conditional chiral weights",
+          "head": "92d30f594bea0e300e0158cb8ad99dd0ee6029d0",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/chiral-weight-domain-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 24,
+          "state": "open",
+          "draft": true,
+          "title": "Scientific audit: verify 96 archived D8 final-gap nodes and raw radial moments",
+          "head": "ee4cc708f9e3a617642015ad476cddb03cf2a973",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/raw-gap-node-provenance-20261129",
+          "base": "b0611938630702ed92c14852b4be404d6b0fb12e",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "audit/full-audit-round-001-20261129"
+        },
+        {
+          "number": 23,
+          "state": "open",
+          "draft": true,
+          "title": "Audit D023: correct finite-lepton NWA normalization and zero-flow diagnostics",
+          "head": "61467d5dd7c8f925321e9d303a0913be51015187",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/visible-width-nwa-normalization-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 22,
+          "state": "open",
+          "draft": true,
+          "title": "Audit D021: reject inconsistent NWA partial and total widths",
+          "head": "5e9e1c78043b15712e54429f384b6edecb97a428",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/nwa-partial-width-domain-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 21,
+          "state": "open",
+          "draft": false,
+          "title": "Validate CLASS partition agreement at half power",
+          "head": "62442d9d02e5633ce4ea11c9b8023b0766b9c46c",
+          "head_repo": "knowledgemystery-ai/Dark-Matter",
+          "head_ref": "dot/class-partition-censor-check",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 20,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: document positive portal invariant-integral domain failure (D020)",
+          "head": "f2dd06226b5f1609c8ba54a481ec37d72fcd35f5",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/portal-invariant-integral-domain-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 19,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: preserve represented U1 charge and validate asymmetry normalization",
+          "head": "aff1356fac31c6b850178f4ac36815d243ee563b",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/u1-charge-diagnostic-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 18,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: qualify older pair kernel threshold and thermal-tail numerical domains",
+          "head": "73cb4f1390d4ec2494ef21d17edfa446a67ab81a",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/pair-threshold-and-thermal-domain-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 17,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: validate finite physical relic abundance and inverse normalization",
+          "head": "30424b2fc3f56563de5a9137310c2ddf9ab15e80",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/relic-number-validation-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 16,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: propagate SPARC exact-profile admissibility caveat",
+          "head": "1e1965a229eede204d8f50c828beb063acdac636",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/sparc-downstream-admissibility-scope-20261129",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 15,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: qualify low-threshold numerical mixing inequality",
+          "head": "2123e254cb96747c2d3ffab67b7fb27cb03e327e",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/excess-mass-low-threshold-scope-20261129",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 14,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: restrict higher-order Bose cutoff code to verified numerical domain",
+          "head": "56fc7cae6ff930715590f809847418048691c6ee",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/cutoff-ladder-small-eta-domain-20261129",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 13,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: stop cutoff-tail diagnostic extrapolation beyond integrated radius",
+          "head": "b85ef6afd347b817b72962059080de40c1e6c780",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/cutoff-tail-diagnostic-20261129",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 12,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: qualify SPARC pilot after exact-profile feasibility counterexample",
+          "head": "62e3fdc2e54c072d0e697c22f3a1404970fe468b",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/sparc-pilot-admissibility-scope-20261129",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 11,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: document overflow in extreme lowered-Bose density and pressure moments",
+          "head": "bce4a8faecb78560e709bd06e4084241f951168f",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/lowered-bose-moment-domain-20261129",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 10,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: document central-fugacity inversion limits",
+          "head": "ff859487a17f30eb9dd17d68a3efe16dba7f6812",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/central-fugacity-domain-20261129",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 9,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: stabilize quantum entropy at extreme Bose and Fermi occupations",
+          "head": "eaf856ff4326ff5c0fdeb47058993c5f18e832d3",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/quantum-entropy-stability-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 8,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: reject cancelling and nonfinite FRW ledger defects",
+          "head": "d13157fd8fe066e61aed6e425e9e7743525e1999",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/frw-ledger-validation-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 7,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: document reproduced near-threshold two-mass geometry limitation",
+          "head": "faa8a13f58ad0d612474fd7549c2bceed0642102",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/two-mass-geometry-domain-20261129",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 6,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: fail closed on missing CLASS normalization samples and out-of-range ratios",
+          "head": "d21a6c412c133e1b17bd6afa9f08787965313efd",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/class-transfer-guard-20261129",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 5,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: distinguish historical BEST status from verified limited executions",
+          "head": "8bd840f095b1e27d1cb99d85b8a42c2c48b26102",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/best-execution-status-20261129",
+          "base": "90c141722376dab64e4cd10422d545474817787c",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/kinetic-equilibrium-audit-20261121"
+        },
+        {
+          "number": 4,
+          "state": "open",
+          "draft": true,
+          "title": "Полный аудит — rounds 001–014 (checkpoint, evidence, open gates)",
+          "head": "d4b44fe3891fc9a59e7005fd5a0b0b46cc84c362",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "audit/full-audit-round-001-20261129",
+          "base": "60434c7482af26ce71e584e4218155e403672325",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/continuous-scientific-audit-20261129"
+        },
+        {
+          "number": 3,
+          "state": "open",
+          "draft": true,
+          "title": "Paper I — phase 0 source manifest and preliminary all-PR intake",
+          "head": "ef7907479169ced1ebdfd0a1626720f9ef8b9175",
+          "head_repo": "knowledgemystery-ai/Dark-Matter",
+          "head_ref": "paper-i/corpus-intake-20261129",
+          "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "research/first-major-paper-20261129"
+        },
+        {
+          "number": 2,
+          "state": "open",
+          "draft": false,
+          "title": "Add massive daughter shell moments and conservative pair projection reference",
+          "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+          "head_repo": "knowledgemystery-ai/Dark-Matter",
+          "head_ref": "dot/massive-shell-projection-2026-11-26",
+          "base": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        },
+        {
+          "number": 1,
+          "state": "open",
+          "draft": true,
+          "title": "Research: closed Bose kinetics and FRW remapping with independent BEST verification gates (draft)",
+          "head": "90c141722376dab64e4cd10422d545474817787c",
+          "head_repo": "IskanderAbdullin/Dark-Matter",
+          "head_ref": "research/kinetic-equilibrium-audit-20261121",
+          "base": "ea6ec461997600d5f00bf244ea808607d40ef8dd",
+          "base_repo": "IskanderAbdullin/Dark-Matter",
+          "base_ref": "main"
+        }
+      ],
+      "page_limit": 100,
+      "coverage": "single page below limit"
+    },
+    "knowledgemystery-ai/Dark-Matter": {
+      "branches": [
+        {
+          "name": "audit/decay-inverse-log-weights-20261129",
+          "sha": "baf4634c80bff3756226585286b967462585be3c"
+        },
+        {
+          "name": "audit/elastic-vacancy-round015-20261129",
+          "sha": "8952281f9b904bd1af807b273c236c5b6b4169a9"
+        },
+        {
+          "name": "audit/fd-realizability-domain-20261129",
+          "sha": "b005b130b492f57b6e97cfd043f936d54d580614"
+        },
+        {
+          "name": "audit/frw-pressure-bracket-domain-20261129",
+          "sha": "99d5e0ade3579d8b030432b95933e972d85bd104"
+        },
+        {
+          "name": "audit/pin-final-gap-receipt-20261129",
+          "sha": "c5fceeb67d688e5a698f322213e3dd4e4cd9222e"
+        },
+        {
+          "name": "audit/scalar-capacity-domain-20261129",
+          "sha": "c10f7f8a237fa5f8f5f942556f393d94ba8ef375"
+        },
+        {
+          "name": "dot/class-partition-censor-check",
+          "sha": "62442d9d02e5633ce4ea11c9b8023b0766b9c46c"
+        },
+        {
+          "name": "dot/massive-shell-projection-2026-11-26",
+          "sha": "5c75413ce8f40073cf4951ae3dec48ec89d16db7"
+        },
+        {
+          "name": "main",
+          "sha": "f77e75a43e99f03c5ae4dc1d732731bbb9ba3fca"
+        },
+        {
+          "name": "paper-i/corpus-intake-20261129",
+          "sha": "ef7907479169ced1ebdfd0a1626720f9ef8b9175"
+        }
+      ],
+      "pull_requests": [
+        {
+          "number": 6,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: retain finite FD vacancies in elastic heat quadrature",
+          "head": "8952281f9b904bd1af807b273c236c5b6b4169a9",
+          "head_repo": "knowledgemystery-ai/Dark-Matter",
+          "head_ref": "audit/elastic-vacancy-round015-20261129",
+          "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+          "base_repo": "knowledgemystery-ai/Dark-Matter",
+          "base_ref": "dot/massive-shell-projection-2026-11-26"
+        },
+        {
+          "number": 5,
+          "state": "open",
+          "draft": true,
+          "title": "Audit D025: stabilize directed FD/BE decay-inverse event weights",
+          "head": "baf4634c80bff3756226585286b967462585be3c",
+          "head_repo": "knowledgemystery-ai/Dark-Matter",
+          "head_ref": "audit/decay-inverse-log-weights-20261129",
+          "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+          "base_repo": "knowledgemystery-ai/Dark-Matter",
+          "base_ref": "dot/massive-shell-projection-2026-11-26"
+        },
+        {
+          "number": 4,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: pin all four immutable cold-support join receipts",
+          "head": "c5fceeb67d688e5a698f322213e3dd4e4cd9222e",
+          "head_repo": "knowledgemystery-ai/Dark-Matter",
+          "head_ref": "audit/pin-final-gap-receipt-20261129",
+          "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+          "base_repo": "knowledgemystery-ai/Dark-Matter",
+          "base_ref": "dot/massive-shell-projection-2026-11-26"
+        },
+        {
+          "number": 3,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: qualify scalar saturation capacity outside the tested relativistic regime",
+          "head": "c10f7f8a237fa5f8f5f942556f393d94ba8ef375",
+          "head_repo": "knowledgemystery-ai/Dark-Matter",
+          "head_ref": "audit/scalar-capacity-domain-20261129",
+          "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+          "base_repo": "knowledgemystery-ai/Dark-Matter",
+          "base_ref": "dot/massive-shell-projection-2026-11-26"
+        },
+        {
+          "number": 2,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: document finite-precision limits of the FD realizability gate",
+          "head": "b005b130b492f57b6e97cfd043f936d54d580614",
+          "head_repo": "knowledgemystery-ai/Dark-Matter",
+          "head_ref": "audit/fd-realizability-domain-20261129",
+          "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+          "base_repo": "knowledgemystery-ai/Dark-Matter",
+          "base_ref": "dot/massive-shell-projection-2026-11-26"
+        },
+        {
+          "number": 1,
+          "state": "open",
+          "draft": true,
+          "title": "Audit: handle empty and massless shells in pressure bounds",
+          "head": "99d5e0ade3579d8b030432b95933e972d85bd104",
+          "head_repo": "knowledgemystery-ai/Dark-Matter",
+          "head_ref": "audit/frw-pressure-bracket-domain-20261129",
+          "base": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+          "base_repo": "knowledgemystery-ai/Dark-Matter",
+          "base_ref": "dot/massive-shell-projection-2026-11-26"
+        }
+      ],
+      "page_limit": 100,
+      "coverage": "single page below limit"
+    }
+  },
+  "note": "Ref snapshot is metadata, not complete delta-tree or historical evidence review. PRs #37–39 screened at pinned heads; future refs remain pending. No topic lock."
+}

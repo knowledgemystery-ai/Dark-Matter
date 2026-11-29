@@ -1,0 +1,60 @@
+{
+  "shape": {
+    "edges": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "occupation": [
+      1,
+      1,
+      1
+    ],
+    "number": [
+      0.01688686394038963,
+      0.1182080475827274,
+      0.32085041486740296
+    ],
+    "swap": [
+      0.1182080475827274,
+      0.01688686394038963,
+      0.32085041486740296
+    ],
+    "original_total": 0.45594532639052,
+    "swapped_total": 0.45594532639052,
+    "original_cdf_at_1": 0.037037037037037035,
+    "swapped_cdf_at_1": 0.25925925925925924,
+    "relative_bin_error": [
+      6,
+      0.8571428571428571,
+      0
+    ],
+    "new_predicate_rejects": true
+  },
+  "eos": [
+    {
+      "A": 2.72085,
+      "N": 48,
+      "source_blob": "67c53f2b999c2e17098faad7d4888371d13d023b",
+      "sum_KGMV": 1.0000000000000002,
+      "raw_w_recomputed": 0.30228685134388295,
+      "boundary_w_recomputed": 0.3018978063715804,
+      "trace_plus_virial": -1.005705935197554e-15,
+      "boundary_term_over_E": 0.0011671349169070644,
+      "max_identity_error": 1.005705935197554e-15
+    },
+    {
+      "A": 120,
+      "N": 64,
+      "source_blob": "432696254a9a9e88d534da95b6b3ed9777250da2",
+      "sum_KGMV": 1,
+      "raw_w_recomputed": 0.33400874338651176,
+      "boundary_w_recomputed": 0.3329387820510103,
+      "trace_plus_virial": 3.133344278483108e-16,
+      "boundary_term_over_E": 0.0032098840065040712,
+      "max_identity_error": 3.133344278483108e-16
+    }
+  ],
+  "limits": "Synthetic finite-bin counterexample and independent arithmetic on two archived EOS JSON receipts only; no Python regressions, solver runs, or independent scientific review."
+}
