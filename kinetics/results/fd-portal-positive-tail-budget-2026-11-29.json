@@ -1,0 +1,41 @@
+{
+  "scope": "Upper bound on positive production only; no subtraction or bound on inverse losses.",
+  "needs": "Net visible-to-dark heat throughout each cooling interval and the stated visible entropy cap.",
+  "source_sha256": "1b1b18a5f48cbfffafc955279f641f8300e2f09c0e6ec754dc01d8c84e9e4d8f",
+  "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+  "anchor_x": 2.16,
+  "anchor_T": 0.14550049543285185,
+  "visible_comoving_entropy_per_original_count": 80.27245167411303,
+  "local_positive_number_slope_ceiling": 0.03188655328956169,
+  "local_live_slope": 0.024885421159082686,
+  "intervals": [
+    {
+      "low_T": 0.05,
+      "high_T": 0.14550049543285185,
+      "conditional_budget_per_original_count": 0.018852982648973636,
+      "high_energy_tail_upper": 5.191318492845925e-55,
+      "quad_difference": 2.3793467196497886e-14
+    },
+    {
+      "low_T": 0.01,
+      "high_T": 0.05,
+      "conditional_budget_per_original_count": 0.000863623613383499,
+      "high_energy_tail_upper": 3.887760103615535e-168,
+      "quad_difference": 1.1861171766991419e-16
+    },
+    {
+      "low_T": 0.01,
+      "high_T": 0.03,
+      "conditional_budget_per_original_count": 0.00016235517612217008,
+      "high_energy_tail_upper": 1.6150761427360628e-283,
+      "quad_difference": 5.147249813874932e-17
+    },
+    {
+      "low_T": 0.01,
+      "high_T": 0.02,
+      "conditional_budget_per_original_count": 3.981622734360638e-05,
+      "high_energy_tail_upper": 0.0,
+      "quad_difference": 1.514494909690689e-17
+    }
+  ]
+}
