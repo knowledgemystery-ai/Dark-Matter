@@ -79,7 +79,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
     if elastic_witness is not None:
         if q_max!=64. or channels=="pair":
             raise ValueError("Box witness is for the retained elastic q<=64 calculation only")
-        box=load_witness(elastic_witness,witness_strength)
+        box=load_witness(elastic_witness,witness_strength,include_basis=True)
     elif witness_strength!=0.:
         raise ValueError("Witness strength requires a witness file")
     floor=.0085 if extend_eos else .0098
@@ -192,7 +192,7 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
                 h=actual(E)
                 keep=E<=piv[-1]
                 if box is not None:
-                    W=W*elastic_factors(mapq(E,x),box[0],box[1][flavor])
+                    W=W*elastic_factors(mapq(E,x),box[0],box[1][flavor],box[3])
                 z=redistrib(W*h[:,:,None]*(1-h[:,None,:])*(keep[:,:,None]&keep[:,None,:]))
                 jout+=depo(E,z)
                 d_obs=np.einsum('ij,ijk->k',z,observ(E,x))
@@ -305,6 +305,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
                 final_and_accepted_state_checks=[v for _,__,___,v,____ in all_] )
     if box is not None:
         result.update(elastic_witness_sha256=box[2],witness_strength=witness_strength)
+        if box[3]!="bins":
+            result.update(elastic_witness_basis=box[3])
     if export_profile:
         result.update(endpoint_profile=dict(comoving_pivots=q.tolist(),control_volume=volume.tolist(),
             reference_grid_occupation=base_occ.tolist(),dark_chart_D0=D0,fermion_mass=mchi,initial_eta=e0,
