@@ -1,0 +1,116 @@
+{
+  "scope": "Two exact moment-matched seed constructions on a regenerated G360 held chart only.",
+  "exact_G240_reference_sha256": "fe27069f333b41cbed6b7729209bc8c38174f2c76c7aca3cf1b532ef9572257d",
+  "late_bulk_ratio_wide_to_alternate": 1.8162206928344249,
+  "late_cold_ratio_wide_to_alternate": 1.7696803385164246,
+  "results": [
+    {
+      "packet": "wide",
+      "time_paired_count_drift": 1.1163922120083214e-07,
+      "cases": [
+        {
+          "steps": 8000,
+          "raw_sha256": "d13e287a29c689136ee36491e7fd2f68394330eb4571f2d0768961746c9a15bc",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.00015511245492586328,
+              "cold_N_q003": 3.3503688812409304e-09,
+              "total_rate": 0.018480487457762918,
+              "direct_cold_rate": 5.031237665796853e-08,
+              "limiter": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.0004898972188332748,
+              "cold_N_q003": 6.08101117303233e-09,
+              "total_rate": 0.06894487785803415,
+              "direct_cold_rate": 8.2382580941645e-07,
+              "limiter": 0.0
+            }
+          ],
+          "relative_late_N_to_G240": 0.008441872673254469,
+          "relative_late_cold_to_G240": 0.007195795104603775
+        },
+        {
+          "steps": 16000,
+          "raw_sha256": "cdd805682addc4c0747c50527b68696e2e4443b4bd053d6e57219ee10520ad30",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.00015511245676727732,
+              "cold_N_q003": 3.350368906667885e-09,
+              "total_rate": 0.01848048790711962,
+              "direct_cold_rate": 5.0312382423119947e-08,
+              "limiter": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.0004898972735250188,
+              "cold_N_q003": 6.081011831507528e-09,
+              "total_rate": 0.0689448937935348,
+              "direct_cold_rate": 8.238261556088962e-07,
+              "limiter": 0.0
+            }
+          ],
+          "relative_late_N_to_G240": 0.008441880217905817,
+          "relative_late_cold_to_G240": 0.007195801419782599
+        }
+      ]
+    },
+    {
+      "packet": "alternate",
+      "time_paired_count_drift": 4.613507353923296e-10,
+      "cases": [
+        {
+          "steps": 8000,
+          "raw_sha256": "158f9c3cf344214cf0dfbb2a992731feb3982f06eaf1be25e301427cd2e2a397",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.00013581214125830038,
+              "cold_N_q003": 3.240729405014471e-09,
+              "total_rate": 0.013458612501666488,
+              "direct_cold_rate": 8.68968215978738e-09,
+              "limiter": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.0002697344410995724,
+              "cold_N_q003": 3.436220485171121e-09,
+              "total_rate": 0.013344410197709173,
+              "direct_cold_rate": 3.1310168868853225e-08,
+              "limiter": 0.0
+            }
+          ],
+          "relative_late_N_to_G240": -0.00015351825502651906,
+          "relative_late_cold_to_G240": -0.0003152603729237313
+        },
+        {
+          "steps": 16000,
+          "raw_sha256": "877ee05a71c48c481c37e27744e6296e0e899701837052349044c9537760832e",
+          "clocks": [
+            {
+              "tGamma": 0.01,
+              "N": 0.00013581214126992847,
+              "cold_N_q003": 3.240729406509584e-09,
+              "total_rate": 0.013458612500353375,
+              "direct_cold_rate": 8.68968076028372e-09,
+              "limiter": 0.0
+            },
+            {
+              "tGamma": 0.02,
+              "N": 0.000269734441116006,
+              "cold_N_q003": 3.436220485223575e-09,
+              "total_rate": 0.013344410197857374,
+              "direct_cold_rate": 3.131016940889744e-08,
+              "limiter": 0.0
+            }
+          ],
+          "relative_late_N_to_G240": -0.0001535182549177172,
+          "relative_late_cold_to_G240": -0.00031526037236584425
+        }
+      ]
+    }
+  ]
+}
