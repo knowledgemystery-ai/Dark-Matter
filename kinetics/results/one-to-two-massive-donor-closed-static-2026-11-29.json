@@ -1,0 +1,62 @@
+{
+  "scope": "Static matched exact massive daughter closed parent, no trajectory or cosmological model.",
+  "cases": [
+    {
+      "ratio": 0.0,
+      "mother_shells": 216,
+      "daughter_shells": 180,
+      "events": 45598,
+      "held_parent_relative_event_difference": 1.3677521001708134e-15,
+      "common_fugacity_event_residual": 5.3381761501261485e-15,
+      "independent_derivative_relative_count_energy_errors": [
+        4.3108776471337863e-17,
+        2.1554388235668932e-17,
+        4.424192014890774e-17
+      ],
+      "limited_step_absolute_count_energy_errors": [
+        6.270916945438909e-15,
+        8.50871022944899e-15,
+        2.9707443102711117e-13
+      ],
+      "stressed_limiter_fraction": 0.33799040322210494
+    },
+    {
+      "ratio": 0.5,
+      "mother_shells": 216,
+      "daughter_shells": 180,
+      "events": 29062,
+      "held_parent_relative_event_difference": 1.4364567712652383e-15,
+      "common_fugacity_event_residual": 5.19629121131197e-15,
+      "independent_derivative_relative_count_energy_errors": [
+        0.0,
+        0.0,
+        2.512687971400513e-18
+      ],
+      "limited_step_absolute_count_energy_errors": [
+        3.874531988648511e-15,
+        1.0508087455729509e-15,
+        8.152875076439248e-15
+      ],
+      "stressed_limiter_fraction": 0.3629715427084986
+    },
+    {
+      "ratio": 0.9,
+      "mother_shells": 216,
+      "daughter_shells": 180,
+      "events": 25660,
+      "held_parent_relative_event_difference": 1.682610998533099e-15,
+      "common_fugacity_event_residual": 5.326275833758972e-15,
+      "independent_derivative_relative_count_energy_errors": [
+        2.3331215492911877e-17,
+        2.3331215492911877e-17,
+        2.6601017732267843e-17
+      ],
+      "limited_step_absolute_count_energy_errors": [
+        2.3428795795782387e-15,
+        8.758185149337905e-16,
+        1.776047841781092e-14
+      ],
+      "stressed_limiter_fraction": 0.4158360672307008
+    }
+  ]
+}
