@@ -1,0 +1,682 @@
+{
+  "scope": "Leading Pauli feedback only, fixed visible/EOS/H chart, exact original moments at evaluation, projected first-order histories.",
+  "preferred_case": "audit",
+  "exact_first_order_pair_sha256": "aed702ad7505fc80c6c66aa6c453504ed65d52840934fa6a9e3569e6c9456840",
+  "exact_first_order_elastic_sha256": "5b47d453cbd8c6d335bdf86c7902daa40c75b83c5a898228cc00d1fe6f623784",
+  "labeled_case_input_sha256": {
+    "base": "02d6d492ce3da283f7984d4abf455bc735b8dbeca9dadd972c853d65c36ff214",
+    "time": "aaebe2fa682ba8172aacfef1f09cf4a9ab49dd2568d6f119aa8d8b06380609f0",
+    "radial": "3722c9f3af4c8f0c19fda66b6ce26e9818ac8552e95aaee5fa52c23995aee37b",
+    "best": "bbd27f561b3b998cbe6496290355e623be04f0573b6240a6b55e9d05f7029f62",
+    "fine-pair": "a648b5dee243900cad2d11e94a0eb0f64c7048420c634d1615c6430c6cdb89f5",
+    "audit": "066327fc0dd65e9aec6dfacbc2653c8077110189815d2e815bc567cecff1eb92"
+  },
+  "leading_full_correction_relative_to_full_linear": [
+    -2.8373888752247077e-05,
+    -7.552965515949691e-05,
+    -0.000201962953858094
+  ],
+  "signed_term_share_of_q_gt_32_kinetic_suppression": [
+    [
+      0.15115586445361429,
+      0.012164653161843219
+    ],
+    [
+      0.7867394302578521,
+      0.04994005212669054
+    ]
+  ],
+  "elastic_on_pair_over_pair_on_pair_q_gt_32": 5.204822407001492,
+  "cases": {
+    "base": {
+      "scope": "Leading Pauli feedback only, fixed visible/EOS/H chart, exact original moments at evaluation, projected first-order histories.",
+      "radial": 256,
+      "segments": 16,
+      "event_orders": [
+        17,
+        44,
+        32
+      ],
+      "elastic_order": 22,
+      "elastic_cut": 35.0,
+      "operators": [
+        "pair",
+        "elastic"
+      ],
+      "history": [
+        "pair",
+        "elastic"
+      ],
+      "moments": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>32 endpoint kinetic"
+      ],
+      "first_order_per_original_count": [
+        [
+          0.0006344817084688284,
+          1.8492417279893427e-05,
+          8.989305445118619e-08
+        ],
+        [
+          4.4386625952342e-22,
+          1.806241697271279e-06,
+          9.037875776961364e-09
+        ]
+      ],
+      "tangent_per_original_count": [
+        [
+          [
+            -1.7244798793728626e-08,
+            -4.5217378797987174e-10,
+            -3.0328985591819852e-12
+          ],
+          [
+            -8.352833671413934e-10,
+            -3.8676495049759943e-11,
+            -2.445721272427395e-13
+          ]
+        ],
+        [
+          [
+            3.733129640249185e-25,
+            -8.526739977458142e-10,
+            -1.579966525442025e-11
+          ],
+          [
+            3.309812313914275e-26,
+            -1.953791119070309e-10,
+            -1.001654281135953e-12
+          ]
+        ]
+      ],
+      "tangent_relative_per_pair_linear": [
+        [
+          [
+            -2.7179347432008515e-05,
+            -2.4451848621841052e-05,
+            -3.373896434711664e-05
+          ],
+          [
+            -1.316481398899824e-06,
+            -2.0914786025195534e-06,
+            -2.7207010456580636e-06
+          ]
+        ],
+        [
+          [
+            5.883746671370891e-22,
+            -4.610938553030144e-05,
+            -0.00017576068975384303
+          ],
+          [
+            5.21656065058475e-23,
+            -1.0565363573071876e-05,
+            -1.1142732742270676e-05
+          ]
+        ]
+      ],
+      "elastic_activity_per_original_count": 0.00031577591243011727,
+      "elastic_activity_outside_fraction": 6.4848143224038996e-15,
+      "archive_pair_relative_residual": [
+        -4.639822048790876e-07,
+        -1.7622786252502465e-07,
+        5.857809877163334e-07
+      ],
+      "archive_elastic_relative_residual": [
+        -5.493631552999645e-07,
+        1.0617455870054471e-07
+      ],
+      "archive_elastic_activity_relative_residual": -1.3544167710710653e-06,
+      "max_elastic_anchor_number_defect_per_activity": 3.283989587606397e-17,
+      "elastic_tangent_number_defect_per_absolute_activity": 1.6500714708989942e-18
+    },
+    "time": {
+      "scope": "Leading Pauli feedback only, fixed visible/EOS/H chart, exact original moments at evaluation, projected first-order histories.",
+      "radial": 256,
+      "segments": 32,
+      "event_orders": [
+        17,
+        44,
+        32
+      ],
+      "elastic_order": 22,
+      "elastic_cut": 35.0,
+      "operators": [
+        "pair",
+        "elastic"
+      ],
+      "history": [
+        "pair",
+        "elastic"
+      ],
+      "moments": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>32 endpoint kinetic"
+      ],
+      "first_order_per_original_count": [
+        [
+          0.0006344818969125775,
+          1.849241757497247e-05,
+          8.989298622894438e-08
+        ],
+        [
+          2.565466779427307e-22,
+          1.8062428921797314e-06,
+          9.037876379453368e-09
+        ]
+      ],
+      "tangent_per_original_count": [
+        [
+          [
+            -1.71725845328218e-08,
+            -4.5047540476687743e-10,
+            -3.025943651307006e-12
+          ],
+          [
+            -8.315162425208169e-10,
+            -3.850008070865437e-11,
+            -2.4366145485721907e-13
+          ]
+        ],
+        [
+          [
+            1.9019089047592078e-25,
+            -8.511341723198877e-10,
+            -1.5794910957580313e-11
+          ],
+          [
+            8.779832114002513e-26,
+            -1.9472517283875299e-10,
+            -1.0006812734943868e-12
+          ]
+        ]
+      ],
+      "tangent_relative_per_pair_linear": [
+        [
+          [
+            -2.7065523250363024e-05,
+            -2.4360006091174813e-05,
+            -3.3661621203687314e-05
+          ],
+          [
+            -1.3105436838576782e-06,
+            -2.0819387488177945e-06,
+            -2.7105724826701024e-06
+          ]
+        ],
+        [
+          [
+            2.997577888374747e-22,
+            -4.6026116859474764e-05,
+            -0.00017570793473645397
+          ],
+          [
+            1.3837797668815517e-22,
+            -1.0530000853014098e-05,
+            -1.113191713250906e-05
+          ]
+        ]
+      ],
+      "elastic_activity_per_original_count": 0.000315776348966649,
+      "elastic_activity_outside_fraction": 6.411337867383694e-15,
+      "archive_pair_relative_residual": [
+        -1.6697811611177116e-07,
+        -1.602711066084339e-07,
+        -1.7314618627750633e-07
+      ],
+      "archive_elastic_relative_residual": [
+        1.1218053397321626e-07,
+        1.7283757580699444e-07
+      ],
+      "archive_elastic_activity_relative_residual": 2.800640719335945e-08,
+      "max_elastic_anchor_number_defect_per_activity": 4.588496756336553e-17,
+      "elastic_tangent_number_defect_per_absolute_activity": 8.440842794527141e-19
+    },
+    "radial": {
+      "scope": "Leading Pauli feedback only, fixed visible/EOS/H chart, exact original moments at evaluation, projected first-order histories.",
+      "radial": 512,
+      "segments": 32,
+      "event_orders": [
+        17,
+        44,
+        32
+      ],
+      "elastic_order": 22,
+      "elastic_cut": 35.0,
+      "operators": [
+        "pair",
+        "elastic"
+      ],
+      "history": [
+        "pair",
+        "elastic"
+      ],
+      "moments": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>32 endpoint kinetic"
+      ],
+      "first_order_per_original_count": [
+        [
+          0.0006344818969125775,
+          1.849241757497247e-05,
+          8.989298622894438e-08
+        ],
+        [
+          2.565466779427307e-22,
+          1.8062428921797314e-06,
+          9.037876379453368e-09
+        ]
+      ],
+      "tangent_per_original_count": [
+        [
+          [
+            -1.7171455072322176e-08,
+            -4.503687356661053e-10,
+            -3.0201500190643194e-12
+          ],
+          [
+            -8.315728688308573e-10,
+            -3.8490420852410944e-11,
+            -2.430666621803122e-13
+          ]
+        ],
+        [
+          [
+            1.551813629285369e-25,
+            -8.503075747432849e-10,
+            -1.5726481130106128e-11
+          ],
+          [
+            -1.418025639669861e-26,
+            -1.9496047511515733e-10,
+            -9.921839203305971e-13
+          ]
+        ]
+      ],
+      "tangent_relative_per_pair_linear": [
+        [
+          [
+            -2.7063743119984013e-05,
+            -2.4354237829651424e-05,
+            -3.359717087796412e-05
+          ],
+          [
+            -1.310632931967539e-06,
+            -2.081416380327884e-06,
+            -2.7039558076450674e-06
+          ]
+        ],
+        [
+          [
+            2.4457965417714456e-22,
+            -4.5981417588908784e-05,
+            -0.00017494669817790973
+          ],
+          [
+            -2.234934750022103e-23,
+            -1.054272511015627e-05,
+            -1.103738970027816e-05
+          ]
+        ]
+      ],
+      "elastic_activity_per_original_count": 0.000315776348966649,
+      "elastic_activity_outside_fraction": 6.411337867383694e-15,
+      "archive_pair_relative_residual": [
+        -1.6697811611177116e-07,
+        -1.602711066084339e-07,
+        -1.7314618627750633e-07
+      ],
+      "archive_elastic_relative_residual": [
+        1.1218053397321626e-07,
+        1.7283757580699444e-07
+      ],
+      "archive_elastic_activity_relative_residual": 2.800640719335945e-08,
+      "max_elastic_anchor_number_defect_per_activity": 7.23544208800517e-17,
+      "elastic_tangent_number_defect_per_absolute_activity": 6.8864240589010175e-19
+    },
+    "best": {
+      "scope": "Leading Pauli feedback only, fixed visible/EOS/H chart, exact original moments at evaluation, projected first-order histories.",
+      "radial": 512,
+      "segments": 32,
+      "event_orders": [
+        17,
+        44,
+        32
+      ],
+      "elastic_order": 28,
+      "elastic_cut": 42.0,
+      "operators": [
+        "pair",
+        "elastic"
+      ],
+      "history": [
+        "pair",
+        "elastic"
+      ],
+      "moments": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>32 endpoint kinetic"
+      ],
+      "first_order_per_original_count": [
+        [
+          0.0006344818969125775,
+          1.849241757497247e-05,
+          8.989298622894438e-08
+        ],
+        [
+          -8.628420090064352e-22,
+          1.806242969244582e-06,
+          9.037877508630326e-09
+        ]
+      ],
+      "tangent_per_original_count": [
+        [
+          [
+            -1.7171455072322176e-08,
+            -4.503687356661053e-10,
+            -3.0201500190643194e-12
+          ],
+          [
+            -8.312636859899971e-10,
+            -3.848768094146169e-11,
+            -2.4305426462580863e-13
+          ]
+        ],
+        [
+          [
+            -3.7342575159558373e-26,
+            -8.500155568979334e-10,
+            -1.5719344491731953e-11
+          ],
+          [
+            1.9900004436192167e-27,
+            -1.9427885759889955e-10,
+            -9.97820692751105e-13
+          ]
+        ]
+      ],
+      "tangent_relative_per_pair_linear": [
+        [
+          [
+            -2.7063743119984013e-05,
+            -2.4354237829651424e-05,
+            -3.359717087796412e-05
+          ],
+          [
+            -1.3101456322630642e-06,
+            -2.081268216306704e-06,
+            -2.7038178930532435e-06
+          ]
+        ],
+        [
+          [
+            -5.885522556477863e-23,
+            -4.59656263683089e-05,
+            -0.00017486730779748565
+          ],
+          [
+            3.13641800231443e-24,
+            -1.0505865812906769e-05,
+            -1.1100095064255632e-05
+          ]
+        ]
+      ],
+      "elastic_activity_per_original_count": 0.0003157763470466972,
+      "elastic_activity_outside_fraction": 6.575597942945023e-15,
+      "archive_pair_relative_residual": [
+        -1.6697811611177116e-07,
+        -1.602711066084339e-07,
+        -1.7314618627750633e-07
+      ],
+      "archive_elastic_relative_residual": [
+        1.54846367728112e-07,
+        2.9777590260238185e-07
+      ],
+      "archive_elastic_activity_relative_residual": 2.1926306992270383e-08,
+      "max_elastic_anchor_number_defect_per_activity": 6.201805800407546e-17,
+      "elastic_tangent_number_defect_per_absolute_activity": 1.6574490874295501e-19
+    },
+    "fine-pair": {
+      "scope": "Leading Pauli feedback only, fixed visible/EOS/H chart, exact original moments at evaluation, projected first-order histories.",
+      "radial": 512,
+      "segments": 32,
+      "event_orders": [
+        21,
+        52,
+        40
+      ],
+      "elastic_order": 28,
+      "elastic_cut": 42.0,
+      "operators": [
+        "pair",
+        "elastic"
+      ],
+      "history": [
+        "pair",
+        "elastic"
+      ],
+      "moments": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>32 endpoint kinetic"
+      ],
+      "first_order_per_original_count": [
+        [
+          0.0006344818969125266,
+          1.8492417574970226e-05,
+          8.989298622872425e-08
+        ],
+        [
+          -7.453177281988139e-22,
+          1.8062429692445823e-06,
+          9.037877508630331e-09
+        ]
+      ],
+      "tangent_per_original_count": [
+        [
+          [
+            -1.7170309460146973e-08,
+            -4.503356650855172e-10,
+            -3.0198646771063366e-12
+          ],
+          [
+            -8.308830217019764e-10,
+            -3.847653967990867e-11,
+            -2.430288766933262e-13
+          ]
+        ],
+        [
+          [
+            2.8147020098834643e-25,
+            -8.502036010058611e-10,
+            -1.5720561983377576e-11
+          ],
+          [
+            6.297793866748899e-27,
+            -1.942788575988997e-10,
+            -9.978206927511054e-13
+          ]
+        ]
+      ],
+      "tangent_relative_per_pair_linear": [
+        [
+          [
+            -2.70619375331274e-05,
+            -2.4352449497736494e-05,
+            -3.359399663754161e-05
+          ],
+          [
+            -1.309545671429183e-06,
+            -2.0806657390209088e-06,
+            -2.7035354691072567e-06
+          ]
+        ],
+        [
+          [
+            4.436221149224555e-22,
+            -4.597579508244638e-05,
+            -0.00017488085158699795
+          ],
+          [
+            9.925884248856905e-24,
+            -1.0505865812908053e-05,
+            -1.1100095064282818e-05
+          ]
+        ]
+      ],
+      "elastic_activity_per_original_count": 0.00031577634704669746,
+      "elastic_activity_outside_fraction": 6.575597942945022e-15,
+      "archive_pair_relative_residual": [
+        -1.6697819638089584e-07,
+        -1.602712278447882e-07,
+        -1.7314863498540944e-07
+      ],
+      "archive_elastic_relative_residual": [
+        1.548463679501566e-07,
+        2.9777590326851566e-07
+      ],
+      "archive_elastic_activity_relative_residual": 2.1926307880448803e-08,
+      "max_elastic_anchor_number_defect_per_activity": 4.7796046330923797e-17,
+      "elastic_tangent_number_defect_per_absolute_activity": 1.249319229052909e-18
+    },
+    "audit": {
+      "scope": "Leading Pauli feedback only, fixed visible/EOS/H chart, exact original moments at evaluation, projected first-order histories.",
+      "radial": 512,
+      "segments": 32,
+      "event_orders": [
+        17,
+        44,
+        32
+      ],
+      "elastic_order": 28,
+      "elastic_cut": 42.0,
+      "operators": [
+        "pair",
+        "elastic"
+      ],
+      "history": [
+        "pair",
+        "elastic"
+      ],
+      "moments": [
+        "number",
+        "endpoint kinetic",
+        "smooth q>32 endpoint kinetic"
+      ],
+      "first_order_per_original_count": [
+        [
+          0.0006344818969125775,
+          1.849241757497247e-05,
+          8.989298622894438e-08
+        ],
+        [
+          -8.628420090064352e-22,
+          1.806242969244582e-06,
+          9.037877508630326e-09
+        ]
+      ],
+      "tangent_per_original_count": [
+        [
+          [
+            -1.7171455072322176e-08,
+            -4.503687356661053e-10,
+            -3.0201500190643194e-12
+          ],
+          [
+            -8.312636859899971e-10,
+            -3.848768094146169e-11,
+            -2.4305426462580863e-13
+          ]
+        ],
+        [
+          [
+            -3.7342575159558373e-26,
+            -8.500155568979334e-10,
+            -1.5719344491731953e-11
+          ],
+          [
+            1.9900004436192167e-27,
+            -1.9427885759889955e-10,
+            -9.97820692751105e-13
+          ]
+        ]
+      ],
+      "tangent_relative_per_pair_linear": [
+        [
+          [
+            -2.7063743119984013e-05,
+            -2.4354237829651424e-05,
+            -3.359717087796412e-05
+          ],
+          [
+            -1.3101456322630642e-06,
+            -2.081268216306704e-06,
+            -2.7038178930532435e-06
+          ]
+        ],
+        [
+          [
+            -5.885522556477863e-23,
+            -4.59656263683089e-05,
+            -0.00017486730779748565
+          ],
+          [
+            3.13641800231443e-24,
+            -1.0505865812906769e-05,
+            -1.1100095064255632e-05
+          ]
+        ]
+      ],
+      "elastic_activity_per_original_count": 0.0003157763470466972,
+      "elastic_activity_outside_fraction": 6.575597942945023e-15,
+      "archive_pair_relative_residual": [
+        -1.6697811611177116e-07,
+        -1.602711066084339e-07,
+        -1.7314618627750633e-07
+      ],
+      "archive_elastic_relative_residual": [
+        1.54846367728112e-07,
+        2.9777590260238185e-07
+      ],
+      "archive_elastic_activity_relative_residual": 2.1926306992270383e-08,
+      "max_elastic_anchor_number_defect_per_activity": 6.201805800407546e-17,
+      "elastic_tangent_number_defect_per_absolute_activity": 1.6574490874295501e-19,
+      "elastic_response_to_pair_q_gt_32_audit": {
+        "occupation_tags": [
+          "changed incoming occupation",
+          "changed outgoing blocking"
+        ],
+        "endpoint_kinetic_window_change_tags": [
+          "falls",
+          "nondecreasing"
+        ],
+        "signed_term_per_original_count": [
+          [
+            -4.1111265425069435e-11,
+            2.5391797807635268e-11
+          ],
+          [
+            1.2511857971905077e-15,
+            -1.1280600949426676e-15
+          ]
+        ],
+        "term_over_total": [
+          [
+            2.6153295035103468,
+            -1.615321670759924
+          ],
+          [
+            -7.959529087543092e-05,
+            7.17625404504624e-05
+          ]
+        ],
+        "same_term_reclosure": 2.220446049250313e-15,
+        "first_log_a_half_fraction": 0.8613179420017976
+      }
+    }
+  }
+}
