@@ -1,0 +1,137 @@
+{
+  "scope": "Pure fixed-bath massive-donor benchmark, m/M=.9. Same width and geometry; vary chart and event quadrature.",
+  "cases": {
+    "G180_o2": {
+      "receivers": 180,
+      "events": 25660,
+      "event_vector_sha256": "fc6dc80ffd883020c8c612e0fe4500f9eeac6ac7a55bf91af33bc1d7297945cf",
+      "detailed_balance_relative": 3.2971995064738857e-15,
+      "affine_event_energy_absolute": 7.105427357601002e-15,
+      "seeded_source": [
+        {
+          "cut": 0.001,
+          "direct": 2.4983459649207942e-05,
+          "receiving": 2.4981569088541957e-05,
+          "exact_continuum": 2.4983472151045333e-05
+        },
+        {
+          "cut": 0.003,
+          "direct": 0.00011743171543944134,
+          "receiving": 0.00011742457657413168,
+          "exact_continuum": 0.0001174317530743512
+        },
+        {
+          "cut": 0.01,
+          "direct": 0.0004692864756519455,
+          "receiving": 0.0004692610200677022,
+          "exact_continuum": 0.0004692866084917487
+        },
+        {
+          "cut": 0.1,
+          "direct": 0.004516493995769615,
+          "receiving": 0.004516242877633629,
+          "exact_continuum": 0.004516495349024136
+        }
+      ]
+    },
+    "G240_fixed": {
+      "receivers": 240,
+      "events": 25660,
+      "event_vector_sha256": "fc6dc80ffd883020c8c612e0fe4500f9eeac6ac7a55bf91af33bc1d7297945cf",
+      "detailed_balance_relative": 3.2971995064738857e-15,
+      "affine_event_energy_absolute": 7.105427357601002e-15,
+      "seeded_source": [
+        {
+          "cut": 0.001,
+          "direct": 2.4983459649207942e-05,
+          "receiving": 2.4982394943741084e-05,
+          "exact_continuum": 2.4983472151045333e-05
+        },
+        {
+          "cut": 0.003,
+          "direct": 0.00011743171543944134,
+          "receiving": 0.0001174276950050278,
+          "exact_continuum": 0.0001174317530743512
+        },
+        {
+          "cut": 0.01,
+          "direct": 0.0004692864756519455,
+          "receiving": 0.00046927213964658435,
+          "exact_continuum": 0.0004692866084917487
+        },
+        {
+          "cut": 0.1,
+          "direct": 0.004516493995769615,
+          "receiving": 0.004516352571556752,
+          "exact_continuum": 0.004516495349024136
+        }
+      ]
+    },
+    "G240_o2": {
+      "receivers": 240,
+      "events": 45316,
+      "event_vector_sha256": "ffd4b6ee1b4c495774e4a47f366330693656f28ce72a8daaed3ae41a84ae584e",
+      "detailed_balance_relative": 3.2260918617398473e-15,
+      "affine_event_energy_absolute": 3.552713678800501e-15,
+      "seeded_source": [
+        {
+          "cut": 0.001,
+          "direct": 2.498346820971238e-05,
+          "receiving": 2.4982403543091828e-05,
+          "exact_continuum": 2.4983472151045333e-05
+        },
+        {
+          "cut": 0.003,
+          "direct": 0.00011743174114160789,
+          "receiving": 0.00011742772086558458,
+          "exact_continuum": 0.0001174317530743512
+        },
+        {
+          "cut": 0.01,
+          "direct": 0.00046928656645245224,
+          "receiving": 0.0004692722310231155,
+          "exact_continuum": 0.0004692866084917487
+        },
+        {
+          "cut": 0.1,
+          "direct": 0.004516494920725162,
+          "receiving": 0.004516353502231989,
+          "exact_continuum": 0.004516495349024136
+        }
+      ]
+    },
+    "G240_o3": {
+      "receivers": 240,
+      "events": 102111,
+      "event_vector_sha256": "cb0352e1a717e48b9a015ca8b791d4f0927366f6420af6f8fd24741976d33f54",
+      "detailed_balance_relative": 3.3449931493807507e-15,
+      "affine_event_energy_absolute": 7.105427357601002e-15,
+      "seeded_source": [
+        {
+          "cut": 0.001,
+          "direct": 2.498347214996748e-05,
+          "receiving": 2.498240748523721e-05,
+          "exact_continuum": 2.4983472151045333e-05
+        },
+        {
+          "cut": 0.003,
+          "direct": 0.00011743175307124654,
+          "receiving": 0.0001174277327994319,
+          "exact_continuum": 0.0001174317530743512
+        },
+        {
+          "cut": 0.01,
+          "direct": 0.0004692866084811046,
+          "receiving": 0.00046927227306405185,
+          "exact_continuum": 0.0004692866084917487
+        },
+        {
+          "cut": 0.1,
+          "direct": 0.004516495348916772,
+          "receiving": 0.004516353930535483,
+          "exact_continuum": 0.004516495349024136
+        }
+      ]
+    }
+  }
+}

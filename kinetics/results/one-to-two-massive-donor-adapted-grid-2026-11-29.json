@@ -1,0 +1,127 @@
+{
+  "scope": "Mass ratio .9, fixed bath, prescribed common width, G240; not a continuum limit.",
+  "fixed_nodes_reference_sha256": "d6aedd37251e4e0450014367a44051d60de901349b72ccd5e8281155040881c6",
+  "static_sha256": "b9ecc61bec0b1a935bb7e59f1d4b8feed7ba14b8127b5f8c32f3a3970249eec4",
+  "qE_order_relative_late_number_changes": [
+    1.0871638744802681e-07,
+    1.2784090053230557e-07
+  ],
+  "rows": {
+    "2": [
+      {
+        "steps": 8000,
+        "raw_sha256": "9aef51542edab83403fe2037663145dd20bc0c7bf66cd9d428bf6796f2100018",
+        "relative_to_fixed_nodes_late_number": -4.606507411963889e-06,
+        "late_cold_direct_event_rate": -0.005922502752145613,
+        "clocks": [
+          {
+            "tGamma": 0.01,
+            "N": 0.010057876260972395,
+            "cold_N_q003": 0.009929447210809662,
+            "mean_scalar_q": 0.0032048132058056884,
+            "total_N_prime": 0.0038757938073786936,
+            "cold_N_prime_q003": -0.008327073731420845,
+            "energy_count_relative_over_gross": 4.804389275160995e-19,
+            "limited_fraction": 0.0
+          },
+          {
+            "tGamma": 0.02,
+            "N": 0.010105261244436559,
+            "cold_N_q003": 0.00985964738774124,
+            "mean_scalar_q": 0.0061302488646877385,
+            "total_N_prime": 0.005362305314033483,
+            "cold_N_prime_q003": -0.0059225083777297615,
+            "energy_count_relative_over_gross": 2.4276068009486143e-19,
+            "limited_fraction": 0.0
+          }
+        ]
+      },
+      {
+        "steps": 16000,
+        "raw_sha256": "44e9ec5e9aae1b3a886d8f017d819256fe2d1da23e71e11a0702914714fbe9c3",
+        "relative_to_fixed_nodes_late_number": -4.708019819554821e-06,
+        "late_cold_direct_event_rate": -0.005917137887592038,
+        "clocks": [
+          {
+            "tGamma": 0.01,
+            "N": 0.010057875303130601,
+            "cold_N_q003": 0.009929446214748564,
+            "mean_scalar_q": 0.0032047981293596805,
+            "total_N_prime": 0.003875487719991832,
+            "cold_N_prime_q003": -0.008327370932283931,
+            "energy_count_relative_over_gross": 1.2318211962462415e-18,
+            "limited_fraction": 0.0
+          },
+          {
+            "tGamma": 0.02,
+            "N": 0.01010528782088046,
+            "cold_N_q003": 0.009859674011247562,
+            "mean_scalar_q": 0.006130309291644061,
+            "total_N_prime": 0.0053676583252628245,
+            "cold_N_prime_q003": -0.005917143514770964,
+            "energy_count_relative_over_gross": 1.1206633973296269e-18,
+            "limited_fraction": 0.0
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "steps": 8000,
+        "raw_sha256": "9aadc565e7a9bc6a4762282588ec0ac5d6b5d3d9a52f09d2d1ffda5a13f043c0",
+        "relative_to_fixed_nodes_late_number": -4.497791525337469e-06,
+        "late_cold_direct_event_rate": -0.005922536868343826,
+        "clocks": [
+          {
+            "tGamma": 0.01,
+            "N": 0.01005787719198319,
+            "cold_N_q003": 0.009929448069423634,
+            "mean_scalar_q": 0.0032047855227780087,
+            "total_N_prime": 0.003876030208768095,
+            "cold_N_prime_q003": -0.008326844338053859,
+            "energy_count_relative_over_gross": 1.640513350410022e-19,
+            "limited_fraction": 0.0
+          },
+          {
+            "tGamma": 0.02,
+            "N": 0.010105262343044055,
+            "cold_N_q003": 0.00985964835153288,
+            "mean_scalar_q": 0.0061302034872624,
+            "total_N_prime": 0.0053622770984234425,
+            "cold_N_prime_q003": -0.005922542493537275,
+            "energy_count_relative_over_gross": 8.245061327292195e-21,
+            "limited_fraction": 0.0
+          }
+        ]
+      },
+      {
+        "steps": 16000,
+        "raw_sha256": "40d3766593bdf0392a7222e64affec759a4ec4e286ffc86a1e0976ae233d3e43",
+        "relative_to_fixed_nodes_late_number": -4.580179520763394e-06,
+        "late_cold_direct_event_rate": -0.005917182530317857,
+        "clocks": [
+          {
+            "tGamma": 0.01,
+            "N": 0.01005787634025166,
+            "cold_N_q003": 0.009929447179682676,
+            "mean_scalar_q": 0.003204770013976522,
+            "total_N_prime": 0.003875731772246323,
+            "cold_N_prime_q003": -0.0083271338672148,
+            "energy_count_relative_over_gross": 1.6925365181823716e-18,
+            "limited_fraction": 0.0
+          },
+          {
+            "tGamma": 0.02,
+            "N": 0.010105289112749556,
+            "cold_N_q003": 0.009859675168894775,
+            "mean_scalar_q": 0.006130263217878334,
+            "total_N_prime": 0.005367619535884702,
+            "cold_N_prime_q003": -0.005917188157113197,
+            "energy_count_relative_over_gross": 1.6041770445971446e-18,
+            "limited_fraction": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}
