@@ -1,0 +1,76 @@
+{
+  "scope": "Controlled measurement perturbation in the four-moment ansatz, not observational error.",
+  "input_sha256": [
+    "6d9a9d788547fa33e56126a020da59aa386aa567d4031e8398abfc58e7babbb9",
+    "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a"
+  ],
+  "clock": [
+    3.4560000000000004,
+    5.041088894253462
+  ],
+  "fixed_other_moments": [
+    "number",
+    "kinetic energy",
+    "speed-squared numerator"
+  ],
+  "exact_endpoint_tail_kinetic_increment": 1.171019130117363e-05,
+  "maximum_rule_difference": 1.5898393712632242e-13,
+  "rules": [
+    {
+      "order": 152,
+      "nominal_tail_ratio": 1.0586908834682194,
+      "relative_pressure_error_slope_of_tail_ratio": -32.702744486715076,
+      "local_central_difference": -32.702740351978285,
+      "cases": [
+        {
+          "relative_pressure_increment_error": -0.01,
+          "tail_over_direct": 1.385256806306927
+        },
+        {
+          "relative_pressure_increment_error": -0.001,
+          "tail_over_direct": 1.0913890499517767
+        },
+        {
+          "relative_pressure_increment_error": 0.0,
+          "tail_over_direct": 1.0586908834682194
+        },
+        {
+          "relative_pressure_increment_error": 0.001,
+          "tail_over_direct": 1.02598356924782
+        },
+        {
+          "relative_pressure_increment_error": 0.01,
+          "tail_over_direct": 0.7312101860601028
+        }
+      ]
+    },
+    {
+      "order": 224,
+      "nominal_tail_ratio": 1.0586908834682072,
+      "relative_pressure_error_slope_of_tail_ratio": -32.702744486393556,
+      "local_central_difference": -32.702740351836624,
+      "cases": [
+        {
+          "relative_pressure_increment_error": -0.01,
+          "tail_over_direct": 1.3852568063070272
+        },
+        {
+          "relative_pressure_increment_error": -0.001,
+          "tail_over_direct": 1.0913890499516177
+        },
+        {
+          "relative_pressure_increment_error": 0.0,
+          "tail_over_direct": 1.0586908834682072
+        },
+        {
+          "relative_pressure_increment_error": 0.001,
+          "tail_over_direct": 1.0259835692479444
+        },
+        {
+          "relative_pressure_increment_error": 0.01,
+          "tail_over_direct": 0.7312101860600795
+        }
+      ]
+    }
+  ]
+}
