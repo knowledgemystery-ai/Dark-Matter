@@ -1,0 +1,56 @@
+{
+  "scope": "Toy constant squared amplitude phase-space width ratio only, not a physical matrix element or abundance.",
+  "which": "For massless scalar, p_star is proportional to 1-r^2; equal squared amplitude gives Gamma/Gamma0=1-r^2.",
+  "cases": [
+    {
+      "mass_ratio": 0.5,
+      "exact_fixed_width_receipt": "4e5a69062d0f33bbeac7288e4f203952e56efd13ea3b1c828169601824bf3547",
+      "steps": 16000,
+      "width_ratio": 0.75,
+      "exact_endpoint_bitwise_match": true,
+      "clocks": [
+        {
+          "reference_massless_clock": 0.01,
+          "actual_massive_tGamma": 0.007500000000000001,
+          "massless_reference_N": 0.00012510398930020282,
+          "N_generated": 0.0023438808693332968,
+          "cold_N_q003": 0.002250214230889636,
+          "ratio_to_massless": 18.735460655126342
+        },
+        {
+          "reference_massless_clock": 0.02,
+          "actual_massive_tGamma": 0.015000000000000001,
+          "massless_reference_N": 0.006597274919925768,
+          "N_generated": 0.00886351393205228,
+          "cold_N_q003": 0.008677141018687771,
+          "ratio_to_massless": 1.3435113800217398
+        }
+      ]
+    },
+    {
+      "mass_ratio": 0.9,
+      "exact_fixed_width_receipt": "05082329ee1e366934c50fcedc4083487166c6a3a7d31a646644e69cdf720df8",
+      "steps": 16000,
+      "width_ratio": 0.18999999999999995,
+      "exact_endpoint_bitwise_match": true,
+      "clocks": [
+        {
+          "reference_massless_clock": 0.01,
+          "actual_massive_tGamma": 0.0019000000000000002,
+          "massless_reference_N": 0.00012510398930020282,
+          "N_generated": 0.00943982714376561,
+          "cold_N_q003": 0.009414304216484804,
+          "ratio_to_massless": 75.45584434652642
+        },
+        {
+          "reference_massless_clock": 0.02,
+          "actual_massive_tGamma": 0.0038000000000000004,
+          "massless_reference_N": 0.006597274919925768,
+          "N_generated": 0.009478044526718002,
+          "cold_N_q003": 0.009427579231307718,
+          "ratio_to_massless": 1.4366605366242111
+        }
+      ]
+    }
+  ]
+}
