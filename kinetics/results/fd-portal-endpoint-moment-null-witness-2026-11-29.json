@@ -1,0 +1,89 @@
+{
+  "scope": "Construct two smooth shape variations invisible to four endpoint moments.",
+  "rows": [
+    {
+      "radial": 512,
+      "input_sha256": "758d275058506841f2552cc02da871bcdd43a8febc35bd5f864ce2cc684d91e8",
+      "bands": [
+        [
+          0.7,
+          1.5
+        ],
+        [
+          1.8,
+          3.0
+        ],
+        [
+          3.4,
+          4.8
+        ],
+        [
+          5.5,
+          8.5
+        ],
+        [
+          16.0,
+          38.0
+        ]
+      ],
+      "coefficients": [
+        5.581952747690049e-05,
+        -5.312316628170554e-05,
+        6.483200303745166e-05,
+        -5.664163679976697e-05,
+        0.05
+      ],
+      "maximum_relative_nodal_perturbation": 0.04999559862640968,
+      "maximum_total_relative_residual": 2.1324977077156403e-16,
+      "maximum_scaled_null_residual": 7.315293590496969e-17,
+      "scaled_compensation_matrix_condition": 47639.038595769256,
+      "warm_half_spread": 1.2204131431766263e-14,
+      "warm_half_spread_over_live_increment": 0.014711691540805462,
+      "warm_half_spread_over_abs_live_minus_frozen": 49.964960223605225,
+      "warm_half_spread_over_absolute_warm": 0.0008042756883991086,
+      "maximum_relative_entropy_per_particle": 1.7876888586429223e-09
+    },
+    {
+      "radial": 1024,
+      "input_sha256": "9c7f451f25ead5151f7378b9c8109e9c1e2b6fc2859044acad40df67c076103f",
+      "bands": [
+        [
+          0.7,
+          1.5
+        ],
+        [
+          1.8,
+          3.0
+        ],
+        [
+          3.4,
+          4.8
+        ],
+        [
+          5.5,
+          8.5
+        ],
+        [
+          16.0,
+          38.0
+        ]
+      ],
+      "coefficients": [
+        5.5814442365928486e-05,
+        -5.3116367727424185e-05,
+        6.482349219130364e-05,
+        -5.663524982897665e-05,
+        0.05
+      ],
+      "maximum_relative_nodal_perturbation": 0.049999410971551916,
+      "maximum_total_relative_residual": 7.011720243250418e-16,
+      "maximum_scaled_null_residual": 1.6595748691351046e-16,
+      "scaled_compensation_matrix_condition": 47638.9979976878,
+      "warm_half_spread": 1.2201481260894416e-14,
+      "warm_half_spread_over_live_increment": 0.01471021658715657,
+      "warm_half_spread_over_abs_live_minus_frozen": 50.03270325316182,
+      "warm_half_spread_over_absolute_warm": 0.0008041294841119218,
+      "maximum_relative_entropy_per_particle": 1.7873708212404147e-09
+    }
+  ]
+}
