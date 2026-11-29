@@ -1,0 +1,103 @@
+{
+  "scope": "Closed vs held parent at fixed relative donor temperature and prescribed width, no FRW or physical rate.",
+  "tag": 50,
+  "closed_static_receipt": "a9d1b68f96b7fe60adb46fd36fe7a27a595542f263cd3fbc11bc745fc7324225",
+  "held_receipt": "4e5a69062d0f33bbeac7288e4f203952e56efd13ea3b1c828169601824bf3547",
+  "cases": [
+    {
+      "steps": 8000,
+      "raw_sha256": "633b06e6a6b17cfedd5b4b870dc311a8d412e937b468f3ba7a4a7711a33b23a8",
+      "matched_clocks": [
+        {
+          "cold_q003": 0.9694196892109287,
+          "tGamma": 0.01,
+          "scalar_N": 0.004068353529052485,
+          "donor_increase_N": 0.004068353529053273,
+          "parent_decrease_N": 0.004068353529052993,
+          "parent_net_number_fraction": 0.011162958035448714,
+          "parent_net_energy_fraction": 0.014773360070519178,
+          "cold_shell_mean_fraction": 0.9724687192390471,
+          "closed_energy_difference": 1.960237527853792e-16,
+          "entropy_increase": 0.0007904478699942707,
+          "held_parent_number": 0.007989031927355335,
+          "closed_over_held": 0.5092423670409915
+        },
+        {
+          "cold_q003": 0.9458101661738402,
+          "tGamma": 0.02,
+          "scalar_N": 0.004539229890644519,
+          "donor_increase_N": 0.0045392298906457695,
+          "parent_decrease_N": 0.0045392298906450235,
+          "parent_net_number_fraction": 0.012454972858349359,
+          "parent_net_energy_fraction": 0.016346744059690263,
+          "cold_shell_mean_fraction": 0.9509718016457374,
+          "closed_energy_difference": 2.9680576572876927e-15,
+          "entropy_increase": 0.0013365915120302496,
+          "held_parent_number": 0.009050085037249085,
+          "closed_over_held": 0.5015676506863287
+        }
+      ],
+      "closed_raw_budgets": [
+        5.048045315092509e-16,
+        7.4593109467002705e-16,
+        2.9680576572876927e-15
+      ],
+      "late_closed_total_slope": 0.014053299649920576,
+      "late_closed_cold_projected_slope": 0.002004768497911226,
+      "late_closed_cold_direct_slope": 0.0020048884331654174,
+      "cold_closed_number_endpoints": [
+        0.003943942013734245,
+        0.004293249777171755
+      ],
+      "late_gross_limiter_fraction": 0.0
+    },
+    {
+      "steps": 16000,
+      "raw_sha256": "280d3445ffe79d36061f2f676dc0729fc30a0c9dc97f1d7f6a34fc7c1da4141d",
+      "matched_clocks": [
+        {
+          "cold_q003": 0.9694197208913207,
+          "tGamma": 0.01,
+          "scalar_N": 0.004068357626725454,
+          "donor_increase_N": 0.004068357626726302,
+          "parent_decrease_N": 0.004068357626726175,
+          "parent_net_number_fraction": 0.011162969278855525,
+          "parent_net_energy_fraction": 0.014773381710288124,
+          "cold_shell_mean_fraction": 0.9724687474540774,
+          "closed_energy_difference": 1.4306589767032474e-15,
+          "entropy_increase": 0.000790447889300161,
+          "held_parent_number": 0.007989044198709726,
+          "closed_over_held": 0.5092420977446234
+        },
+        {
+          "cold_q003": 0.9458101629962272,
+          "tGamma": 0.02,
+          "scalar_N": 0.004539229572462806,
+          "donor_increase_N": 0.004539229572466251,
+          "parent_decrease_N": 0.004539229572464268,
+          "parent_net_number_fraction": 0.012454971985308608,
+          "parent_net_energy_fraction": 0.016346743786949995,
+          "cold_shell_mean_fraction": 0.9509717986138071,
+          "closed_energy_difference": 9.500375746512857e-15,
+          "entropy_increase": 0.0013365915014005303,
+          "held_parent_number": 0.009050084238092027,
+          "closed_over_held": 0.5015676598187978
+        }
+      ],
+      "closed_raw_budgets": [
+        1.4623718902484484e-15,
+        1.9827889330414905e-15,
+        9.500375746512857e-15
+      ],
+      "late_closed_total_slope": 0.014053317916524732,
+      "late_closed_cold_projected_slope": 0.0020047866508045614,
+      "late_closed_cold_direct_slope": 0.002004906586608571,
+      "cold_closed_number_endpoints": [
+        0.0039439461149862656,
+        0.004293249461808341
+      ],
+      "late_gross_limiter_fraction": 0.0
+    }
+  ],
+  "late_temporal_change": 7.009597280394075e-08
+}

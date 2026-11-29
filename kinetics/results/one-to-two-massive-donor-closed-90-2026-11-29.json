@@ -1,0 +1,103 @@
+{
+  "scope": "Closed vs held parent at fixed relative donor temperature and prescribed width, no FRW or physical rate.",
+  "tag": 90,
+  "closed_static_receipt": "a9d1b68f96b7fe60adb46fd36fe7a27a595542f263cd3fbc11bc745fc7324225",
+  "held_receipt": "05082329ee1e366934c50fcedc4083487166c6a3a7d31a646644e69cdf720df8",
+  "cases": [
+    {
+      "steps": 8000,
+      "raw_sha256": "185cc3b9c48107734be90763229fd86d8523ddd487f7c08edaf600e660dc98bd",
+      "matched_clocks": [
+        {
+          "cold_q003": 0.9732272568710094,
+          "tGamma": 0.01,
+          "scalar_N": 0.004747242602051429,
+          "donor_increase_N": 0.004747242602052066,
+          "parent_decrease_N": 0.004747242602051502,
+          "parent_net_number_fraction": 0.01302572885378787,
+          "parent_net_energy_fraction": 0.016723572507265423,
+          "cold_shell_mean_fraction": 0.9813571418214924,
+          "closed_energy_difference": 1.3246782143427893e-15,
+          "entropy_increase": 0.00045855559385055145,
+          "held_parent_number": 0.009508557797038127,
+          "closed_over_held": 0.49926000381784225
+        },
+        {
+          "cold_q003": 0.9493761367302189,
+          "tGamma": 0.02,
+          "scalar_N": 0.004794611079069341,
+          "donor_increase_N": 0.004794611079069705,
+          "parent_decrease_N": 0.0047946110790692545,
+          "parent_net_number_fraction": 0.013155700921695984,
+          "parent_net_energy_fraction": 0.016797304516934886,
+          "cold_shell_mean_fraction": 0.9635324871782938,
+          "closed_energy_difference": 1.1174871791808094e-15,
+          "entropy_increase": 0.0006966355741671038,
+          "held_parent_number": 0.009555611091183573,
+          "closed_over_held": 0.5017587083983629
+        }
+      ],
+      "closed_raw_budgets": [
+        8.673617379884035e-17,
+        4.501607420159814e-16,
+        1.1174871791808094e-15
+      ],
+      "late_closed_total_slope": 0.0054507807048498474,
+      "late_closed_cold_projected_slope": -0.00567246293408354,
+      "late_closed_cold_direct_slope": -0.005672445440451286,
+      "cold_closed_number_endpoints": [
+        0.004620145895295706,
+        0.004551889343370757
+      ],
+      "late_gross_limiter_fraction": 0.0
+    },
+    {
+      "steps": 16000,
+      "raw_sha256": "0a2b014371e416f95b02805d2adf65057889efd2d2bd69228eb8c3491f67ad82",
+      "matched_clocks": [
+        {
+          "cold_q003": 0.9732271550054933,
+          "tGamma": 0.01,
+          "scalar_N": 0.004747222602796822,
+          "donor_increase_N": 0.004747222602796482,
+          "parent_decrease_N": 0.004747222602796485,
+          "parent_net_number_fraction": 0.013025673978801491,
+          "parent_net_energy_fraction": 0.016723485800036044,
+          "cold_shell_mean_fraction": 0.981357081291649,
+          "closed_energy_difference": -4.0944895043915075e-16,
+          "entropy_increase": 0.000458554569733316,
+          "held_parent_number": 0.009508559246692895,
+          "closed_over_held": 0.4992578244120338
+        },
+        {
+          "cold_q003": 0.9493755584561989,
+          "tGamma": 0.02,
+          "scalar_N": 0.004794553230005043,
+          "donor_increase_N": 0.004794553230003998,
+          "parent_decrease_N": 0.004794553230004018,
+          "parent_net_number_fraction": 0.013155542192450107,
+          "parent_net_energy_fraction": 0.016796920273596874,
+          "cold_shell_mean_fraction": 0.9635320643379202,
+          "closed_energy_difference": -1.4232321918217217e-15,
+          "entropy_increase": 0.0006966318535033267,
+          "held_parent_number": 0.009555639486503197,
+          "closed_over_held": 0.5017511634649967
+        }
+      ],
+      "closed_raw_budgets": [
+        1.025221574302293e-15,
+        1.9949319973733282e-17,
+        1.4232321918217217e-15
+      ],
+      "late_closed_total_slope": 0.005446269541419397,
+      "late_closed_cold_projected_slope": -0.00567695407690904,
+      "late_closed_cold_direct_slope": -0.005676936578251977,
+      "cold_closed_number_endpoints": [
+        0.004620125947897724,
+        0.00455183165028401
+      ],
+      "late_gross_limiter_fraction": 0.0
+    }
+  ],
+  "late_temporal_change": 1.206557973665312e-05
+}
