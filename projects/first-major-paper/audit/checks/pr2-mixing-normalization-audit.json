@@ -1,0 +1,121 @@
+{
+  "source_commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+  "summary_blob": "83ef1929f58121b62a1ef4cbf7eead89b2cf40ac",
+  "source_code": "kinetics/halo_bose_finite_lowered_mixing_reference.py",
+  "test": "For exact same normalization of N and V, 0 <= 1-D(F*)/N <= F* V/N. Original numeric D uses ODE norm; independent quadrature mass closure defect recorded in source as absolute. A violation of the exact identity at smallest tau is a numerical normalization warning, not physics. Evaluate both possible signs of recorded closure defect; correction is an algebraic consistency diagnostic, not a replacement solver output.",
+  "rows": [
+    {
+      "cap": 0.512,
+      "W": 5,
+      "tau": 1e-10,
+      "reportedDeficit": 5.070388687800076e-7,
+      "upper_if_exact_mass_norm": 1.8624631534368884e-8,
+      "violation": 4.884142372456387e-7,
+      "relative_violation": 26.22410200944623,
+      "mass_closure_abs": 4.884142379424361e-7,
+      "primordialDeficit": 8.849797561438777e-10,
+      "admissible": [
+        {
+          "sign": -1,
+          "correctedDef": 1.862463994140029e-8,
+          "ub": 1.8624640630908544e-8,
+          "consistent": true,
+          "correctedRet": 1.0000000177396604
+        },
+        {
+          "sign": 1,
+          "correctedDef": 9.954526205557812e-7,
+          "ub": 1.8624622437838108e-8,
+          "consistent": false,
+          "correctedRet": 1.0000009945686308
+        }
+      ],
+      "reportedRetention": 1.0000005061541457
+    },
+    {
+      "cap": 7000,
+      "W": 2,
+      "tau": 1e-10,
+      "reportedDeficit": 0.000010575368998511081,
+      "upper_if_exact_mass_norm": 0.000009224601824747962,
+      "violation": 0.0000013507671737631192,
+      "relative_violation": 0.1464309462267792,
+      "mass_closure_abs": 0.0000013508471444767522,
+      "primordialDeficit": 8.849797561438777e-10,
+      "admissible": [
+        {
+          "sign": -1,
+          "correctedDef": 0.000009224534314955513,
+          "ub": 0.000009224614285791828,
+          "consistent": true,
+          "correctedRet": 1.0000092237344198
+        },
+        {
+          "sign": 1,
+          "correctedDef": 0.0000119262000324305,
+          "ub": 0.000009224589363737762,
+          "consistent": false,
+          "correctedRet": 1.0000119254572781
+        }
+      ],
+      "reportedRetention": 1.000010574595849
+    },
+    {
+      "cap": 7000,
+      "W": 5,
+      "tau": 1e-10,
+      "reportedDeficit": 0.00010489102461619382,
+      "upper_if_exact_mass_norm": 0.00010179939453188648,
+      "violation": 0.0000030916300843073354,
+      "relative_violation": 0.030369827821902673,
+      "mass_closure_abs": 0.0000031062714129781455,
+      "primordialDeficit": 8.849797561438777e-10,
+      "admissible": [
+        {
+          "sign": -1,
+          "correctedDef": 0.00010178506937530418,
+          "ub": 0.00010179971074941784,
+          "consistent": true,
+          "correctedRet": 1.0001017945455604
+        },
+        {
+          "sign": 1,
+          "correctedDef": 0.00010799696056129626,
+          "ub": 0.00010179907831631964,
+          "consistent": false,
+          "correctedRet": 1.0001080077400892
+        }
+      ],
+      "reportedRetention": 1.0001049011428247
+    },
+    {
+      "cap": 7000,
+      "W": 8,
+      "tau": 1e-10,
+      "reportedDeficit": 0.002463207381630639,
+      "upper_if_exact_mass_norm": 0.0024617674581508455,
+      "violation": 0.0000014399234797932842,
+      "relative_violation": 0.0005849144991438848,
+      "mass_closure_abs": 0.00001127214696072798,
+      "primordialDeficit": 8.849797561438777e-10,
+      "admissible": [
+        {
+          "sign": -1,
+          "correctedDef": 0.0024519628735557575,
+          "ub": 0.002461795207868216,
+          "consistent": true,
+          "correctedRet": 1.0024579888860683
+        },
+        {
+          "sign": 1,
+          "correctedDef": 0.002474451636208852,
+          "ub": 0.002461739709059066,
+          "consistent": false,
+          "correctedRet": 1.0024805888483637
+        }
+      ],
+      "reportedRetention": 1.002469288867216
+    }
+  ],
+  "limits": "No raw re-integration of PR2 halo ODE or signed closure value. Inferred admissible sign is not directly retrieved original signed residual. Correcting normalization alone does not bound quadrature error. Analytical low-threshold support theorem unaffected. Finite sampled thresholds not proof of physical reachability."
+}
