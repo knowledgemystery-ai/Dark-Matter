@@ -1,0 +1,32 @@
+{
+  "scope": "Instantaneous closed endpoint parent swap; holding daughters fixed does not predict an entire different trajectory.",
+  "exact_closed_lifecycle_receipt": "148cdfe4d4ce86338812da720d138c2bd078a4b0bef7622e3700acb86d677b13",
+  "cases": [
+    {
+      "steps": 8000,
+      "raw_sha256": "222851b4b43650bf63d2c31e2e40efba887734c2d9e7679d8f080a93c79a078d",
+      "live_total": 0.3249233568914003,
+      "parent_restored_total": 1.6458097783516665,
+      "live_cold": 0.31380978505592255,
+      "parent_restored_cold": 1.634532694690797,
+      "actual_over_restored_total": 0.19742461198451614,
+      "actual_over_restored_cold": 0.1919874628847884,
+      "signed_change_share_from_direct_cold": 0.9998762105335212,
+      "independent_differential_residual": 5.836718103013098e-15,
+      "held_operator_match": 3.92547660553059e-15
+    },
+    {
+      "steps": 16000,
+      "raw_sha256": "20e5420d2dab2c269b8b04d5e37744065db8f750a0fce4519ed79df350f5d5f8",
+      "live_total": 0.3249219051897164,
+      "parent_restored_total": 1.6458103348517024,
+      "live_cold": 0.3138083335094018,
+      "parent_restored_cold": 1.6345332512872357,
+      "actual_over_restored_total": 0.1974236631701513,
+      "actual_over_restored_cold": 0.19198650945905804,
+      "signed_change_share_from_direct_cold": 0.9998762106772384,
+      "independent_differential_residual": 5.4707564509460174e-15,
+      "held_operator_match": 3.961278401976257e-15
+    }
+  ]
+}
