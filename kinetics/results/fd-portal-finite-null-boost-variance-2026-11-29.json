@@ -1,0 +1,210 @@
+{
+  "scope": "Finite charged-lepton timelike FD nulls, positive lab-energy variance conditioned on invariant energy, no physical cosmology.",
+  "exact_nulls_sha256": "b01ec16d8e9f7d9d6b126ebee0d104f8679ca0ed96fe8cbdfc6a201ed60fe52a",
+  "cases": [
+    {
+      "T": 0.05,
+      "ratio": 0.8,
+      "roots": [
+        {
+          "root": "number_eta",
+          "max_observed_refinement_fraction_difference": 8.18789480661053e-15,
+          "eta": 1.0062439736393367,
+          "weight": 1.2591162878849238e-29,
+          "mean_lab_E": 0.402497589455735,
+          "variance_unnormalized": 1.9202967963962716e-31,
+          "fixed_invariant_within_fraction": 0.2171228016478067,
+          "between_invariant_mean_fraction": 0.782877198352192,
+          "pole_weight_fraction": 4.2604920013112816e-72,
+          "pole_fixed_invariant_within_fraction": 1.0391686359208595e-72,
+          "direct_nonzero_current": -9.60148398198135e-31,
+          "finite_variance_prediction": -9.60148398198135e-31
+        },
+        {
+          "root": "heat_eta",
+          "max_observed_refinement_fraction_difference": 1.099120794378905e-14,
+          "eta": 1.099863869013681,
+          "weight": 1.368112352522075e-29,
+          "mean_lab_E": 0.4023511642771291,
+          "variance_unnormalized": 2.0694264318954407e-31,
+          "fixed_invariant_within_fraction": 0.2177603869219603,
+          "between_invariant_mean_fraction": 0.7822396130780389,
+          "pole_weight_fraction": 3.9369701455403483e-72,
+          "pole_fixed_invariant_within_fraction": 9.681534284978675e-73,
+          "direct_nonzero_current": 2.5716670108478422e-30,
+          "finite_variance_prediction": 2.5716670108478573e-30
+        }
+      ]
+    },
+    {
+      "T": 0.05,
+      "ratio": 1.2,
+      "roots": [
+        {
+          "root": "number_eta",
+          "max_observed_refinement_fraction_difference": 1.3877787807814457e-16,
+          "eta": -0.7837728695972028,
+          "weight": 1.3506996522720754e-29,
+          "mean_lab_E": 0.4702637217582497,
+          "variance_unnormalized": 3.0957516197143085e-31,
+          "fixed_invariant_within_fraction": 0.2134888159641568,
+          "between_invariant_mean_fraction": 0.7865111840358461,
+          "pole_weight_fraction": 1.595546173200304e-58,
+          "pole_fixed_invariant_within_fraction": 3.7233566282094163e-59,
+          "direct_nonzero_current": 1.0319172065699083e-30,
+          "finite_variance_prediction": 1.0319172065714357e-30
+        },
+        {
+          "root": "heat_eta",
+          "max_observed_refinement_fraction_difference": 1.1102230246251565e-16,
+          "eta": -0.8626197007285156,
+          "weight": 1.2542896820214927e-29,
+          "mean_lab_E": 0.4689222369861854,
+          "variance_unnormalized": 2.8613949340050115e-31,
+          "fixed_invariant_within_fraction": 0.21337863289760778,
+          "between_invariant_mean_fraction": 0.7866213671023925,
+          "pole_weight_fraction": 1.4749849406005857e-58,
+          "pole_fixed_invariant_within_fraction": 3.457902669633122e-59,
+          "direct_nonzero_current": -2.0340223519045935e-30,
+          "finite_variance_prediction": -2.034022351904592e-30
+        }
+      ]
+    },
+    {
+      "T": 0.3,
+      "ratio": 0.8,
+      "roots": [
+        {
+          "root": "number_eta",
+          "max_observed_refinement_fraction_difference": 1.0078327061791015e-12,
+          "eta": 0.9858703881703959,
+          "weight": 2.6608711673718185e-23,
+          "mean_lab_E": 2.3660889316091795,
+          "variance_unnormalized": 1.742261539077935e-23,
+          "fixed_invariant_within_fraction": 0.18338909277862608,
+          "between_invariant_mean_fraction": 0.816610907221377,
+          "pole_weight_fraction": 6.795885070875662e-05,
+          "pole_fixed_invariant_within_fraction": 1.3279479287259167e-05,
+          "direct_nonzero_current": -1.451884615899485e-23,
+          "finite_variance_prediction": -1.451884615898279e-23
+        },
+        {
+          "root": "heat_eta",
+          "max_observed_refinement_fraction_difference": 8.686940056179537e-13,
+          "eta": 1.0996566091116446,
+          "weight": 2.9387027811054487e-23,
+          "mean_lab_E": 2.365488939002264,
+          "variance_unnormalized": 1.9025261391293867e-23,
+          "fixed_invariant_within_fraction": 0.1843732637956089,
+          "between_invariant_mean_fraction": 0.8156267362043931,
+          "pole_weight_fraction": 6.367346784129423e-05,
+          "pole_fixed_invariant_within_fraction": 1.2557309621342166e-05,
+          "direct_nonzero_current": 6.702371011479802e-24,
+          "finite_variance_prediction": 6.702371011479804e-24
+        }
+      ]
+    },
+    {
+      "T": 0.3,
+      "ratio": 1.2,
+      "roots": [
+        {
+          "root": "number_eta",
+          "max_observed_refinement_fraction_difference": 6.611008962487119e-11,
+          "eta": -0.8089113046680037,
+          "weight": 2.861190872975631e-23,
+          "mean_lab_E": 2.9120806968048134,
+          "variance_unnormalized": 4.1743354766025563e-23,
+          "fixed_invariant_within_fraction": 0.12070386930304934,
+          "between_invariant_mean_fraction": 0.8792961306969522,
+          "pole_weight_fraction": 0.006693221200026427,
+          "pole_fixed_invariant_within_fraction": 0.0008363271025038776,
+          "direct_nonzero_current": 2.319075264779202e-23,
+          "finite_variance_prediction": 2.319075264779198e-23
+        },
+        {
+          "root": "heat_eta",
+          "max_observed_refinement_fraction_difference": 6.419720310901766e-11,
+          "eta": -0.9395384800147635,
+          "weight": 2.5342836689695057e-23,
+          "mean_lab_E": 2.8910694696974844,
+          "variance_unnormalized": 3.599425294277279e-23,
+          "fixed_invariant_within_fraction": 0.12293777868763928,
+          "between_invariant_mean_fraction": 0.8770622213123633,
+          "pole_weight_fraction": 0.0061757195174328644,
+          "pole_fixed_invariant_within_fraction": 0.000789626685499789,
+          "direct_nonzero_current": -6.91675084255993e-24,
+          "finite_variance_prediction": -6.916750842559919e-24
+        }
+      ]
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 0.8,
+      "roots": [
+        {
+          "root": "number_eta",
+          "max_observed_refinement_fraction_difference": 5.081352005831263e-10,
+          "eta": 1.9689855009980228,
+          "weight": 6.214904767928619e-18,
+          "mean_lab_E": 10.841213758779013,
+          "variance_unnormalized": 6.506512542239575e-18,
+          "fixed_invariant_within_fraction": 0.5592170586803858,
+          "between_invariant_mean_fraction": 0.4407829413196536,
+          "pole_weight_fraction": 0.9782937593561919,
+          "pole_fixed_invariant_within_fraction": 0.5470435033897432,
+          "direct_nonzero_current": -2.36343072699912e-18,
+          "finite_variance_prediction": -2.3634307269990348e-18
+        },
+        {
+          "root": "heat_eta",
+          "max_observed_refinement_fraction_difference": 5.081419729435765e-10,
+          "eta": 1.9863807718492403,
+          "weight": 6.3233524382581525e-18,
+          "mean_lab_E": 10.840473130478777,
+          "variance_unnormalized": 6.616184099457388e-18,
+          "fixed_invariant_within_fraction": 0.5587769424914584,
+          "between_invariant_mean_fraction": 0.4412230575085318,
+          "pole_weight_fraction": 0.978263780175505,
+          "pole_fixed_invariant_within_fraction": 0.5465897733591574,
+          "direct_nonzero_current": 2.216940054800525e-19,
+          "finite_variance_prediction": 2.216940054800535e-19
+        }
+      ]
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 1.2,
+      "roots": [
+        {
+          "root": "number_eta",
+          "max_observed_refinement_fraction_difference": 2.2417789846684855e-10,
+          "eta": -1.346760880175991,
+          "weight": 6.282838330259494e-18,
+          "mean_lab_E": 11.122877169396645,
+          "variance_unnormalized": 6.257837395017722e-18,
+          "fixed_invariant_within_fraction": 0.8871549767274279,
+          "between_invariant_mean_fraction": 0.11284502327260579,
+          "pole_weight_fraction": 0.9918547299271407,
+          "pole_fixed_invariant_within_fraction": 0.8799219499829434,
+          "direct_nonzero_current": 1.5154011807845505e-18,
+          "finite_variance_prediction": 1.5154011807844968e-18
+        },
+        {
+          "root": "heat_eta",
+          "max_observed_refinement_fraction_difference": 2.2471313698702033e-10,
+          "eta": -1.3575482394968812,
+          "weight": 6.215688602108621e-18,
+          "mean_lab_E": 11.122445638784399,
+          "variance_unnormalized": 6.1891329556737345e-18,
+          "fixed_invariant_within_fraction": 0.8868333078242644,
+          "between_invariant_mean_fraction": 0.11316669217577406,
+          "pole_weight_fraction": 0.99184333552574,
+          "pole_fixed_invariant_within_fraction": 0.8795927703238169,
+          "direct_nonzero_current": -1.34751270219427e-19,
+          "finite_variance_prediction": -1.347512702194238e-19
+        }
+      ]
+    }
+  ]
+}

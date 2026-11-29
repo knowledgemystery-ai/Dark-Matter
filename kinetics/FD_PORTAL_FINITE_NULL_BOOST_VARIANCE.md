@@ -1,0 +1,9 @@
+# Finite heat-number null separation needs the boost spread at fixed invariant energy
+
+At each archived timelike null, build the positive *finite* secant measure for the full FD portal. Condition on the invariant pair energy (E_*=\sqrt{s}), keeping the distribution of transferred lab energies q at each fixed invariant node. The weighted total lab-energy variance is exactly the sum of the boost variance at fixed invariant energy and the variance of the corresponding conditional means. This is a partition of a single integrated current, not two separately switchable reactions. At the number zero, multiply the two variance terms by β to reconstruct the remaining heat; at the timelike heat zero they determine the remaining number current through `−β Var_weighted(q)/mean(q)`.
+
+At the .68825 GeV number null with dark/visible=.8, the fixed-invariant boost term accounts for 55.92% of the total variance, 54.70% within ±100 widths of the pole. With ratio 1.2 the corresponding values rise to 88.72% and 87.99%; the pole carries approximately 97.83% and 99.19% of the positive weight in the two examples. The strong pole weight does not fix how much is carried by boosts. A single invariant pole energy as the lab deposition energy would discard most of the variance in the hotter-dark example. The equilibrium result (about 79% within its whole broad pole window) is not a direct substitute for the finite forces.
+
+At .30 GeV and ratio 1.2, the fixed-invariant component is only 12.07% at number zero, with less than .084% of the total variance both fixed-invariant and in the cited pole window. Both positive integration rules agree on the finite attribution; each other current re-evaluates directly. This is a laboratory charged-lepton vacuum calculation, not an expanding bath or a physical freeze-out conclusion.
+
+Reproduce with `python -W error kinetics/fd_portal_finite_null_boost_variance.py kinetics/results/fd-portal-nonlinear-nullclines-2026-11-27.json.gz`.
