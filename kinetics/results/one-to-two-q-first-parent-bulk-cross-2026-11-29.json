@@ -1,0 +1,139 @@
+{
+  "scope": "Same archived scalar/donor, FD parent with exact crossed number and energy. Causal statement restricted to instantaneous numerical intervention.",
+  "closed_reference": "148cdfe4d4ce86338812da720d138c2bd078a4b0bef7622e3700acb86d677b13",
+  "exact_shape_reference": "befa81d63a12d575feae93bd932d85eb7e9acbc6b07d0a6952da1b418de91b22",
+  "cases": [
+    {
+      "steps": 8000,
+      "raw_sha256": "222851b4b43650bf63d2c31e2e40efba887734c2d9e7679d8f080a93c79a078d",
+      "combinations": [
+        {
+          "kind": "both_current",
+          "number_energy": [
+            0.36086506896626713,
+            1.1354177295273553
+          ],
+          "mu_over_T": -0.0019237935521893908,
+          "temperature": 0.9972962279630616,
+          "relative_moment_error": 2.220446049250313e-16,
+          "total": 0.5584134826605422,
+          "cold": 0.5473281733503135
+        },
+        {
+          "kind": "number_initial",
+          "number_energy": [
+            0.3644512053054261,
+            1.1354177295273553
+          ],
+          "mu_over_T": 0.04823389099128076,
+          "temperature": 0.9854764231535666,
+          "relative_moment_error": 2.220446049250313e-16,
+          "total": 1.1877968455478753,
+          "cold": 1.176076004775923
+        },
+        {
+          "kind": "energy_initial",
+          "number_energy": [
+            0.36086506896626713,
+            1.1498895942869198
+          ],
+          "mu_over_T": -0.049733230178728764,
+          "temperature": 1.0119147553585208,
+          "relative_moment_error": 6.661338147750939e-16,
+          "total": 0.9869704879070306,
+          "cold": 0.9763216226945505
+        },
+        {
+          "kind": "both_initial",
+          "number_energy": [
+            0.3644512053054261,
+            1.1498895942869198
+          ],
+          "mu_over_T": 0.0,
+          "temperature": 1.0,
+          "relative_moment_error": 0.0,
+          "total": 1.6458097783516665,
+          "cold": 1.634532694690797
+        }
+      ],
+      "total_rate_effects": {
+        "number_initial_at_fixed_current_energy": 0.6293833628873331,
+        "energy_initial_at_fixed_current_number": 0.4285570052464883,
+        "interaction": 0.029455927557302974,
+        "full_two_moment_gap": 1.0873962956911243
+      },
+      "cold_rate_effects": {
+        "number_initial_at_fixed_current_energy": 0.6287478314256094,
+        "energy_initial_at_fixed_current_number": 0.428993449344237,
+        "interaction": 0.029463240570636984,
+        "full_two_moment_gap": 1.0872045213404835
+      }
+    },
+    {
+      "steps": 16000,
+      "raw_sha256": "20e5420d2dab2c269b8b04d5e37744065db8f750a0fce4519ed79df350f5d5f8",
+      "combinations": [
+        {
+          "kind": "both_current",
+          "number_energy": [
+            0.3608650661339465,
+            1.1354177156618457
+          ],
+          "mu_over_T": -0.0019237868939645702,
+          "temperature": 0.9972962233394889,
+          "relative_moment_error": 2.220446049250313e-16,
+          "total": 0.5584121710981041,
+          "cold": 0.547326861913999
+        },
+        {
+          "kind": "number_initial",
+          "number_energy": [
+            0.3644512053054261,
+            1.1354177156618457
+          ],
+          "mu_over_T": 0.04823393770132521,
+          "temperature": 0.985476409215327,
+          "relative_moment_error": 0.0,
+          "total": 1.1877962875823458,
+          "cold": 1.1760754466118748
+        },
+        {
+          "kind": "energy_initial",
+          "number_energy": [
+            0.3608650661339465,
+            1.1498895942869198
+          ],
+          "mu_over_T": -0.04973326948293799,
+          "temperature": 1.011914764839797,
+          "relative_moment_error": 5.551115123125783e-16,
+          "total": 0.9869702091384853,
+          "cold": 0.9763213443365888
+        },
+        {
+          "kind": "both_initial",
+          "number_energy": [
+            0.3644512053054261,
+            1.1498895942869198
+          ],
+          "mu_over_T": 0.0,
+          "temperature": 1.0,
+          "relative_moment_error": 0.0,
+          "total": 1.6458103348517024,
+          "cold": 1.6345332512872357
+        }
+      ],
+      "total_rate_effects": {
+        "number_initial_at_fixed_current_energy": 0.6293841164842416,
+        "energy_initial_at_fixed_current_number": 0.4285580380403812,
+        "interaction": 0.02945600922897551,
+        "full_two_moment_gap": 1.087398163753598
+      },
+      "cold_rate_effects": {
+        "number_initial_at_fixed_current_energy": 0.6287485846978758,
+        "energy_initial_at_fixed_current_number": 0.42899448242258975,
+        "interaction": 0.02946332225277093,
+        "full_two_moment_gap": 1.0872063893732367
+      }
+    }
+  ]
+}
