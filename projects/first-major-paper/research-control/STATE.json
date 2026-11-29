@@ -14,9 +14,28 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "docs/SOURCE-SNAPSHOT.md",
-  "last_verified_action": "Read six existing branch trees, the additional open PR #2 head tree, PR list and selected summaries; established initial sources and candidates, not scientific verification.",
-  "next_action": "Build deduplicated immutable source manifest and claim inventory across all discovered refs and relevant history, beginning with PR #2 and PR #1 checkpoints and original publications.",
+  "last_verified_action": "Rechecked PR list and pinned heads; owner clarified mandatory whole-repository and all-PR scientific corpus, including large PR #2 and draft PR #1. Source content audit and selection remain pending.",
+  "next_action": "Build unified deduplicated corpus and all-PR contribution inventory (PR #2 and PR #1 mandatory), refresh refs and relevant history, assess all substantive findings and integrate into candidate evidence. No final topic before coverage gate.",
   "time_accounting": "not measured",
   "handoff_status": "NOT_REQUIRED",
-  "handoff_note": "Project setup only; next research phase can resume from this checkpoint. No independent ticket audit assigned."
+  "handoff_note": "Project setup only; next research phase can resume from this checkpoint. No independent ticket audit assigned.",
+  "corpus_scope": {
+    "all_branches": true,
+    "all_pull_requests": true,
+    "include_nonmerged": true,
+    "mandatory_known_prs": [
+      {
+        "number": 1,
+        "head": "90c141722376dab64e4cd10422d545474817787c",
+        "snapshot_files": 1096
+      },
+      {
+        "number": 2,
+        "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+        "snapshot_files": 7142
+      }
+    ],
+    "all_pr_coverage": "pending",
+    "refresh_before_selection": true
+  }
 }
