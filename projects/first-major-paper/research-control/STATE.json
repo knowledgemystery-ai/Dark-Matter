@@ -2,7 +2,7 @@
   "project_id": "dark-matter-first-major-paper-20261129",
   "status": "active",
   "phase": 0,
-  "phase_status": "nonthermal_strong_width_transport_replay_partial",
+  "phase_status": "raw_scalar_endpoint_arithmetic_replayed_partial",
   "assigned_by": "owner (as recorded in original project; identity not independently verified)",
   "assignment_channel": "Direct current user continuation via Info/continue-first-major-paper.md",
   "assignment_evidence": "User-provided https://github.com/IskanderAbdullin/Info/blob/main/continue-first-major-paper.md ; read blob 894a86a026b1b1fa9599d0e91d52cb6a0e871e64. Chat ID and identity not independently verified.",
@@ -16,10 +16,10 @@
   "topic_selected": false,
   "manuscript_started": false,
   "source_snapshot": "audit/source-manifest-index.json",
-  "last_verified_action": "Round011: 119 scoped claims; independent nonthermal vector weak/strong and vacuum finite-width leptonic equilibrium ratios, analytic normalized kinetic/pressure W1 bound and S16 receipt arithmetic; nested fork PR4 patch and two continuous-audit findings screened. No live solver, raw histogram replay, or independent PASS.",
-  "next_action": "Recover raw S1/S2/S4/S8/S16 scalar endpoints and reconstruct exact edges/CDF/pressure; audit PR1 chemical strong deposition and nonthermal elastic source, PR2 alternate live conservative representation and RIS/medium scope; reconcile delta trees/history, Halpha and raw CLASS.",
+  "last_verified_action": "Round012: 122 scoped claims; actual seven gzip inputs recovered, five scalar endpoint histograms reconstructed and 125 band moments plus 24 primary distance values reproduced; S1 metadata-only ambiguity distinguished by adverse count control. PR24 actual patch and empty discussion screened. No live solver, gap-mass replay, full coverage or independent PASS.",
+  "next_action": "Audit PR1 chemical strong deposition and nonthermal elastic source, PR2 alternate live conservative representation and RIS/medium scope; reconcile delta trees/history, Halpha and raw CLASS. Raw scalar endpoint arithmetic completed at fixed receipt mass; do not repeat.",
   "time_accounting": {
-    "run_id": "paper-i-phase0-claim-intake-11-20261129",
+    "run_id": "paper-i-phase0-claim-intake-12-20261129",
     "target_active_minutes": 10,
     "active_seconds": null,
     "cumulative_active_seconds": null,
@@ -45,16 +45,16 @@
         "snapshot_files": 7142
       }
     ],
-    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_012_summary_screened; PR5_23_patch_screened; fork1_4_patch_screened; delta_trees_history_reviews_pending",
+    "all_pr_coverage": "PR1_2_PARTIAL; PR3_self_control; PR4_round005_012_summary_screened; PR5_24_patch_screened; fork1_4_patch_screened; delta_trees_history_reviews_pending",
     "refresh_before_selection": true,
     "administrative_pr": {
       "number": 3,
       "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
-      "round_start_head": "18171003d50d336ef4514c8da4a54cef13eed468",
+      "round_start_head": "2201f01f775f087cdae81304c82a6cdc9dd25d27",
       "scope": "Paper I audit and control only",
       "refresh_before_selection": true
     },
-    "latest_ref_refresh": "audit/source-refresh-round-011.json",
+    "latest_ref_refresh": "audit/source-refresh-round-012.json",
     "additional_audit_prs": [
       {
         "number": 4,
@@ -155,6 +155,11 @@
         "number": 23,
         "head": "61467d5dd7c8f925321e9d303a0913be51015187",
         "status": "actual patch and empty discussion screened; finite-e baseline normalization arithmetic checked; no acceptance"
+      },
+      {
+        "number": 24,
+        "head": "ee4cc708f9e3a617642015ad476cddb03cf2a973",
+        "status": "actual two-file patch and empty discussion screened; parallel reported 96 raw-node and radial verification, independent Paper I replay not performed"
       }
     ],
     "fork_audit_prs": [

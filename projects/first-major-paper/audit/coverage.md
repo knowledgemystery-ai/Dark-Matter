@@ -52,3 +52,6 @@ See [exact ref delta](source-refresh-2026-11-29.json), [document index](pr-docum
 ## Round 008
 
 [Ref refresh](source-refresh-round-008.json): 25 upstream branches, 21 upstream PRs, 3 nested fork PRs at observation. [New scientific intake](shared-medium-screening-and-pr-delta-008.md) includes PR4 rounds005–009 and patch-level reconciliation of PR10–21/fork3; nine independently enumerated weight-box controls and screening/transfer receipt arithmetic. 95 scoped ledger entries, not independent accepted results or full corpus coverage. PR1/2 remain PARTIAL. Delta trees/history/discussion, novelty and independent review remain open; no topic selected.
+
+## Round012 delta
+122 ledger rows; [actual raw scalar endpoint audit](scalar-raw-endpoint-audit-012.md) resolves the Round011 raw histogram arithmetic gap at fixed mass and identifies the metadata-identical S1 alternative. [PR24](https://github.com/IskanderAbdullin/Dark-Matter/pull/24) actual patch and empty discussion screened, supplemental reported raw-node provenance/radial arithmetic distinguished from independent Paper I replay. [Ref refresh](source-refresh-round-012.json): 29 upstream branches, 25 upstream PRs, 8 fork branches, 4 nested fork PRs. PR1/2 remain PARTIAL; no independent acceptance or selection.

@@ -99,3 +99,6 @@ PR1/2 heads unchanged, both PARTIAL. [Chemical and live convergence audit](chemi
 
 ## Round011 delta
 119 ledger rows; PR1 and PR2 remain PARTIAL. PR1 prescribed nonthermal strong closure and PR2 restricted vacuum FD/BW ratios independently re-integrated. S16 stored transport/pressure arithmetic and a conditional Lipschitz bound checked, not raw histogram replay. Fork PR4 patch and DM-AUDIT-001/002 report evidence screened, not independently approved. See [round011](strong-width-transport-011.md) and [ref refresh](source-refresh-round-011.json). No topic choice.
+
+## Round012 delta
+122 ledger rows; [actual raw scalar endpoint audit](scalar-raw-endpoint-audit-012.md) resolves the Round011 raw histogram arithmetic gap at fixed mass and identifies the metadata-identical S1 alternative. [PR24](https://github.com/IskanderAbdullin/Dark-Matter/pull/24) actual patch and empty discussion screened, supplemental reported raw-node provenance/radial arithmetic distinguished from independent Paper I replay. [Ref refresh](source-refresh-round-012.json): 29 upstream branches, 25 upstream PRs, 8 fork branches, 4 nested fork PRs. PR1/2 remain PARTIAL; no independent acceptance or selection.

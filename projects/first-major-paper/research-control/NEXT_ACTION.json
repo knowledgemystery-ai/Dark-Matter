@@ -1,11 +1,10 @@
 {
-  "id": "P0-CLAIM-INTAKE-12",
+  "id": "P0-CLAIM-INTAKE-13",
   "phase": 0,
   "status": "pending",
-  "action": "Recover raw S1/S2/S4/S8/S16 scalar endpoints and reconstruct exact edges/CDF/pressure; audit PR1 chemical strong deposition and nonthermal elastic source, PR2 alternate live conservative representation and RIS/medium scope; reconcile delta trees/history, Halpha and raw CLASS.",
+  "action": "Audit PR1 chemical strong deposition and nonthermal elastic source, PR2 alternate live conservative representation and RIS/medium scope; reconcile delta trees/history, Halpha and raw CLASS. Raw scalar endpoint arithmetic completed at fixed receipt mass; do not repeat.",
   "priority": [
-    "Recover raw scalar endpoint gzip arrays and reconstruct common chart; independent CDF/pressure",
-    "PR1 chemical strong deposition/nonthermal elastic source",
+    "PR1 chemical strong deposition/nonthermal elastic source: actual code, receipt and independent bounded checks",
     "PR2 alternate live conservative representations and RIS/medium scope",
     "Delta manifests/history/discussions; original Halpha aggregation and raw CLASS"
   ],
