@@ -1,0 +1,23 @@
+{
+  "scope": "A finite first-order squared-speed moment; not a transport or structure-formation observable.",
+  "exact_inputs": [
+    "cb755d504ed453b5693068e30572ae3015c9736c336a0d33636d9fe74fe92058",
+    "c4b07b87abe29d0bdde587d27b7286c31d9afacf1efa6a72777c6ff049f813cd",
+    "d26831742f81d6b14a5e4f0be4fbbbf344043e063e84d36d21f41773e66a43c6",
+    "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a"
+  ],
+  "clock": [
+    3.4560000000000004,
+    5.041088894253462
+  ],
+  "background_mean_speed_squared": 0.44534261329884084,
+  "direct_mean_speed_squared_increment": 0.00019544668154058975,
+  "fd_refit_mean_speed_squared_increments": [
+    0.00033336213574097773,
+    0.00033336213574097773
+  ],
+  "fd_over_direct_increment": 1.705642342521667,
+  "elastic_numerator_increment": 2.6724300817645625e-05,
+  "signed_count_increment": 0.0006344820028571868,
+  "speed_squared_numerator_increment": 0.0005082559067415965
+}

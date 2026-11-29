@@ -29,7 +29,7 @@ def windows(u):
     return w
 
 
-def directional_table(p, Ts, Dgeom, occ, dx, stop, D0):
+def directional_table(p, Ts, Dgeom, occ, dx, stop, D0, speed=False):
     E,q,k,W,vi=p.geometry(max(Ts,Dgeom))
     z,w=rule(p.orders[2]);z=(z+1)/2;w=w/2
     leg=(3*z*z-1)/2
@@ -43,8 +43,11 @@ def directional_table(p, Ts, Dgeom, occ, dx, stop, D0):
     p0,p1=pg0*np.exp(dx-stop),pg1*np.exp(dx-stop)
     kin0=p0*p0/(np.hypot(p0,mchi)+mchi)
     kin1=p1*p1/(np.hypot(p1,mchi)+mchi)
-    moments=np.stack((z0+z1,kin0[...,None]*z0+kin1[...,None]*z1,a[...,None]*z0+b[...,None]*z1),axis=-1)
-    data=np.zeros((2,len(EDGES)+1,3))
+    entries=[z0+z1,kin0[...,None]*z0+kin1[...,None]*z1,a[...,None]*z0+b[...,None]*z1]
+    if speed:
+        entries.append((p0**2/(p0**2+mchi**2))[...,None]*z0+(p1**2/(p1**2+mchi**2))[...,None]*z1)
+    moments=np.stack(entries,axis=-1)
+    data=np.zeros((2,len(EDGES)+1,len(entries)))
     for m in leptons:
         use=E>2*m
         v=vi[use]
@@ -69,7 +72,7 @@ def directional_table(p, Ts, Dgeom, occ, dx, stop, D0):
     return data,float(check)
 
 
-def run(eos,ref):
+def run(eos,ref,speed=False):
     if sha256(eos.read_bytes()).hexdigest()!=EOS or sha256(ref.read_bytes()).hexdigest()!=PIN:
         raise ValueError('Exact post-transition archive and EOS inputs required')
     x0,T0,eta0,ld0,*_=json.loads(ref.read_bytes())['live'][-1]
@@ -83,7 +86,7 @@ def run(eos,ref):
                             168 if fine else 112)
         z,w=leggauss(5 if fine else 3)
         x=np.linspace(0.,span,17)
-        results=np.zeros((2,len(EDGES)+1,3))
+        results=np.zeros((2,len(EDGES)+1,3+int(speed)))
         err=0.
         for left,right in zip(x[:-1],x[1:],strict=True):
             h=(right-left)/2
@@ -94,7 +97,7 @@ def run(eos,ref):
                 def f(E):
                     pp=np.maximum(E*E-mchi*mchi,0.)*np.exp(2*dx)
                     return expit(eta0-np.sqrt(mchi*mchi+pp)/D0)
-                a,check=directional_table(m.p,T,D,f,dx,span,D0)
+                a,check=directional_table(m.p,T,D,f,dx,span,D0,speed)
                 results+=a*wt*np.exp(3*(x0+dx))/(n0*H)
                 err=max(err,check)
         all_rules.append((results,err))
@@ -111,13 +114,16 @@ def run(eos,ref):
     V=2*D0**3/np.pi**2*w*np.sqrt(75.)*y**5*f*np.exp(3*x0)/n0
     pf=p*np.exp(-span)
     kinetic=pf*pf/(np.hypot(pf,mchi)+mchi)
-    base=np.stack((V@windows(p/D0),(V*kinetic)@windows(p/D0)),axis=-1)
+    b=[V@windows(p/D0),(V*kinetic)@windows(p/D0)]
+    if speed:
+        b.append((V*pf**2/(pf**2+mchi**2))@windows(p/D0))
+    base=np.stack(b,axis=-1)
     net=af[0][0]-af[0][1]
     return dict(scope='First-order time-like-only source on fixed common-bath EOS/H chart and collisionless fermion occupation, no backreaction.',
                 prior_sha256=PIN,eos_sha256=EOS,start_x=x0,end_x=x0+span,
                 smooth_thresholds_in_restart_p_over_dark_T=EDGES.tolist(),log_transition_scale=.18,
                 direction_fields=['positive production','inverse removal'],
-                moments=['dark number','kinetic energy redshifted to endpoint','local creation/removal energy'],
+                moments=['dark number','kinetic energy redshifted to endpoint','local creation/removal energy']+(['endpoint count-weighted squared speed'] if speed else []),
                 rates_per_original_dark_count=af[0].tolist(),net=net.tolist(),unchanged_background=base.tolist(),
                 maximum_independent_local_moment_error=max(a[1],af[1]),scaled_cross_rule_error=float(error))
 
@@ -126,4 +132,5 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('eos',type=Path)
     p.add_argument('ref',type=Path)
+    p.add_argument('--speed',action='store_true')
     print(json.dumps(run(**vars(p.parse_args())),indent=2,allow_nan=False))
