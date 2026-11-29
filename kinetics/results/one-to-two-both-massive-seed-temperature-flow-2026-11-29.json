@@ -1,0 +1,427 @@
+{
+  "scope": "Two additional initial seed temperatures at fixed width and a controlled bath. No physical seed temperature inferred.",
+  "exact_99_references": [
+    "086632d423b42cb5f9f70b6466de938e02d199c0258db34a0cce8d85285b063b",
+    "be6274e33188ca2b64ccd6bfd9433385ac64e88c70b51fb98a8ff020be6185b0"
+  ],
+  "temperatures": [
+    {
+      "xi": 0.98,
+      "cases": [
+        {
+          "mode": "held",
+          "time_relative_count_drift": 4.0015954994032654e-09,
+          "rows": [
+            {
+              "steps": 8000,
+              "raw_sha256": "e19ebdca5a341f965813cb812b86ba45e6266a3eb6110eb87ad3f000592c5ab4",
+              "seed": {
+                "receiver": 0.013725517949986945,
+                "angular": 0.013726089532496554,
+                "net": 0.013725517949986945,
+                "net_cold": 3.2750660924147963e-06,
+                "induced": 0.0,
+                "induced_cold": 0.0,
+                "positive_event_count": 1703,
+                "cold_positive_event_count": 44
+              },
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013440661054794196,
+                  "cold_N_q003": 2.7580285275926304e-08,
+                  "ledger_residual": 3.0127267867940954e-16,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.013147558547573913,
+                    "net_cold": 1.96545636696634e-06,
+                    "induced": -0.0005752344302867392,
+                    "induced_cold": -1.3018649983484809e-06,
+                    "positive_event_count": 1286,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.00026290523152152956,
+                  "cold_N_q003": 3.955573878810176e-08,
+                  "ledger_residual": 8.821285715776561e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012554731560717488,
+                    "net_cold": 5.623785353435391e-07,
+                    "induced": -0.0011657814682765383,
+                    "induced_cold": -2.700639084464524e-06,
+                    "positive_event_count": 1160,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "late_N_relative_to_99": 0.01888181066076977,
+              "late_cold_relative_to_99": 0.1293063325674748
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "2c52aacef771d94189a16dfe6a1625622d641a0bc513427b3f23708f58d58050",
+              "seed": {
+                "receiver": 0.013725517949986945,
+                "angular": 0.013726089532496554,
+                "net": 0.013725517949986945,
+                "net_cold": 3.2750660924147963e-06,
+                "induced": 0.0,
+                "induced_cold": 0.0,
+                "positive_event_count": 1703,
+                "cold_positive_event_count": 44
+              },
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013440661055529716,
+                  "cold_N_q003": 2.7580285386291448e-08,
+                  "ledger_residual": 2.2450249125005595e-14,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.013147558547420238,
+                    "net_cold": 1.9654563601186233e-06,
+                    "induced": -0.0005752344304392988,
+                    "induced_cold": -1.3018650051841759e-06,
+                    "positive_event_count": 1286,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.0002629052315345267,
+                  "cold_N_q003": 3.955573892263322e-08,
+                  "ledger_residual": 2.110063426069564e-14,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012554731560376634,
+                    "net_cold": 5.623785225296866e-07,
+                    "induced": -0.0011657814686155976,
+                    "induced_cold": -2.700639097259717e-06,
+                    "positive_event_count": 1160,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "late_N_relative_to_99": 0.01888181063766936,
+              "late_cold_relative_to_99": 0.12930633245963863
+            }
+          ]
+        },
+        {
+          "mode": "closed",
+          "time_relative_count_drift": 7.0623902281852224e-09,
+          "rows": [
+            {
+              "steps": 8000,
+              "raw_sha256": "478e937c493d4ea39c2ecca3cc12619180734edf24dee38e2289aac47ae6bd3f",
+              "seed": {
+                "receiver": 0.013725517949986945,
+                "angular": 0.013726089532496554,
+                "net": 0.013725517949986945,
+                "net_cold": 3.2750660924147963e-06,
+                "induced": 0.0,
+                "induced_cold": 0.0,
+                "positive_event_count": 1703,
+                "cold_positive_event_count": 44
+              },
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013424699674288964,
+                  "cold_N_q003": 2.507874554591802e-08,
+                  "ledger_residual": 1.2558066798970372e-14,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.013106787825376685,
+                    "net_cold": 1.3982629813816647e-06,
+                    "induced": -0.0006093698066027895,
+                    "induced_cold": -1.8622403342997443e-06,
+                    "positive_event_count": 1168,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.0002620366699273497,
+                  "cold_N_q003": 3.1006170050270784e-08,
+                  "ledger_residual": 1.2500988666357289e-14,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012454773993499967,
+                    "net_cold": 7.983384086993485e-08,
+                    "induced": -0.0012531884127474466,
+                    "induced_cold": -3.174386449334726e-06,
+                    "positive_event_count": 1024,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "late_N_relative_to_99": 0.01853571849211133,
+              "late_cold_relative_to_99": 0.1151280854388077
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "56ace3e353a3d186fee8485f7bfafc5c203dfdf7c5d93f50434d8095fe326abf",
+              "seed": {
+                "receiver": 0.013725517949986945,
+                "angular": 0.013726089532496554,
+                "net": 0.013725517949986945,
+                "net_cold": 3.2750660924147963e-06,
+                "induced": 0.0,
+                "induced_cold": 0.0,
+                "positive_event_count": 1703,
+                "cold_positive_event_count": 44
+              },
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013424699675374505,
+                  "cold_N_q003": 2.507874572303391e-08,
+                  "ledger_residual": 1.2835160039895649e-14,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.013106787825030667,
+                    "net_cold": 1.398262963688955e-06,
+                    "induced": -0.0006093698069452147,
+                    "induced_cold": -1.8622403519523567e-06,
+                    "positive_event_count": 1168,
+                    "cold_positive_event_count": 0
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.0002620366699451199,
+                  "cold_N_q003": 3.1006170188996524e-08,
+                  "ledger_residual": 2.908880617204439e-14,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.012454773992851734,
+                    "net_cold": 7.983381967020365e-08,
+                    "induced": -0.0012531884133907874,
+                    "induced_cold": -3.1743864704840763e-06,
+                    "positive_event_count": 1024,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "late_N_relative_to_99": 0.018535718470573892,
+              "late_cold_relative_to_99": 0.11512808565342181
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "xi": 0.95,
+      "cases": [
+        {
+          "mode": "held",
+          "time_relative_count_drift": 3.9954703989764084e-09,
+          "rows": [
+            {
+              "steps": 8000,
+              "raw_sha256": "b3bd47f8b0e5e796f14c08fed4aa5fd9cb2893bc97c2cf482389c89e85f42255",
+              "seed": {
+                "receiver": 0.013808465134969226,
+                "angular": 0.013809044076173607,
+                "net": 0.013808465134969226,
+                "net_cold": 3.2847454208142817e-06,
+                "induced": 0.0,
+                "induced_cold": 0.0,
+                "positive_event_count": 9795,
+                "cold_positive_event_count": 1898
+              },
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013928767919134922,
+                  "cold_N_q003": 3.4865589554831985e-08,
+                  "ledger_residual": 7.89244971460823e-16,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.014039201323152724,
+                    "net_cold": 3.2183184524195936e-06,
+                    "induced": 0.00023361456944364414,
+                    "induced_cold": -5.823476950939646e-08,
+                    "positive_event_count": 7190,
+                    "cold_positive_event_count": 446
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.00028060939094148944,
+                  "cold_N_q003": 6.019045326804792e-08,
+                  "ledger_residual": 1.879898146872616e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.014219186423123505,
+                    "net_cold": 1.8290926459308516e-06,
+                    "induced": 0.00041622317372518416,
+                    "induced_cold": -1.4429136507577745e-06,
+                    "positive_event_count": 6402,
+                    "cold_positive_event_count": 94
+                  }
+                }
+              ],
+              "late_N_relative_to_99": 0.08749378122385254,
+              "late_cold_relative_to_99": 0.7184222092233905
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "1153126d3d0ba764030712cdd0930f05ed611f2a22559089c946e77a01d2e63e",
+              "seed": {
+                "receiver": 0.013808465134969226,
+                "angular": 0.013809044076173607,
+                "net": 0.013808465134969226,
+                "net_cold": 3.2847454208142817e-06,
+                "induced": 0.0,
+                "induced_cold": 0.0,
+                "positive_event_count": 9795,
+                "cold_positive_event_count": 1898
+              },
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.0001392876792028641,
+                  "cold_N_q003": 3.4865589694136414e-08,
+                  "ledger_residual": 4.8419926922116385e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.014039201323322675,
+                    "net_cold": 3.218318450766577e-06,
+                    "induced": 0.00023361456961462081,
+                    "induced_cold": -5.823477115414843e-08,
+                    "positive_event_count": 7190,
+                    "cold_positive_event_count": 446
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.0002806093909651196,
+                  "cold_N_q003": 6.019045349572652e-08,
+                  "ledger_residual": 4.307752071719406e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.014219186423328534,
+                    "net_cold": 1.829092636851692e-06,
+                    "induced": 0.00041622317393194205,
+                    "induced_cold": -1.4429136598247472e-06,
+                    "positive_event_count": 6402,
+                    "cold_positive_event_count": 94
+                  }
+                }
+              ],
+              "late_N_relative_to_99": 0.08749378123701246,
+              "late_cold_relative_to_99": 0.7184222097150088
+            }
+          ]
+        },
+        {
+          "mode": "closed",
+          "time_relative_count_drift": 6.627535631409387e-09,
+          "rows": [
+            {
+              "steps": 8000,
+              "raw_sha256": "76ad8ff4c2457af46863cf974478721be0ce8145521f8a76604e654c680aeeab",
+              "seed": {
+                "receiver": 0.013808465134969226,
+                "angular": 0.013809044076173607,
+                "net": 0.013808465134969226,
+                "net_cold": 3.2847454208142817e-06,
+                "induced": 0.0,
+                "induced_cold": 0.0,
+                "positive_event_count": 9795,
+                "cold_positive_event_count": 1898
+              },
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.00013908642978443866,
+                  "cold_N_q003": 3.1375978498394704e-08,
+                  "ledger_residual": 3.818302209632268e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.013983178524829644,
+                    "net_cold": 2.3284560842505512e-06,
+                    "induced": 0.0001845733014642298,
+                    "induced_cold": -9.409264148715486e-07,
+                    "positive_event_count": 6428,
+                    "cold_positive_event_count": 91
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.0002792617517669904,
+                  "cold_N_q003": 4.5170513798836165e-08,
+                  "ledger_residual": 2.7971173231829497e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.014038738688557935,
+                    "net_cold": 7.055960126950252e-07,
+                    "induced": 0.0002493971938683884,
+                    "induced_cold": -2.557832367904731e-06,
+                    "positive_event_count": 5811,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "late_N_relative_to_99": 0.0854895578630972,
+              "late_cold_relative_to_99": 0.62454467898216
+            },
+            {
+              "steps": 16000,
+              "raw_sha256": "ffefd641064e105dbd59904869f301ff7c3103307f0893c6b950c7df493f06f9",
+              "seed": {
+                "receiver": 0.013808465134969226,
+                "angular": 0.013809044076173607,
+                "net": 0.013808465134969226,
+                "net_cold": 3.2847454208142817e-06,
+                "induced": 0.0,
+                "induced_cold": 0.0,
+                "positive_event_count": 9795,
+                "cold_positive_event_count": 1898
+              },
+              "clocks": [
+                {
+                  "tGamma": 0.01,
+                  "N": 0.0001390864297988756,
+                  "cold_N_q003": 3.137597870634012e-08,
+                  "ledger_residual": 1.5544400147564592e-15,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.013983178524876594,
+                    "net_cold": 2.328456073248548e-06,
+                    "induced": 0.00018457330151473697,
+                    "induced_cold": -9.409264258397801e-07,
+                    "positive_event_count": 6428,
+                    "cold_positive_event_count": 91
+                  }
+                },
+                {
+                  "tGamma": 0.02,
+                  "N": 0.00027926175179356137,
+                  "cold_N_q003": 4.517051404571199e-08,
+                  "ledger_residual": 1.7850013834885425e-14,
+                  "limiter_fraction": 0.0,
+                  "rates": {
+                    "net": 0.01403873868843973,
+                    "net_cold": 7.055959903816007e-07,
+                    "induced": 0.00024939719375548133,
+                    "induced_cold": -2.5578323901769793e-06,
+                    "positive_event_count": 5811,
+                    "cold_positive_event_count": 0
+                  }
+                }
+              ],
+              "late_N_relative_to_99": 0.08548955786981227,
+              "late_cold_relative_to_99": 0.6245446809052042
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
