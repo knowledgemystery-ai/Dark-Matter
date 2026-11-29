@@ -5,7 +5,7 @@ from scipy.special import roots_legendre,expit
 from timelike_chemical_heat_eigenmodes_reference import leptons
 from timelike_portal_onsager_coverage_reference import V,mchi,gprod
 
-def integrate(Ts,Td,eta,m,*,n=20,cut=29.,linear=False):
+def integrate(Ts,Td,eta,m,*,n=20,cut=29.,linear=False,return_eta_tangent=False):
     assert Ts>0 and Td>0 and (not linear or Ts==Td)
     # Dimensionless momenta in powers of Ts; restore Ts^9 for Q.
     M,u0=mchi/Ts,m/Ts
@@ -24,6 +24,7 @@ def integrate(Ts,Td,eta,m,*,n=20,cut=29.,linear=False):
     cosg=c[:,None,None]*c[None,:,None]+si[:,None,None]*si[None,:,None]*np.cos(az)
     polar_w=w[:,None]*w[None,:]
     result=0.
+    eta_derivative=0.
     for u,du in zip(M+u0+z*z,dz):
         s=u*u
         pcm2=((u-M-u0)*(u+M+u0)*(u-M+u0)*(u+M-u0))/(4*s)
@@ -46,9 +47,17 @@ def integrate(Ts,Td,eta,m,*,n=20,cut=29.,linear=False):
             signed=(fwd+fwd.transpose(0,2,1))*d*np.tanh(d*(1/eps-1)/2)
         jac=P*pcm2/u
         result+=du*np.sum((dz*jac)*np.sum(signed*avg,axis=(1,2)))
+        if return_eta_tangent:
+            # Both forward and reverse occupations have one incoming
+            # dark fermion and one outgoing dark vacancy.
+            d_eta=1.-fa[:,:,None]-fa[:,None,:]
+            eta_derivative+=du*np.sum((dz*jac)*np.sum((signed*d_eta)*avg,axis=(1,2)))
     # Both species count particle and antiparticle spin, 4 x 4. The term
     # for a time-reversed event is integrated over the same domain.
-    return result*Ts**9*16/(512*np.pi**5)
+    out=result*Ts**9*16/(512*np.pi**5)
+    if return_eta_tangent:
+        return out,eta_derivative*Ts**9*16/(512*np.pi**5)
+    return out
 
 def test():
     xs=[]

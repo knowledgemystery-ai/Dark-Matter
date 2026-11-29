@@ -1,0 +1,3543 @@
+{
+  "scope": "Fixed bath temperatures in the finite FD vacuum lepton benchmark. A finite scan, not global proof of zero counts.",
+  "archive_sha256": "b01ec16d8e9f7d9d6b126ebee0d104f8679ca0ed96fe8cbdfc6a201ed60fe52a",
+  "rows": [
+    {
+      "T": 0.015,
+      "ratio": 0.35,
+      "mesh_difference_at_minimum": [
+        1.2343907880460002e-14,
+        1.7892006558926031e-12,
+        2.421081510168654e-15,
+        2.0976903497342597e-08
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 8.68735771542895e-10,
+        "partial_heat": [
+          -6.581926472122922e-35,
+          -4.3366646998346425e-39
+        ],
+        "partial_eta_derivative": [
+          1.3910802011550606e-39,
+          -4.3362246980223866e-39
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.5142286902326968,
+        "elastic_log_abs_heat_eta_derivative": 0.9998985391210271
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.581926472123003e-35,
+            -4.336664817606273e-39
+          ],
+          "partial_eta_derivative": [
+            1.3910802011550744e-39,
+            -4.336224818163509e-39
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5142287004226708,
+          "elastic_log_abs_heat_eta_derivative": 0.9998985396701682
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -6.581036755978721e-35,
+            -3.202311301937176e-38
+          ],
+          "partial_eta_derivative": [
+            1.0300666812497761e-38,
+            -3.199914851104428e-38
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5129687099714165,
+          "elastic_log_abs_heat_eta_derivative": 0.9992516496346565
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -6.574404408777292e-35,
+            -2.354993252237711e-37
+          ],
+          "partial_eta_derivative": [
+            7.729163689426133e-38,
+            -2.3421411237269236e-37
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.503754668566171,
+          "elastic_log_abs_heat_eta_derivative": 0.9945426049528697
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            -6.522420376001185e-35,
+            -1.683119318336086e-36
+          ],
+          "partial_eta_derivative": [
+            6.296919411622706e-37,
+            -1.6211292390427528e-36
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.4404780382376596,
+          "elastic_log_abs_heat_eta_derivative": 0.9631695277821325
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            -6.025891349689289e-35,
+            -1.0344350451265545e-35
+          ],
+          "partial_eta_derivative": [
+            6.564755115806354e-36,
+            -8.570911652992898e-36
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.1325449726022012,
+          "elastic_log_abs_heat_eta_derivative": 0.8285596754839565
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            -5.955445987113917e-36,
+            -4.349242386143572e-35
+          ],
+          "partial_eta_derivative": [
+            6.9073248351046e-35,
+            -2.642939457795358e-35
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.4465201429534838,
+          "elastic_log_abs_heat_eta_derivative": 0.6076781248650585
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            1.2437841266919836e-33,
+            -1.8283148018424923e-34
+          ],
+          "partial_eta_derivative": [
+            1.1799399558729486e-33,
+            -6.842544581787578e-35
+          ],
+          "normalized_total": 0.7436850132537336,
+          "normalized_derivative": 0.8903759336405859,
+          "elastic_log_abs_heat_eta_derivative": 0.37425418067457383
+        }
+      ],
+      "stationary_points": [
+        {
+          "bracket": [
+            4.0,
+            6.0
+          ],
+          "eta": 4.483413080520443,
+          "partial_heat": [
+            -5.593279285610146e-35,
+            -1.5250465196296137e-35
+          ],
+          "partial_eta_derivative": [
+            1.1843851985611469e-35,
+            -1.1843851985611472e-35
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -1.1283342249376341e-16,
+          "elastic_log_abs_heat_eta_derivative": 0.7766223412311366
+        }
+      ]
+    },
+    {
+      "T": 0.015,
+      "ratio": 0.6,
+      "mesh_difference_at_minimum": [
+        1.2012409516997754e-14,
+        1.1885752596181194e-12,
+        2.5597189583657112e-15,
+        1.1058591456510593e-09
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 1.0956829463646629e-10,
+        "partial_heat": [
+          -6.580474409824821e-35,
+          -5.534442669063054e-38
+        ],
+        "partial_eta_derivative": [
+          1.6059167139121677e-38,
+          -5.531918653006845e-38
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.5500269671797297,
+        "elastic_log_abs_heat_eta_derivative": 0.9995439439511555
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.5804744098249e-35,
+            -5.534442661235087e-38
+          ],
+          "partial_eta_derivative": [
+            1.605916713912186e-38,
+            -5.531918645113404e-38
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5500269666821189,
+          "elastic_log_abs_heat_eta_derivative": 0.9995439439386803
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -6.569614194430744e-35,
+            -4.077581709752364e-37
+          ],
+          "partial_eta_derivative": [
+            1.3250900974794166e-37,
+            -4.0639546096500195e-37
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5082282038869008,
+          "elastic_log_abs_heat_eta_derivative": 0.9966580436463719
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -6.453448727599062e-35,
+            -2.951131341242773e-36
+          ],
+          "partial_eta_derivative": [
+            1.697076941196037e-36,
+            -2.8824030187653686e-36
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.25883420998294343,
+          "elastic_log_abs_heat_eta_derivative": 0.9767111949519462
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            -4.013723203340373e-35,
+            -1.9240095181615297e-35
+          ],
+          "partial_eta_derivative": [
+            4.149387971088069e-35,
+            -1.6860306348090287e-35
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.4221389248390246,
+          "elastic_log_abs_heat_eta_derivative": 0.8763109635861367
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            5.228840627436177e-34,
+            -9.032863145738656e-35
+          ],
+          "partial_eta_derivative": [
+            8.598293101612157e-34,
+            -5.966849104338214e-35
+          ],
+          "normalized_total": 0.705392167149828,
+          "normalized_derivative": 0.8702150435483091,
+          "elastic_log_abs_heat_eta_derivative": 0.6605711841381251
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            8.20653745755454e-33,
+            -2.7426292409551085e-34
+          ],
+          "partial_eta_derivative": [
+            9.823698653041514e-33,
+            -1.2638048865089848e-34
+          ],
+          "normalized_total": 0.9353214527513383,
+          "normalized_derivative": 0.9745970887565418,
+          "elastic_log_abs_heat_eta_derivative": 0.46080048576630445
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            1.7978802457682676e-31,
+            -8.058260588706614e-34
+          ],
+          "partial_eta_derivative": [
+            1.6002873890884284e-31,
+            -2.23832566444467e-34
+          ],
+          "normalized_total": 0.9910758195139632,
+          "normalized_derivative": 0.9972065026553539,
+          "elastic_log_abs_heat_eta_derivative": 0.27776784329630755
+        }
+      ],
+      "stationary_points": [
+        {
+          "bracket": [
+            0.0,
+            2.0
+          ],
+          "eta": 0.8630219653275818,
+          "partial_heat": [
+            -6.149521827825313e-35,
+            -6.784418847643591e-36
+          ],
+          "partial_eta_derivative": [
+            6.440145720178334e-36,
+            -6.440145720178219e-36
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 8.922847985711645e-15,
+          "elastic_log_abs_heat_eta_derivative": 0.9492553252980619
+        }
+      ]
+    },
+    {
+      "T": 0.015,
+      "ratio": 0.8,
+      "mesh_difference_at_minimum": [
+        1.200713118649311e-14,
+        2.5779140793002588e-14,
+        3.39610518060067e-15,
+        9.281294219721584e-12
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 1.0833183667826068e-11,
+        "partial_heat": [
+          -6.577617584377021e-35,
+          -1.1286475214215105e-37
+        ],
+        "partial_eta_derivative": [
+          4.708412705095748e-38,
+          -1.1277703827415578e-37
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.4109372722862188,
+        "elastic_log_abs_heat_eta_derivative": 0.9992228409106433
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.5776175843771e-35,
+            -1.128647521438496e-37
+          ],
+          "partial_eta_derivative": [
+            4.708412705095802e-38,
+            -1.127770382756395e-37
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.41093727229168125,
+          "elastic_log_abs_heat_eta_derivative": 0.9992228409087514
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -6.536981120075451e-35,
+            -8.298620626332502e-37
+          ],
+          "partial_eta_derivative": [
+            5.9126713750398355e-37,
+            -8.251626327499459e-37
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.16513031578263912,
+          "elastic_log_abs_heat_eta_derivative": 0.9943370951692955
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -5.614420117835458e-35,
+            -5.9241235856079455e-36
+          ],
+          "partial_eta_derivative": [
+            1.6707889207354012e-35,
+            -5.6987978667181605e-36
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.4913306150187185,
+          "elastic_log_abs_heat_eta_derivative": 0.9619647166988226
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            2.678246216458233e-34,
+            -3.62352661060611e-35
+          ],
+          "partial_eta_derivative": [
+            5.790172069523526e-34,
+            -2.988119891547435e-35
+          ],
+          "normalized_total": 0.7616570447751438,
+          "normalized_derivative": 0.9018516106216885,
+          "elastic_log_abs_heat_eta_derivative": 0.8246441140520865
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            8.194283028474069e-33,
+            -1.4994044802842247e-34
+          ],
+          "partial_eta_derivative": [
+            1.2039650226141414e-32,
+            -8.89645620863357e-35
+          ],
+          "normalized_total": 0.9640612578388732,
+          "normalized_derivative": 0.9853298066366678,
+          "elastic_log_abs_heat_eta_derivative": 0.5933326414328955
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            1.1467972687176705e-31,
+            -4.015052313191631e-34
+          ],
+          "partial_eta_derivative": [
+            1.3605833247386786e-31,
+            -1.6213487219276572e-34
+          ],
+          "normalized_total": 0.993022229185737,
+          "normalized_derivative": 0.9976195225966905,
+          "elastic_log_abs_heat_eta_derivative": 0.40381758329789247
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            2.652793031467515e-30,
+            -1.0250607967962968e-33
+          ],
+          "partial_eta_derivative": [
+            2.4944724261771975e-30,
+            -2.471415454464441e-34
+          ],
+          "normalized_total": 0.9992274822454603,
+          "normalized_derivative": 0.999801868275181,
+          "elastic_log_abs_heat_eta_derivative": 0.24109940231726257
+        }
+      ],
+      "near_archived_heat_null": {
+        "eta": 1.2212141613877099,
+        "partial_heat": [
+          1.8517930851661443e-35,
+          -1.8517930840826435e-35
+        ],
+        "partial_eta_derivative": [
+          1.5070327559978678e-34,
+          -1.6587167597762184e-35
+        ],
+        "normalized_total": 2.925545162709859e-10,
+        "normalized_derivative": 0.8016961724684437,
+        "elastic_log_abs_heat_eta_derivative": 0.8957354760820522
+      },
+      "stationary_points": [
+        {
+          "bracket": [
+            -2.0,
+            0.0
+          ],
+          "eta": -1.4017016002057128,
+          "partial_heat": [
+            -6.479257680392106e-35,
+            -1.5025965058786135e-36
+          ],
+          "partial_eta_derivative": [
+            1.4873177750190404e-36,
+            -1.4873177750190154e-36
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 8.423609795423096e-15,
+          "elastic_log_abs_heat_eta_derivative": 0.9898317806544717
+        }
+      ]
+    },
+    {
+      "T": 0.015,
+      "ratio": 1.2,
+      "mesh_difference_at_minimum": [
+        1.609694704784085e-12,
+        4.236592872954884e-12,
+        9.41371902871973e-13,
+        2.6317802655752387e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 5.775033339118813e-12,
+        "partial_heat": [
+          -6.557269122012553e-35,
+          7.111618047821467e-37
+        ],
+        "partial_eta_derivative": [
+          3.70397204049398e-37,
+          7.101933051619188e-37
+        ],
+        "normalized_total": -0.9785419292232479,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9986381444929757
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.557269122023223e-35,
+            7.111618050629644e-37
+          ],
+          "partial_eta_derivative": [
+            3.7039720405041523e-37,
+            7.101933054463065e-37
+          ],
+          "normalized_total": -0.9785419292149004,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9986381444985334
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -5.825541894210942e-35,
+            5.209815559205862e-36
+          ],
+          "partial_eta_derivative": [
+            1.4142095327172877e-35,
+            5.1585925761870874e-36
+          ],
+          "normalized_total": -0.8358214351481554,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9901679853275683
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            2.839288010914623e-34,
+            3.632124518865186e-35
+          ],
+          "partial_eta_derivative": [
+            6.7211834933769275e-34,
+            3.405288399275232e-35
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9375472623772199
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            1.418763149037349e-32,
+            2.0238225603047708e-34
+          ],
+          "partial_eta_derivative": [
+            2.500190711117349e-32,
+            1.5300452487668872e-34
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.7560174882804327
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            3.6355344081100376e-31,
+            7.170804829537544e-34
+          ],
+          "partial_eta_derivative": [
+            5.397771869221079e-31,
+            3.6882647127486043e-34
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.5143445959588983
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            5.579329105580563e-30,
+            1.665105776384668e-33
+          ],
+          "partial_eta_derivative": [
+            6.997733259262467e-30,
+            5.701555848287603e-34
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.34241403333949194
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            1.4944685524002168e-28,
+            3.7210501482304666e-33
+          ],
+          "partial_eta_derivative": [
+            1.410813108282861e-28,
+            7.917562064715524e-34
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.21277762323307292
+        }
+      ],
+      "near_archived_heat_null": {
+        "eta": -0.9903724633659018,
+        "partial_heat": [
+          -1.4060931192080065e-35,
+          1.4060931183881822e-35
+        ],
+        "partial_eta_derivative": [
+          9.976718474221492e-35,
+          1.369805171981828e-35
+        ],
+        "normalized_total": -2.9152561982952775e-10,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9741923590039675
+      },
+      "stationary_points": []
+    },
+    {
+      "T": 0.015,
+      "ratio": 1.6,
+      "mesh_difference_at_minimum": [
+        1.1133811672315039e-14,
+        3.3339648004298066e-10,
+        4.422153232981015e-15,
+        2.0872569078293066e-09
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 2.6928585739784395e-13,
+        "partial_heat": [
+          -6.365561792369053e-35,
+          7.401660344677155e-36
+        ],
+        "partial_eta_derivative": [
+          4.095696141773738e-36,
+          7.387969578583657e-36
+        ],
+        "normalized_total": -0.7916705923713342,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9981503114901317
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.365561792369132e-35,
+            7.401660320986908e-36
+          ],
+          "partial_eta_derivative": [
+            4.0956961417737886e-36,
+            7.387969554614297e-36
+          ],
+          "normalized_total": -0.791670592968673,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9981503114465018
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            4.0575867594078513e-35,
+            5.405830576424796e-35
+          ],
+          "partial_eta_derivative": [
+            2.1009668278851786e-34,
+            5.334128614578829e-35
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9867361803459649
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            5.3558803744862364e-33,
+            3.698794630054951e-34
+          ],
+          "partial_eta_derivative": [
+            1.0512537958552382e-32,
+            3.3987898791216753e-34
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9188912116137632
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            2.2693930164448776e-31,
+            1.9315522895932697e-33
+          ],
+          "partial_eta_derivative": [
+            4.021942984206665e-31,
+            1.374507276479637e-33
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.7116075934807177
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            6.100392472131041e-30,
+            6.234986528885877e-33
+          ],
+          "partial_eta_derivative": [
+            9.229669337728287e-30,
+            2.932877208424359e-33
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.4703903039464035
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            9.536151475911613e-29,
+            1.3475537698244862e-32
+          ],
+          "partial_eta_derivative": [
+            1.1798618954638494e-28,
+            4.2508468978424794e-33
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.3154491488971261
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            2.2906217571146565e-27,
+            2.8751260806079595e-32
+          ],
+          "partial_eta_derivative": [
+            2.0773291612201452e-27,
+            5.931367021924408e-33
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.20629937107558746
+        }
+      ],
+      "stationary_points": []
+    },
+    {
+      "T": 0.05,
+      "ratio": 0.35,
+      "mesh_difference_at_minimum": [
+        1.2350343806332357e-14,
+        4.947882945294052e-12,
+        1.822700002338911e-15,
+        2.1155290951152976e-08
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 9.100621496990529e-11,
+        "partial_heat": [
+          -6.295992300819921e-30,
+          -1.1655750726913699e-33
+        ],
+        "partial_eta_derivative": [
+          3.369658081047452e-34,
+          -1.16460387402746e-33
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.5511819236703566,
+        "elastic_log_abs_heat_eta_derivative": 0.9991667643838099
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.295992300819999e-30,
+            -1.16557510384897e-33
+          ],
+          "partial_eta_derivative": [
+            3.3696580810474793e-34,
+            -1.1646039057936036e-33
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5511819331652306,
+          "elastic_log_abs_heat_eta_derivative": 0.9991667649281807
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -6.293850406074963e-30,
+            -8.567244903558743e-33
+          ],
+          "partial_eta_derivative": [
+            2.4646171657085427e-33,
+            -8.515581654707508e-33
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5510796833430825,
+          "elastic_log_abs_heat_eta_derivative": 0.9939696775996476
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -6.2786276570615e-30,
+            -6.106912422485639e-32
+          ],
+          "partial_eta_derivative": [
+            1.7058550924348965e-32,
+            -5.869396467072473e-32
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5496241731288906,
+          "elastic_log_abs_heat_eta_derivative": 0.9611070310196963
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            -6.184092383441303e-30,
+            -3.7653285097112136e-31
+          ],
+          "partial_eta_derivative": [
+            9.859031430039447e-32,
+            -3.1613177097333583e-31
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5245475570208826,
+          "elastic_log_abs_heat_eta_derivative": 0.8395861613614742
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            -5.658305752820161e-30,
+            -1.677951467415899e-30
+          ],
+          "partial_eta_derivative": [
+            5.739305558582383e-31,
+            -1.0962455258756403e-30
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.31273048137245824,
+          "elastic_log_abs_heat_eta_derivative": 0.6533237385965012
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            -1.703496263838149e-30,
+            -5.235531484624871e-30
+          ],
+          "partial_eta_derivative": [
+            4.885998146153152e-30,
+            -2.5761796174116073e-30
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.3095367869711697,
+          "elastic_log_abs_heat_eta_derivative": 0.49205694302040703
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            9.703014117933287e-29,
+            -1.7580154529262412e-29
+          ],
+          "partial_eta_derivative": [
+            9.80282995075087e-29,
+            -5.788770861842997e-30
+          ],
+          "normalized_total": 0.6932185817937128,
+          "normalized_derivative": 0.8884813289134785,
+          "elastic_log_abs_heat_eta_derivative": 0.3292787246100429
+        }
+      ],
+      "stationary_points": [
+        {
+          "bracket": [
+            4.0,
+            6.0
+          ],
+          "eta": 5.114220510184707,
+          "partial_heat": [
+            -4.461175848432297e-30,
+            -3.2907945990819014e-30
+          ],
+          "partial_eta_derivative": [
+            1.8359016784349013e-30,
+            -1.8359016784349486e-30
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -1.2880271238512009e-14,
+          "elastic_log_abs_heat_eta_derivative": 0.5578900849500442
+        }
+      ]
+    },
+    {
+      "T": 0.05,
+      "ratio": 0.6,
+      "mesh_difference_at_minimum": [
+        1.2119093611790775e-14,
+        1.1268337930832619e-12,
+        2.3929817911746835e-15,
+        8.046483419960989e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 4.049389500567345e-11,
+        "partial_heat": [
+          -6.294221002129966e-30,
+          -7.46860866738985e-33
+        ],
+        "partial_eta_derivative": [
+          2.119374796221943e-33,
+          -7.459314953230242e-33
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.5574812731891328,
+        "elastic_log_abs_heat_eta_derivative": 0.9987556297868186
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.294221002130043e-30,
+            -7.468608660288893e-33
+          ],
+          "partial_eta_derivative": [
+            2.119374796221966e-33,
+            -7.459314945522765e-33
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.557481272833057,
+          "elastic_log_abs_heat_eta_derivative": 0.9987556297044263
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -6.2802393118218075e-30,
+            -5.475537815444567e-32
+          ],
+          "partial_eta_derivative": [
+            1.6678508675351802e-32,
+            -5.426657542042119e-32
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5298191865461322,
+          "elastic_log_abs_heat_eta_derivative": 0.9910729730941544
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -6.150282991345542e-30,
+            -3.8413895107921945e-31
+          ],
+          "partial_eta_derivative": [
+            1.7672506743591353e-31,
+            -3.630555108952462e-31
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.3451966427458556,
+          "elastic_log_abs_heat_eta_derivative": 0.9451150680639379
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            -3.980537081745817e-30,
+            -2.2338317657568227e-30
+          ],
+          "partial_eta_derivative": [
+            3.54875686433138e-30,
+            -1.779894300901844e-30
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.3319531544812835,
+          "elastic_log_abs_heat_eta_derivative": 0.7967897709158127
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            4.405450919041049e-29,
+            -8.96101025674404e-30
+          ],
+          "partial_eta_derivative": [
+            7.43955967595329e-29,
+            -5.3161958690547954e-30
+          ],
+          "normalized_total": 0.6619476579616916,
+          "normalized_derivative": 0.8666145699714649,
+          "elastic_log_abs_heat_eta_derivative": 0.5932585408050209
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            7.420634267555162e-28,
+            -2.4601136555034317e-29
+          ],
+          "partial_eta_derivative": [
+            9.105239060913144e-28,
+            -1.0468280524212012e-29
+          ],
+          "normalized_total": 0.9358229459600855,
+          "normalized_derivative": 0.9772673847262897,
+          "elastic_log_abs_heat_eta_derivative": 0.42552019906859984
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            1.7268790826342452e-26,
+            -6.774202036919158e-29
+          ],
+          "partial_eta_derivative": [
+            1.5552747080255016e-26,
+            -1.7995177590933147e-29
+          ],
+          "normalized_total": 0.9921850555738956,
+          "normalized_derivative": 0.9976885909107042,
+          "elastic_log_abs_heat_eta_derivative": 0.2656427649021992
+        }
+      ],
+      "stationary_points": [
+        {
+          "bracket": [
+            0.0,
+            2.0
+          ],
+          "eta": 1.187633093025598,
+          "partial_heat": [
+            -5.601677565253026e-30,
+            -1.1338325488807665e-30
+          ],
+          "partial_eta_derivative": [
+            9.868050246482693e-31,
+            -9.868050246482695e-31
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -8.875223760794888e-17,
+          "elastic_log_abs_heat_eta_derivative": 0.8703269505028486
+        }
+      ]
+    },
+    {
+      "T": 0.05,
+      "ratio": 0.8,
+      "mesh_difference_at_minimum": [
+        1.2114893488453665e-14,
+        1.128106979323506e-12,
+        3.378582256781171e-15,
+        4.060759478843896e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 1.4351411174222412e-11,
+        "partial_heat": [
+          -6.29130005891412e-30,
+          -1.2574290331226818e-32
+        ],
+        "partial_eta_derivative": [
+          5.266207059489545e-33,
+          -1.255548228020466e-32
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.409011462481266,
+        "elastic_log_abs_heat_eta_derivative": 0.9985042455258528
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.291300058914196e-30,
+            -1.2574290338338263e-32
+          ],
+          "partial_eta_derivative": [
+            5.2662070594896054e-33,
+            -1.255548228744162e-32
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.40901146272124744,
+          "elastic_log_abs_heat_eta_derivative": 0.9985042455366806
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -6.248068245528462e-30,
+            -9.204301103753622e-32
+          ],
+          "partial_eta_derivative": [
+            6.100827232313293e-32,
+            -9.105892156847169e-32
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.19761428139957155,
+          "elastic_log_abs_heat_eta_derivative": 0.9893083737920829
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -5.3655995443469864e-30,
+            -6.395383352600642e-31
+          ],
+          "partial_eta_derivative": [
+            1.5654725077235478e-30,
+            -5.982739879667031e-31
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.44700177293565124,
+          "elastic_log_abs_heat_eta_derivative": 0.935477914272987
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            2.430107794633813e-29,
+            -3.588672196289909e-30
+          ],
+          "partial_eta_derivative": [
+            5.297898398981223e-29,
+            -2.764002370339394e-30
+          ],
+          "normalized_total": 0.7426529690701811,
+          "normalized_derivative": 0.9008304882525897,
+          "elastic_log_abs_heat_eta_derivative": 0.7702019630538876
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            7.650715410024109e-28,
+            -1.3463212436464196e-29
+          ],
+          "partial_eta_derivative": [
+            1.1365326914809668e-27,
+            -7.466715902344633e-30
+          ],
+          "normalized_total": 0.965413971882448,
+          "normalized_derivative": 0.9869462941079256,
+          "elastic_log_abs_heat_eta_derivative": 0.5546013581514572
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            1.0974139864992356e-26,
+            -3.4099294883421674e-29
+          ],
+          "partial_eta_derivative": [
+            1.3078322273127447e-26,
+            -1.3132825460690934e-29
+          ],
+          "normalized_total": 0.9938047685214343,
+          "normalized_derivative": 0.9979936797916213,
+          "elastic_log_abs_heat_eta_derivative": 0.3851348101357904
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            2.400829020660597e-25,
+            -8.422830505859805e-29
+          ],
+          "partial_eta_derivative": [
+            2.1352140233028333e-25,
+            -1.9814043216607448e-29
+          ],
+          "normalized_total": 0.9992985859061693,
+          "normalized_derivative": 0.9998144241795276,
+          "elastic_log_abs_heat_eta_derivative": 0.23524209828065187
+        }
+      ],
+      "near_archived_heat_null": {
+        "eta": 1.2533081959230474,
+        "partial_heat": [
+          1.962200511371228e-30,
+          -1.9622005078903425e-30
+        ],
+        "partial_eta_derivative": [
+          1.4597590974854015e-29,
+          -1.6580047223373847e-30
+        ],
+        "normalized_total": 8.869852046546933e-10,
+        "normalized_derivative": 0.7960081250515046,
+        "elastic_log_abs_heat_eta_derivative": 0.8449721196535549
+      },
+      "stationary_points": [
+        {
+          "bracket": [
+            -2.0,
+            0.0
+          ],
+          "eta": -1.2482759964586947,
+          "partial_heat": [
+            -6.1639540244204e-30,
+            -1.9291320179461623e-31
+          ],
+          "partial_eta_derivative": [
+            1.8871285210745677e-31,
+            -1.8871285210752787e-31
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -1.8836555375540532e-13,
+          "elastic_log_abs_heat_eta_derivative": 0.9782267379940113
+        }
+      ]
+    },
+    {
+      "T": 0.05,
+      "ratio": 1.2,
+      "mesh_difference_at_minimum": [
+        1.2046610862231838e-14,
+        8.154115348246564e-12,
+        4.2721706698682106e-15,
+        5.067891465697441e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 4.878291476511735e-12,
+        "partial_heat": [
+          -6.271824298799456e-30,
+          6.778168491649542e-32
+        ],
+        "partial_eta_derivative": [
+          3.613232194838687e-32,
+          6.765088955927785e-32
+        ],
+        "normalized_total": -0.9786164360717052,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9980703436720596
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.271824298799532e-30,
+            6.77816849681893e-32
+          ],
+          "partial_eta_derivative": [
+            3.613232194838731e-32,
+            6.765088961187405e-32
+          ],
+          "normalized_total": -0.9786164360555715,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9980703436868436
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -5.571253927667841e-30,
+            4.94820595281158e-31
+          ],
+          "partial_eta_derivative": [
+            1.3486623747644312e-30,
+            4.880264360765773e-31
+          ],
+          "normalized_total": -0.8368564074149875,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9862694494340515
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            2.680137998481808e-29,
+            3.3818485094841104e-30
+          ],
+          "partial_eta_derivative": [
+            6.341902160493038e-29,
+            3.1080833871278538e-30
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9190486736503705
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            1.3231850306638753e-27,
+            1.7873137597987154e-29
+          ],
+          "partial_eta_derivative": [
+            2.318713927106098e-27,
+            1.2981298217713353e-29
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.7263021473731219
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            3.257829068724564e-26,
+            6.032585866150709e-29
+          ],
+          "partial_eta_derivative": [
+            4.7211021462972926e-26,
+            2.9970396099442607e-29
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.49680844606968205
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            4.450865551373558e-25,
+            1.3676096250496068e-28
+          ],
+          "partial_eta_derivative": [
+            5.233279992510284e-25,
+            4.5787080122488383e-29
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.3347964161982815
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            9.477601822508074e-24,
+            3.016906431317374e-28
+          ],
+          "partial_eta_derivative": [
+            8.389880681736519e-24,
+            6.352344210588254e-29
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.21055821104184574
+        }
+      ],
+      "near_archived_heat_null": {
+        "eta": -0.9862473109745451,
+        "partial_heat": [
+          -1.332325042583137e-30,
+          1.3323250410708634e-30
+        ],
+        "partial_eta_derivative": [
+          9.539995199047826e-30,
+          1.2853305160336178e-30
+        ],
+        "normalized_total": -5.675317764364871e-10,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9647274324293466
+      },
+      "stationary_points": []
+    },
+    {
+      "T": 0.05,
+      "ratio": 1.6,
+      "mesh_difference_at_minimum": [
+        1.0348937454700619e-14,
+        3.047637246351285e-10,
+        4.3102381343129904e-15,
+        2.061180875209651e-09
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 1.2153147443508907e-12,
+        "partial_heat": [
+          -6.1074118119410014e-30,
+          6.628410302400554e-31
+        ],
+        "partial_eta_derivative": [
+          3.546538533170151e-31,
+          6.613126813749322e-31
+        ],
+        "normalized_total": -0.804190169646155,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.997694245233175
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.1074118119410715e-30,
+            6.62841028176728e-31
+          ],
+          "partial_eta_derivative": [
+            3.546538533170195e-31,
+            6.613126792808414e-31
+          ],
+          "normalized_total": -0.8041901701960085,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9976942451795862
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            2.8476706200749546e-30,
+            4.827601550255845e-30
+          ],
+          "partial_eta_derivative": [
+            1.8018401316797468e-29,
+            4.748660179663458e-30
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9836479109200295
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            4.541371394322646e-28,
+            3.253398466598048e-29
+          ],
+          "partial_eta_derivative": [
+            8.879946173620836e-28,
+            2.9451499344573746e-29
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9052533726485102
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            1.8476621129365304e-26,
+            1.6387560054337819e-28
+          ],
+          "partial_eta_derivative": [
+            3.2092624627238393e-26,
+            1.1351850385955726e-28
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.6927114438217341
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            4.456506854196871e-25,
+            5.137053015682245e-28
+          ],
+          "partial_eta_derivative": [
+            6.4265759189428e-25,
+            2.3647100346741296e-28
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.4603242418279921
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            6.032448808043489e-24,
+            1.0954272321357347e-27
+          ],
+          "partial_eta_derivative": [
+            7.077878815622008e-24,
+            3.4097902449183266e-28
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.31127492040437227
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            1.2825675018679352e-22,
+            2.320839528772065e-27
+          ],
+          "partial_eta_derivative": [
+            1.1365616440173964e-22,
+            4.759753795598576e-28
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.2050875873402983
+        }
+      ],
+      "stationary_points": []
+    },
+    {
+      "T": 0.1,
+      "ratio": 0.35,
+      "mesh_difference_at_minimum": [
+        1.2197736308976595e-14,
+        1.3868601146944284e-09,
+        2.6136585735085218e-15,
+        1.760703246530116e-07
+      ],
+      "fine_minimum": {
+        "eta": 0.0,
+        "analytic_to_finite_difference": 5.869875054781138e-12,
+        "partial_heat": [
+          -3.5438607375700584e-27,
+          -4.4129077030603045e-29
+        ],
+        "partial_eta_derivative": [
+          1.3824674822959788e-29,
+          -4.1934345030252805e-29
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.5041277676919828,
+        "elastic_log_abs_heat_eta_derivative": 0.9502656264750741
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -3.558153125279424e-27,
+            -8.533248107051007e-31
+          ],
+          "partial_eta_derivative": [
+            2.823735934686258e-31,
+            -8.523559917296204e-31
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5023068100946836,
+          "elastic_log_abs_heat_eta_derivative": 0.9988646539238912
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -3.556362810582465e-27,
+            -6.2603900596509136e-30
+          ],
+          "partial_eta_derivative": [
+            2.0549290196989497e-30,
+            -6.2094608831908e-30
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5027027902010244,
+          "elastic_log_abs_heat_eta_derivative": 0.991864855707896
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -3.543860737570102e-27,
+            -4.412908200664301e-29
+          ],
+          "partial_eta_derivative": [
+            1.3824674822959934e-29,
+            -4.1934354847761533e-29
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5041278550003485,
+          "elastic_log_abs_heat_eta_derivative": 0.9502657417946947
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            -3.470464411233802e-27,
+            -2.6273763630168047e-28
+          ],
+          "partial_eta_derivative": [
+            7.460028546129616e-29,
+            -2.147155604708417e-28
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.48429865484246964,
+          "elastic_log_abs_heat_eta_derivative": 0.81722422220584
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            -3.0764893893388636e-27,
+            -1.120508761877773e-27
+          ],
+          "partial_eta_derivative": [
+            4.33443942877665e-28,
+            -7.097477190868034e-28
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.2416950590195314,
+          "elastic_log_abs_heat_eta_derivative": 0.6334155905192501
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            -1.295644123864871e-28,
+            -3.379798643295287e-27
+          ],
+          "partial_eta_derivative": [
+            3.541006882022785e-27,
+            -1.6152650243411264e-27
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.3734756220487312,
+          "elastic_log_abs_heat_eta_derivative": 0.47791753143206517
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            6.137231589141955e-26,
+            -1.0977550049758776e-26
+          ],
+          "partial_eta_derivative": [
+            5.792580958710924e-26,
+            -3.519721274851617e-27
+          ],
+          "normalized_total": 0.6965426291547323,
+          "normalized_derivative": 0.8854360528592787,
+          "elastic_log_abs_heat_eta_derivative": 0.3206290346113212
+        }
+      ],
+      "stationary_points": [
+        {
+          "bracket": [
+            4.0,
+            6.0
+          ],
+          "eta": 4.849736592027172,
+          "partial_heat": [
+            -2.488268664846988e-27,
+            -1.861063482445007e-27
+          ],
+          "partial_eta_derivative": [
+            1.0459062005819118e-27,
+            -1.0459062005819114e-27
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 1.714935845430331e-16,
+          "elastic_log_abs_heat_eta_derivative": 0.5619938333365354
+        }
+      ]
+    },
+    {
+      "T": 0.1,
+      "ratio": 0.6,
+      "mesh_difference_at_minimum": [
+        1.2085743457842017e-14,
+        9.338530437210277e-13,
+        2.5232704894109177e-15,
+        5.916426813311728e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 3.8350537001978624e-11,
+        "partial_heat": [
+          -3.5569265641285774e-27,
+          -4.9468923302481714e-30
+        ],
+        "partial_eta_derivative": [
+          1.5161911727523693e-30,
+          -4.9397534895969614e-30
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.5302961062864424,
+        "elastic_log_abs_heat_eta_derivative": 0.9985569039763491
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -3.5569265641286205e-27,
+            -4.946892326921905e-30
+          ],
+          "partial_eta_derivative": [
+            1.5161911727523856e-30,
+            -4.939753485777349e-30
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5302961060085418,
+          "elastic_log_abs_heat_eta_derivative": 0.9985569038756503
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -3.546957843446369e-27,
+            -3.6223292057089225e-29
+          ],
+          "partial_eta_derivative": [
+            1.1854342397675556e-29,
+            -3.5850466283149614e-29
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5030126846545607,
+          "elastic_log_abs_heat_eta_derivative": 0.989707567899902
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -3.456145917829524e-27,
+            -2.5235025467958567e-28
+          ],
+          "partial_eta_derivative": [
+            1.2209828191015717e-28,
+            -2.368334943560798e-28
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.3196574391920597,
+          "elastic_log_abs_heat_eta_derivative": 0.9385110177788097
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            -2.0164778309833997e-27,
+            -1.4378069201275319e-27
+          ],
+          "partial_eta_derivative": [
+            2.308016843371835e-27,
+            -1.1271765094109574e-27
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.343747851341264,
+          "elastic_log_abs_heat_eta_derivative": 0.7839554071077764
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            2.702755862714377e-26,
+            -5.620953114105369e-27
+          ],
+          "partial_eta_derivative": [
+            4.3646690856545005e-26,
+            -3.266683760141415e-27
+          ],
+          "normalized_total": 0.6556686467883507,
+          "normalized_derivative": 0.8607355029633916,
+          "elastic_log_abs_heat_eta_derivative": 0.5811618944025546
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            4.143101170507058e-25,
+            -1.5106362065636708e-26
+          ],
+          "partial_eta_derivative": [
+            4.95513569446153e-25,
+            -6.28938634196317e-27
+          ],
+          "normalized_total": 0.9296423737779104,
+          "normalized_derivative": 0.9749328445780666,
+          "elastic_log_abs_heat_eta_derivative": 0.4163402356329054
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            9.160957281676646e-24,
+            -4.0699306825706447e-26
+          ],
+          "partial_eta_derivative": [
+            8.183940694057097e-24,
+            -1.0583907613558729e-26
+          ],
+          "normalized_total": 0.9911539174638269,
+          "normalized_derivative": 0.9974168342574988,
+          "elastic_log_abs_heat_eta_derivative": 0.2600512991261496
+        }
+      ],
+      "stationary_points": [
+        {
+          "bracket": [
+            0.0,
+            2.0
+          ],
+          "eta": 1.1297347711802523,
+          "partial_heat": [
+            -3.120799722277325e-27,
+            -7.011220401178353e-28
+          ],
+          "partial_eta_derivative": [
+            6.058204702732639e-28,
+            -6.058204702732641e-28
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -1.4803577316615836e-16,
+          "elastic_log_abs_heat_eta_derivative": 0.8640727799277937
+        }
+      ]
+    },
+    {
+      "T": 0.1,
+      "ratio": 0.8,
+      "mesh_difference_at_minimum": [
+        1.2081489566021187e-14,
+        1.5884138406926355e-12,
+        3.571624653025205e-15,
+        4.983200937673606e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 1.0782734827483094e-11,
+        "partial_heat": [
+          -3.555058913786062e-27,
+          -8.0686781235666e-30
+        ],
+        "partial_eta_derivative": [
+          3.5188148669154785e-30,
+          -8.055274997921832e-30
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.39194962057348076,
+        "elastic_log_abs_heat_eta_derivative": 0.9983388697083329
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -3.555058913786105e-27,
+            -8.068678129226321e-30
+          ],
+          "partial_eta_derivative": [
+            3.51881486691552e-30,
+            -8.055275003689433e-30
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.39194962087647955,
+          "elastic_log_abs_heat_eta_derivative": 0.9983388697228683
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -3.5268397232067054e-27,
+            -5.900219313907544e-29
+          ],
+          "partial_eta_derivative": [
+            3.921782665030761e-29,
+            -5.830456871776224e-29
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.195716501788305,
+          "elastic_log_abs_heat_eta_derivative": 0.9881762967747858
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -2.984372509765693e-27,
+            -4.076036046222139e-28
+          ],
+          "partial_eta_derivative": [
+            9.478280126410694e-28,
+            -3.7910221751012392e-28
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.42860263652757663,
+          "elastic_log_abs_heat_eta_derivative": 0.9300757235979146
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            1.4227396225428512e-26,
+            -2.2494559279511335e-27
+          ],
+          "partial_eta_derivative": [
+            3.025311758897234e-26,
+            -1.708942996149227e-27
+          ],
+          "normalized_total": 0.7269556214971878,
+          "normalized_derivative": 0.8930642790318253,
+          "elastic_log_abs_heat_eta_derivative": 0.7597139267830774
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            4.197315925937544e-25,
+            -8.261807557479118e-27
+          ],
+          "partial_eta_derivative": [
+            6.136420364496831e-25,
+            -4.499322435677014e-27
+          ],
+          "normalized_total": 0.9613928272979921,
+          "normalized_derivative": 0.9854424158131394,
+          "elastic_log_abs_heat_eta_derivative": 0.5445929845707843
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            5.8321557472318576e-24,
+            -2.0562120609856175e-26
+          ],
+          "partial_eta_derivative": [
+            6.897628814351378e-24,
+            -7.766346997775031e-27
+          ],
+          "normalized_total": 0.9929734796468366,
+          "normalized_derivative": 0.9977506437165988,
+          "elastic_log_abs_heat_eta_derivative": 0.37770165563819996
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            1.2639773168475598e-22,
+            -4.994254725170108e-26
+          ],
+          "partial_eta_derivative": [
+            1.1251634629262528e-22,
+            -1.154960473288382e-26
+          ],
+          "normalized_total": 0.9992100677603596,
+          "normalized_derivative": 0.9997947245944524,
+          "elastic_log_abs_heat_eta_derivative": 0.23125782260716451
+        }
+      ],
+      "near_archived_heat_null": {
+        "eta": 1.2382639948263146,
+        "partial_heat": [
+          1.2235924261739005e-27,
+          -1.2235924242514471e-27
+        ],
+        "partial_eta_derivative": [
+          8.313766252495423e-27,
+          -1.024402775272921e-27
+        ],
+        "normalized_total": 7.855775280932512e-10,
+        "normalized_derivative": 0.7805987935693354,
+        "elastic_log_abs_heat_eta_derivative": 0.8372091514865468
+      },
+      "stationary_points": [
+        {
+          "bracket": [
+            -2.0,
+            0.0
+          ],
+          "eta": -1.220190154349703,
+          "partial_heat": [
+            -3.4701000694522135e-27,
+            -1.2694467235257565e-28
+          ],
+          "partial_eta_derivative": [
+            1.2382316900818778e-28,
+            -1.2382316900818785e-28
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -2.7160638362899396e-16,
+          "elastic_log_abs_heat_eta_derivative": 0.9754105210834043
+        }
+      ]
+    },
+    {
+      "T": 0.1,
+      "ratio": 1.2,
+      "mesh_difference_at_minimum": [
+        1.2404341783222295e-14,
+        1.1464461242560155e-11,
+        4.054160186725231e-15,
+        6.650917504163223e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 2.8077509609668597e-12,
+        "partial_heat": [
+          -3.543921825498743e-27,
+          4.214660351640986e-29
+        ],
+        "partial_eta_derivative": [
+          2.084789176144836e-29,
+          4.2059420421774376e-29
+        ],
+        "normalized_total": -0.9764942558399622,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9979314324913147
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -3.5439218254987876e-27,
+            4.2146603557522205e-29
+          ],
+          "partial_eta_derivative": [
+            2.0847891761448614e-29,
+            4.205942046361351e-29
+          ],
+          "normalized_total": -0.9764942558173026,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9979314325105769
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -3.155089855120622e-27,
+            3.0741689223109146e-28
+          ],
+          "partial_eta_derivative": [
+            7.424875716972979e-28,
+            3.029045590785402e-28
+          ],
+          "normalized_total": -0.822431021995138,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9853217787747355
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            1.443727247747979e-26,
+            2.0909897961407013e-27
+          ],
+          "partial_eta_derivative": [
+            3.4340662820119545e-26,
+            1.912392197532012e-27
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9145870539692142
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            7.073382686878262e-25,
+            1.0901687059864306e-26
+          ],
+          "partial_eta_derivative": [
+            1.2339083217883347e-24,
+            7.82545486836697e-27
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.7178205378117297
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            1.7221469415130564e-23,
+            3.6183371324188305e-26
+          ],
+          "partial_eta_derivative": [
+            2.4915850900333526e-23,
+            1.769947311891055e-26
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.4891604201369315
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            2.3558901218925986e-22,
+            8.099758716403645e-26
+          ],
+          "partial_eta_derivative": [
+            2.7775684953683815e-22,
+            2.6715115752747883e-26
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.32982606875244797
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            5.103488169428651e-21,
+            1.7692712145822674e-25
+          ],
+          "partial_eta_derivative": [
+            4.557790746247819e-21,
+            3.691303398308247e-26
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.20863411826771736
+        }
+      ],
+      "near_archived_heat_null": {
+        "eta": -0.9846050760017582,
+        "partial_heat": [
+          -8.27761014504352e-28,
+          8.277610132883531e-28
+        ],
+        "partial_eta_derivative": [
+          5.2199935503780095e-27,
+          7.966480648764822e-28
+        ],
+        "normalized_total": -7.345108107700263e-10,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9624131266000654
+      },
+      "stationary_points": []
+    },
+    {
+      "T": 0.1,
+      "ratio": 1.6,
+      "mesh_difference_at_minimum": [
+        9.848557536109112e-15,
+        3.368223633592244e-10,
+        3.990583605627786e-15,
+        2.220682976620962e-09
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 1.9772212355431258e-13,
+        "partial_heat": [
+          -3.455699950190902e-27,
+          4.053360429989284e-28
+        ],
+        "partial_eta_derivative": [
+          1.9120331977270346e-28,
+          4.043492184934407e-28
+        ],
+        "normalized_total": -0.7900376770825923,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9975654163439637
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -3.45569995019094e-27,
+            4.053360416984451e-28
+          ],
+          "partial_eta_derivative": [
+            1.9120331977270583e-28,
+            4.043492171709073e-28
+          ],
+          "normalized_total": -0.7900376776855192,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9975654162817529
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            1.3351316806674634e-27,
+            2.9498125446735035e-27
+          ],
+          "partial_eta_derivative": [
+            9.62753350656846e-27,
+            2.8989926017153278e-27
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9827718059407058
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            2.418252597443219e-25,
+            1.979207079807064e-26
+          ],
+          "partial_eta_derivative": [
+            4.727866514967476e-25,
+            1.783652785556528e-26
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9011956372601502
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            9.81466210574097e-24,
+            9.84968170073814e-26
+          ],
+          "partial_eta_derivative": [
+            1.7041912209283012e-23,
+            6.750669259667849e-26
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.6853692804267929
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            2.376013434780147e-22,
+            3.04501471703322e-25
+          ],
+          "partial_eta_derivative": [
+            3.4369993768722176e-22,
+            1.3834879841200592e-25
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.45434525369650813
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            3.2614277847138448e-21,
+            6.433407495326689e-25
+          ],
+          "partial_eta_derivative": [
+            3.8572224604936874e-21,
+            1.9811156667477959e-25
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.3079418905435267
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            7.222180070394507e-20,
+            1.3549208955022936e-24
+          ],
+          "partial_eta_derivative": [
+            6.539035693171292e-20,
+            2.7648583488636243e-25
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.20406049962338513
+        }
+      ],
+      "stationary_points": []
+    },
+    {
+      "T": 0.3,
+      "ratio": 0.35,
+      "mesh_difference_at_minimum": [
+        3.009739886025532e-12,
+        2.3686474293079493e-09,
+        3.3211858747599513e-16,
+        3.106358250734913e-07
+      ],
+      "fine_minimum": {
+        "eta": 0.0,
+        "analytic_to_finite_difference": 1.0344017917266245e-12,
+        "partial_heat": [
+          -8.045019833434113e-23,
+          -9.939949380113743e-25
+        ],
+        "partial_eta_derivative": [
+          3.0580975647679027e-25,
+          -9.385040166595297e-25
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.5084684215847098,
+        "elastic_log_abs_heat_eta_derivative": 0.9441738390913118
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -8.076876272795342e-23,
+            -1.936839777198e-26
+          ],
+          "partial_eta_derivative": [
+            6.355280464867001e-27,
+            -1.9342806033264493e-26
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5053888183208434,
+          "elastic_log_abs_heat_eta_derivative": 0.9986786858150689
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -8.072852979276701e-23,
+            -1.4193320337385393e-25
+          ],
+          "partial_eta_derivative": [
+            4.611202154033836e-26,
+            -1.4059775696074226e-25
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5060567056473534,
+          "elastic_log_abs_heat_eta_derivative": 0.9905910218231735
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -8.0450198334096e-23,
+            -9.939951309239533e-25
+          ],
+          "partial_eta_derivative": [
+            3.058097564767907e-25,
+            -9.385044031879653e-25
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5084685742719793,
+          "elastic_log_abs_heat_eta_derivative": 0.944174044711459
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            -7.884992371129175e-23,
+            -5.808093888667706e-24
+          ],
+          "partial_eta_derivative": [
+            1.615527376024577e-24,
+            -4.6779235155052504e-24
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.4866004664630439,
+          "elastic_log_abs_heat_eta_derivative": 0.8054145826796025
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            -7.038616204081616e-23,
+            -2.418353611036385e-23
+          ],
+          "partial_eta_derivative": [
+            9.250586120748957e-24,
+            -1.504221192585028e-23
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.23840916941686324,
+          "elastic_log_abs_heat_eta_derivative": 0.6220021694595746
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            -8.563604001730859e-24,
+            -7.145476585032105e-23
+          ],
+          "partial_eta_derivative": [
+            7.376271656411874e-23,
+            -3.3489137169301114e-23
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.3755047394790932,
+          "elastic_log_abs_heat_eta_derivative": 0.4686760465978162
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            1.2702090047021189e-21,
+            -2.2662487182177547e-22
+          ],
+          "partial_eta_derivative": [
+            1.2084864995544536e-21,
+            -7.111444515740904e-23
+          ],
+          "normalized_total": 0.6971943575354299,
+          "normalized_derivative": 0.8888490267980812,
+          "elastic_log_abs_heat_eta_derivative": 0.3137980601411462
+        }
+      ],
+      "stationary_points": [
+        {
+          "bracket": [
+            4.0,
+            6.0
+          ],
+          "eta": 4.841538591085892,
+          "partial_heat": [
+            -5.80953751082807e-23,
+            -3.9614759994901404e-23
+          ],
+          "partial_eta_derivative": [
+            2.187335803415406e-23,
+            -2.187335803415406e-23
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.0,
+          "elastic_log_abs_heat_eta_derivative": 0.5521517241798072
+        }
+      ]
+    },
+    {
+      "T": 0.3,
+      "ratio": 0.6,
+      "mesh_difference_at_minimum": [
+        3.0320612397145538e-12,
+        5.451083299723023e-13,
+        3.421927729002478e-14,
+        4.5180047777105834e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 1.7638440543400905e-11,
+        "partial_heat": [
+          -8.074261010944993e-23,
+          -1.0588619056469318e-25
+        ],
+        "partial_eta_derivative": [
+          3.265992151574727e-26,
+          -1.0572020061578573e-25
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.527968020078731,
+        "elastic_log_abs_heat_eta_derivative": 0.9984323739665936
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -8.074261010920479e-23,
+            -1.0588619052062199e-25
+          ],
+          "partial_eta_derivative": [
+            3.265992151574253e-26,
+            -1.0572020055326552e-25
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.527968019865519,
+          "elastic_log_abs_heat_eta_derivative": 0.9984323737917067
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -8.052812234592478e-23,
+            -7.747512869524478e-25
+          ],
+          "partial_eta_derivative": [
+            2.5478913199894637e-25,
+            -7.661168247646586e-25
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.5008568021159194,
+          "elastic_log_abs_heat_eta_derivative": 0.9888551818716512
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -7.858702139874309e-23,
+            -5.373859471100073e-24
+          ],
+          "partial_eta_derivative": [
+            2.600469594503739e-24,
+            -5.021409548558771e-24
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.31763032562102345,
+          "elastic_log_abs_heat_eta_derivative": 0.9344140046019566
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            -4.8208358415985336e-23,
+            -3.0224105729231954e-23
+          ],
+          "partial_eta_derivative": [
+            4.8558174586293124e-23,
+            -2.3439102202710614e-23
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.3488892011457159,
+          "elastic_log_abs_heat_eta_derivative": 0.775510197479257
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            5.634572020015324e-22,
+            -1.1603290184260822e-22
+          ],
+          "partial_eta_derivative": [
+            9.218680450769658e-22,
+            -6.636990613193528e-23
+          ],
+          "normalized_total": 0.6584706644403948,
+          "normalized_derivative": 0.8656803130243165,
+          "elastic_log_abs_heat_eta_derivative": 0.5719921253194385
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            8.88396189504538e-21,
+            -3.064705716887193e-22
+          ],
+          "partial_eta_derivative": [
+            1.075813508243382e-20,
+            -1.251243824584473e-22
+          ],
+          "normalized_total": 0.9333066049289787,
+          "normalized_derivative": 0.9770060829915743,
+          "elastic_log_abs_heat_eta_derivative": 0.4082753582798662
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            2.1140011215338449e-19,
+            -8.087606702465561e-22
+          ],
+          "partial_eta_derivative": [
+            1.9705173824414067e-19,
+            -2.0572669112214543e-22
+          ],
+          "normalized_total": 0.9923776922285551,
+          "normalized_derivative": 0.9979141302339087,
+          "elastic_log_abs_heat_eta_derivative": 0.25437276896690375
+        }
+      ],
+      "stationary_points": [
+        {
+          "bracket": [
+            0.0,
+            2.0
+          ],
+          "eta": 1.1206678796597591,
+          "partial_heat": [
+            -7.159459192671802e-23,
+            -1.472290908489457e-23
+          ],
+          "partial_eta_derivative": [
+            1.2631514018719333e-23,
+            -1.263151401871933e-23
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 1.1632555973498686e-16,
+          "elastic_log_abs_heat_eta_derivative": 0.8579496039732412
+        }
+      ]
+    },
+    {
+      "T": 0.3,
+      "ratio": 0.8,
+      "mesh_difference_at_minimum": [
+        3.0307640028476284e-12,
+        2.467127472868398e-12,
+        1.5747480487032404e-13,
+        8.399440255835922e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 1.2986840163400295e-12,
+        "partial_heat": [
+          -8.070289431555161e-23,
+          -1.6857138077555234e-25
+        ],
+        "partial_eta_derivative": [
+          7.527638960712226e-26,
+          -1.6827240611650797e-25
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.38183730793279713,
+        "elastic_log_abs_heat_eta_derivative": 0.9982264210112721
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -8.070289431530651e-23,
+            -1.6857138097507256e-25
+          ],
+          "partial_eta_derivative": [
+            7.527638960708391e-26,
+            -1.6827240632107532e-25
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.38183730845223685,
+          "elastic_log_abs_heat_eta_derivative": 0.9982264210433119
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -8.009887448037268e-23,
+            -1.2318255051264204e-24
+          ],
+          "partial_eta_derivative": [
+            8.397652789101979e-25,
+            -1.2163113917168973e-24
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.18313816706643257,
+          "elastic_log_abs_heat_eta_derivative": 0.9874055916645995
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -6.846532544778482e-23,
+            -8.476195572623403e-24
+          ],
+          "partial_eta_derivative": [
+            2.0342168265097912e-23,
+            -7.851815755893515e-24
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.443014811241465,
+          "elastic_log_abs_heat_eta_derivative": 0.9263372569237874
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            3.032552784841559e-22,
+            -4.621937645225068e-23
+          ],
+          "partial_eta_derivative": [
+            6.559159406593475e-22,
+            -3.4746492946974925e-23
+          ],
+          "normalized_total": 0.7354922550211194,
+          "normalized_derivative": 0.8993821257497828,
+          "elastic_log_abs_heat_eta_derivative": 0.7517732954028835
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            9.315562134980699e-21,
+            -1.6684514667412846e-22
+          ],
+          "partial_eta_derivative": [
+            1.3830534357532043e-20,
+            -8.939705176986806e-23
+          ],
+          "normalized_total": 0.9648095379752532,
+          "normalized_derivative": 0.9871555327190578,
+          "elastic_log_abs_heat_eta_derivative": 0.5358085239630782
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            1.3874802331011658e-19,
+            -4.0850381129174307e-22
+          ],
+          "partial_eta_derivative": [
+            1.710123531858366e-19,
+            -1.5128192231357508e-22
+          ],
+          "normalized_total": 0.994128858778786,
+          "normalized_derivative": 0.9982323123458089,
+          "elastic_log_abs_heat_eta_derivative": 0.3703317279591631
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            3.8004720286533745e-18,
+            -9.752755392635778e-22
+          ],
+          "partial_eta_derivative": [
+            3.76464887531764e-18,
+            -2.2159825367579215e-22
+          ],
+          "normalized_total": 0.9994868925116032,
+          "normalized_derivative": 0.9998822810743525,
+          "elastic_log_abs_heat_eta_derivative": 0.22721604793156105
+        }
+      ],
+      "near_archived_heat_null": {
+        "eta": 1.2582195910666565,
+        "partial_heat": [
+          2.5703742692435954e-23,
+          -2.5703742717268293e-23
+        ],
+        "partial_eta_derivative": [
+          1.855018000749771e-22,
+          -2.1300135852599237e-23
+        ],
+        "normalized_total": -4.830490838905016e-10,
+        "normalized_derivative": 0.7940044830135564,
+        "elastic_log_abs_heat_eta_derivative": 0.828678379133066
+      },
+      "stationary_points": [
+        {
+          "bracket": [
+            -2.0,
+            0.0
+          ],
+          "eta": -1.2670055380629168,
+          "partial_heat": [
+            -7.900322105977082e-23,
+            -2.5299192734241507e-24
+          ],
+          "partial_eta_derivative": [
+            2.4666007248053074e-24,
+            -2.4666007248053078e-24
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -7.446320373982693e-17,
+          "elastic_log_abs_heat_eta_derivative": 0.9749721071008153
+        }
+      ]
+    },
+    {
+      "T": 0.3,
+      "ratio": 1.2,
+      "mesh_difference_at_minimum": [
+        2.9340026069132994e-12,
+        1.798164446138392e-11,
+        4.511905604285607e-11,
+        1.0866988323293319e-09
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 4.698440650734893e-12,
+        "partial_heat": [
+          -8.042711938102751e-23,
+          8.517923654760656e-25
+        ],
+        "partial_eta_derivative": [
+          5.2113428254034765e-25,
+          8.499360772588896e-25
+        ],
+        "normalized_total": -0.9790402615592917,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9978207268667657
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -8.042711938126598e-23,
+            8.517923669375941e-25
+          ],
+          "partial_eta_derivative": [
+            5.2113428260220905e-25,
+            8.499360787488301e-25
+          ],
+          "normalized_total": -0.9790402615237669,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9978207269038606
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -7.009385270433332e-23,
+            6.208734126487505e-24
+          ],
+          "partial_eta_derivative": [
+            1.9988641950931112e-23,
+            6.112887880008406e-24
+          ],
+          "normalized_total": -0.8372601930193115,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9845626750112872
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            4.1586043795915254e-22,
+            4.206618339755891e-23
+          ],
+          "partial_eta_derivative": [
+            9.5742946794318e-22,
+            3.8317977704520035e-23
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9108974147329852
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            2.1032797908371533e-20,
+            2.167404241835047e-22
+          ],
+          "partial_eta_derivative": [
+            3.799635902905639e-20,
+            1.5389964696608816e-22
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.7100643433076795
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            6.445447606812498e-19,
+            7.077530508185458e-22
+          ],
+          "partial_eta_derivative": [
+            1.0504447596839857e-18,
+            3.4066983850398546e-22
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.48133997883864527
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            1.5916135930047e-17,
+            1.563647550569522e-21
+          ],
+          "partial_eta_derivative": [
+            2.573490105824221e-17,
+            5.077563167578604e-22
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.3247255537687646
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            2.9884537821112627e-15,
+            3.385646328865331e-21
+          ],
+          "partial_eta_derivative": [
+            5.543183147328691e-15,
+            7.025290789379536e-22
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.20750220510285844
+        }
+      ],
+      "near_archived_heat_null": {
+        "eta": -1.0512288646509365,
+        "partial_heat": [
+          -1.5660712986403748e-23,
+          1.5660712935467232e-23
+        ],
+        "partial_eta_derivative": [
+          1.2555537957533423e-22,
+          1.5078878249912177e-23
+        ],
+        "normalized_total": -1.626251482273414e-09,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9628474969209506
+      },
+      "stationary_points": []
+    },
+    {
+      "T": 0.3,
+      "ratio": 1.6,
+      "mesh_difference_at_minimum": [
+        8.017308322324464e-10,
+        5.567417920297825e-10,
+        1.595880349688296e-09,
+        5.604639005180104e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 2.5878444455958674e-13,
+        "partial_heat": [
+          -5.353301528865899e-23,
+          7.982474294817847e-24
+        ],
+        "partial_eta_derivative": [
+          5.417748641063191e-23,
+          7.962116866589785e-24
+        ],
+        "normalized_total": -0.7404727053668139,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9974497345714878
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -5.353301523934013e-23,
+            7.982474260569603e-24
+          ],
+          "partial_eta_derivative": [
+            5.417748650979928e-23,
+            7.96211683176278e-24
+          ],
+          "normalized_total": -0.7404727061277366,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9974497344880421
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            1.3910694078216193e-21,
+            5.805076756748015e-23
+          ],
+          "partial_eta_derivative": [
+            2.940074547681828e-21,
+            5.700472033276027e-23
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.98198047539158
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            7.974746669179858e-20,
+            3.8792837331848565e-22
+          ],
+          "partial_eta_derivative": [
+            1.5919875503336316e-19,
+            3.481294739205223e-22
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.8974065777723126
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            4.260362766953462e-18,
+            1.9079251285887857e-21
+          ],
+          "partial_eta_derivative": [
+            8.443979195573214e-18,
+            1.2933854648126614e-21
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.6779015829459334
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            2.2146730573187768e-16,
+            5.813015306178978e-21
+          ],
+          "partial_eta_derivative": [
+            4.360576923891612e-16,
+            2.604286381706847e-21
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.44800955176199275
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            1.1035276178005895e-14,
+            1.2168315143467008e-20
+          ],
+          "partial_eta_derivative": [
+            2.12845924027005e-14,
+            3.7117967132989746e-21
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.30503785195699706
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            2.500142074543806e-12,
+            2.5545252602181303e-20
+          ],
+          "partial_eta_derivative": [
+            4.020946872775312e-12,
+            5.216180349022918e-21
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.20419372750996048
+        }
+      ],
+      "stationary_points": []
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 0.35,
+      "mesh_difference_at_minimum": [
+        2.0561060184111923e-09,
+        2.85806033395721e-14,
+        3.6329723304745126e-11,
+        4.0981693751895604e-08
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 6.39727219028852e-08,
+        "partial_heat": [
+          -6.96294037807995e-17,
+          -3.5548521398535783e-23
+        ],
+        "partial_eta_derivative": [
+          1.4874728218500393e-23,
+          -3.5500344714598385e-23
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": -0.4094409257429779,
+        "elastic_log_abs_heat_eta_derivative": 0.9986447626499767
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.962940392396501e-17,
+            -3.554852338858717e-23
+          ],
+          "partial_eta_derivative": [
+            1.4874728220330505e-23,
+            -3.5500346779054196e-23
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.4094409498938834,
+          "elastic_log_abs_heat_eta_derivative": 0.998644764818883
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -6.962930961808207e-17,
+            -2.6044782588325136e-22
+          ],
+          "partial_eta_derivative": [
+            1.0824448524317956e-22,
+            -2.5793602696632307e-22
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.40879166621925683,
+          "elastic_log_abs_heat_eta_derivative": 0.9903558460954317
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -6.962865019149332e-17,
+            -1.8216960321298133e-21
+          ],
+          "partial_eta_derivative": [
+            7.307300249665374e-22,
+            -1.7177439181520963e-21
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.4031139052794633,
+          "elastic_log_abs_heat_eta_derivative": 0.9429366304014053
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            -6.962470168470746e-17,
+            -1.0594651588330628e-20
+          ],
+          "partial_eta_derivative": [
+            4.0745991460786985e-21,
+            -8.494104107869938e-21
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.3516277592441996,
+          "elastic_log_abs_heat_eta_derivative": 0.801735105402209
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            -6.960299451245421e-17,
+            -4.365051928507412e-20
+          ],
+          "partial_eta_derivative": [
+            2.364114327625952e-20,
+            -2.6850188121008307e-20
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -0.06355635226767728,
+          "elastic_log_abs_heat_eta_derivative": 0.6151172668910144
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            -6.944673688265013e-17,
+            -1.2685381714139192e-19
+          ],
+          "partial_eta_derivative": [
+            1.8773015025402314e-19,
+            -5.824786807037352e-20
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.5263977775968905,
+          "elastic_log_abs_heat_eta_derivative": 0.45917315996451363
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            -6.568176252549301e-17,
+            -3.8981772080615536e-19
+          ],
+          "partial_eta_derivative": [
+            3.8517423867689735e-18,
+            -1.179983620981975e-19
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.9405510991457717,
+          "elastic_log_abs_heat_eta_derivative": 0.3027013801583293
+        }
+      ],
+      "stationary_points": [
+        {
+          "bracket": [
+            4.0,
+            6.0
+          ],
+          "eta": 4.244032287638634,
+          "partial_heat": [
+            -6.959647920317498e-17,
+            -5.058739610811137e-20
+          ],
+          "partial_eta_derivative": [
+            3.003535842006278e-20,
+            -3.003535842006279e-20
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": -1.0019076503162189e-16,
+          "elastic_log_abs_heat_eta_derivative": 0.5937320504869158
+        }
+      ]
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 0.6,
+      "mesh_difference_at_minimum": [
+        2.0561036177154396e-09,
+        3.929336484356068e-15,
+        6.805615133037112e-10,
+        5.466839859437801e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 4.763152447444384e-09,
+        "partial_heat": [
+          -6.96292019780856e-17,
+          -1.8676436992036063e-22
+        ],
+        "partial_eta_derivative": [
+          2.177256662058166e-22,
+          -1.8645992004806081e-22
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": 0.07735492610594262,
+        "elastic_log_abs_heat_eta_derivative": 0.9983698717671382
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.962920212125084e-17,
+            -1.8676437019395793e-22
+          ],
+          "partial_eta_derivative": [
+            2.1772566648088975e-22,
+            -1.864599202690226e-22
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.07735492614488666,
+          "elastic_log_abs_heat_eta_derivative": 0.9983698714876978
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -6.962776902720223e-17,
+            -1.3659904350792386e-21
+          ],
+          "partial_eta_derivative": [
+            1.7060025419979595e-21,
+            -1.3501648953978793e-21
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.11643264117207189,
+          "elastic_log_abs_heat_eta_derivative": 0.9884146043230229
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -6.961458451267931e-17,
+            -9.451685006849891e-21
+          ],
+          "partial_eta_derivative": [
+            1.7876227971887027e-20,
+            -8.808247982019327e-21
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.33982229988444773,
+          "elastic_log_abs_heat_eta_derivative": 0.9319235644899033
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            -6.938283097658826e-17,
+            -5.2636727817553825e-20
+          ],
+          "partial_eta_derivative": [
+            3.9840799856185778e-19,
+            -4.0408985168519405e-20
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.8158276153078526,
+          "elastic_log_abs_heat_eta_derivative": 0.7676956156655963
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            -6.15158316092641e-17,
+            -1.978192202797009e-19
+          ],
+          "partial_eta_derivative": [
+            1.4866871608478938e-17,
+            -1.1057182608548886e-19
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.9852348865053544,
+          "elastic_log_abs_heat_eta_derivative": 0.5589539071539609
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            2.7464522764279216e-16,
+            -5.078641131162789e-19
+          ],
+          "partial_eta_derivative": [
+            6.56124760681182e-16,
+            -1.9988241807334266e-19
+          ],
+          "normalized_total": 0.996308497862951,
+          "normalized_derivative": 0.9993909038151318,
+          "elastic_log_abs_heat_eta_derivative": 0.39357460570870895
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            1.010833286565751e-13,
+            -1.2871551258661072e-18
+          ],
+          "partial_eta_derivative": [
+            1.8498008097212495e-13,
+            -3.127496635991746e-19
+          ],
+          "normalized_total": 0.9999745331153405,
+          "normalized_derivative": 0.9999966185641915,
+          "elastic_log_abs_heat_eta_derivative": 0.24297744484273417
+        }
+      ],
+      "stationary_points": []
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 0.8,
+      "mesh_difference_at_minimum": [
+        2.0561040162644466e-09,
+        1.2997713085325497e-14,
+        1.6240341903191375e-09,
+        3.9006046209578846e-10
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 8.314070548993521e-10,
+        "partial_heat": [
+          -6.962777471136429e-17,
+          -2.8767108597630515e-22
+        ],
+        "partial_eta_derivative": [
+          2.0848684654420464e-21,
+          -2.8713492519641104e-22
+        ],
+        "normalized_total": -1.0,
+        "normalized_derivative": 0.7578966991955904,
+        "elastic_log_abs_heat_eta_derivative": 0.9981362020514697
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.962777485452683e-17,
+            -2.8767108688131073e-22
+          ],
+          "partial_eta_derivative": [
+            2.084868469294261e-21,
+            -2.871349261216358e-22
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.7578966989030883,
+          "elastic_log_abs_heat_eta_derivative": 0.9981362021276189
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -6.959646114723881e-17,
+            -2.1009573388407233e-21
+          ],
+          "partial_eta_derivative": [
+            5.702011602516564e-20,
+            -2.073162323207177e-21
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.9298342423655952,
+          "elastic_log_abs_heat_eta_derivative": 0.9867703093634053
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            -6.825158479329802e-17,
+            -1.440604039437327e-20
+          ],
+          "partial_eta_derivative": [
+            2.6878621967347598e-18,
+            -1.3293675216267237e-20
+          ],
+          "normalized_total": -1.0,
+          "normalized_derivative": 0.9901570469484494,
+          "elastic_log_abs_heat_eta_derivative": 0.9227848077851774
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            1.9082197243157547e-18,
+            -7.74870736624798e-20
+          ],
+          "partial_eta_derivative": [
+            1.4201516851797542e-16,
+            -5.743935335276325e-20
+          ],
+          "normalized_total": 0.9219551710842971,
+          "normalized_derivative": 0.9991914084746755,
+          "elastic_log_abs_heat_eta_derivative": 0.741276585085134
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            3.673873016408866e-15,
+            -2.723049446276742e-19
+          ],
+          "partial_eta_derivative": [
+            7.352646712850577e-15,
+            -1.4170113036631968e-19
+          ],
+          "normalized_total": 0.9998517723602032,
+          "normalized_derivative": 0.999961456491772,
+          "elastic_log_abs_heat_eta_derivative": 0.5203766334837192
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            1.7451635142385906e-13,
+            -6.465046134202513e-19
+          ],
+          "partial_eta_derivative": [
+            3.2397908535263037e-13,
+            -2.3008011973559733e-19
+          ],
+          "normalized_total": 0.9999925909267167,
+          "normalized_derivative": 0.9999985796616713,
+          "elastic_log_abs_heat_eta_derivative": 0.35588318313520984
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            2.270814493691837e-11,
+            -1.4933891963006292e-18
+          ],
+          "partial_eta_derivative": [
+            2.9233983863616856e-11,
+            -3.2865938834888505e-19
+          ],
+          "normalized_total": 0.9999998684710616,
+          "normalized_derivative": 0.9999999775152517,
+          "elastic_log_abs_heat_eta_derivative": 0.2200761791788962
+        }
+      ],
+      "near_archived_heat_null": {
+        "eta": 1.9869356395759674,
+        "partial_heat": [
+          7.673955079199621e-20,
+          -7.673955235863113e-20
+        ],
+        "partial_eta_derivative": [
+          1.383786195674285e-16,
+          -5.699828843020123e-20
+        ],
+        "normalized_total": -1.0207480273892424e-08,
+        "normalized_derivative": 0.9991765372335095,
+        "elastic_log_abs_heat_eta_derivative": 0.7427498164678891
+      },
+      "stationary_points": []
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 1.2,
+      "mesh_difference_at_minimum": [
+        2.0762003819483714e-09,
+        1.3483786336829843e-13,
+        2.07766843260949e-09,
+        1.3222967114571918e-11
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 1.536884079013966e-11,
+        "partial_heat": [
+          -6.926650561773993e-17,
+          1.364107170282716e-21
+        ],
+        "partial_eta_derivative": [
+          7.156728691991682e-19,
+          1.3609461201708969e-21
+        ],
+        "normalized_total": -0.9999606135665583,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9976826966526655
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -6.926650576155391e-17,
+            1.3641071796226475e-21
+          ],
+          "partial_eta_derivative": [
+            7.156728706889267e-19,
+            1.3609461296522114e-21
+          ],
+          "normalized_total": -0.9999606135663703,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.997682696772177
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            -5.0310178908649736e-17,
+            9.934483474319314e-21
+          ],
+          "partial_eta_derivative": [
+            3.8542729597998376e-17,
+            9.771532138641992e-21
+          ],
+          "normalized_total": -0.9996051486054133,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9835974023109956
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            9.743896455523727e-16,
+            6.695873721597973e-20
+          ],
+          "partial_eta_derivative": [
+            2.0792256530426697e-15,
+            6.064589381999585e-20
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9057203935071028
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            5.4283628291984463e-14,
+            3.386677032112867e-19
+          ],
+          "partial_eta_derivative": [
+            1.0592307957585554e-13,
+            2.3599729801683806e-19
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.6968402826106066
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            2.307636708005927e-12,
+            1.0736339428529477e-18
+          ],
+          "partial_eta_derivative": [
+            4.067117799986818e-12,
+            5.00988519587114e-19
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.46662880111245963
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            5.1691252939313524e-11,
+            2.315436024927623e-18
+          ],
+          "partial_eta_derivative": [
+            6.718371813890924e-11,
+            7.315215021374493e-19
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.315932504401764
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            7.915126082460848e-10,
+            4.951562201467657e-18
+          ],
+          "partial_eta_derivative": [
+            4.789686147688281e-10,
+            1.0247054406416181e-18
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.20694588878190653
+        }
+      ],
+      "near_archived_heat_null": {
+        "eta": -1.3576821904783505,
+        "partial_heat": [
+          -1.8613015758485897e-20,
+          1.8613015163841205e-20
+        ],
+        "partial_eta_derivative": [
+          1.3893535611115162e-16,
+          1.8056452425282295e-20
+        ],
+        "normalized_total": -1.597389453436264e-08,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9700981956088381
+      },
+      "stationary_points": []
+    },
+    {
+      "T": 0.6882487043,
+      "ratio": 1.6,
+      "mesh_difference_at_minimum": [
+        2.0589651454361485e-09,
+        7.813743066032769e-12,
+        2.069749416514454e-09,
+        1.944502217995321e-11
+      ],
+      "fine_minimum": {
+        "eta": -4.0,
+        "analytic_to_finite_difference": 4.1308024896369974e-13,
+        "partial_heat": [
+          -5.787762266488439e-17,
+          1.2060475675575805e-20
+        ],
+        "partial_eta_derivative": [
+          2.3463900996447973e-17,
+          1.2027664645652206e-20
+        ],
+        "normalized_total": -0.9995833290140388,
+        "normalized_derivative": 1.0,
+        "elastic_log_abs_heat_eta_derivative": 0.9972794580573595
+      },
+      "rows": [
+        {
+          "eta": -4.0,
+          "partial_heat": [
+            -5.787762278407723e-17,
+            1.2060475223240694e-20
+          ],
+          "partial_eta_derivative": [
+            2.3463901045037263e-17,
+            1.2027664189162252e-20
+          ],
+          "normalized_total": -0.9995833290305209,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.9972794576108233
+        },
+        {
+          "eta": -2.0,
+          "partial_heat": [
+            5.683361894528304e-16,
+            8.761473836137849e-20
+          ],
+          "partial_eta_derivative": [
+            1.2733024115041459e-15,
+            8.593247266923497e-20
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.980799284188868
+        },
+        {
+          "eta": 0.0,
+          "partial_heat": [
+            3.395034406246274e-14,
+            5.818485198184958e-19
+          ],
+          "partial_eta_derivative": [
+            6.71456836242107e-14,
+            5.186366847160881e-19
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.8913603232639893
+        },
+        {
+          "eta": 2.0,
+          "partial_heat": [
+            1.604552200057604e-12,
+            2.804886064823425e-18
+          ],
+          "partial_eta_derivative": [
+            2.96793741002846e-12,
+            1.8642567910163402e-18
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.6646461738308433
+        },
+        {
+          "eta": 4.0,
+          "partial_heat": [
+            4.617746738010408e-11,
+            8.326805326631525e-18
+          ],
+          "partial_eta_derivative": [
+            6.720690730577317e-11,
+            3.639306139556649e-18
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.43705911172404843
+        },
+        {
+          "eta": 6.0,
+          "partial_heat": [
+            4.782986109238973e-10,
+            1.7179477125419557e-17
+          ],
+          "partial_eta_derivative": [
+            4.282482065416057e-10,
+            5.177988097961982e-18
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.3014054537376105
+        },
+        {
+          "eta": 9.0,
+          "partial_heat": [
+            3.2118436989393393e-09,
+            3.602716484577889e-17
+          ],
+          "partial_eta_derivative": [
+            1.4606943029419394e-09,
+            7.411016799662867e-18
+          ],
+          "normalized_total": 1.0,
+          "normalized_derivative": 1.0,
+          "elastic_log_abs_heat_eta_derivative": 0.20570635606179752
+        }
+      ],
+      "stationary_points": []
+    }
+  ]
+}
