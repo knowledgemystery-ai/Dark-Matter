@@ -5,22 +5,44 @@ from scipy.special import roots_legendre, expit
 
 
 def k(q,m):
+    if m == 0:
+        return np.asarray(q, dtype=float)
     return q*q/(np.hypot(q,m)+m)
 
 
 def p3(kin,m):
     # epsilon - m^2/epsilon; stable for k/m << 1.
+    if m == 0:
+        return np.asarray(kin, dtype=float)
     return kin*(1+m/(m+kin))
 
 
 def pressure_bracket(edges,n,Q,m):
-    K=Q/n
-    kl,kh=k(edges[:-1],m),k(edges[1:],m)
-    if np.any(K<kl) or np.any(K>kh):
-        raise ValueError("shell kinetic moment outside support")
+    """Bounds on three times pressure, including exactly empty shells."""
+    edges,n,Q=(np.asarray(v,dtype=float) for v in (edges,n,Q))
+    if (np.ndim(m)!=0 or not np.isfinite(m) or m<0 or
+            edges.ndim!=1 or n.ndim!=1 or Q.ndim!=1 or
+            n.size==0 or edges.size!=n.size+1 or n.shape!=Q.shape or
+            not all(np.all(np.isfinite(v)) for v in (edges,n,Q)) or
+            edges[0]<0 or np.any(np.diff(edges)<=0) or
+            np.any(n<0) or np.any(Q<0) or np.any((n==0)&(Q!=0))):
+        raise ValueError("invalid shell number, kinetic moment, edges or mass")
+    live=n>0
+    if not np.any(live):
+        return 0.,0.
+    n,Q=n[live],Q[live]
+    with np.errstate(over="ignore",invalid="ignore",divide="ignore"):
+        K=Q/n
+        kl,kh=k(edges[:-1][live],m),k(edges[1:][live],m)
+    if (not all(np.all(np.isfinite(v)) for v in (K,kl,kh)) or
+            np.any(kh<=kl) or np.any(K<kl) or np.any(K>kh)):
+        raise ValueError("shell kinetic moment outside resolved support")
     a=(K-kl)/(kh-kl)
-    lower=n@((1-a)*p3(kl,m)+a*p3(kh,m))
-    upper=n@p3(K,m)
+    with np.errstate(over="ignore",invalid="ignore"):
+        lower=n@((1-a)*p3(kl,m)+a*p3(kh,m))
+        upper=n@p3(K,m)
+    if not np.isfinite(lower) or not np.isfinite(upper):
+        raise ValueError("nonfinite pressure bounds")
     return lower,upper
 
 
