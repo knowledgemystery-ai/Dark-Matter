@@ -1,0 +1,615 @@
+{
+  "scope": "Equilibrium Jacobian at held visible temperature, not a rate of cosmological freeze-out or a live mode.",
+  "native_sha256": {
+    "64": "946304a6088bf8487fa93c1523c02e03232902770a30734982633291209db764",
+    "128": "da05b72f6f9fb973057b55962ab143ba2e87756abe3e4f24023558988eb9f548",
+    "128-fine": "95776ae87467d1a5b88bc1f4d2efc021922a731e68d47c3210e41a52e00d99b5",
+    "256-fine": "9d13ff3461219df5f0282a6be888b07f5d29c396f095bedee729563a15aee5d2"
+  },
+  "cases": {
+    "64": {
+      "scope": "Equilibrium Jacobian at held visible temperature, not a rate of cosmological freeze-out or a live mode.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "n": 64,
+      "pair_orders": [
+        17,
+        44,
+        32
+      ],
+      "elastic_order": 22,
+      "trials": [
+        "uniform chemical",
+        "E/T",
+        "smooth q>32",
+        "sin(.7q)",
+        "cos(.3q)"
+      ],
+      "row_channels": [
+        "elastic",
+        "pair"
+      ],
+      "cases": [
+        {
+          "T": 0.047669416024755995,
+          "log_scale_offset": 0.0,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 65,
+          "volume_weight_min_max": [
+            8.956056962649247e-20,
+            1.816788272173921e-06
+          ],
+          "equilibrium_reciprocity": 3.0381556353568413e-16,
+          "derivative_relative_reclosure": 4.134007621296557e-15,
+          "elastic_constant_null_error_relative": 3.452159845582282e-16,
+          "quadratic_form_reclosure": 2.0815318331838738e-17,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            -2.3427067029767534e-19,
+            0.00015088584153067792,
+            0.0276129975904246
+          ],
+          "full_extreme_damping_per_log_a": [
+            0.0001963693468241664,
+            0.00020502919073208165,
+            0.03665556695740064
+          ],
+          "full_numerical_floor_2e_12_of_scale": 7.32505053872107e-14,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              0.0001806678141132301,
+              0.0034014782691413805,
+              0.0010352254608145233,
+              0.0007170009993396681
+            ],
+            [
+              0.0008520441006930132,
+              0.0012792874963492744,
+              0.0019844342069911423,
+              0.0004223926592894546,
+              0.000509903860805908
+            ]
+          ]
+        },
+        {
+          "T": 0.02307808394181141,
+          "log_scale_offset": 0.7925444471267306,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 65,
+          "volume_weight_min_max": [
+            1.245671912226507e-18,
+            2.0031165176177805e-06
+          ],
+          "equilibrium_reciprocity": 3.337208369567305e-16,
+          "derivative_relative_reclosure": 5.075974643387108e-15,
+          "elastic_constant_null_error_relative": 2.3418495198305633e-16,
+          "quadratic_form_reclosure": 2.5478398005924536e-17,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            1.3972328501016383e-20,
+            1.0608917761452486e-05,
+            0.0025337528686899934
+          ],
+          "full_extreme_damping_per_log_a": [
+            3.458361297091058e-05,
+            3.889482952529604e-05,
+            0.0034996322178938426
+          ],
+          "full_numerical_floor_2e_12_of_scale": 6.993723621090982e-15,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              1.563990726682423e-05,
+              0.0003003238607289248,
+              0.00010144970790559319,
+              6.904714303310377e-05
+            ],
+            [
+              7.437257880871663e-05,
+              0.00010923566019896476,
+              0.00020136617801452548,
+              3.668258488455206e-05,
+              5.2156097553233795e-05
+            ]
+          ]
+        },
+        {
+          "T": 0.0107,
+          "log_scale_offset": 1.5850888942534611,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 65,
+          "volume_weight_min_max": [
+            2.946469172969109e-18,
+            1.485846566068936e-06
+          ],
+          "equilibrium_reciprocity": 3.295588677023773e-16,
+          "derivative_relative_reclosure": 3.3953524141425194e-15,
+          "elastic_constant_null_error_relative": 2.453424948755829e-16,
+          "quadratic_form_reclosure": 1.529640569187112e-16,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            4.1208661622212544e-21,
+            3.3929023159329005e-08,
+            0.0002257427315686335
+          ],
+          "full_extreme_damping_per_log_a": [
+            3.6350051978539088e-06,
+            5.711340696629038e-06,
+            0.0002813140251055366
+          ],
+          "full_numerical_floor_2e_12_of_scale": 5.620978857366011e-16,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              1.1133062547647878e-06,
+              2.5924032095183696e-05,
+              1.0087221911338884e-05,
+              6.80572305407009e-06
+            ],
+            [
+              8.467258657755735e-06,
+              9.595419038190344e-06,
+              1.0968462324700673e-05,
+              4.259412723825915e-06,
+              5.1935095054242606e-06
+            ]
+          ]
+        }
+      ]
+    },
+    "128": {
+      "scope": "Equilibrium Jacobian at held visible temperature, not a rate of cosmological freeze-out or a live mode.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "n": 128,
+      "pair_orders": [
+        17,
+        44,
+        32
+      ],
+      "elastic_order": 22,
+      "trials": [
+        "uniform chemical",
+        "E/T",
+        "smooth q>32",
+        "sin(.7q)",
+        "cos(.3q)"
+      ],
+      "row_channels": [
+        "elastic",
+        "pair"
+      ],
+      "cases": [
+        {
+          "T": 0.047669416024755995,
+          "log_scale_offset": 0.0,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 129,
+          "volume_weight_min_max": [
+            4.6083624111428866e-20,
+            9.065590560673954e-07
+          ],
+          "equilibrium_reciprocity": 2.817185238363972e-16,
+          "derivative_relative_reclosure": 4.245766575863566e-15,
+          "elastic_constant_null_error_relative": 4.106013830379601e-16,
+          "quadratic_form_reclosure": 1.6672595714214201e-16,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            -4.429643091329025e-19,
+            3.554557971693321e-05,
+            0.019844263854949203
+          ],
+          "full_extreme_damping_per_log_a": [
+            0.00011642509782806342,
+            0.000144092241348498,
+            0.027107522902563075
+          ],
+          "full_numerical_floor_2e_12_of_scale": 5.4089083858271976e-14,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              0.00017999794393021128,
+              0.003370998938914256,
+              0.0010315677274551674,
+              0.0007146608840486011
+            ],
+            [
+              0.0008517249682038902,
+              0.0012802758618262837,
+              0.0019858723705887243,
+              0.0004223814769088259,
+              0.0005105511493721759
+            ]
+          ]
+        },
+        {
+          "T": 0.02307808394181141,
+          "log_scale_offset": 0.7925444471267306,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 129,
+          "volume_weight_min_max": [
+            6.409637233060926e-19,
+            1.0013596571067703e-06
+          ],
+          "equilibrium_reciprocity": 3.2535829833986854e-16,
+          "derivative_relative_reclosure": 5.7715889016201615e-15,
+          "elastic_constant_null_error_relative": 5.050150698379662e-16,
+          "quadratic_form_reclosure": 2.0411846245138076e-16,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            -6.839717925340346e-20,
+            1.8734314535045026e-08,
+            0.002178350293670991
+          ],
+          "full_extreme_damping_per_log_a": [
+            1.023519551359866e-05,
+            1.9165561519996245e-05,
+            0.0029944504196254924
+          ],
+          "full_numerical_floor_2e_12_of_scale": 5.98306977437058e-15,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              1.5588682476741567e-05,
+              0.00029768872256720984,
+              0.00010116349243210659,
+              6.883969269920035e-05
+            ],
+            [
+              7.434544647835271e-05,
+              0.00010929708438711071,
+              0.00020156402270801987,
+              3.667720301514823e-05,
+              5.218181639773235e-05
+            ]
+          ]
+        },
+        {
+          "T": 0.0107,
+          "log_scale_offset": 1.5850888942534611,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 129,
+          "volume_weight_min_max": [
+            1.5161133787927082e-18,
+            7.414441131022165e-07
+          ],
+          "equilibrium_reciprocity": 3.536999382084825e-16,
+          "derivative_relative_reclosure": 7.493217075871269e-15,
+          "elastic_constant_null_error_relative": 3.8181841886131167e-16,
+          "quadratic_form_reclosure": 1.5313078019373652e-16,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            -1.3701528940000799e-22,
+            1.2392877556199658e-08,
+            0.00020550284506344352
+          ],
+          "full_extreme_damping_per_log_a": [
+            1.2346273615833798e-07,
+            3.0066523088325116e-06,
+            0.00025268645007505645
+          ],
+          "full_numerical_floor_2e_12_of_scale": 5.048689110897739e-16,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              1.110083766820254e-06,
+              2.5708469550421496e-05,
+              1.0063427963756896e-05,
+              6.787425915590584e-06
+            ],
+            [
+              8.468410911428428e-06,
+              9.604148531395684e-06,
+              1.0978422753156365e-05,
+              4.2601690833193976e-06,
+              5.19851265641062e-06
+            ]
+          ]
+        }
+      ]
+    },
+    "128-fine": {
+      "scope": "Equilibrium Jacobian at held visible temperature, not a rate of cosmological freeze-out or a live mode.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "n": 128,
+      "pair_orders": [
+        21,
+        52,
+        40
+      ],
+      "elastic_order": 28,
+      "trials": [
+        "uniform chemical",
+        "E/T",
+        "smooth q>32",
+        "sin(.7q)",
+        "cos(.3q)"
+      ],
+      "row_channels": [
+        "elastic",
+        "pair"
+      ],
+      "cases": [
+        {
+          "T": 0.047669416024755995,
+          "log_scale_offset": 0.0,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 129,
+          "volume_weight_min_max": [
+            4.6083624111428866e-20,
+            9.065590560673954e-07
+          ],
+          "equilibrium_reciprocity": 2.99012545007662e-16,
+          "derivative_relative_reclosure": 4.807526187787729e-15,
+          "elastic_constant_null_error_relative": 5.809423702008098e-16,
+          "quadratic_form_reclosure": 1.6672600742329452e-16,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            6.386363408666428e-19,
+            5.593018524614823e-05,
+            0.02440445095838646
+          ],
+          "full_extreme_damping_per_log_a": [
+            0.00016592285292964322,
+            0.00017029529437953154,
+            0.03187072260834678
+          ],
+          "full_numerical_floor_2e_12_of_scale": 6.367056139307424e-14,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              0.00018000391324294468,
+              0.0033707429994431297,
+              0.0010313641146887176,
+              0.0007147242621404497
+            ],
+            [
+              0.0008517253517308522,
+              0.0012802754757212792,
+              0.0019858771733606974,
+              0.0004223864895713375,
+              0.0005105473898030923
+            ]
+          ]
+        },
+        {
+          "T": 0.02307808394181141,
+          "log_scale_offset": 0.7925444471267306,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 129,
+          "volume_weight_min_max": [
+            6.409637233060926e-19,
+            1.0013596571067703e-06
+          ],
+          "equilibrium_reciprocity": 3.4246457046417745e-16,
+          "derivative_relative_reclosure": 7.414975321928718e-15,
+          "elastic_constant_null_error_relative": 3.490227335479471e-16,
+          "quadratic_form_reclosure": 4.082375357119823e-16,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            -9.123546371690057e-20,
+            8.841885948798316e-07,
+            0.002139821393915729
+          ],
+          "full_extreme_damping_per_log_a": [
+            1.7893400398513546e-05,
+            2.1025735740252477e-05,
+            0.0029369941774172537
+          ],
+          "full_numerical_floor_2e_12_of_scale": 5.8674136693418294e-15,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              1.5588212966109117e-05,
+              0.00029766599739827065,
+              0.00010116427752441097,
+              6.883898716514084e-05
+            ],
+            [
+              7.434528637497085e-05,
+              0.00010929692085568327,
+              0.00020156339096305916,
+              3.667679598403286e-05,
+              5.2182025349705736e-05
+            ]
+          ]
+        },
+        {
+          "T": 0.0107,
+          "log_scale_offset": 1.5850888942534611,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 129,
+          "volume_weight_min_max": [
+            1.5161133787927082e-18,
+            7.414441131022165e-07
+          ],
+          "equilibrium_reciprocity": 3.623057979153001e-16,
+          "derivative_relative_reclosure": 5.511096240990429e-15,
+          "elastic_constant_null_error_relative": 3.733152739978507e-16,
+          "quadratic_form_reclosure": 5.742406118251984e-17,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            3.420720441277893e-21,
+            6.908587386246822e-09,
+            0.00017936722327183485
+          ],
+          "full_extreme_damping_per_log_a": [
+            2.686161033525124e-06,
+            3.9406634977307585e-06,
+            0.00022759789751814258
+          ],
+          "full_numerical_floor_2e_12_of_scale": 4.54618506001632e-16,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              1.1100658540617104e-06,
+              2.570334294218866e-05,
+              1.0057461759755343e-05,
+              6.788205257413731e-06
+            ],
+            [
+              8.46839224615061e-06,
+              9.604145418903481e-06,
+              1.0978397268959918e-05,
+              4.2601460699180755e-06,
+              5.198513934448457e-06
+            ]
+          ]
+        }
+      ]
+    },
+    "256-fine": {
+      "scope": "Equilibrium Jacobian at held visible temperature, not a rate of cosmological freeze-out or a live mode.",
+      "eos_sha256": "906d2b43bfd925c65aea3ff25ce2840cf5da7a49fcf31d8190199ae1004168ad",
+      "restart_sha256": "0daa7f9522725b4c4d23cfd4ef386b51d71d35a85bf1f6ffb164b054e9343f8a",
+      "n": 256,
+      "pair_orders": [
+        21,
+        52,
+        40
+      ],
+      "elastic_order": 28,
+      "trials": [
+        "uniform chemical",
+        "E/T",
+        "smooth q>32",
+        "sin(.7q)",
+        "cos(.3q)"
+      ],
+      "row_channels": [
+        "elastic",
+        "pair"
+      ],
+      "cases": [
+        {
+          "T": 0.047669416024755995,
+          "log_scale_offset": 0.0,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 257,
+          "volume_weight_min_max": [
+            2.3378433495737174e-20,
+            4.5305605172918994e-07
+          ],
+          "equilibrium_reciprocity": 3.150301750133758e-16,
+          "derivative_relative_reclosure": 8.016136914521847e-15,
+          "elastic_constant_null_error_relative": 6.179091700216794e-16,
+          "quadratic_form_reclosure": 1.6677693511169369e-16,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            -1.1615686970565043e-19,
+            1.4686195246640724e-05,
+            0.025105344588267197
+          ],
+          "full_extreme_damping_per_log_a": [
+            3.113803621368039e-05,
+            6.833533780120887e-05,
+            0.031846594416830784
+          ],
+          "full_numerical_floor_2e_12_of_scale": 6.364765838646662e-14,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              0.00017983039330846925,
+              0.0033630251819725594,
+              0.0010306204023796137,
+              0.0007140976819991786
+            ],
+            [
+              0.0008516447445893714,
+              0.0012805225402861727,
+              0.001986240984583393,
+              0.00042238021298183717,
+              0.0005107106587665162
+            ]
+          ]
+        },
+        {
+          "T": 0.02307808394181141,
+          "log_scale_offset": 0.7925444471267306,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 257,
+          "volume_weight_min_max": [
+            3.2516383134839686e-19,
+            5.004287564532637e-07
+          ],
+          "equilibrium_reciprocity": 3.282765262582598e-16,
+          "derivative_relative_reclosure": 6.032261655597815e-15,
+          "elastic_constant_null_error_relative": 4.545678719361561e-16,
+          "quadratic_form_reclosure": 1.0209579612457654e-16,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            1.9432526931164718e-21,
+            1.3029736147911236e-08,
+            0.0021050430386157586
+          ],
+          "full_extreme_damping_per_log_a": [
+            2.3787534247354525e-06,
+            8.506112842366098e-06,
+            0.0028342635613292236
+          ],
+          "full_numerical_floor_2e_12_of_scale": 5.6640349961414405e-15,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              1.557609636330037e-05,
+              0.00029703852767247604,
+              0.0001011004682450948,
+              6.878538034171864e-05
+            ],
+            [
+              7.433853877546323e-05,
+              0.00010931232579301141,
+              0.00020161333436963442,
+              3.667556829135588e-05,
+              5.218837156170158e-05
+            ]
+          ]
+        },
+        {
+          "T": 0.0107,
+          "log_scale_offset": 1.5850888942534611,
+          "elastic_support_components": 1,
+          "pair_occupied_diagonal_pivots": 257,
+          "volume_weight_min_max": [
+            7.691312582621386e-19,
+            3.705373522487821e-07
+          ],
+          "equilibrium_reciprocity": 3.528398928784455e-16,
+          "derivative_relative_reclosure": 7.142469776088866e-15,
+          "elastic_constant_null_error_relative": 6.595033193913904e-16,
+          "quadratic_form_reclosure": 1.1487940272063975e-16,
+          "kinetic_normalization": "diagonal V*f*(1-f); rates are per unit log a on held chart",
+          "elastic_extreme_damping_per_log_a": [
+            -1.1898449827983328e-20,
+            9.797735382742003e-11,
+            0.00019231168533102738
+          ],
+          "full_extreme_damping_per_log_a": [
+            9.509458208677156e-07,
+            1.0533347567431346e-06,
+            0.00023874731886408074
+          ],
+          "full_numerical_floor_2e_12_of_scale": 4.771596331671605e-16,
+          "trial_rayleigh_by_channel": [
+            [
+              0.0,
+              1.109238649641912e-06,
+              2.565467814662274e-05,
+              1.0051318194743553e-05,
+              6.783209947747654e-06
+            ],
+            [
+              8.468682127763981e-06,
+              9.606330166321589e-06,
+              1.0980871003225738e-05,
+              4.260353571753618e-06,
+              5.199763054424657e-06
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
