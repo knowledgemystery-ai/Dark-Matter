@@ -6,36 +6,31 @@ The dark occupation remains the actual freely redshifted FD initial shape.
 No timed update of the distribution, elastic scattering, bath response,
 relic abundance, or CLASS interpretation is attempted.
 
-Each daughter energy (e) is projected onto its two neighbouring at-time
-energy pivots (E_L,E_R). Both daughters are deposited with joint
+Each daughter energy $e$ is projected onto its two neighbouring at-time
+energy pivots $E_L,E_R$. Both daughters are deposited with joint
 nonnegative subevent weights; use the occupations on those exact receiving
 cells. This gives zero gain in a full cell and zero removal from an empty
 one. It does not in general give the same rates as evaluating the occupation
 at the actual outgoing momenta. For each direction, keep three separate
 energy ledgers:
 
-1. (Q_{
-m exact}): the original event energy and the exact collisionless
+1. $Q_{\mathrm{exact}}$: the original event energy and the exact collisionless
    occupation at the original two daughter momenta.
-2. (Q_{
-m parent}): the original event energy, but the joint cell-averaged
-   Pauli factors. (Q_{
-m parent}-Q_{
-m exact}) is the rate reweighting.
-3. (Q_{
-m grid}): the same subevent weights as in step 2 with the pivot
-   energies as deposited. (Q_{
-m grid}-Q_{
-m parent}) is the pure
+2. $Q_{\mathrm{parent}}$: the original event energy, but the joint cell-averaged
+   Pauli factors. $Q_{\mathrm{parent}}-Q_{\mathrm{exact}}$ is the rate reweighting.
+3. $Q_{\mathrm{grid}}$: the same subevent weights as in step 2 with the pivot
+   energies as deposited. $Q_{\mathrm{grid}}-Q_{\mathrm{parent}}$ is the pure
    projection defect. The deposition energy against these pivot energies
    agrees with the independent pair ledger.
 
-For a two-pivot daughter, the average displacement under a weight (g) is
-[
-   sum_i w_i g_i(E_i-e)=w_L w_R(E_R-E_L)(g_R-g_L).
-]
+For a two-pivot daughter, the average displacement under a weight $g$ is
+
+$$
+   \sum_i w_i g_i(E_i-e)=w_L w_R(E_R-E_L)(g_R-g_L).
+$$
+
 The defect of a pair is this expression for either daughter times the
-weighted (g) of its partner, summed over the two choices. A monotone
+weighted $g$ of its partner, summed over the two choices. A monotone
 decreasing occupation makes this positive for production and negative
 for inverse removal, so the projection term alone **raises** net dark
 energy. The original parent energy can be outside the convex hull of the
