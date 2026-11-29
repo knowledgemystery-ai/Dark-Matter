@@ -1,12 +1,12 @@
 {
-  "id": "P0-CLAIM-INTAKE-14",
+  "id": "P0-CLAIM-INTAKE-15",
   "phase": 0,
   "status": "pending",
-  "action": "Audit PR2 alternate live conservative representations and RIS/medium scope, reconcile new delta trees/history, Halpha and raw CLASS. Continue substantive PR1/2 audit without repeating the closed synthetic time replay.",
+  "action": "Reduce actual raw alternate live profile states and reconcile conservative representations, then original Halpha aggregation, raw CLASS and outstanding delta-tree/history coverage. Do not repeat completed reservoir quadrature and summary controls.",
   "priority": [
-    "PR2 alternate live conservative representations and RIS/medium scope: actual code, receipts, bounded independent controls",
-    "Reconcile delta manifests/history/discussions; all PRs remain partial except self-control",
-    "Original Halpha aggregation and raw CLASS; remaining PR1 chemical/continuum source claims"
+    "Actual raw alternate live profile reductions and source-to-state conservative representation comparison",
+    "Original Halpha aggregation and raw CLASS; remaining PR1 continuum/chemical source evidence",
+    "Reconcile changed trees/history/discussions; keep all material PRs partial until covered"
   ],
   "gates": {
     "all_pr_coverage": "open",

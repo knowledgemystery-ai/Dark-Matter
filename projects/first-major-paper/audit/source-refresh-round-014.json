@@ -1,0 +1,35 @@
+{
+  "scope": "Observed all-state metadata at round intake, not exhaustive new tree/history coverage; compare prior snapshot",
+  "previous": "source-refresh-round-013.json",
+  "upstream_pr_count": 25,
+  "upstream_branch_count": 29,
+  "fork_pr_count": 5,
+  "fork_branch_count": 9,
+  "pinned_major_prs": [
+    {
+      "number": 1,
+      "head": "90c141722376dab64e4cd10422d545474817787c"
+    },
+    {
+      "number": 2,
+      "head": "5c75413ce8f40073cf4951ae3dec48ec89d16db7"
+    }
+  ],
+  "observed_control_refs": [
+    {
+      "number": 3,
+      "head": "558680476effe9074a4395a1fc20f724e5f87255",
+      "base": "5366fa1e4e173c652b44ea06651023f7def9cbf4",
+      "scope": "self-control"
+    },
+    {
+      "number": 4,
+      "head": "d4b44fe3891fc9a59e7005fd5a0b0b46cc84c362",
+      "base": "60434c7482af26ce71e584e4218155e403672325",
+      "scope": "round014 report screened, underlying tree/reviews pending"
+    }
+  ],
+  "observed_continuous_audit_base_branch_head": "af68300cbba24b868662ec22e69e137e768ddd2f",
+  "fork5_head": "baf4634c80bff3756226585286b967462585be3c",
+  "all_coverage": "PARTIAL"
+}

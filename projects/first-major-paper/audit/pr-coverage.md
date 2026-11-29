@@ -107,3 +107,6 @@ Round012 addendum: [PR25](https://github.com/IskanderAbdullin/Dark-Matter/pull/2
 
 ## Round013 delta
 128 scoped ledger rows. [Shared Pauli/Yukawa live audit](shared-pauli-yukawa-live-audit-013.md) adds independent fixed-grid weak/strong instantaneous checks and actual closed toy live histories; PR1 remains PARTIAL, PR2 unchanged PARTIAL. PR4 round013 report at 3446fcb1c51e7daba3d2b5e2a24449788266a661 screened; new [fork PR5](https://github.com/knowledgemystery-ai/Dark-Matter/pull/5) at baf4634c80bff3756226585286b967462585be3c actual patch, empty discussion and nine arithmetic fixtures checked. No independent acceptance; [ref refresh](source-refresh-round-013.json) 25 upstream/5 fork PRs, 29 upstream/9 fork branches. Delta-tree/history and full substantive review pending. No topic selection.
+
+## Round014 delta
+Round014: 132 scoped ledger rows; [audit](reservoir-live-witness-ris-014.md), [machine receipt](checks/reservoir-live-witness-ris-014.json), [ref delta](source-refresh-round-014.json). 15 independently integrated ideal thermodynamic endpoints and positive convex remainders, eight archived paired response summaries, four separated-root finite-part summaries and an exact manufactured aperture/width control. PR4 round014 report screened; no duplicate local decay replay, independent acceptance, complete scientific audit or topic choice. PR1/2 PARTIAL.
