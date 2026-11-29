@@ -1,0 +1,127 @@
+{
+  "scope": "Finite capacity-step equivalence on balanced and limited fixtures. Floating-point accumulation is reordered, not bitwise identity or a new method.",
+  "assertions": [
+    {
+      "family": "qE2",
+      "fixture": "positive_empty_scalar",
+      "numerical_step": 1.25e-06,
+      "relative_difference": 1.1102230246251565e-16,
+      "gross_normalized_energies": 0.0,
+      "gross_scaled_paired_count_error": 9.333577004906007e-12,
+      "limiter_activity": 0.0
+    },
+    {
+      "family": "qE2",
+      "fixture": "exact_early",
+      "numerical_step": 1.25e-06,
+      "relative_difference": 0.0,
+      "gross_normalized_energies": 0.0,
+      "gross_scaled_paired_count_error": 4.988355580237849e-13,
+      "limiter_activity": 0.0
+    },
+    {
+      "family": "qE2",
+      "fixture": "exact_late",
+      "numerical_step": 1.25e-06,
+      "relative_difference": 0.0,
+      "gross_normalized_energies": 0.0,
+      "gross_scaled_paired_count_error": 1.0659764962419393e-15,
+      "limiter_activity": 0.0
+    },
+    {
+      "family": "qE2",
+      "fixture": "late_large_step",
+      "numerical_step": 0.002,
+      "relative_difference": 2.1661717324465107e-16,
+      "gross_normalized_energies": 1.5548807649160103e-26,
+      "gross_scaled_paired_count_error": 6.793377720635709e-19,
+      "limiter_activity": 3.737421281376693e-11
+    },
+    {
+      "family": "qE2",
+      "fixture": "mixed_capacity_heavy",
+      "numerical_step": 0.001,
+      "relative_difference": 2.34459059383906e-14,
+      "gross_normalized_energies": 3.381053089288994e-20,
+      "gross_scaled_paired_count_error": 2.9145692936140815e-17,
+      "limiter_activity": 0.9996173611473507
+    },
+    {
+      "family": "qE2",
+      "continuation_initial_tGamma": 0.01,
+      "continuation_steps": 384,
+      "relative_generated_increment_difference": 0.0,
+      "relative_max_occupation_difference": 7.405995555712029e-16,
+      "relative_gross_energy_difference": 2.0032199726899688e-16
+    },
+    {
+      "family": "qE2",
+      "continuation_initial_tGamma": 0.02,
+      "continuation_steps": 384,
+      "relative_generated_increment_difference": 0.0,
+      "relative_max_occupation_difference": 2.9597153138836874e-16,
+      "relative_gross_energy_difference": 0.0
+    },
+    {
+      "family": "split240",
+      "fixture": "positive_empty_scalar",
+      "numerical_step": 1.25e-06,
+      "relative_difference": 1.1102230246251565e-16,
+      "gross_normalized_energies": 0.0,
+      "gross_scaled_paired_count_error": 9.384488001127501e-11,
+      "limiter_activity": 0.0
+    },
+    {
+      "family": "split240",
+      "fixture": "exact_early",
+      "numerical_step": 1.25e-06,
+      "relative_difference": 0.0,
+      "gross_normalized_energies": 0.0,
+      "gross_scaled_paired_count_error": 1.2495692266850445e-12,
+      "limiter_activity": 0.0
+    },
+    {
+      "family": "split240",
+      "fixture": "exact_late",
+      "numerical_step": 1.25e-06,
+      "relative_difference": 0.0,
+      "gross_normalized_energies": 0.0,
+      "gross_scaled_paired_count_error": 1.608224967785839e-15,
+      "limiter_activity": 0.0
+    },
+    {
+      "family": "split240",
+      "fixture": "late_large_step",
+      "numerical_step": 0.002,
+      "relative_difference": 4.415176287799075e-16,
+      "gross_normalized_energies": 0.0,
+      "gross_scaled_paired_count_error": 1.017981352723584e-18,
+      "limiter_activity": 4.442136858288106e-11
+    },
+    {
+      "family": "split240",
+      "fixture": "mixed_capacity_heavy",
+      "numerical_step": 0.001,
+      "relative_difference": 2.2737367544323206e-13,
+      "gross_normalized_energies": 1.688687827491623e-20,
+      "gross_scaled_paired_count_error": 2.6947475128032517e-17,
+      "limiter_activity": 0.9996181798709044
+    },
+    {
+      "family": "split240",
+      "continuation_initial_tGamma": 0.01,
+      "continuation_steps": 384,
+      "relative_generated_increment_difference": 3.3306690738754696e-16,
+      "relative_max_occupation_difference": 4.2194839056192843e-16,
+      "relative_gross_energy_difference": 0.0
+    },
+    {
+      "family": "split240",
+      "continuation_initial_tGamma": 0.02,
+      "continuation_steps": 384,
+      "relative_generated_increment_difference": 6.661338147750939e-16,
+      "relative_max_occupation_difference": 3.7555982133435967e-16,
+      "relative_gross_energy_difference": 3.426158582993923e-19
+    }
+  ]
+}
