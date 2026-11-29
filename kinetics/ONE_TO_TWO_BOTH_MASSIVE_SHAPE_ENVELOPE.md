@@ -1,0 +1,9 @@
+# Shape statements that do not assume a density inside a shell
+
+Use exact fine-time G240 retained data at .01 and .02 for scalar μ/M=.001 and .05 and the massless scalar at .02, always at fermion m/M=.9 and the same fixed prescribed rest width. For each q cut the lower envelope counts shells that end at or before the cut; the upper counts shells with a lower edge strictly below the cut. The actual scalar density within each shell can be any nonnegative reconstruction consistent with its recorded mass. This is an envelope for the discrete observations, not an error bar for a continuum kinetic solution.
+
+At q/T=.003 the .001 scalar loses between 7.1175×10⁻⁵ and 7.1240×10⁻⁵ of absolute cold number in T³ units. The .05 scalar gains between 3.994×10⁻⁹ and 1.518×10⁻⁸. Neither signed statement uses the piecewise-volume reconstruction. The late .05 absolute cold number is bounded between 3.309×10⁻⁶ and 3.970×10⁻⁶ of the massless-scalar cold number. A positive change in a very small subset is not a cold spectrum.
+
+The late median q/T is in [.0001292,.0001376] at μ/M=.001 and [.18007,.19168] at .05. The .05 number-normalized mean lies in [.23067,.24553] while the light case lies in [.005923,.006305]. The difference of support-only mean intervals alone lower-bounds the one-dimensional normalized Wasserstein-1 separation by .22435 in q/T, without guessing a distribution within any shell. No claim about cosmological free streaming follows directly from this static-bath separation.
+
+Reproduce the deterministic receipt with `python -W error kinetics/one_to_two_both_massive_shape_envelope.py kinetics/results`. The two archived early states are SHA-pinned to the same trajectories as the previously retained terminal states; the reducer checks that the previously reconstructed cold number falls inside every primary envelope.
