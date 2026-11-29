@@ -1,0 +1,7 @@
+{
+  "zeta": 2.612375348685488,
+  "zetaHalf": -1.4603545088095868,
+  "A": 0.5539795457971796,
+  "C2": 0.16989234166808603,
+  "matching_prior_art": "Kirejczyk Mueller Chavanis arXiv:2110.01049v2 Appendix B (B1a,B8,B10), xi=sqrt(6*sqrt(T_hat_c)*zeta)*r_hat; c1/c0 divided by scale = -A; c2/c0 divided by scale squared = C2. Local result unaffected by outer wall choice."
+}

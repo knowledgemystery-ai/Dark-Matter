@@ -1,0 +1,125 @@
+{
+  "source_commit": "90c141722376dab64e4cd10422d545474817787c",
+  "old_blob": "cab63cfe93cfeaa745f129234a9784f104fb63fb",
+  "corrected_blob": "3f50e48169e105e227270f0efbea0b875ac68131",
+  "workflow_logs": {
+    "original": {
+      "run": 44925693596,
+      "job": 136911153517,
+      "check": {
+        "parsed_log_rows": [
+          [
+            -2.5012767005215957e-9,
+            -3.5696048337352465e-11,
+            -3.924195292023752e-11
+          ],
+          [
+            -8.571155055125595e-8,
+            1.9742561639111048e-9,
+            1.9722925593127265e-9
+          ],
+          [
+            -9.593593340143598e-8,
+            2.0342260183022676e-9,
+            2.0513491070523563e-9
+          ],
+          [
+            -8.776996018068253e-8,
+            1.953135389303093e-9,
+            1.9737444089762406e-9
+          ]
+        ],
+        "all_receipt_residual_triples_match": true,
+        "matched_count": 4,
+        "actual_excerpt": [
+          "2026-11-21T16:39:45.4873834Z           \"T_SM\",d[\"final_T_SM\"],\"delta E_SM\",d[\"net_SM_comoving_energy_change\"])",
+          "2026-11-21T16:39:45.4874226Z     print(\"  full phi number\",last[\"number_moments\"][\"phi\"],",
+          "2026-11-21T16:39:45.4874543Z           \"phi qmin f\",last[\"phi_qmin_occupation\"],",
+          "2026-11-21T16:39:45.4876928Z         \"net_SM_comoving_energy_change\",",
+          "2026-11-21T16:39:45.5121816Z ACTUAL SM/BEST gamma 0.0 steps 8 a 1.1832159566199234 T_SM 0.8451542547285165 delta E_SM 0.0",
+          "2026-11-21T16:39:45.5123139Z   full phi number 7.217078369242785e-07 phi qmin f 1.0184317846678532 zero mode 1.687985252573265e-14",
+          "2026-11-21T16:39:45.5123978Z   physical total energy work residual -2.5012767005215957e-09 charge1 -3.5696048337352465e-11 charge2 -3.924195292023752e-11",
+          "2026-11-21T16:39:45.5126025Z ACTUAL SM/BEST gamma 100000.0 steps 16 a 1.1832159566199236 T_SM 0.845152043227217 delta E_SM -0.0001893872262961338",
+          "2026-11-21T16:39:45.5126884Z   full phi number 7.216269730936902e-07 phi qmin f 1.0194677848706084 zero mode 1.6897971905709587e-14",
+          "2026-11-21T16:39:45.5127429Z   physical total energy work residual -8.571155055125595e-08 charge1 1.9742561639111048e-09 charge2 1.9722925593127265e-09",
+          "2026-11-21T16:39:45.5128307Z ACTUAL SM/BEST gamma 100000.0 steps 4 a 1.1832159566199232 T_SM 0.8451520136622916 delta E_SM -0.00019191907966842336",
+          "2026-11-21T16:39:45.5128891Z   full phi number 7.21536401970114e-07 phi qmin f 1.0127274912213793 zero mode 1.6790031338668167e-14",
+          "2026-11-21T16:39:45.5129688Z   physical total energy work residual -9.593593340143598e-08 charge1 2.0342260183022676e-09 charge2 2.0513491070523563e-09",
+          "2026-11-21T16:39:45.5131534Z ACTUAL SM/BEST gamma 100000.0 steps 8 a 1.1832159566199234 T_SM 0.8451520369803885 delta E_SM -0.0001899221863688183",
+          "2026-11-21T16:39:45.5132090Z   full phi number 7.215965470635933e-07 phi qmin f 1.018483565693743 zero mode 1.6882581770882338e-14",
+          "2026-11-21T16:39:45.5132627Z   physical total energy work residual -8.776996018068253e-08 charge1 1.953135389303093e-09 charge2 1.9737444089762406e-09"
+        ]
+      }
+    },
+    "corrected": {
+      "run": 44929647245,
+      "job": 136923241008,
+      "check": {
+        "parsed_log_rows": [
+          [
+            -2.501851098849392e-9,
+            -2.903988540108298e-11,
+            -4.5064573315366054e-11
+          ],
+          [
+            -6.075038484412384e-10,
+            -3.515643761632532e-11,
+            -4.345213428353513e-11
+          ],
+          [
+            -9.69720498045008e-9,
+            -4.7610409509774837e-11,
+            -3.3240477067504785e-11
+          ],
+          [
+            -2.425642569851406e-9,
+            -3.878895390591402e-11,
+            -3.3374732823765987e-11
+          ]
+        ],
+        "all_receipt_residual_triples_match": true,
+        "matched_count": 4,
+        "actual_excerpt": [
+          "2026-11-21T17:23:19.6847074Z           \"T_SM\",d[\"final_T_SM\"],\"delta E_SM\",d[\"net_SM_comoving_energy_change\"])",
+          "2026-11-21T17:23:19.6847537Z     print(\"  full phi number\",last[\"number_moments\"][\"phi\"],",
+          "2026-11-21T17:23:19.6847925Z           \"phi qmin f\",last[\"phi_qmin_occupation\"],",
+          "2026-11-21T17:23:19.6850979Z         \"net_SM_comoving_energy_change\",",
+          "2026-11-21T17:23:19.6854302Z                    entry[\"comoving_elastic_SM_energy_delta\"])<1e-11",
+          "2026-11-21T17:23:19.6856980Z         assert abs(d[\"net_SM_comoving_energy_change\"])<1e-11",
+          "2026-11-21T17:23:19.6857572Z         assert abs(d[\"net_SM_comoving_energy_change\"])>1e-7",
+          "2026-11-21T17:23:19.7167541Z ACTUAL SM/BEST gamma 0.0 steps 8 a 1.1832159566199234 T_SM 0.8451542547285165 delta E_SM 0.0",
+          "2026-11-21T17:23:19.7168544Z   full phi number 7.217128222887689e-07 phi qmin f 1.018281076476304 zero mode 1.6879852525724695e-14",
+          "2026-11-21T17:23:19.7169867Z   physical total energy work residual -2.501851098849392e-09 charge1 -2.903988540108298e-11 charge2 -4.5064573315366054e-11",
+          "2026-11-21T17:23:19.7174510Z ACTUAL SM/BEST gamma 100000.0 steps 16 a 1.1832159566199236 T_SM 0.8451520622025055 delta E_SM -0.00018776223820538007",
+          "2026-11-21T17:23:19.7176101Z   full phi number 7.216316562154088e-07 phi qmin f 1.0195694374256443 zero mode 1.6897972108710477e-14",
+          "2026-11-21T17:23:19.7177593Z   physical total energy work residual -6.075038484412384e-10 charge1 -3.515643761632532e-11 charge2 -4.345213428353513e-11",
+          "2026-11-21T17:23:19.7179141Z ACTUAL SM/BEST gamma 100000.0 steps 4 a 1.1832159566199232 T_SM 0.8451520329123232 delta E_SM -0.00019027056356080152",
+          "2026-11-21T17:23:19.7180509Z   full phi number 7.215287394886949e-07 phi qmin f 1.0128042297207906 zero mode 1.679003150221613e-14",
+          "2026-11-21T17:23:19.7182138Z   physical total energy work residual -9.69720498045008e-09 charge1 -4.7610409509774837e-11 charge2 -3.3240477067504785e-11",
+          "2026-11-21T17:23:19.7183701Z ACTUAL SM/BEST gamma 100000.0 steps 8 a 1.1832159566199234 T_SM 0.8451520560152495 delta E_SM -0.00018829209671267222",
+          "2026-11-21T17:23:19.7185038Z   full phi number 7.216072508337392e-07 phi qmin f 1.0186346743229406 zero mode 1.6882581961191923e-14",
+          "2026-11-21T17:23:19.7185769Z   physical total energy work residual -2.425642569851406e-09 charge1 -3.878895390591402e-11 charge2 -3.3374732823765987e-11"
+        ]
+      }
+    },
+    "artifact_lists": "Both returned empty during this audit; retained JSON and readable logs checked; no fresh solver execution."
+  },
+  "metrics": {
+    "pressure_residual_decrease": [
+      3.9977880916907425,
+      3.99280198154338
+    ],
+    "pressure_observed_orders": [
+      1.9992020020552075,
+      1.9974015249313302
+    ],
+    "pressure_improvement_at_16": 141.08807832440672,
+    "soft_f_relative_8_to_16": 0.0009176627561053863,
+    "soft_f_gamma_relative_at_8": 0.00034724974744726467,
+    "soft_f_abs_refinement_over_abs_gamma_effect": 2.6435769097432487,
+    "number_relative_8_to_16": 0.000033820865354972085,
+    "number_gamma_relative_at_8": -0.00014627903477570925,
+    "number_abs_refinement_over_abs_gamma_effect": 0.23117405801314306
+  },
+  "limits": "Archived log/receipt arithmetic only. Pressure-work residual order does not certify occupation convergence. No independently matched gamma=0 Nt16 run; stochastic differences are not bounded by this comparison."
+}

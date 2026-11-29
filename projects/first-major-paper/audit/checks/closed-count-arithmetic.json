@@ -1,0 +1,98 @@
+{
+  "source_commit": "5c75413ce8f40073cf4951ae3dec48ec89d16db7",
+  "receipt_blob": "ab7cd58b14e9807a4f1a04e368e67dd437ef2f3a",
+  "mass_ratio": 0.0000043,
+  "target": 0.12,
+  "rows": [
+    {
+      "case": "low_reheat_prompt_0",
+      "inventory": 5.163069215094345e-7,
+      "scalar_partition": 3.0692282920261423e-10,
+      "scalar_share": 2.5576902433551185e-9,
+      "required_inventory_multipliers": [
+        116210.44673309424,
+        209178.00459513406,
+        232419.894060644
+      ],
+      "max_rel_difference": 0
+    },
+    {
+      "case": "low_reheat_early_forward_proxy_0",
+      "inventory": 5.163069215094346e-7,
+      "scalar_partition": 3.069228292027201e-10,
+      "scalar_share": 2.557690243356001e-9,
+      "required_inventory_multipliers": [
+        116210.44673309421,
+        209178.00459513403,
+        232419.89406064394
+      ],
+      "max_rel_difference": 0
+    },
+    {
+      "case": "low_reheat_prompt_1",
+      "inventory": 5.187472780375063e-7,
+      "scalar_partition": 2.7472898508526275e-9,
+      "scalar_share": 2.2894082090438564e-8,
+      "required_inventory_multipliers": [
+        115663.75485764358,
+        208193.9629805468,
+        231326.5150112726
+      ],
+      "max_rel_difference": 0
+    },
+    {
+      "case": "low_reheat_early_forward_proxy_1",
+      "inventory": 5.187472780375063e-7,
+      "scalar_partition": 2.7472898508526275e-9,
+      "scalar_share": 2.2894082090438564e-8,
+      "required_inventory_multipliers": [
+        115663.75485764358,
+        208193.9629805468,
+        231326.5150112726
+      ],
+      "max_rel_difference": 0
+    },
+    {
+      "case": "warm_q16_12MeV",
+      "inventory": 0.0005250013679007564,
+      "scalar_partition": 0.0005244876231975361,
+      "scalar_share": 0.004370730193312801,
+      "required_inventory_multipliers": [
+        114.28590793946682,
+        205.7138480073747,
+        228.57083302435163
+      ],
+      "max_rel_difference": 0
+    },
+    {
+      "case": "warm_q32_12MeV",
+      "inventory": 0.0005250013682675185,
+      "scalar_partition": 0.0005244876235642997,
+      "scalar_share": 0.004370730196369165,
+      "required_inventory_multipliers": [
+        114.28590785962754,
+        205.71384786366454,
+        228.57083286467375
+      ],
+      "max_rel_difference": 0
+    },
+    {
+      "case": "warm_q16_1.206MeV",
+      "inventory": 0.0005250013679007894,
+      "scalar_partition": 0.0005244876231975691,
+      "scalar_share": 0.004370730193313076,
+      "required_inventory_multipliers": [
+        114.28590793945965,
+        205.71384800736178,
+        228.5708330243373
+      ],
+      "max_rel_difference": 0
+    }
+  ],
+  "low_forward_inventory_defects": [
+    2.220446049250313e-16,
+    0
+  ],
+  "warm_q16_inventory_defect": 6.283862319378386e-14,
+  "scope": "Arithmetic identity replay using archived summary input pairs, not independent source-rate integration. Assumes stable+scalar total count and visible entropy fixed after the checkpoint."
+}
