@@ -24,23 +24,35 @@ class Cell:
 
     def fit(self,Y):
         c=self.W.sum()
-        assert Y[0]>0. and abs(Y[1])<Y[0]
+        Y=np.asarray(Y,dtype=float)
+        if (Y.shape!=(2,) or not np.all(np.isfinite(Y)) or
+                Y[0]<=0. or abs(Y[1])>=Y[0] or not np.isfinite(c) or c<=0.):
+            raise ValueError("Finite positive two-moment target and cell weight required")
+        # Preserve the old absolute per-cell tolerance, and additionally
+        # resolve both moments relative to the target number in dilute cells.
+        scale=min(c,Y[0])
         def evaluate(z):
             h=np.exp(z[0])
             a=h*np.cosh(z[1]);b=h*np.sinh(z[1])
             f=self.f(a,b)
             J=-(self.I*(f*(1+f)))@self.B.T
             T=np.array([[a,b],[b,a]])
-            return (self.I@f-Y)/c,J@T/c,a,b,J,f
+            return (self.I@f-Y)/scale,J@T/scale,a,b,J,f
         y0=[np.log(np.log1p(c/Y[0])),0.]
         out=root(lambda z:evaluate(z)[0],y0,jac=lambda z:evaluate(z)[1],tol=2e-11)
         r,_,a,b,J,f=evaluate(out.x)
-        assert max(abs(r))<2e-11 and abs(b)<a
+        if (not np.all(np.isfinite(r)) or max(abs(r))>=2e-11 or
+                not np.isfinite(a) or not np.isfinite(b) or abs(b)>=a or
+                not np.all(np.isfinite(f)) or np.any(f<=0.) or
+                not np.all(np.isfinite(J))):
+            raise ArithmeticError("Unresolved positive Bose reconstruction or moment residual")
         fJ=self.W@(f*self.inv)
         # Derivative of the gauge moment through the Bose entropy fit.
         row=-np.sum(self.I*(f*(1+f)*self.inv),axis=1)
         d=row@np.linalg.inv(J)
         entropy=self.W@(np.log1p(f)+f*np.log1p(1/f))
+        if not np.all(np.isfinite([fJ,*d,entropy])):
+            raise ArithmeticError("Unresolved Bose gauge derivative or entropy")
         return a,b,fJ,d,entropy
 
 
