@@ -35,10 +35,16 @@ def rebin(old_edges,new_edges,old_f):
     f=np.asarray(old_f,dtype=float)
     if f.shape!=(len(old)-1,) or not np.all(np.isfinite(f)) or np.any(f<0) or np.any(f>1):
         raise ValueError("Invalid Pauli occupations")
-    if not (np.isclose(old[0],new[0],atol=1e-13,rtol=1e-13)
-            and np.isclose(old[-1],new[-1],atol=1e-13,rtol=1e-13)):
+    # The conservative overlap identity requires the same represented
+    # global endpoints, not merely absolute closeness at unit scale.
+    if old[0]!=new[0] or old[-1]!=new[-1]:
         raise ValueError("Shared global momentum domain required")
-    u=old**3;v=new**3
+    with np.errstate(over="ignore",under="ignore",invalid="ignore"):
+        u=old**3;v=new**3
+        du=np.diff(u);dv=np.diff(v)
+    if (not np.all(np.isfinite(du)) or not np.all(np.isfinite(dv)) or
+            np.any(du<=0) or np.any(dv<=0)):
+        raise ValueError("Finite positive represented q-cubed cell volumes required")
     deposition=np.zeros(len(new)-1)
     i=j=0
     while i<len(f) and j<len(deposition):
@@ -46,8 +52,11 @@ def rebin(old_edges,new_edges,old_f):
         if high>low:deposition[j]+=f[i]*(high-low)
         if u[i+1]<=v[j+1]:i+=1
         else:j+=1
-    result=deposition/np.diff(v)
-    if abs(float(np.dot(f,np.diff(u))-np.dot(result,np.diff(v))))>3e-12*max(1,float(np.dot(f,np.diff(u)))):
+    result=deposition/dv
+    before=float(np.dot(f,du));after=float(np.dot(result,dv))
+    if (not np.all(np.isfinite(result)) or not math.isfinite(before) or
+            not math.isfinite(after) or (before==0. and np.any(f>0)) or
+            abs(before-after)>3e-12*before):
         raise ArithmeticError("Number conservation failed")
     if min(result)<-1e-13 or max(result)>1+1e-13:
         raise ArithmeticError("Pauli violation")
