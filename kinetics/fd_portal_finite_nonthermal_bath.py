@@ -77,7 +77,7 @@ def resolve_rates(rate_one,rates):
     return tuple(rates)
 
 
-def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False,elastic_witness=None,witness_strength=0.,contact_mode="none",linear_transfer_mode="none",mediator_scale=1.,quadratic_transfer_mode="none",pair_no_spin_l2=False,pair_visible_classical=False,elastic_visible_classical=False):
+def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="occupation",q_max=64.,pair_refine=False,elastic_refine=False,flavor_audit=False,channels="both",rates=None,warm_thresholds=None,warm_width=.18,stop_temperature=.0107,extra_panels=12,observe_at_stop=False,extend_eos=False,export_profile=False,elastic_witness=None,witness_strength=0.,contact_mode="none",linear_transfer_mode="none",mediator_scale=1.,quadratic_transfer_mode="none",pair_no_spin_l2=False,pair_visible_classical=False,elastic_visible_classical=False,pair_exact_support_angle=False):
     if contact_mode not in ("none","pair","elastic","both"):
         raise ValueError("Unknown contact control")
     if linear_transfer_mode not in ("none","pair","elastic","both"):
@@ -103,6 +103,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
     floor=.0085 if extend_eos else .0098
     if not floor<=stop_temperature<=.0107 or extra_panels<2:
         raise ValueError("Stop within the valid EOS interval and supply at least two appended panels")
+    if pair_exact_support_angle and channels=="elastic":
+        raise ValueError("Exact pair angular cutoff requires pair events")
     if pair_visible_classical and (pair_no_spin_l2 or channels=="elastic"):
         raise ValueError("The pair classical control removes spin L2 intrinsically and requires pair events")
     thresholds=(32.,) if warm_thresholds is None else tuple(warm_thresholds)
@@ -209,7 +211,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         groups=np.zeros((6,nobs)) if flavor_audit else None
         if channels!="elastic":
             events=event_arrays(portal,T,D,by_flavor=flavor_audit,spin_l2=not (pair_no_spin_l2 or pair_visible_classical),
-                                visible_classical=pair_visible_classical)
+                                visible_classical=pair_visible_classical,
+                                energy_ceiling=piv[-1] if pair_exact_support_angle else None)
             ea,eb,U,R=events[:4]
             f,g=actual(ea),actual(eb)
             keep=(ea<=piv[-1])&(eb<=piv[-1])
@@ -351,6 +354,8 @@ def run(eos,restart,n=128,segments=8,fine=False,rate_one=False,interpolation="oc
         result.update(quadratic_transfer_mode=quadratic_transfer_mode)
     if mediator_scale!=1.:
         result.update(mediator_scale=mediator_scale,mediator_normalization="fixed zero transfer and width/mass")
+    if pair_exact_support_angle:
+        result.update(pair_support_angle="Gauss rule rescaled to exact dark angular cutoff")
     if pair_no_spin_l2 or pair_visible_classical:
         result.update(pair_spin_l2_enabled=False)
     if pair_visible_classical:
@@ -406,6 +411,7 @@ if __name__=='__main__':
     p.add_argument('--mediator-scale',type=float,default=1.)
     p.add_argument('--pair-no-spin-l2',action='store_true')
     p.add_argument('--pair-visible-classical',action='store_true')
+    p.add_argument('--pair-exact-support-angle',action='store_true')
     p.add_argument('--elastic-visible-classical',action='store_true')
     p.add_argument('--quadratic-transfer-mode',choices=('none','pair','elastic','both'),default='none')
     p.add_argument('--q-max',type=float,default=64.)

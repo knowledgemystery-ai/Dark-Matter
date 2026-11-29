@@ -16,7 +16,7 @@ from sm_dark_entropy_exchange_reference import StandardModel
 from timelike_portal_onsager_coverage_reference import mchi
 
 
-def event_arrays(portal, T, D, by_flavor=False, spin_l2=True, visible_classical=False):
+def event_arrays(portal, T, D, by_flavor=False, spin_l2=True, visible_classical=False, energy_ceiling=None):
     """Positive bath-side event measures before dark Pauli factors."""
     if visible_classical and spin_l2:
         raise ValueError("Classical visible statistics has no spin quadrupole; set spin_l2=False")
@@ -24,7 +24,18 @@ def event_arrays(portal, T, D, by_flavor=False, spin_l2=True, visible_classical=
     z, w = rule(portal.orders[2])
     z, w = (z+1)/2, w/2
     L2 = (3*z*z-1)/2
-    offset = k[:,:,None]*np.sqrt(vi)[:,None,None]*z/2
+    spread=k*np.sqrt(vi)[:,None]
+    if energy_ceiling is None:
+        offset=k[:,:,None]*np.sqrt(vi)[:,None,None]*z/2
+        dark_l2, dark_w = L2, w
+    else:
+        if not np.isfinite(energy_ceiling) or energy_ceiling<=mchi:
+            raise ValueError("Require finite retained dark daughter energy above mass")
+        room=2.*energy_ceiling-q
+        cap=np.clip(np.divide(room,spread,out=(room>0).astype(float),where=spread>0.),0.,1.)
+        angle=cap[:,:,None]*z
+        offset=spread[:,:,None]*angle/2.
+        dark_l2,dark_w=(3.*angle*angle-1.)/2.,cap[:,:,None]*w
     ea, eb = q[:,:,None]/2-offset, q[:,:,None]/2+offset
     gross = np.zeros((2,*ea.shape))
     components = np.zeros((len(leptons),2,*ea.shape)) if by_flavor else None
@@ -43,8 +54,9 @@ def event_arrays(portal, T, D, by_flavor=False, spin_l2=True, visible_classical=
                 vis = expit(f1)*expit(f2)
                 ang = (vis@w)[:,:,None]
                 if spin_l2:
-                    ang = ang + sp*(vis@(w*L2))[:,:,None]*L2
-            field=amp[:,:,None]*ang*w
+                    ld=L2 if energy_ceiling is None else dark_l2[use]
+                    ang = ang + sp*(vis@(w*L2))[:,:,None]*ld
+            field=amp[:,:,None]*ang*(dark_w if energy_ceiling is None else dark_w[use])
             gross[i,use] += field
             if by_flavor:
                 components[flavor,i,use]=field
