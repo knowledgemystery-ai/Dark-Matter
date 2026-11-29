@@ -1,0 +1,125 @@
+{
+  "scope": "Vacuum two-body geometry and initial forward source per same prescribed rest width only. No time evolution; no assumption about a physical near-threshold width.",
+  "cases": [
+    {
+      "empty": {
+        "m_over_parent": 0.0,
+        "cut": 0.001,
+        "direct_q_support": [
+          9.615349055793284e-05,
+          26.00009615349056
+        ],
+        "direct_q_E": 3.91158191545249e-07,
+        "parent_p_angle": 3.91158191545084e-07,
+        "relative_difference": 4.218847493575595e-13
+      },
+      "seeded": {
+        "m_over_parent": 0.0,
+        "cut": 0.001,
+        "direct_q_support": [
+          9.615349055793284e-05,
+          26.00009615349056
+        ],
+        "direct_q_E": 3.8212214007432213e-07,
+        "parent_p_angle": 3.8212214007423536e-07,
+        "relative_difference": 2.2715163083830703e-13
+      }
+    },
+    {
+      "empty": {
+        "m_over_parent": 0.10000000000000002,
+        "cut": 0.001,
+        "direct_q_support": [
+          9.51919556523535e-05,
+          25.74009519195565
+        ],
+        "direct_q_E": 4.0748654436425404e-07,
+        "parent_p_angle": 4.07486544364195e-07,
+        "relative_difference": 1.4477308241112041e-13
+      },
+      "seeded": {
+        "m_over_parent": 0.10000000000000002,
+        "cut": 0.001,
+        "direct_q_support": [
+          9.51919556523535e-05,
+          25.74009519195565
+        ],
+        "direct_q_E": 3.978337298602399e-07,
+        "parent_p_angle": 3.978337298602211e-07,
+        "relative_difference": 4.729550084903167e-14
+      }
+    },
+    {
+      "empty": {
+        "m_over_parent": 0.5,
+        "cut": 0.001,
+        "direct_q_support": [
+          7.211511791844963e-05,
+          19.50007211511792
+        ],
+        "direct_q_E": 1.1392686390807293e-06,
+        "parent_p_angle": 1.1392686390807547e-06,
+        "relative_difference": -2.2315482794965646e-14
+      },
+      "seeded": {
+        "m_over_parent": 0.5,
+        "cut": 0.001,
+        "direct_q_support": [
+          7.211511791844963e-05,
+          19.50007211511792
+        ],
+        "direct_q_E": 1.0902335725646923e-06,
+        "parent_p_angle": 1.0902335725647126e-06,
+        "relative_difference": -1.865174681370263e-14
+      }
+    },
+    {
+      "empty": {
+        "m_over_parent": 0.9,
+        "cut": 0.001,
+        "direct_q_support": [
+          1.826916320600723e-05,
+          4.940018269163203
+        ],
+        "direct_q_E": 2.9837509884044707e-05,
+        "parent_p_angle": 2.9837509884044758e-05,
+        "relative_difference": -1.6653345369377348e-15
+      },
+      "seeded": {
+        "m_over_parent": 0.9,
+        "cut": 0.001,
+        "direct_q_support": [
+          1.826916320600723e-05,
+          4.940018269163203
+        ],
+        "direct_q_E": 2.4983472151045333e-05,
+        "parent_p_angle": 2.4983472151045367e-05,
+        "relative_difference": -1.3322676295501878e-15
+      }
+    },
+    {
+      "empty": {
+        "m_over_parent": 0.99,
+        "cut": 0.001,
+        "direct_q_support": [
+          1.9134544621028647e-06,
+          0.5174019134544625
+        ],
+        "direct_q_E": 0.0005952985497601213,
+        "parent_p_angle": 0.0005952985497601213,
+        "relative_difference": 0.0
+      },
+      "seeded": {
+        "m_over_parent": 0.99,
+        "cut": 0.001,
+        "direct_q_support": [
+          1.9134544621028647e-06,
+          0.5174019134544625
+        ],
+        "direct_q_E": 0.0004468608586983343,
+        "parent_p_angle": 0.00044686085869833427,
+        "relative_difference": 2.220446049250313e-16
+      }
+    }
+  ]
+}
