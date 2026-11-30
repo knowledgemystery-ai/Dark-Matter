@@ -22,8 +22,7 @@ def matched(row,eos):
     eta=state(t,n)["eta"]
     b=Bath(row,eos)
     q=b.q
-    from scipy.integrate import cumulative_trapezoid
-    b.interp_integral=-cumulative_trapezoid(expit(eta-q[::-1]/t),q[::-1],initial=0.)[::-1]
+    b._set_rate_table(expit(eta-q/t))
     return b,lambda E:expit(eta-E/t)
 
 def differential(eos,row,edges,a,orders,shape,return_model=False,factorized=False,MB_trial=False):
