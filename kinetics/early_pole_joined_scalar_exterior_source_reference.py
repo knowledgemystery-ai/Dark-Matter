@@ -6,11 +6,40 @@ from pathlib import Path
 
 import numpy as np
 from scipy.optimize import brentq
-from scipy.special import expit, roots_legendre
+from scipy.special import roots_legendre
 
 from early_pole_archived_shared_cold_window_reference import Cold
 from early_pole_decay_mode_clock_reference import G, KAPPA
 from early_pole_native_aperture_witness_reference import GRID, occup
+
+
+def directed_decay_weights(a, b, fs):
+    """Represented FD/BE gain, loss, signed net, and affinity (logit convention)."""
+    if not np.isfinite(fs) or fs < 0. or not np.all(np.isfinite(a)) or not np.all(np.isfinite(b)):
+        raise ValueError("Finite fermion logits and a finite nonnegative scalar occupation are required.")
+    # Evaluate the directed weights without forming 1-expit(logit).  In
+    # particular a representable vacancy can remain after expit rounds to one.
+    log_gain=-np.logaddexp(0.,-a)-np.logaddexp(0.,b)+np.log1p(fs)
+    with np.errstate(under='ignore'):
+        gain=np.exp(log_gain)
+    if fs==0.:
+        return gain,np.zeros_like(gain),gain,None
+    log_loss=-np.logaddexp(0.,-b)-np.logaddexp(0.,a)+np.log(fs)
+    # log((1+fs)/fs), without overflowing the reciprocal of a tiny fs
+    # or rounding the ratio to one when fs is very large.
+    bose_affinity=(np.log1p(fs)-np.log(fs)) if fs<=1. else np.log1p(1./fs)
+    affinity=(a-b)+bose_affinity
+    if not np.all(np.isfinite(affinity)):
+        raise ArithmeticError("Nonfinite represented decay affinity.")
+    # gain/loss = exp(affinity).  Use the larger directed weight and
+    # expm1; neither a large nearly equal subtraction nor a growing exp.
+    with np.errstate(divide='ignore',under='ignore'):
+        loss=np.exp(log_loss)
+        log_net=np.where(affinity>=0.,log_gain,log_loss)+np.log(-np.expm1(-abs(affinity)))
+        net=np.sign(affinity)*np.exp(log_net)
+    if not np.all(np.isfinite(gain)) or not np.all(np.isfinite(loss)) or not np.all(np.isfinite(net)):
+        raise ArithmeticError("Nonfinite represented directed decay weight.")
+    return gain,loss,net,affinity
 
 
 def band_kernel(C, E, F, q, ms, fs, radial_order=8, angles=16, ledger=False, *, scale_log=0.):
@@ -27,6 +56,8 @@ def band_kernel(C, E, F, q, ms, fs, radial_order=8, angles=16, ledger=False, *, 
     output=np.zeros(4)
     derivative=np.zeros_like(E) if ledger else None
     entropy=0.
+    if not np.isfinite(fs) or fs<0.:
+        raise ValueError("Scalar occupation must be finite and nonnegative.")
     if ledger and fs<=0.:
         raise ValueError("A differentiable entropy check requires positive scalar occupation.")
     for i,j in zip(iis,jjs,strict=True):
@@ -57,17 +88,15 @@ def band_kernel(C, E, F, q, ms, fs, radial_order=8, angles=16, ledger=False, *, 
         wq=(h*w).ravel()*pp*dd/(E0*(E0-es)*vD)
         ua,ub=A.basis(pp),B.basis(dd)
         a,b=F[ia,0]+F[ia,1]*ua,F[ib,0]+F[ib,1]*ub
-        fp,fd=expit(a),expit(b)
-        seed=fp*(1-fd)
-        net=seed+fs*(fp-fd)
-        out=np.array([seed*(1+fs),fd*(1-fp)*fs,net,net*es])
+        gain,loss,net,affinity=directed_decay_weights(a,b,fs)
+        out=np.array([gain,loss,net,net*es])
         output+=out@wq
         if ledger:
             n=net*wq
             N=n.sum()
             derivative[ia]-=[N,n@ua]
             derivative[ib]+=[N,n@ub]
-            entropy+=n@(a-b+np.log1p(1./fs))
+            entropy+=n@affinity
     x=.05 if scale_log==0. else .05*np.exp(scale_log)
     scale=G*KAPPA*x*((1.06*x)**2-ms*ms)/(q*es)
     if ledger:
