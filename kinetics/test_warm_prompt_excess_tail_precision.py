@@ -49,6 +49,6 @@ def test_finite_inputs_no_overflow():
 def test_historical_grid_control():
     z=np.geomspace(1e-5,2.,101)
     l,s=np.meshgrid(z,z)
-    for cut in (.1,.3,.5):
+    for cut in (.1,.3,.5,0.7148213914435242):
         t=np.maximum(l+s-cut,0.)-np.maximum(l-cut,0.)-np.maximum(s-cut,0.)
         np.testing.assert_allclose(tail_change(l,s,cut),t,rtol=0.,atol=8e-16)
