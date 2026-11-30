@@ -67,19 +67,30 @@ class Reconstruction:
         return np.sum(self.w*f,axis=1)
 
     def solve(self,n):
-        target=n/self.number
-        if np.any(target<0) or (not self.bose and np.any(target>1+3.e-16)):
-            raise ValueError("outside number/occupancy domain")
+        n=np.asarray(n,dtype=float)
+        if (n.shape!=self.number.shape or not np.all(np.isfinite(n))
+                or np.any(n<0) or (not self.bose and np.any(n>self.number))):
+            raise ValueError("outside finite number/occupancy domain")
+        if (not np.all(np.isfinite(self.number)) or np.any(self.number<=0)
+                or not np.all(np.isfinite(self.cap)) or np.any(self.cap<=0)):
+            raise ValueError("unresolved shell normalization/capacity")
+        with np.errstate(over="ignore",under="ignore"):
+            target=n/self.number
+        if not np.all(np.isfinite(target)) or np.any((n>0)&(target==0)):
+            raise ValueError("unrepresentable normalized shell number")
         # Avoid evaluating infinite root brackets at the exact endpoints.
         active=(target>0)&(target<self.cap)
         ta=target[active]
         k,w=self.k[active],self.w[active]
         if self.bose:
-            lo=self.lo[active]-np.log1p(1/ta)
+            with np.errstate(over="ignore"):
+                lo=self.lo[active]-np.log1p(1/ta)
             hi=np.zeros(len(lo))
         else:
             lo=self.lo[active]+logit(ta)
             hi=self.hi[active]+logit(ta)
+        if not np.all(np.isfinite(lo)) or not np.all(np.isfinite(hi)):
+            raise ValueError("unresolved reconstruction root bracket")
         for _ in range(45):
             mid=(lo+hi)/2
             d=k-mid[:,None]
@@ -89,6 +100,16 @@ class Reconstruction:
             lo,hi=np.where(above,lo,mid),np.where(above,mid,hi)
         s=np.zeros_like(target)
         s[active]=(lo+hi)/2
+        # A finite shift alone does not certify the represented number.
+        # Preserve the original fit and fail closed when it loses the target.
+        d=k-s[active,None]
+        with np.errstate(over="ignore",under="ignore",divide="ignore",invalid="ignore"):
+            f=1/np.expm1(d) if self.bose else expit(-d)
+            got=(w*f).sum(1)
+            residual=abs(got-ta)/ta
+        if (not np.all(np.isfinite(s)) or not np.all(np.isfinite(residual))
+                or np.any(residual>1e-9)):
+            raise ValueError("unresolved represented shell number")
         return target,s
 
     def at(self,target,s,e,i,mode):
