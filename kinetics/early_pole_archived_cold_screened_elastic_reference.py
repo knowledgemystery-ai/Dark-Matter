@@ -150,11 +150,14 @@ class Screened(Elastic):
                 hdir[:,0]+=np.bincount(ids,weights=r,minlength=len(out))
                 hdir[:,1]+=np.bincount(ids,weights=r*basis,minlength=len(out))
             shape=out-hdir
-            normalized_fraction=heat**2/(G*ent) if ent>0. else 0.
+            # Normalize before squaring: the quadratic products may underflow
+            # or overflow although heat, conductance and entropy are finite.
+            heat_root=heat/np.sqrt(G)
+            normalized_fraction=float((heat_root/np.sqrt(ent))**2) if ent>0. else 0.
             assert 0.<=normalized_fraction<=1.+2e-10
             assert abs(np.sum(grad[d]*shape[d]))<3e-10*max(1.,abs(heat))
             heat_entropy=float(-np.sum(f[self.M.r[1].start:]*hdir[self.M.r[1].start:]))
-            assert abs(heat_entropy-heat**2/G)<2e-10*max(1.,heat_entropy)
+            assert abs(heat_entropy-heat_root**2)<2e-10*max(1.,heat_entropy)
             for vec in (hdir,shape):
                 assert abs(np.sum(grad*vec))<2e-10*max(np.sum(abs(vec)),1.)
                 assert max(abs(vec[sl,0].sum()) for sl in self.M.r[1:])<2e-10*max(np.sum(abs(vec)),1.)
