@@ -2,6 +2,7 @@
 import argparse
 import gzip
 import json
+import math
 from pathlib import Path
 
 import numpy as np
@@ -55,6 +56,8 @@ def band_kernel(C, E, F, q, ms, fs, radial_order=8, angles=16, ledger=False, *, 
     z,w=roots_legendre(radial_order)
     output=np.zeros(4)
     derivative=np.zeros_like(E) if ledger else None
+    signed_terms=[[],[]]
+    derivative_terms={} if ledger else None
     entropy=0.
     if not np.isfinite(fs) or fs<0.:
         raise ValueError("Scalar occupation must be finite and nonnegative.")
@@ -89,14 +92,22 @@ def band_kernel(C, E, F, q, ms, fs, radial_order=8, angles=16, ledger=False, *, 
         ua,ub=A.basis(pp),B.basis(dd)
         a,b=F[ia,0]+F[ia,1]*ua,F[ib,0]+F[ib,1]*ub
         gain,loss,net,affinity=directed_decay_weights(a,b,fs)
-        out=np.array([gain,loss,net,net*es])
-        output+=out@wq
+        output[:2]+=np.array([gain,loss])@wq
+        n=net*wq
+        # Keep individual represented signed products until the final reduction.
+        # Rounding a radial subtotal first can erase a residual between cells.
+        signed_terms[0].append(n)
+        signed_terms[1].append((net*es)*wq)
         if ledger:
-            n=net*wq
-            N=n.sum()
-            derivative[ia]-=[N,n@ua]
-            derivative[ib]+=[N,n@ub]
+            for k,sign,u in ((ia,-1.,ua),(ib,1.,ub)):
+                terms=derivative_terms.setdefault(k,[[],[]])
+                terms[0].append(sign*n)
+                terms[1].append(sign*(n*u))
             entropy+=n@affinity
+    output[2:]=[math.fsum(v for part in terms for v in part) for terms in signed_terms]
+    if ledger:
+        for k,terms in derivative_terms.items():
+            derivative[k]=[math.fsum(v for part in t for v in part) for t in terms]
     x=.05 if scale_log==0. else .05*np.exp(scale_log)
     scale=G*KAPPA*x*((1.06*x)**2-ms*ms)/(q*es)
     if ledger:
