@@ -26,6 +26,11 @@ class Model:
     def split(self,y):
         return np.split(y[:-1],4)
     def admissible(self,y):
+        y=np.asarray(y)
+        # The last component is signed parent energy, but must be finite.
+        if (y.shape!=(4*self.n+1,) or y.dtype.kind not in "fiu"
+                or not np.all(np.isfinite(y))):
+            return False
         nb,nf,kb,kf=self.split(y)
         if np.any(nb<0) or np.any(nf<0) or np.any(nf>self.F.number):
             return False
