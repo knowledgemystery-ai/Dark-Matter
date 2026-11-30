@@ -3,9 +3,11 @@ import argparse
 import json
 import math
 from pathlib import Path
+from early_pole_warm_frw_receipt_controls import ppm, validate_profiles
 
 
 def summarize(base72, strict72, strict144):
+    validate_profiles(((base72, 72, False), (strict72, 72, True), (strict144, 144, True)))
     docs=dict(base72=base72,strict72=strict72,strict144=strict144)
     controls=('projection','grid','duration','expands','final_log_scale','initial_warm_nodes')
     out={}
@@ -42,14 +44,14 @@ def summarize(base72, strict72, strict144):
                    for k in ('cold_gain','warm_gain')):
                 raise ValueError('Invalid active-marker growth for paired difference.')
         same=('warm_gain','cold_gain')
-        redshift={k:1e6*(active['expands'][k]/active['fixed'][k]-1) for k in same}
+        redshift={k:ppm(active['expands'][k], active['fixed'][k]) for k in same}
         out[label]=dict(redshift_ppm=redshift,active=active,
                         max_abs_trace_subtracted_energy_defect_4_arms=max(
                             abs(x['redshift_subtracted_defect']) for x in all_arms),
                         max_abs_entropy_defect_4_arms=max(
                             abs(x['entropy_defect']) for x in all_arms))
     def difference(a,b):
-        return {k:{field:1e6*(out[b]['active'][k][field]/out[a]['active'][k][field]-1)
+        return {k:{field:ppm(out[b]['active'][k][field], out[a]['active'][k][field])
                    for field in ('cold_gain','warm_gain')} for k in ('fixed','expands')}
     return dict(cases=out,change_budget_at_72_ppm=difference('base72','strict72'),
                 change_width_at_fixed_budget_ppm=difference('strict72','strict144'),

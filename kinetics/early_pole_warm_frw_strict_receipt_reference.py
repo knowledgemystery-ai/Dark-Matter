@@ -2,9 +2,12 @@
 import argparse
 import json
 from pathlib import Path
+from early_pole_warm_frw_receipt_controls import ppm, validate_profiles
 
 
 def compare(old, strict):
+    panels = old['fixed']['panels']
+    validate_profiles(((old, panels, False), (strict, 2 * panels, True)))
     cases={}
     for key, expands in (('fixed',False),('expands',True)):
         a,b=old[key],strict[key]
@@ -28,7 +31,7 @@ def compare(old, strict):
     effects={}
     for p,docs in (('base',old),('strict',strict)):
         a,b=(docs[k]['arms'][1] for k in ('fixed','expands'))
-        effects[p]={k:1e6*(b[k]/a[k]-1) for k in ('cold_gain','warm_gain')}
+        effects[p]={k:ppm(b[k], a[k]) for k in ('cold_gain','warm_gain')}
     return dict(cases=cases, expanding_minus_fixed_ppm=effects,
                 profile_panels=[old['fixed']['panels'],strict['fixed']['panels']],
                 scope='Simultaneous macro step and local energy budget change under a prescribed radiation clock.')
