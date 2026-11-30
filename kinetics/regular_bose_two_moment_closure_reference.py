@@ -15,11 +15,35 @@ def occupation(alpha,beta,s):
 
 
 def infer(lo,hi,mass,fill,mean_s,order=96):
-    if not (fill>0 and 0<mean_s<1):
+    if not (np.isfinite(fill) and fill>0 and 0<mean_s<1):
         raise ValueError("strictly interior finite BE moments required")
     s,w,_,_=mesh(lo,hi,mass,order)
     base=np.log1p(1/fill)
     target=fill*mean_s
+    if not (np.isfinite(base) and base>0 and np.isfinite(target) and target>0):
+        raise ValueError("unrepresentable BE target moments")
+
+    def verified_return(alpha,beta):
+        # The outer root's absolute slope tolerance is not a moment guarantee,
+        # particularly for high occupation. Check the represented parameters
+        # that callers actually receive, not the internal shifted exponent.
+        if not (np.isfinite(alpha) and np.isfinite(beta) and
+                alpha>0 and alpha+beta>0):
+            raise ArithmeticError("unresolved represented BE moments: nonpositive or nonfinite exponent")
+        with np.errstate(over="ignore",divide="ignore",invalid="ignore"):
+            f=occupation(alpha,beta,s)
+            n=float(w@f)
+            k=float(w@(s*f))
+            number_error=abs(n/fill-1.)
+            moment_error=abs(k/target-1.)
+        # Reuse the existing independent benchmark's numerical error budget.
+        # This is an internal quadrature guard, not a continuum validation.
+        if (not np.all(np.isfinite(f)) or np.any(f<0) or
+                not np.isfinite(number_error) or not np.isfinite(moment_error) or
+                max(number_error,moment_error)>2e-8):
+            raise ArithmeticError("unresolved represented BE moments: number or kinetic residual exceeds tolerance")
+        return alpha,beta
+
     def inner(beta):
         # Exponent shifted by its lower endpoint: s if beta>=0,
         # or 1-s if beta<0, to avoid cancellation at the pole.
@@ -36,7 +60,7 @@ def infer(lo,hi,mass,fill,mean_s,order=96):
         return A,float(w@(s*f(A)))
     e0=inner(0.)[1]
     if abs(e0-target)<1e-14*fill:
-        return base,0.
+        return verified_return(base,0.)
     if e0>target:
         sign=1
     else:
@@ -71,7 +95,7 @@ def infer(lo,hi,mass,fill,mean_s,order=96):
     val=brentq(lambda a:reached(a)/fill,a,b,xtol=2e-12)
     beta=val*sign
     A,_=inner(beta)
-    return A+max(0.,-beta),beta
+    return verified_return(A+max(0.,-beta),beta)
 
 
 def test():
