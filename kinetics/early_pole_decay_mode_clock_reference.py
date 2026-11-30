@@ -23,9 +23,13 @@ def intervals(M,m,b,p):
     return E,lo,hi,2*p*D/(m*m) if m else np.inf,D/M
 
 
+def parent_integral_width(l,w):
+    """Integrate FD using the known interval width, even below one ulp of l."""
+    return np.log1p(np.exp(-l)*(-np.expm1(-w))/(1+np.exp(-l-w)))
+
+
 def parent_integral(l,h):
-    w=h-l
-    return np.log1p(np.exp(-l)*(-np.expm1(-w))/(1+np.exp(-h)))
+    return parent_integral_width(l,h-l)
 
 
 def kernel(M,m,b,p,mu=None):
@@ -35,12 +39,13 @@ def kernel(M,m,b,p,mu=None):
     E,l,h,dx,P=ranges
     fac=G*M*M/(2*E*p*P)
     if mu is None:
-        A=parent_integral(l,l+dx)
+        A=parent_integral_width(l,dx)
         B=A
     else:
         # Wide intervals are truncated in the FD tails, not at a physical pole.
-        upper=min(l+dx,max(90.,l+30.))
-        A=quad(lambda y:expit(-y)*expit(y-E-mu),l,upper,
+        width=min(dx,max(90.-l,30.))
+        # Integrate over the offset; rounded absolute endpoints may coincide.
+        A=quad(lambda s:expit(-l-s)*expit(l+s-E-mu),0.,width,
                epsabs=1e-14,epsrel=2e-11)[0]
         B=A*(-np.expm1(E+mu))
     yuk=2*P/M*((M+b)**2-m*m)/M**2
