@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 from scipy.integrate import solve_ivp
 from scipy.special import roots_legendre, expit
-from early_pole_paired_hartree_matrix_reference import DirectDriver
+from early_pole_paired_hartree_matrix_reference import DirectDriver, _parent_bin_overlap
 from early_pole_decay_mode_clock_reference import X,G,KAPPA
 
 
@@ -18,9 +18,7 @@ def ledger(d,x,u,b):
     s=A0*E+p*D
     lo=(x*x*E*E+D*D)/s
     span=2*p*D/(m*m)
-    ll=np.maximum(lo[:,None],E[:,None]+d.ef[None,:-1])
-    hh=np.minimum((lo+span)[:,None],E[:,None]+d.ef[None,1:])
-    dr=np.maximum(hh-ll,0.)
+    ll,dr=_parent_bin_overlap(E,lo,span,d.ef)
     assert x>m
     row=KAPPA*G*x*(x*x-m*m)/(E*p)
     A=np.log1p(np.exp(-ll)*(-np.expm1(-dr))/(1+np.exp(-ll-dr)))
