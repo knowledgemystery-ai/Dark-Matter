@@ -31,6 +31,34 @@ def _endpoint_gain(initial, final):
                      for term in (float(b),-float(a)))
 
 
+def _checkpoint_digest(record):
+    """Bind all parsed checkpoint fields; detect corruption, not authentication."""
+    payload={k:v for k,v in record.items() if k!='checkpoint_digest'}
+    encoded=json.dumps(payload,sort_keys=True,separators=(',',':'),allow_nan=False).encode('utf-8')
+    return hashlib.sha256(encoded).hexdigest()
+
+
+def _validate_checkpoint_record(old,panels):
+    if not isinstance(old,dict) or not isinstance(old.get('physics'),dict) or old['physics'].get('format')!=2:
+        raise ValueError("Unsupported warm FRW checkpoint format; restart from the original bundle.")
+    if old.get('checkpoint_digest')!=_checkpoint_digest(old):
+        raise ValueError("Warm FRW checkpoint payload digest mismatch.")
+    results=old.get('finished_arms')
+    arm=old.get('arm')
+    begin=old.get('arm_step')
+    done=old.get('global_steps_done')
+    implicit=old.get('implicit')
+    work=old.get('maximum_decay_work')
+    if (type(arm) is not int or arm not in (0,1) or type(begin) is not int
+        or not 1<=begin<=panels or type(done) is not int or done!=arm*panels+begin
+        or not isinstance(results,list) or len(results)!=arm
+        or (arm==1 and (not isinstance(results[0],dict) or results[0].get('warm_active') is not False))
+        or not isinstance(implicit,list) or len(implicit)!=begin
+        or any(not isinstance(d,dict) for d in implicit)
+        or type(work) not in (int,float) or not 0<=work<3e-13):
+        raise ValueError("Warm FRW checkpoint boundary or ledger is invalid.")
+
+
 def run(bundle,projection,duration,panels,expands,warm_order=None,checkpoint=None,resume=False,
         checkpoint_every=6,stop_after=None,clock_mode="radiation",
         elastic_energy_budget=None,progress_every=0):
@@ -40,7 +68,7 @@ def run(bundle,projection,duration,panels,expands,warm_order=None,checkpoint=Non
         raise ValueError("Use a nonnegative progress interval.")
     if clock_mode not in ("radiation","initial-density","live-density"):
         raise ValueError("Unknown collision clock normalization.")
-    if checkpoint_every<1 or (stop_after is not None and (not checkpoint or not 1<=stop_after<=2*panels)):
+    if checkpoint_every<1 or (stop_after is not None and (type(stop_after) is not int or not checkpoint or not 1<=stop_after<=2*panels)):
         raise ValueError("Checkpoint controls must name valid stopped macro steps.")
     if resume and not checkpoint:
         raise ValueError("A resumed run needs a checkpoint.")
@@ -49,6 +77,7 @@ def run(bundle,projection,duration,panels,expands,warm_order=None,checkpoint=Non
         if not resume:
             raise FileExistsError("Checkpoint exists; resume explicitly or choose a fresh path.")
         old=json.loads(Path(checkpoint).read_text())
+        _validate_checkpoint_record(old,panels)
     elif resume:
         raise FileNotFoundError(checkpoint)
     physics=None
@@ -60,14 +89,12 @@ def run(bundle,projection,duration,panels,expands,warm_order=None,checkpoint=Non
                    ConversionKernel.collision,ElasticChannels.collision):
             path=Path(fn.__code__.co_filename)
             code.append(hashlib.sha256(path.read_bytes()).hexdigest())
-        physics=dict(format=1,projection=projection,duration=duration,panels=panels,expands=expands,
+        physics=dict(format=2,projection=projection,duration=duration,panels=panels,expands=expands,
                      warm_order=warm_order,clock_mode=clock_mode,elastic_energy_budget=elastic_energy_budget,bundle_sha=hashlib.sha256(Path(bundle).read_bytes()).hexdigest(),
                      code=code,numpy=np.__version__,scipy=scipy_version)
     results=[] if old is None else old["finished_arms"]
-    if old is not None and (not isinstance(results,list) or len(results)>1 or old.get('arm')!=len(results)):
-        raise ValueError("Checkpoint arm and completed ledger disagree.")
-    if old is not None and stop_after is not None and stop_after<old["global_steps_done"]:
-        raise ValueError("The requested stopping boundary is before the checkpoint.")
+    if old is not None and stop_after is not None and stop_after<=old["global_steps_done"]:
+        raise ValueError("The requested stopping boundary must follow the checkpoint.")
     with gzip.open(bundle,'rt') as fp:
         raw=json.load(fp)['branches'][projection]
     grid=raw['grid']
@@ -203,9 +230,11 @@ def run(bundle,projection,duration,panels,expands,warm_order=None,checkpoint=Non
                 raise ValueError("Stored warm FRW state is invalid.")
 
         def save(k):
-            atomic_write(checkpoint,dict(physics=physics,finished_arms=results,arm=arm,arm_step=k,
+            record=dict(physics=physics,finished_arms=results,arm=arm,arm_step=k,
                 global_steps_done=arm*panels+k,initial_digest=state_digest(z0),state_digest=state_digest(z),
-                state=z.tolist(),implicit=implicit,maximum_decay_work=work_max))
+                state=z.tolist(),implicit=implicit,maximum_decay_work=work_max)
+            record['checkpoint_digest']=_checkpoint_digest(record)
+            atomic_write(checkpoint,record)
 
         def solver(model,y,dt):
             return elastic_step(model,y,dt,energy_budget=elastic_energy_budget)
