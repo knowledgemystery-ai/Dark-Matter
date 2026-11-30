@@ -36,7 +36,25 @@ class Bath:
         v=self(q)
         nn=np.trapezoid(2*a*a*v/np.pi**2,a)
         assert abs(nn/n-1)<.18,(n,nn)
-        if not smooth:
+        if smooth:
+            # Integrate the represented log-PCHIP on its actual finite
+            # knot intervals. A uniform sampled trapezoid can miss the
+            # sharp support endpoints even when its 18% check passes.
+            from scipy.integrate import quad
+            moments=[]
+            errors=[]
+            for lo,hi in zip(self.curve.x[:-1],self.curve.x[1:]):
+                value,error=quad(lambda x:math.exp(float(self.curve(x))+3*x),
+                                 lo,hi,epsabs=0.,epsrel=1e-10)
+                moments.append(value)
+                errors.append(error)
+            total=math.fsum(moments)
+            nn=2*total/np.pi**2
+            if not (math.isfinite(nn) and nn>0. and
+                    math.fsum(errors)<=1e-9*total):
+                raise ValueError("unresolved smooth bath number integral")
+            assert abs(nn/n-1)<.18,(n,nn)
+        else:
             # The cell means have an exact number measure. Keep the sampled
             # grid check above, but do not normalize a discontinuous profile
             # by an approximate trapezoid integral across its jumps.
