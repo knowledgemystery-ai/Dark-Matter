@@ -105,14 +105,41 @@ class Model:
         return self.project(G-L)
 
     def entropy_check(self,y):
+        # The finite-affinity identity applies only to interior regular states.
+        if self.thermal!="regular":
+            raise ValueError("entropy identity requires regular BE reconstruction")
         p,f,thermo=self.reconstruct(y)
+        if (not np.all(np.isfinite(p)) or not np.all(np.isfinite(f))
+                or not np.all(np.isfinite(thermo)) or np.any(p<=0)
+                or np.any(f<=0) or np.any(f>=1)):
+            raise ValueError("finite interior occupations and affinities required")
         g,l=self.flux(p,f)
+        if (not g.size or not np.all(np.isfinite(g)) or not np.all(np.isfinite(l))
+                or np.any(g<=0) or np.any(l<=0)):
+            raise ValueError("zero or nonfinite channel: finite entropy identity unresolved")
         v=g-l
-        e=float(v@(np.log(g)-np.log(l)))
+        d=np.abs(v)
+        low=np.minimum(g,l)
+        close=d<=low
+        affinity=np.empty_like(d)
+        affinity[close]=np.log1p(d[close]/low[close])
+        affinity[~close]=np.log(np.maximum(g,l)[~close])-np.log(low[~close])
+        e=float(d@affinity)
         ydot=self.project(v)
         moment=float(thermo.ravel()@ydot[:-1]+ydot[-1])
-        err=abs(e-moment)/max(abs(e),1e-300)
-        assert e>0 and err<2e-9
+        if not np.isfinite(e) or not np.isfinite(moment):
+            raise ValueError("nonfinite entropy identity")
+        if e==0.:
+            # Equal represented positive channels are a zero-residual control,
+            # not a proof of exact physical detailed balance. A lost nonzero
+            # production (underflow) must not be certified as zero.
+            if np.any(v!=0.) or moment!=0.:
+                raise ValueError("unresolved zero entropy residual")
+            err=0.
+        else:
+            err=abs(e-moment)/e
+        if not err<2e-9:
+            raise ValueError("entropy moment identity outside relative tolerance")
         return dict(entropy_production_event=e,entropy_production_moment=moment,
                     relative_identity_error=err)
 
