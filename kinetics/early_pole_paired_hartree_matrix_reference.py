@@ -9,6 +9,27 @@ from early_pole_decay_mode_clock_reference import G,X,KAPPA,kernel
 from early_pole_shell_hartree_feedback_reference import S,Y
 
 
+def _parent_bin_overlap(E, lo, span, edges):
+    """Use the known width for strictly contained represented intervals.
+
+    Partial intersections retain the clipped endpoint calculation and its
+    represented-input limitations. Both rate and energy ledgers use this
+    same aperture; no rounded endpoint difference may exceed its span.
+    """
+    left = E[:, None] + edges[None, :-1]
+    right = E[:, None] + edges[None, 1:]
+    lower = lo[:, None]
+    width = span[:, None]
+    ll = np.maximum(lower, left)
+    hh = np.minimum(lower + width, right)
+    de = np.minimum(np.maximum(hh - ll, 0.), width)
+    # Certify containment in the represented chart without adding a tiny
+    # width to a much larger lower endpoint. Strict lower margin and an
+    # outward-rounded upper-distance bound avoid claiming a grazing bin.
+    full = (left < lower) & (np.nextafter(right - lower, -np.inf) >= width)
+    return ll, np.where(full, width, de)
+
+
 class Driver:
     def __init__(self,ns,nf,lam,b,qlow):
         self.ed=np.unique(np.r_[np.geomspace(qlow,25.,ns+1),1e-5,.1])
@@ -43,11 +64,7 @@ class Driver:
         fp=A*E+p*D
         lo=(x*x*E*E+D*D)/fp
         span=2*p*D/(m*m)
-        hi=lo+span
-        ll=np.maximum(lo[:,None],E[:,None]+self.ef[None,:-1])
-        hh=np.minimum(hi[:,None],E[:,None]+self.ef[None,1:])
-        # Span can be smaller than the precision of adding endpoints.
-        de=np.minimum(np.maximum(hh-ll,0.),span[:,None])
+        ll,de=_parent_bin_overlap(E,lo,span,self.ef)
         occ=np.log1p(np.exp(-ll)*(-np.expm1(-de))/(1+np.exp(-ll-de)))
         fac=KAPPA*G*x*((x+self.b)**2-m*m)/(E*p)
         return occ*fac[:,None],de*fac[:,None]
