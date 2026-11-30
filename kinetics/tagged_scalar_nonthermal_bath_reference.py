@@ -17,7 +17,8 @@ class Bath:
         bins=np.array(row["scalar_differential_bins"])*T
         counts=np.array(row["stable_normalized_counts"])
         n=sum(row["stable_yields"])*eos.state(T)[2]
-        f=n*counts/(4*np.diff(bins**3)/(6*np.pi**2))
+        measure=4*np.diff(bins**3)/(6*np.pi**2)
+        f=n*counts/measure
         # Interpolate finite positive supported means without extrapolating
         # the sparse high-momentum tail; retain a distinct cell-means control.
         z=np.sqrt(bins[:-1]*bins[1:])
@@ -35,6 +36,12 @@ class Bath:
         v=self(q)
         nn=np.trapezoid(2*a*a*v/np.pi**2,a)
         assert abs(nn/n-1)<.18,(n,nn)
+        if not smooth:
+            # The cell means have an exact number measure. Keep the sampled
+            # grid check above, but do not normalize a discontinuous profile
+            # by an approximate trapezoid integral across its jumps.
+            nn=math.fsum(f*measure)
+            assert abs(nn/n-1)<.18,(n,nn)
         self.relative_renormalization=n/nn
         self.normalization=n/nn
         self.q=q
@@ -53,7 +60,7 @@ class Bath:
             v=np.exp(np.where(np.isfinite(x),x,-800.))
         else:
             i=np.searchsorted(self.bins,p,side="right")-1
-            v=np.where(i<len(self.f0),self.f0[np.clip(i,0,len(self.f0)-1)],0.)
+            v=np.where((i>=0)&(i<len(self.f0)),self.f0[np.clip(i,0,len(self.f0)-1)],0.)
         ans=self.normalization*v
         assert np.min(ans)>=0. and np.max(ans)<.08
         return ans
