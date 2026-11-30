@@ -32,7 +32,7 @@ class Cell:
         def f(z):return expit(z@self.B)
         def calc(z):
             o=f(z)
-            D=o*(1-o)
+            D=o*expit(-(z@self.B))
             return (self.I@o-Y)/self.W, (self.I*D)@self.B.T/self.W
         b0=np.array([np.log(q/(1-q)),0.])
         fit=root(lambda z:calc(z)[0],b0,jac=lambda z:calc(z)[1],tol=2e-10)
@@ -41,8 +41,10 @@ class Cell:
         F=f(z)
         V=self.W*calc(z)[1]
         J=self.w@(self.inv*F)
-        derivative=((self.I*(F*(1-F)*self.inv)).sum(axis=1))@np.linalg.inv(V)
-        S=(-self.w)@(xlogy(F,F)+xlogy(1-F,1-F))
+        D=F*expit(-(z@self.B))
+        derivative=((self.I*(D*self.inv)).sum(axis=1))@np.linalg.inv(V)
+        x=np.abs(z@self.B)
+        S=self.w@(np.logaddexp(0.,-x)+x*expit(-x))
         return z,J,derivative,S
 
     def basis(self,p):
