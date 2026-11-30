@@ -1,5 +1,5 @@
 """Fixed injection spectrum test, no scalar stimulation or bath dynamics."""
-import argparse,json
+import argparse,json,math
 from pathlib import Path
 import numpy as np
 from scipy.integrate import cumulative_trapezoid
@@ -37,7 +37,9 @@ class Bath:
         assert abs(nn/n-1)<.18,(n,nn)
         self.relative_renormalization=n/nn
         self.normalization=n/nn
-        self.interp_integral=-cumulative_trapezoid((v*self.normalization)[::-1],q[::-1],initial=0.)[::-1]
+        v=v*self.normalization
+        self.cell_means=(v[:-1]+v[1:])*.5
+        self.interp_integral=-cumulative_trapezoid(v[::-1],q[::-1],initial=0.)[::-1]
         self.q=q
 
     def __call__(self,E):
@@ -52,13 +54,35 @@ class Bath:
         assert np.min(ans)>=0. and np.max(ans)<.08
         return ans
 
+    def _supported_integral(self,lo,d):
+        # Integrate the original piecewise-constant trapezoid cell means.
+        # Clip to the represented energy grid, with no extrapolation.
+        q=self.q
+        if d<=0. or lo>=q[-1] or math.fsum((lo,-q[0],d))<=0.:
+            return 0.
+        i0=max(0,np.searchsorted(q,lo,side="right")-1)
+        if math.fsum((lo,-q[-1],d))>=0.:
+            # The nominal caller usually spans the remaining support.
+            # Sum a positive partial cell and the stored positive suffix.
+            left=max(lo,q[i0])
+            return math.fsum(((q[i0+1]-left)*self.cell_means[i0],self.interp_integral[i0+1]))
+        i1=min(len(q)-1,np.searchsorted(q,lo+d,side="right"))
+        terms=[]
+        for i in range(i0,i1):
+            left=max(lo,q[i])
+            # Preserve a represented width even if lo+d rounds to lo.
+            overlap=min(q[i+1]-left,math.fsum((lo,-left,d)))
+            if overlap>0.:
+                terms.append(overlap*self.cell_means[i])
+        return math.fsum(terms)
+
     def rate(self,p):
         # Negligible chi1 by prompt-decay control. Other inverse damping
         # from the injected chi2 spectrum, with no tail extrapolation.
         e,L,d=limits(p)
         if p==0.:return 0.
-        a,b=np.interp([L-e,L-e+d],self.q,self.interp_integral)
-        return 4*width*M*M/(2*P*p*e)*max(0.,a-b)
+        integral=self._supported_integral(L-e,d)
+        return 4*width*M*M/(2*P*p*e)*integral
 
 def evaluate(row,eos,smooth=True,n=(6,5,4,14),pole=.82):
     T=row["TF"]
