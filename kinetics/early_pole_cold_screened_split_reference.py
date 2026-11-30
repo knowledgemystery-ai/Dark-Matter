@@ -18,6 +18,7 @@ from early_pole_screened_active_response_update_reference import ActiveResponse
 from early_pole_archived_live_compton_reference import ComptonKernel
 from early_pole_archived_live_flavor_conversion_reference import ConversionKernel
 from early_pole_screened_elastic_channel_sum_reference import ElasticChannels
+from early_pole_split_checkpoint_integrity import seal, validate_records
 
 def state_digest(x):
     return hashlib.sha256(np.asarray(x,dtype='<f8').tobytes()).hexdigest()
@@ -45,14 +46,14 @@ def run(grid,duration,count,pair,method="backward",strength=1.,projection="steps
         raise ValueError("A finite positive explicit elastic energy budget requires backward steps.")
     if resume and not checkpoint:
         raise ValueError("resume requires a checkpoint path")
-    if checkpoint_every<1 or progress_every<0:
+    if type(count) is not int or count<1 or isinstance(duration,(bool,np.bool_)) or not np.isfinite(duration) or duration<=0.:
+        raise ValueError("positive finite duration and integer step count required")
+    if type(checkpoint_every) is not int or type(progress_every) is not int or checkpoint_every<1 or progress_every<0:
         raise ValueError("invalid checkpoint or progress interval")
-    if stop_after is not None and (not checkpoint or not 1<=stop_after<=count):
+    if stop_after is not None and (not checkpoint or type(stop_after) is not int or not 1<=stop_after<=count):
         raise ValueError("stop-after requires a checkpoint and a valid step")
     if checkpoint and not resume and Path(checkpoint).exists():
         raise FileExistsError("checkpoint exists: use explicit resume or choose a new path")
-    if duration<=0. or count<1:
-        raise ValueError("positive duration and step count required")
     if strength<0. or same_soft_strength<0.:
         raise ValueError("elastic strength cannot be negative")
     if not 0. <= witness_mix < 1. or (witness_mix and projection!="steps"):
@@ -140,7 +141,7 @@ def run(grid,duration,count,pair,method="backward",strength=1.,projection="steps
     if outer_order!='slow-elastic-slow':
         physics['outer_order']=outer_order
     if checkpoint:
-        physics.update(format=1,numpy=np.__version__,scipy=scipy_version,state_initial=state_digest(z0),
+        physics.update(format=2,numpy=np.__version__,scipy=scipy_version,state_initial=state_digest(z0),
                        graph_code=[hashlib.sha256(Path(__file__).with_name(n+'.py').read_bytes()).hexdigest()
                                    for n in (Path(__file__).stem,'early_pole_archived_cold_screened_elastic_reference',
                                              'early_pole_same_flavor_screened_pole_reference',
@@ -148,13 +149,35 @@ def run(grid,duration,count,pair,method="backward",strength=1.,projection="steps
                                              'early_pole_screened_elastic_discrete_gradient_reference',
                                              'early_pole_archived_shared_cold_window_reference',
                                              'early_pole_archived_live_compton_reference',
-                                             'early_pole_archived_live_flavor_conversion_reference')])
+                                             'early_pole_archived_live_flavor_conversion_reference',
+                                             'early_pole_screened_elastic_channel_sum_reference',
+                                             'early_pole_split_checkpoint_integrity',
+                                             'early_pole_archived_extended_pair_decay_window_reference',
+                                             'early_pole_frozen_dynamic_vlasov_reference',
+                                             'early_pole_frozen_screened_elastic_amplitude_reference',
+                                             'early_pole_live_aperture_witness_reprojection_reference',
+                                             'early_pole_native_aperture_witness_reference')])
+        archive_paths={name:Path('results')/name for name in
+                       (f'early-pole-spectrum-{g}-m06-2026-11-26.json.gz'
+                        for g in sorted({grid,aperture_grid or grid}))}
+        if witness_mix:
+            archive_paths['witness_profile']=PROFILES
+            archive_paths['witness_spectrum']=PROFILES.parent/f'early-pole-spectrum-{grid}-m06-2026-11-26.json.gz'
+        physics['archive_inputs']={k:hashlib.sha256(v.read_bytes()).hexdigest()
+                                   for k,v in archive_paths.items()}
     start=0
     states=[float(M.ns.sum())]
     if resume:
         old=json.loads(Path(checkpoint).read_text())
-        if old.get('physics')!=physics:
+        if not isinstance(old,dict) or old.get('physics')!=physics:
             raise ValueError("checkpoint does not match the inputs or solver version")
+        validate_records(old,count=count,duration=duration,weights=weights,
+                         boundaries=None if weights is None else boundaries,
+                         elastic=bool(strength or same_soft_strength),active=active is not None,
+                         snapshots=snapshots,compton=photon_scattering is not None,
+                         conversion=conversion is not None,outer_order=outer_order,
+                         screening_update=screening_update,n=M.n,hard_cells=M.j0//2,
+                         species_count=len(M.M.r),state_size=z0.size)
         z=np.asarray(old['state'],dtype=float)
         start=old['steps_done']
         states=old['states']
@@ -178,11 +201,11 @@ def run(grid,duration,count,pair,method="backward",strength=1.,projection="steps
     if limit<start:
         raise ValueError("stop-after precedes the restored step")
     def store(k):
-        atomic_write(checkpoint,dict(physics=physics,steps_done=k,state=z.tolist(),
+        atomic_write(checkpoint,seal(dict(physics=physics,steps_done=k,state=z.tolist(),
                                      state_digest=state_digest(z),states=states,controls=controls,pictures=pictures,
                                      updates=updates,slow_calls=slow_calls,
                                      compton_reject=None if photon_scattering is None else photon_scattering.reject,
-                                     conversion_reject=None if conversion is None else conversion.reject))
+                                     conversion_reject=None if conversion is None else conversion.reject)))
     for j in range(start,limit):
         if weights is not None:
             h=weights[j]*unit
