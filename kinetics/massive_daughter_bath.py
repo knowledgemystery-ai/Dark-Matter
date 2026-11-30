@@ -16,7 +16,36 @@ def allowed_area(elo,ehi,rlo,rhi,x,m):
         high=rhi if m==0 else np.minimum(rhi,K*(E+p)/(m*m))
         dr=np.maximum(high-low,0.)
         return E*dr-K/2*np.log1p(dr/low)-m*m/(4*K)*dr*(2*low+dr)
-    return np.maximum(positive_integral(ehi)-positive_integral(elo),0.)
+    legacy=np.maximum(positive_integral(ehi)-positive_integral(elo),0.)
+    # A fully allowed rectangle has exactly its geometric area. Subtracting
+    # the two large primitives can erase a narrow but positive energy cell.
+    # Certify full support from the convex lower energy boundary in r:
+    # E_min(r)=K/(2*r)+m*m*r/(2*K). Its maximum on [rlo,rhi] is
+    # at an endpoint. Outward bounds avoid declaring a grazing cell full
+    # merely because a rounded threshold fell on the other side.
+    x64,m64=float(x),float(m)
+    if not (np.isfinite(x64) and np.isfinite(m64) and x64>m64>=0
+            and x64==x and m64==m):
+        return legacy
+    up=lambda v:np.nextafter(v,np.inf)
+    down=lambda v:np.nextafter(v,-np.inf)
+    with np.errstate(over='ignore',under='ignore',divide='ignore',invalid='ignore'):
+        klo=down(down(down(x64-m64)*down(x64+m64))*.5)
+        khi=up(up(up(x64-m64)*up(x64+m64))*.5)
+        if not (0<klo<=khi and np.isfinite(khi)):
+            return legacy
+        rlo64,rhi64=np.asarray(rlo,dtype=float),np.asarray(rhi,dtype=float)
+        elo64,ehi64=np.asarray(elo,dtype=float),np.asarray(ehi,dtype=float)
+        def bound(r):
+            first=up(up(khi/r)*.5)
+            second=0. if m64==0 else up(up(up(up(m64*m64)*r)/klo)*.5)
+            return up(first+second)
+        full=((rlo64>0)&(rhi64>=rlo64)&(ehi64>=elo64)&
+              np.isfinite(elo64)&np.isfinite(ehi64)&np.isfinite(rlo64)&np.isfinite(rhi64)&
+              (elo64==elo)&(ehi64==ehi)&(rlo64==rlo)&(rhi64==rhi)&
+              (np.maximum(bound(rlo64),bound(rhi64))<=elo64))
+        result=np.where(full,(ehi64-elo64)*(rhi64-rlo64),legacy)
+    return result[()] if result.ndim==0 else result
 
 
 class MassiveDaughterBath(EnergyClosedBath):
