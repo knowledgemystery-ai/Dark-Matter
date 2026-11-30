@@ -141,32 +141,58 @@ def model(n,M,order,mode):
 
 
 def evolve(rhs,upper,initial,end,accuracy,scales):
-    y=initial.copy()
-    d=np.asarray(scales)
+    y=np.asarray(initial,dtype=float).copy()
+    upper=np.asarray(upper,dtype=float)
+    d=np.asarray(scales,dtype=float)
+    if (y.ndim!=1 or y.size<=3 or upper.shape!=y[:-3].shape or d.shape!=y.shape
+            or not np.all(np.isfinite(y)) or np.any(np.isnan(upper)) or np.any(upper<0)
+            or not np.all(np.isfinite(d)) or np.any(d<=0)
+            or not np.isfinite(end) or end<0 or not np.isfinite(accuracy) or accuracy<=0):
+        raise ValueError("invalid finite event evolution state, domain, time or error scales")
     # Scale driving error in the shell occupations, not by total abundance.
     t,h=0.,end/5
+    if end>0 and h==0:
+        h=end
     count=np.zeros(3,int)
     def valid(a):
         return np.all((a[:-3]>=0)&(a[:-3]<=upper))
-    while end-t>8*np.spacing(end):
+    if not valid(y):
+        raise ValueError("initial shell populations outside admissible domain")
+    def rate(a):
+        v=np.asarray(rhs(a),dtype=float)
+        if v.shape!=a.shape or not np.all(np.isfinite(v)):
+            raise FloatingPointError("invalid or nonfinite event rate/energy ledger")
+        return v
+    while t<end:
         h=min(h,end-t)
-        assert h>0 and t+h>t and count.sum()<20000
-        z=y+h*rhs(y)
+        tnext=t+h
+        if not np.isfinite(h) or h<=0 or not t<tnext<=end or count.sum()>=20000:
+            raise ArithmeticError("event evolution cannot reach the requested represented time")
+        with np.errstate(over="ignore",invalid="ignore"):
+            z=y+h*rate(y)
+        if not np.all(np.isfinite(z)):
+            raise FloatingPointError("nonfinite Euler event state/energy ledger")
         if not valid(z):
             count[1]+=1
             h*=.5
             continue
-        w=(y+z+h*rhs(z))/2
+        with np.errstate(over="ignore",invalid="ignore"):
+            w=(y+z+h*rate(z))/2
+        if not np.all(np.isfinite(w)):
+            raise FloatingPointError("nonfinite Heun event state/energy ledger")
         if not valid(w):
             count[1]+=1
             h*=.5
             continue
-        err=np.max(abs(w-z)/np.maximum(d,abs(y)))
+        with np.errstate(over="ignore",invalid="ignore",divide="ignore"):
+            err=np.max(abs(w-z)/np.maximum(d,abs(y)))
+        if not np.isfinite(err):
+            raise FloatingPointError("nonfinite event evolution error estimate")
         if err>accuracy:
             count[2]+=1
             h*=max(.2,.85*np.sqrt(accuracy/err))
             continue
-        t+=h
+        t=tnext
         y=w
         count[0]+=1
         h*=min(2,max(.2,.85*np.sqrt(accuracy/max(err,1e-300))))
