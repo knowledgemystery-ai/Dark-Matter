@@ -1,5 +1,6 @@
 """Joined screened FRW split with a precise finite comoving-energy difference."""
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -149,29 +150,62 @@ def retry_fixture():
         raise AssertionError("Unrelated runtime error did not propagate.")
 
 
+def checkpoint_digest(payload):
+    fields={k:v for k,v in payload.items() if k!='payload_sha256'}
+    return hashlib.sha256(json.dumps(fields,sort_keys=True,separators=(',',':'),
+                                     allow_nan=False).encode('utf-8')).hexdigest()
+
+
+def read_checkpoint(path):
+    old=json.loads(Path(path).read_text())
+    if (not isinstance(old,dict) or not isinstance(old.get('physics'),dict)
+        or type(old['physics'].get('format')) is not int or old['physics']['format']!=2
+        or old.get('payload_sha256')!=checkpoint_digest(old)):
+        raise ValueError("Invalid or unsupported FRW checkpoint payload.")
+    return old
+
+
+def write_checkpoint(path,payload):
+    atomic_write(path,dict(payload,payload_sha256=checkpoint_digest(payload)))
+
+
+def finite_json_number(x):
+    if type(x) not in (int,float):
+        return False
+    try:
+        return bool(np.isfinite(float(x)))
+    except (OverflowError,ValueError):
+        return False
+
+
 def run(grid,duration,steps,expands,full_H,projection="steps",checkpoint=None,resume=False,
         checkpoint_every=12,progress_every=0,stop_after=None,clock_scale=1.,stable_energy_from_step=None):
-    if duration<=0. or steps<1:
+    if not np.isfinite(duration) or duration<=0. or type(steps) is not int or steps<1:
         raise ValueError("positive duration and step count required")
-    if stable_energy_from_step is not None and not 1<=stable_energy_from_step<=steps:
+    if stable_energy_from_step is not None and (type(stable_energy_from_step) is not int or not 1<=stable_energy_from_step<=steps):
         raise ValueError("Stable secant switch must name a valid one-based macro step.")
     if not np.isfinite(clock_scale) or not 0.<clock_scale<=1. or (full_H and clock_scale!=1.):
         raise ValueError("Use a positive constant clock scale <=1 without conditional full H.")
     if resume and not checkpoint:
         raise ValueError("Resume requires a checkpoint path.")
-    if checkpoint_every<1 or progress_every<0:
+    if (type(checkpoint_every) is not int or checkpoint_every<1
+        or type(progress_every) is not int or progress_every<0):
         raise ValueError("Invalid progress or checkpoint interval.")
-    if stop_after is not None and (not checkpoint or not 1<=stop_after<=steps):
+    if stop_after is not None and (not checkpoint or type(stop_after) is not int or not 1<=stop_after<=steps):
         raise ValueError("Stopping at a macro boundary requires a path and a valid boundary.")
     if checkpoint and not resume and Path(checkpoint).exists():
         raise FileExistsError("Checkpoint exists; resume explicitly or choose another path.")
-    requested=dict(format=1,grid=grid,duration=duration,steps=steps,expands=expands,full_H=full_H,
+    requested=dict(format=2,grid=grid,duration=duration,steps=steps,expands=expands,full_H=full_H,
                    projection=projection,numpy=np.__version__,scipy=scipy_version)
     if clock_scale!=1.:
         requested['constant_clock_scale']=clock_scale
     if stable_energy_from_step is not None:
         requested['stable_energy_from_step']=stable_energy_from_step
-    old=json.loads(Path(checkpoint).read_text()) if resume else None
+    if checkpoint:
+        requested['producer_sha256']=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+        requested['spectrum_sha256']=hashlib.sha256(
+            Path(f'results/early-pole-spectrum-{grid}-m06-2026-11-26.json.gz').read_bytes()).hexdigest()
+    old=read_checkpoint(checkpoint) if resume else None
     if old is not None and (any(old.get('physics',{}).get(k)!=v for k,v in requested.items())
                             or old.get('physics',{}).get('constant_clock_scale',1.)!=clock_scale
                             or old.get('physics',{}).get('stable_energy_from_step')!=stable_energy_from_step):
@@ -227,16 +261,21 @@ def run(grid,duration,steps,expands,full_H,projection="steps",checkpoint=None,re
     if old is not None:
         if old['physics']!=physics:
             raise ValueError("FRW checkpoint physics does not match these controls.")
-        begin=old['steps_done']
-        y=np.asarray(old['state'])
-        history=old['history']
-        an=old['implicit']
-        calls=old['slow_rhs_calls']
-        if (not isinstance(begin,int) or not 0<=begin<=end or y.shape!=y0.shape
-            or not np.all(np.isfinite(y)) or old['state_digest']!=state_digest(y)
-            or len(history)!=begin+1 or not np.all(np.isfinite(history)) or len(an)!=begin
-            or history[0]!=float(C.ns.sum()) or history[-1]!=float(y[C.j0:C.j0+C.n].sum())
-            or not isinstance(calls,int) or calls<0):
+        begin=old.get('steps_done')
+        raw=old.get('state')
+        history=old.get('history')
+        an=old.get('implicit')
+        calls=old.get('slow_rhs_calls')
+        if (type(begin) is not int or not 1<=begin<=end
+            or not isinstance(raw,list) or len(raw)!=len(y0) or not all(map(finite_json_number,raw))
+            or not isinstance(history,list) or len(history)!=begin+1
+            or not all(map(finite_json_number,history))
+            or not isinstance(an,list) or len(an)!=begin or not all(isinstance(item,dict) for item in an)
+            or type(calls) is not int or calls<2*begin):
+            raise ValueError("Invalid FRW checkpoint state or history.")
+        y=np.asarray(raw,dtype=float)
+        if (y.shape!=y0.shape or old.get('state_digest')!=state_digest(y)
+            or history[0]!=float(C.ns.sum()) or history[-1]!=float(y[C.j0:C.j0+C.n].sum())):
             raise ValueError("Invalid FRW checkpoint state or history.")
     if progress_every:
         print(f"initialized fixed supports and exterior; steps {begin}/{steps}",file=sys.stderr,flush=True)
@@ -260,7 +299,7 @@ def run(grid,duration,steps,expands,full_H,projection="steps",checkpoint=None,re
         history.append(float(y[C.j0:C.j0+C.n].sum()))
         k=j+1
         if checkpoint and (k%checkpoint_every==0 or k==end):
-            atomic_write(checkpoint,dict(physics=physics,steps_done=k,state=y.tolist(),state_digest=state_digest(y),
+            write_checkpoint(checkpoint,dict(physics=physics,steps_done=k,state=y.tolist(),state_digest=state_digest(y),
                                         history=history,implicit=an,slow_rhs_calls=calls))
         if progress_every and (k%progress_every==0 or k==end):
             print(f"steps {k}/{steps}; cold gain {history[-1]-history[0]:.9g}",file=sys.stderr,flush=True)
