@@ -16,7 +16,12 @@ from warm_prompt_reentry_shape_audit_reference import get_mom
 
 
 def tail_change(l,s,cut):
-    return np.minimum(np.minimum(l,s), np.minimum(cut,np.maximum(l+s-cut,0.)))
+    # For nonnegative energies, pay only the shortfall of the larger daughter.
+    # The shortfall is exact whenever the sum can cross the threshold (Sterbenz).
+    hi=np.maximum(l,s)
+    lo=np.minimum(l,s)
+    gap=np.maximum(cut-hi,0.)
+    return np.minimum(cut,np.maximum(lo-gap,0.))
 
 
 def integrate(S,cut,n,closed,split_result=None,*,evaluators=None):
