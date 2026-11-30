@@ -62,6 +62,8 @@ def spectrum(eos,TR,TF,order=(9,24,16),nout=18,nhist=97):
     edges=np.r_[0.,np.geomspace(.005,90.,nhist)]
     hist=np.zeros((3,len(edges)-1))
     inscale=np.zeros(3)
+    exterior_n=np.zeros(3)
+    exterior_rho=np.zeros(3)
     pcuts=np.array([.005,.01,.025,.05,.1])
     fractional_soft=np.zeros(len(pcuts))
     ds=rule(16)
@@ -72,7 +74,13 @@ def spectrum(eos,TR,TF,order=(9,24,16),nout=18,nhist=97):
         rho[k]+=np.sum(g*value)
         pp[k]+=np.sum(g*p*p)
         if k<3:
-            hist[k]+=np.histogram(p/TF,bins=edges,weights=g)[0]
+            x=p/TF
+            hist[k]+=np.histogram(x,bins=edges,weights=g)[0]
+            # The rightmost histogram edge is inclusive. Accumulate the
+            # exterior directly rather than subtracting nearly equal totals.
+            outside=x>edges[-1]
+            exterior_n[k]+=g[outside].sum()
+            exterior_rho[k]+=np.sum(g[outside]*value[outside])
             inscale[k]+=g[p<edges[1]*TF].sum()
     for v,d in zip(xs,dT):
         T=np.exp(v)
@@ -133,7 +141,7 @@ def spectrum(eos,TR,TF,order=(9,24,16),nout=18,nhist=97):
         scalar_fraction_below_005_histogram=inscale[2]/dn[2],
         scalar_exact_decay_angle_soft_fractions=(fractional_soft/dn[2]).tolist(),
         scalar_soft_threshold_p_over_T=pcuts.tolist(),
-        boltzmann_tail_fraction=(1-hist.sum(axis=1)/dn[:3]).tolist(),
+        boltzmann_tail_fraction=(exterior_n/dn[:3]).tolist(),histogram_exterior_energy_fraction=(exterior_rho/rho[:3]).tolist(),
         scalar_differential_bins=edges.tolist(),scalar_normalized_counts=(hist[2]/dn[2]).tolist(),stable_normalized_counts=(hist[:2].sum(axis=0)/dn[:2].sum()).tolist())
 
 def normalization_check(T,source):
