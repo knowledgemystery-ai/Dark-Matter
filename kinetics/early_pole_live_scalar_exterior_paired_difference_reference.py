@@ -2,12 +2,22 @@
 import argparse
 import gzip
 import json
+from math import fsum
 
 import numpy as np
 
 from early_pole_archived_shared_cold_window_reference import Cold
 from early_pole_joined_scalar_exterior_source_reference import band_kernel
 from early_pole_native_aperture_witness_reference import GRID
+
+
+def _sum_rate_terms(*terms):
+    """Sum represented signed rate terms before rounding to a float."""
+    shape=terms[0].shape
+    if any(term.shape!=shape for term in terms):
+        raise ValueError("Paired rate terms must have identical shapes.")
+    return np.fromiter((fsum(row) for row in zip(*(term.flat for term in terms),strict=True)),
+                       dtype=float,count=terms[0].size).reshape(shape)
 
 
 def run(path,projection,duration,steps,order,outer,joined=False,warm_multiplier=1.,elastic_energy_budget=None,attribute_feedback=False,warm_order=None,stable_pole_tangent=False,anchor_pole=False,linearize_cold_pole=False,cold_pole_relative_probe=5e-5,hard_probe_boost=None):
@@ -228,14 +238,18 @@ def run(path,projection,duration,steps,order,outer,joined=False,warm_multiplier=
         anchored=m0+dm if anchor_pole else None
         hdir=(base[:C.j0],diff[:C.j0]) if hard_probe_boost is not None else None
         second,w,m1,correction=split(full,1,anchored,(m0,dm) if linearize_cold_pole else None,hdir)
-        delta=(second[0]-first[0])+second[1]
+        terms=[second[0],-first[0],second[1]]
         if linearize_cold_pole:
-            delta+=correction
+            terms.append(correction)
         if joined:
             a0=other_slow(base[:C.j0].reshape(-1,2))
             a1=other_slow((base[:C.j0]+diff[:C.j0]).reshape(-1,2))
+            delta=np.empty_like(first[0])
+            delta[:C.j0]=_sum_rate_terms(*(x[:C.j0] for x in terms),*a1,*(-a0))
+            delta[C.j0:]=_sum_rate_terms(*(x[C.j0:] for x in terms))
             first[0,:C.j0]+=a0.sum(axis=0)
-            delta[:C.j0]+=(a1-a0).sum(axis=0)
+        else:
+            delta=_sum_rate_terms(*terms)
         if attribute_feedback:
             return np.r_[first[0],delta,w,attribute(base,diff,first,second,m0,m1,U[warm_slice])]
         return np.r_[first[0],delta,w]
