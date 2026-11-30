@@ -93,3 +93,64 @@ def test_susceptibility_no_event(theta):
                     assert abs(actual[i,j])<=4*np.finfo(float).eps*abs(expected[i,i])
                 else:
                     assert actual[i,j]==0.
+
+
+def reference_distinct(F,F_mid,F_end,dt,scales,normalization):
+    """Independent 90-digit block chain rule at distinct represented states."""
+    with localcontext() as ctx:
+        ctx.prec=90
+        D=Decimal.from_float
+        one=Decimal(1)
+        u=[D(.25),D(-.25),D(.25),D(-.25)]
+        def occ(x):
+            return one/(one+(-x).exp())
+        def nodal(state,j,x):
+            return occ(D(float(state[j,0]))+D(float(state[j,1]))*x)
+        def block(state,j):
+            nodes=[D(-.75),D(.75)]
+            w=[D(.5)*nodal(state,j,x)*(one-nodal(state,j,x)) for x in nodes]
+            return [[sum(w),sum(wi*x for wi,x in zip(w,nodes))],
+                    [sum(wi*x for wi,x in zip(w,nodes)),sum(wi*x*x for wi,x in zip(w,nodes))]]
+        A,B,C,E=[nodal(F,j,x) for j,x in enumerate(u)]
+        forward=A*B*(one-C)*(one-E)
+        reverse=C*E*(one-A)*(one-B)
+        delta=[forward*(one-A)+reverse*A,forward*(one-B)+reverse*B,
+               -forward*C-reverse*(one-C),-forward*E-reverse*(one-E)]
+        ends=[block(F_end,j) for j in range(4)]
+        transformed=[]
+        for j in range(4):
+            a,b=block(F_mid,j)[0]
+            _,d=block(F_mid,j)[1]
+            det=a*d-b*b
+            # The event covector is [1,u] S_mid^{-1} S_end.
+            left=[(d-u[j]*b)/det,(-b+u[j]*a)/det]
+            transformed.append([sum(left[t]*ends[j][t][s] for t in range(2)) for s in range(2)])
+        out=np.empty((8,8))
+        for i in range(4):
+            for j in range(4):
+                for r in range(2):
+                    for s in range(2):
+                        dep=([-one,-one,one,one][i])*([one,u[i]][r])
+                        val=(ends[i][r][s] if i==j else Decimal(0))
+                        val-=D(dt)*D(.5)*D(normalization)*dep*delta[j]*transformed[j][s]
+                        out[2*i+r,2*j+s]=float(val/D(float(scales[i,r])))
+        return out
+
+
+@pytest.mark.parametrize('theta',[
+    [0.,1.,-2.,.5], [37.,40.,44.,42.], [40.,-2.,1.,-3.],
+    [0.,-3.,40.,1.], [-40.,-37.,-44.,-42.], [4.,-3.,1.,-2.],
+])
+def test_distinct_midpoint_endpoint_and_multiple_graphs(theta):
+    m,G=fixture()
+    # Distinct midpoint and endpoint, nonuniform row normalization,
+    # and both graph contributions to the trial collision derivative.
+    m.linear_graphs=lambda: [(m.graph,m.M.r[2],.5),(m.graph,m.M.r[2],1.25)]
+    F=np.column_stack([theta,[.25,-.5,.25,-.25]])
+    F_mid=F+np.array([[-.5,.125],[.25,-.125],[-.25,.25],[.5,-.125]])
+    F_end=F+np.array([[.25,-.125],[-.5,.25],[.5,-.125],[-.25,.125]])
+    scales=np.array([[.5,2.],[1.,.25],[4.,.5],[2.,1.]])
+    actual=approximate_jacobian(m,G,F,0,.25,scales,F_mid=F_mid,F_end=F_end)
+    expected=reference_distinct(F,F_mid,F_end,.25,scales,1.75)
+    assert np.isfinite(actual).all()
+    np.testing.assert_allclose(actual,expected,rtol=2e-12,atol=0.)
