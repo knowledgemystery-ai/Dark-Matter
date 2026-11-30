@@ -27,8 +27,10 @@ class NodalDriver(DirectDriver):
         E = np.hypot(p, m)
         if x <= m:
             return E, np.zeros((len(E), len(self.nodes)))
-        A0, D = (x*x + m*m) / 2, (x*x - m*m) / 2
-        lower = (x*x*E*E + D*D) / (A0*E+p*D) - E
+        D = (x*x - m*m) / 2
+        # For a massless partner, E_b,min = D/(E+p). Avoid subtracting
+        # the large scalar energy from the nearly equal parent endpoint.
+        lower = D/(E+p)
         span = 2*p*D/(m*m)
         # For each adjacent node interval, the integral of its linear hats
         # is its intersected width multiplied by the weights at its midpoint.
@@ -54,7 +56,7 @@ class NodalDriver(DirectDriver):
         E, w = self.geometric(x, m)
         p = self.p
         Delta = (x*x-m*m)/2
-        lower = (x*x*E*E+Delta*Delta)/(((x*x+m*m)/2)*E+p*Delta)-E
+        lower = Delta/(E+p)
         upper = lower+2*p*Delta/(m*m)
         left = np.maximum(lower, self.nodes[0])
         right = np.minimum(upper, self.nodes[-1])
