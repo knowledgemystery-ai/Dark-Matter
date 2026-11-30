@@ -112,10 +112,13 @@ class Screened(Elastic):
         fn=f[j,0]+f[j,1]*v
         affinity=a+b-c-fn
         A,B,C,D=map(expit,(a,b,c,fn))
-        # This symmetric odds form avoids subtracting almost equal rates at tiny Q.
-        size=np.sqrt(A*B*(1-C)*(1-D)*C*D*(1-A)*(1-B))
+        av,bv,cv,dv=map(expit,(-a,-b,-c,-fn))
+        # Evaluate finite FD vacancies directly, not as rounded 1-F.
+        # Multiply the four square roots to avoid premature underflow of
+        # the eight-factor product before taking its square root.
+        size=np.sqrt(A*av)*np.sqrt(B*bv)*np.sqrt(C*cv)*np.sqrt(D*dv)
         raw=np.where(abs(affinity)<10.,2*size*np.sinh(np.clip(affinity,-10.,10.)/2),
-                     A*B*(1-C)*(1-D)-C*D*(1-A)*(1-B))
+                     A*B*cv*dv-C*D*av*bv)
         R=self.factor*self.strength*W*ok*raw
         ent=float(R@affinity)
         out=np.zeros_like(e)
