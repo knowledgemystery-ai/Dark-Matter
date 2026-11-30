@@ -8,10 +8,17 @@ import numpy as np
 
 from early_pole_archived_shared_cold_window_reference import Cold
 from early_pole_cold_screened_split_reference import state_digest
+from early_pole_split_checkpoint_integrity import verify_payload
 
 
 def score(d):
     p=d['physics']
+    if type(p.get('format')) is not int or p['format'] not in (1,2):
+        raise ValueError('unsupported split checkpoint format')
+    # Keep historical format-1 ledger inspection available. Only format 2 has
+    # a complete parsed-payload checksum; neither format authenticates history.
+    if p['format']==2:
+        verify_payload(d)
     if p.get('witness_mix') or not d['controls'] or d['steps_done']!=p['count']:
         raise ValueError('Use a complete native (not prepared-witness) elastic checkpoint.')
     model=Cold(p['grid'],1,0,p['scalar_bins'],True,exposure=p['duration'],
