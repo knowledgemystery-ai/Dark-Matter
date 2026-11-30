@@ -49,6 +49,11 @@ def thermal_heat(Tphi,Tchi,aphi,achi,order=(70,42),tail=55.):
     assert raw*(Tchi-Tphi)>=0.,(Tphi,Tchi,raw)
     return raw
 
+def thermal_entropy_density_per_time(q,Tphi,Tchi):
+    """Entropy receipt for finite normal-temperature thermal controls."""
+    return q*((Tchi-Tphi)/Tphi/Tchi)
+
+
 def test(eos,spectra):
     output=[]
     for T in (.018,.045,.09):
@@ -59,7 +64,7 @@ def test(eos,spectra):
             assert err<2e-7,err
             if ratio==1.: assert q==0.
             output.append(dict(Tchi=T,Tphi=T*ratio,Q_phi=q,quad_refinement=err,
-                               entropy_density_per_time=q*(1/(T*ratio)-1/T)))
+                               entropy_density_per_time=thermal_entropy_density_per_time(q,T*ratio,T)))
     # Independent two-angle energy matrix using MB scalar shell trial.
     E=[]
     for T in (.018,.045,.09):
