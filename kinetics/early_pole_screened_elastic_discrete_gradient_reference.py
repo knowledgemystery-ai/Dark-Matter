@@ -27,13 +27,19 @@ def approximate_jacobian(m,G,F,k,dt,cell_sizes,F_mid=None,F_end=None):
         p=M.cells[d.start].pfrombare(M.shape[j,0]+M.shape[j,1]*v)
         take=inside&(abs(v)<=1.)&(abs(pb-p)<=Q)&(Q<=pb+p)
         v=np.where(take,v,0.)
-        A,B,C=expit(F[ix,0]+F[ix,1]*u)
-        D=expit(F[j,0]+F[j,1]*v)
+        logits=F[ix,0]+F[ix,1]*u
+        logit_d=F[j,0]+F[j,1]*v
+        A,B,C=expit(logits)
+        D=expit(logit_d)
+        # Evaluate the vacancies independently: 1-expit(x) rounds to zero
+        # for finite positive logits even while expit(-x) is representable.
+        a_vac,b_vac,c_vac=expit(-logits)
+        d_vac=expit(-logit_d)
         # Forward-minus-reverse derivatives in the four event logits.
-        Delta=np.array([A*(1-A)*(B*(1-C)*(1-D)+C*D*(1-B)),
-                        B*(1-B)*(A*(1-C)*(1-D)+C*D*(1-A)),
-                       -C*(1-C)*(A*B*(1-D)+D*(1-A)*(1-B)),
-                       -D*(1-D)*(A*B*(1-C)+C*(1-A)*(1-B))])
+        Delta=np.array([A*a_vac*(B*c_vac*d_vac+C*D*b_vac),
+                        B*b_vac*(A*c_vac*d_vac+C*D*a_vac),
+                       -C*c_vac*(A*B*d_vac+D*a_vac*b_vac),
+                       -D*d_vac*(A*B*c_vac+C*a_vac*b_vac)])
         pos=np.stack([*ix,j])-k
         basis=np.stack([*u,v])
         b=np.stack([np.ones_like(basis),basis],axis=1)
@@ -48,8 +54,8 @@ def approximate_jacobian(m,G,F,k,dt,cell_sizes,F_mid=None,F_end=None):
     def susceptibility(state):
         blocks=[]
         for j,cell in enumerate(M.cells[k:],start=k):
-            o=expit(state[j]@cell.B)
-            blocks.append((cell.I*(o*(1-o)))@cell.B.T)
+            logits=state[j]@cell.B
+            blocks.append((cell.I*(expit(logits)*expit(-logits)))@cell.B.T)
         return block_diag(*blocks)
     end=susceptibility(F if F_end is None else F_end)
     # Remap and secant derivatives are omitted only from the trial Jacobian.
