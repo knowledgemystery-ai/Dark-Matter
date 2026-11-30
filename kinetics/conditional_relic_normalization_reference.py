@@ -23,24 +23,53 @@ def conversion(table,T0=2.72548):
 
 
 def proxy(y,factor):
-    return (factor*np.array([mp,m])*np.asarray(y)).tolist()
+    y=np.asarray(y,dtype=float)
+    if y.shape!=(2,) or not np.all(np.isfinite(y)) or np.any(y<0):
+        raise ValueError("Two finite nonnegative species yields required")
+    if not np.isfinite(factor) or factor<=0:
+        raise ValueError("Positive finite conversion factor required")
+    with np.errstate(over="ignore",under="ignore",invalid="ignore"):
+        val=factor*np.array([mp,m])*y
+    if not np.all(np.isfinite(val)) or np.any((y>0)&(val==0)):
+        raise ArithmeticError("Unresolved relic proxy")
+    return val.tolist()
 
 
 def archives(eos,rows,factor,reference=.120):
+    if not np.isfinite(reference) or reference<=0:
+        raise ValueError("Positive finite abundance reference required")
     out=[]
     for label,r in rows:
-        y=np.array(r["final_counts_div_initial_visible_entropy"])
-        s0=eos.state(r["initial_visible_T_GeV"])[2]
-        visible=r["visible_bath_feedback"]
-        entropy_factor=1+visible["visible_comoving_entropy_change"]/s0
-        y=y/entropy_factor
-        val=proxy(y,factor)
-        out.append(dict(archive=label,final_visible_temperature_GeV=r["final_visible_temperature_GeV"],
-                        yield_per_retained_species=y.tolist(),visible_entropy_ratio=entropy_factor,
-                        conditional_Omega_h2=val,stable_proxy_over_Planck=val[1]/reference,
-                        stable_depletion_fraction_if_no_extra_dilution=max(0.,1.-reference/val[1])))
+        y=np.asarray(r["final_counts_div_initial_visible_entropy"],dtype=float)
+        if y.shape!=(2,) or not np.all(np.isfinite(y)) or np.any(y<0):
+            raise ValueError("Two finite nonnegative archived species yields required")
+        t0=r["initial_visible_T_GeV"]
+        tf=r["final_visible_temperature_GeV"]
+        if not all(np.isfinite(t) and t>0 for t in (t0,tf)):
+            raise ValueError("Positive finite archive temperatures required")
+        s0=eos.state(t0)[2]
+        delta=r["visible_bath_feedback"]["visible_comoving_entropy_change"]
+        if not np.isfinite(s0) or s0<=0 or not np.isfinite(delta) or delta<=-s0:
+            raise ValueError("Positive finite initial and final visible entropy required")
+        # When delta is near -s0, summing first preserves the represented
+        # entropy difference (Sterbenz); the old division first can erase bits.
+        entropy_factor=(s0+delta)/s0 if delta<-.5*s0 else 1+delta/s0
+        if not np.isfinite(entropy_factor) or entropy_factor<=0:
+            raise ArithmeticError("Unresolved visible entropy ratio")
+        with np.errstate(over="ignore",under="ignore",invalid="ignore"):
+            normalized=y/entropy_factor
+        if np.any((y>0)&(normalized==0)):
+            raise ArithmeticError("Unresolved normalized species yield")
+        val=proxy(normalized,factor)
+        stable_ratio=val[1]/reference
+        if not np.isfinite(stable_ratio) or (val[1]>0 and stable_ratio==0):
+            raise ArithmeticError("Unresolved abundance reference ratio")
+        depletion=(val[1]-reference)/val[1] if val[1]>reference else 0.
+        out.append(dict(archive=label,final_visible_temperature_GeV=tf,
+                        yield_per_retained_species=normalized.tolist(),visible_entropy_ratio=entropy_factor,
+                        conditional_Omega_h2=val,stable_proxy_over_Planck=stable_ratio,
+                        stable_depletion_fraction_if_no_extra_dilution=depletion))
     return out
-
 
 def sweep(table,factor):
     bg=TabulatedRadiation(table,.020)
