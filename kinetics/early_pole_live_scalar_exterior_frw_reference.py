@@ -3,6 +3,7 @@ import argparse
 import gzip
 import hashlib
 import json
+import math
 from pathlib import Path
 import sys
 from types import MethodType
@@ -22,6 +23,12 @@ from early_pole_live_joint_hard_packets_frw_reference import Expanding
 from early_pole_live_scalar_exterior_decay_reference import warm_shape
 from early_pole_native_aperture_witness_reference import GRID
 from early_pole_screened_elastic_channel_sum_reference import ElasticChannels
+
+
+def _endpoint_gain(initial, final):
+    """Sum the signed represented endpoints without rounded per-bin differences."""
+    return math.fsum(term for a,b in zip(initial,final,strict=True)
+                     for term in (float(b),-float(a)))
 
 
 def run(bundle,projection,duration,panels,expands,warm_order=None,checkpoint=None,resume=False,
@@ -227,7 +234,7 @@ def run(bundle,projection,duration,panels,expands,warm_order=None,checkpoint=Non
             if end_now:
                 return None
         r1,s1,p1,c1=totals(duration,z)
-        net=z[C.j0:-3]-Nall
+        final_counts=z[C.j0:-3]
         ledger=r1-r0-z[-1]
         assert abs(ledger)<3e-12 and abs(ledger-z[-2])<3e-12
         assert abs(s1-s0-z[-3])<3e-11 and abs(c1-c0)<3e-12
@@ -243,7 +250,8 @@ def run(bundle,projection,duration,panels,expands,warm_order=None,checkpoint=Non
             assert max(values)<elastic_energy_budget
             exc=dict(elastic_energy_budget=elastic_energy_budget,peak_abs_elastic_energy_defect=max(values),
                      sum_absolute_elastic_energy_defects=float(sum(values)))
-        return dict(warm_active=active,cold_gain=float(net[:cold_n].sum()),warm_gain=float(net[cold_n:].sum()),
+        return dict(warm_active=active,cold_gain=_endpoint_gain(Nall[:cold_n],final_counts[:cold_n]),
+                     warm_gain=_endpoint_gain(Nall[cold_n:],final_counts[cold_n:]),
                     initial_count_rates=[float(init_rate[:cold_n].sum()),float(init_rate[cold_n:].sum())],
                     initial_gap=p0,final_gap=p1,hard_count_defect=c1-c0,
                     redshift_trace_integral=z[-1],collision_work=z[-2],energy_change=r1-r0,
