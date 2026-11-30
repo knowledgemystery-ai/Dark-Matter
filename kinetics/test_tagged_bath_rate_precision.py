@@ -104,3 +104,25 @@ def test_nominal_grid_and_constructor(T,smooth):
         overlap=np.maximum(0,np.minimum(q[1:],lo+span)-np.maximum(q[:-1],lo))
         check(b,p,float(np.sum(overlap*means)))
     assert b.rate(0.)==0.
+
+@pytest.mark.parametrize("T",[.018,.045,.09])
+def test_matched_fd_replaces_both_tables(T):
+    # Execute the actual matched caller with a deliberately simple state stub.
+    # Its thermodynamic root is NOT a physical EOS validation.
+    from scipy.special import expit
+    caller=Path(os.environ.get("DM_MATCHED_SOURCE",Path(__file__).with_name("expanding_tagged_injection_transport_reference.py")))
+    node=next(n for n in ast.parse(caller.read_text()).body if isinstance(n,ast.FunctionDef) and n.name=="matched")
+    ns=dict(np=np,brentq=brentq,state=lambda t,n:dict(rho=n*t,eta=-5.),C=0.,Bath=Bath,expit=expit)
+    exec(compile(ast.Module(body=[node],type_ignores=[]),str(caller),"exec"),ns)
+    edges=np.linspace(0.,90.,18001); bins=edges*T
+    centers=(edges[:-1]+edges[1:])*.5
+    counts=np.exp(-centers)*np.diff(bins**3); counts/=counts.sum()
+    row=dict(TF=T,scalar_differential_bins=edges,stable_normalized_counts=counts,
+             stable_yields=[5e-10,5e-10],redshifted_means=[T,T])
+    b,fn=ns["matched"](row,Eos())
+    q=b.q.astype(np.longdouble); v=fn(b.q).astype(np.longdouble)
+    means=(v[:-1]+v[1:])*.5
+    for p in np.geomspace(1e-7*T,3*T,180):
+        e,L,d=limits(p); lo=np.longdouble(L-e); span=np.longdouble(d)
+        overlap=np.maximum(0,np.minimum(q[1:],lo+span)-np.maximum(q[:-1],lo))
+        check(b,p,float(np.sum(overlap*means)))

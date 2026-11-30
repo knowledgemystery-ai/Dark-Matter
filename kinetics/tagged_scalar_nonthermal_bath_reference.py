@@ -37,10 +37,14 @@ class Bath:
         assert abs(nn/n-1)<.18,(n,nn)
         self.relative_renormalization=n/nn
         self.normalization=n/nn
-        v=v*self.normalization
-        self.cell_means=(v[:-1]+v[1:])*.5
-        self.interp_integral=-cumulative_trapezoid(v[::-1],q[::-1],initial=0.)[::-1]
         self.q=q
+        self._set_rate_table(v*self.normalization)
+
+    def _set_rate_table(self,v):
+        # Keep the local means and suffix integrals synchronized when a
+        # caller replaces the occupation (e.g. the matched FD control).
+        self.cell_means=(v[:-1]+v[1:])*.5
+        self.interp_integral=-cumulative_trapezoid(v[::-1],self.q[::-1],initial=0.)[::-1]
 
     def __call__(self,E):
         p=np.sqrt(np.maximum(0.,(E-m)*(E+m)))
