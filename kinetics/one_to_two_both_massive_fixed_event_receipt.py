@@ -8,14 +8,18 @@ import numpy as np
 
 from one_to_two_both_massive_conservative import BothMassive,admit
 from one_to_two_both_massive_fixed_events_grid360 import FrozenG360,signature
+from one_to_two_both_massive_receipt_guard import validate_retained_clocks
 
 PIN='086632d423b42cb5f9f70b6466de938e02d199c0258db34a0cce8d85285b063b'
+REGENERATED_PIN='8d554d8da55b4631c43c7503a3b1bc792e8a5066597d17127665f7a55290a90d'
 
 
 def run(path,reference,regenerated):
     b=reference.read_bytes()
     if sha256(b).hexdigest()!=PIN:raise ArithmeticError('Exact three-control base G240 required')
     reraw=regenerated.read_bytes();res=[]
+    if sha256(reraw).hexdigest()!=REGENERATED_PIN:
+        raise ArithmeticError('Exact retained regenerated G360 receipt required')
     for u,a,r in zip((.001,.05),json.loads(b)['cases'],json.loads(reraw)['dual_mass_cases'],strict=True):
         k=FrozenG360(u); st=admit(k); tag=signature(BothMassive(u))
         if signature(k)!=tag:raise ArithmeticError('Fixed positive event table')
@@ -29,6 +33,7 @@ def run(path,reference,regenerated):
                 or [q['tGamma'] for q in cs]!=[.01,.02] or len(y)!=720 or y.min()<0 or y[360:].max()>1
                 or not np.isfinite(y).all() or max(q['ledger_relative_over_gross'] for q in cs)>2e-8):
                 raise ArithmeticError('Retain exact event geometry across receiving change')
+            validate_retained_clocks(k,y,cs)
             R=k.event(y)[0]
             N,D,_=k.moments(y-k.seed())
             f=cs[-1]

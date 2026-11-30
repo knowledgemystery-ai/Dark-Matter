@@ -8,6 +8,7 @@ import numpy as np
 
 from one_to_two_both_massive_conservative import BothMassive,admit
 from one_to_two_both_massive_grid_cross import BothMassiveGrid
+from one_to_two_both_massive_receipt_guard import validate_retained_clocks
 
 PIN='086632d423b42cb5f9f70b6466de938e02d199c0258db34a0cce8d85285b063b'
 
@@ -31,6 +32,7 @@ def run(path,reference):
                     or x['scalar_over_M']!=u or v.shape!=(2*n,) or not np.isfinite(v).all()
                     or min(v)<0 or max(v[n:])>1 or [c['tGamma'] for c in cs]!=[.01,.02]):
                     raise ArithmeticError('Actual dual daughter chart state and finite clocks')
+                validate_retained_clocks(k,v,cs)
                 N,D,E=k.moments(v-y0)
                 f,_,_=k.event(v)
                 now=cs[-1]
