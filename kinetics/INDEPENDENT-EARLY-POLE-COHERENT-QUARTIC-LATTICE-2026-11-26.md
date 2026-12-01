@@ -26,8 +26,13 @@ than 1.6% reaches k/Ω≥0.6 in the quadratic measure. At 10%
 modulation the latter stays below 0.1% in the tested interval.
 A no-spatial-gradient comparator made of independent exact
 quartic oscillators already shows this cancellation of the
-global mean and agrees within 0.1 percentage point during
-the first 45 oscillator units. The decrease of mean-field
+global mean and agrees within 0.1 percentage point at the saved
+lattice time slices up to 45 oscillator units (13 samples, not a
+continuous-time bound). Replaying the 10% modulation case at every
+native step (step 0.05, unchanged dynamics) gives a maximum proxy
+difference of 0.113527 percentage point at time 42.65, compared with
+0.0193613 percentage point on its saved slices. These are finite-step
+comparisons, not a continuum error certificate. The decrease of mean-field
 energy alone is therefore not evidence for short-scale power
 or fragmentation. The added modulation is a hypothesis, not
 a deduction of the phase from the kinetic spectra.
