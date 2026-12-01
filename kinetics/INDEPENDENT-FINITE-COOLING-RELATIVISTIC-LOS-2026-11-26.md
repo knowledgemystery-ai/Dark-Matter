@@ -63,6 +63,31 @@ the largest pressure-ratio change is 4.66×10⁻⁸
 relative on the tested tables. Both comparisons are independently
 audited, not inferred from agreement of the binary file sizes.
 
+The fixed-archive comparison must cover both recorded modes for each
+of the fluid-off and fluid-on drivers at both declared momentum/time
+refinements. The audit checks matching EOS, spectrum and redshift
+receipts, mode labels, raw-source hash agreement, actual compact-file
+hash and length, and exact density/pressure array shapes. The original
+row maxima refer to the finer refinement; both refinements are now
+reported separately. All eight archived paired comparisons satisfy the
+unchanged absolute density and relative pressure limits of 3e-8 and
+2e-6, respectively. The largest differences across both refinements
+are 1.2896477219470626e-8 and 4.6586197344211655e-8. A truncated or
+duplicated receipt cannot stand for the complete archive, including
+under optimized Python. Hash agreement authenticates the compact bytes
+against the recorded receipt, not the inaccessible original raw metric
+or a new CLASS calculation.
+
+Run the receipt audit and its synthetic regression controls from the
+repository root:
+
+~~~sh
+python kinetics/finite_cooling_los_fixture_audit_reference.py kinetics/results
+python -m pytest -q kinetics/test_finite_cooling_los_fixture_audit.py
+python -O -m pytest -q kinetics/test_finite_cooling_los_fixture_audit.py
+~~~
+
+
 Regenerate unremapped sigma=0.14 mixed and prompt tables with the
 previous exporters, and finite_pair_only_ratio5_s14.dat with the
 split table generator. Then use:
