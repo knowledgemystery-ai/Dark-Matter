@@ -31,7 +31,10 @@ def average(A,m,lam,order):
     theta=(1+z)*np.pi/4
     e=np.cos(theta)**2*(V2+V4*(1+np.sin(theta)**2))
     action=np.pi*A*(w@(np.cos(theta)*np.sqrt(2*e)))
-    return dict(w=float((K-V)/rho),rho=rho,action=action,Omega=O,trace_over_rho=float(tr/rho),
+    # The cycle virial identity gives <P>=<V4>; avoid cancelling K and V
+    # in the nearly harmonic limit. Keep the original K,V,vir,tr check above.
+    pressure_ratio=float((V4/rho)*(.5*w@(cn**4)))
+    return dict(w=pressure_ratio,rho=rho,action=action,Omega=O,trace_over_rho=float(tr/rho),
                 numerical_residual=float(eps))
 
 
