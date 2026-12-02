@@ -314,28 +314,49 @@ def audit(joined,split,prompt,joined_psd,prompt_psd,eos=None):
     pressure=None
     if eos is not None:
         bg=Background(eos)
+        if not (np.isfinite(bg.T0) and bg.T0>0.):
+            raise ValueError("invalid split-tracer EOS temperature normalization")
         pressure=[]
         for row in rows:
-            a=1./(1+row["z"])
-            m0=a*mp/bg.T0
-            rho=[]; P=[]; S=[]
-            for q,f in A:
-                E=np.hypot(q,m0)
-                rho.append(np.trapezoid(f*q*q*E,q))
-                P.append(np.trapezoid(f*q**4/(3*E),q))
-                S.append(np.trapezoid(f*q**6/(3*E**3),q))
-            rho,P,S=map(np.asarray,(rho,P,S))
-            adj=(5*P-S)/(3*(rho+P))
-            assert abs(np.average(adj[1:],weights=(rho+P)[1:])/adj[0]-1.)<3e-7
-            w=row["hot_energy_fraction"]
-            delta=np.array([row["cold_part_split_k10"],row["hot_part_split_k10"]])
-            splitp=np.average(adj[1:]*delta,weights=[1-w,w])
-            mixed_on_split=adj[0]*row["energy_weighted_split_k10"]
-            covariance=w*(1-w)*(adj[2]-adj[1])*(delta[0]-delta[1])
-            assert abs((mixed_on_split-splitp)/covariance-1.)<2e-6 and splitp>0.
-            pressure.append(dict(z=row["z"],k_h_per_Mpc=10.,cold_hot_adiabatic_speed_squared=adj[1:].tolist(),
-                assigned_single_to_separate_pressure_at_fixed_split_contrasts=float(mixed_on_split/splitp),
-                additive_covariance_term_per_total_density_and_cdm_delta=float(covariance)))
+            with np.errstate(over="ignore",invalid="ignore",divide="ignore",under="ignore"):
+                a=1./(1+row["z"])
+                m0=a*mp/bg.T0
+                if not (np.isfinite(m0) and m0>0.):
+                    raise ValueError("invalid split-tracer EOS mass normalization")
+                rho=[]; P=[]; S=[]
+                for q,f in A:
+                    E=np.hypot(q,m0)
+                    rho.append(np.trapezoid(f*q*q*E,q))
+                    P.append(np.trapezoid(f*q**4/(3*E),q))
+                    S.append(np.trapezoid(f*q**6/(3*E**3),q))
+                rho,P,S=map(np.asarray,(rho,P,S))
+                h=rho+P
+                if (not all(np.all(np.isfinite(v)) for v in (rho,P,S,h)) or
+                    np.any(rho<=0.) or np.any(P<=0.) or np.any(S<0.) or np.any(h<=0.)):
+                    raise ValueError("invalid split-tracer EOS moment normalization")
+                adj=(5*P-S)/(3*h)
+                if not (np.all(np.isfinite(adj)) and np.all(adj>0.)):
+                    raise ValueError("invalid split-tracer adiabatic speed normalization")
+                enthalpy_error=abs(np.average(adj[1:],weights=h[1:])/adj[0]-1.)
+                if not (np.isfinite(enthalpy_error) and enthalpy_error<3e-7):
+                    raise ValueError("split-tracer enthalpy-weighted speed gate failed")
+                w=row["hot_energy_fraction"]
+                delta=np.array([row["cold_part_split_k10"],row["hot_part_split_k10"]])
+                if not (np.isfinite(w) and 0.<w<1. and np.all(np.isfinite(delta))):
+                    raise ValueError("invalid split-tracer pressure weights or contrasts")
+                splitp=np.average(adj[1:]*delta,weights=[1-w,w])
+                mixed_on_split=adj[0]*row["energy_weighted_split_k10"]
+                covariance=w*(1-w)*(adj[2]-adj[1])*(delta[0]-delta[1])
+                if not (np.isfinite(splitp) and splitp>0. and np.isfinite(mixed_on_split) and
+                        np.isfinite(covariance) and covariance!=0.):
+                    raise ValueError("unresolved split-tracer pressure covariance or normalization")
+                covariance_error=abs((mixed_on_split-splitp)/covariance-1.)
+                ratio=float(mixed_on_split/splitp)
+                if not (np.isfinite(covariance_error) and covariance_error<2e-6 and np.isfinite(ratio)):
+                    raise ValueError("split-tracer pressure covariance gate failed")
+                pressure.append(dict(z=row["z"],k_h_per_Mpc=10.,cold_hot_adiabatic_speed_squared=adj[1:].tolist(),
+                    assigned_single_to_separate_pressure_at_fixed_split_contrasts=ratio,
+                    additive_covariance_term_per_total_density_and_cdm_delta=float(covariance)))
     return dict(dense_input_moment_weighted_L1_errors=err,moment_orders=[0,1,2,4],rows=rows,adiabatic_pressure_covariance_precaution=pressure,
         scope="Metamorphic test of Boltzmann tracer numerical representation. Split density contrasts weighted by actual native scalar component energy. Independent collisionless hierarchies at fixed metric should add; fluid closure calibrated to a joined shape need not. Neither approximate closure certifies all-scale transfer.")
 
