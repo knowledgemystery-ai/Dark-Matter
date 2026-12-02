@@ -165,14 +165,19 @@ def run(eos,prompt,pair):
         if np.any(np.searchsorted(cf,[.1,.5,.9],side="left")+1>=len(edges)-1):
             raise ValueError("recoil quantile bracket reaches the open final bin")
         streams=stream_bounds(B,edges,n,p2,mp,8)
-        bounds=np.asarray(streams["mean_Mpc"],dtype=float)
-        whole=streams["global_Jensen_upper_Mpc"]
-        if not (bounds.shape==(2,) and np.all(np.isfinite(bounds)) and
-                np.ndim(whole)==0 and np.isfinite(whole) and
-                0.<=bounds[0]<=bounds[1]<=whole*(1+1e-12)):
+        if not isinstance(streams,dict):
+            raise ValueError("recoil streaming receipt must be an object")
+        raw=streams.get("mean_Mpc")
+        whole=streams.get("global_Jensen_upper_Mpc")
+        limit=float(np.finfo(float).max)
+        if not (isinstance(raw,list) and len(raw)==2 and
+                all(type(v) in (int,float) and 0.<=v<=limit for v in raw) and
+                type(whole) in (int,float) and 0.<=whole<=limit and
+                0.<=raw[0]<=raw[1]<=whole*(1+1e-12)):
             raise ValueError("recoil mean streaming bounds violate the existing Jensen ordering")
+        bounds=np.asarray(raw,dtype=float)
         validate_recoil_quantile_brackets(streams)
-        bb=old_bounds*(1-first)+np.asarray(streams["mean_Mpc"])*first
+        bb=old_bounds*(1-first)+bounds*first
         ans.append(dict(T_R_GeV=p["T_R_GeV"],Tmax_GeV=p["Tmax_GeV"],
            conditional_mixture_scalar_Omega_h2=N,pair_fraction_of_two_component_count=first,
            cdf_thresholds_p_over_T=cut.tolist(),prompt_CDF=c0.tolist(),pair_CDF=c1.tolist(),
