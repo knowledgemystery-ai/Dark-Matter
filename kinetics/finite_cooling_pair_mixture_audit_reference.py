@@ -100,6 +100,19 @@ def prompt_mean_bounds(stream):
     return np.asarray(raw,dtype=float)
 
 
+
+def validate_recoil_quantile_brackets(stream):
+    """Admit the producer's three ordered finite geodesic intervals without coercion."""
+    raw=stream.get("quantile_brackets_Mpc")
+    limit=float(np.finfo(float).max)
+    if not (isinstance(raw,list) and len(raw)==3 and
+            all(isinstance(row,list) and len(row)==2 and
+                all(type(v) in (int,float) and 0.<=v<=limit for v in row) and
+                row[0]<=row[1] for row in raw) and
+            all(a[0]<=b[0] and a[1]<=b[1] for a,b in zip(raw,raw[1:]))):
+        raise ValueError("recoil quantile brackets must be three finite nonnegative ordered intervals")
+
+
 def run(eos,prompt,pair):
     a,b=[json.loads(p.read_text()) for p in (prompt,pair)]
     esh=sha(eos)
@@ -158,6 +171,7 @@ def run(eos,prompt,pair):
                 np.ndim(whole)==0 and np.isfinite(whole) and
                 0.<=bounds[0]<=bounds[1]<=whole*(1+1e-12)):
             raise ValueError("recoil mean streaming bounds violate the existing Jensen ordering")
+        validate_recoil_quantile_brackets(streams)
         bb=old_bounds*(1-first)+np.asarray(streams["mean_Mpc"])*first
         ans.append(dict(T_R_GeV=p["T_R_GeV"],Tmax_GeV=p["Tmax_GeV"],
            conditional_mixture_scalar_Omega_h2=N,pair_fraction_of_two_component_count=first,
