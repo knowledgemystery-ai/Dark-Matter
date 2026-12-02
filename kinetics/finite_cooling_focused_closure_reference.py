@@ -9,7 +9,7 @@ import numpy as np
 from scipy.interpolate import PchipInterpolator
 from scipy.optimize import brentq
 
-from finite_cooling_pair_split_tracer_reference import ONE, TWO, PREFIX, fields, indices, split_background, transfer
+from finite_cooling_pair_split_tracer_reference import ONE, TWO, PREFIX, fields, split_background, transfer
 
 LABELS={
     "joined_on_l36":PREFIX+"_nfaon_l36_focus_sync",
@@ -144,6 +144,29 @@ def compare(native,requested):
         scope="Diagnostic native sensitivity of an extremely subdominant scalar tracer; the configuration switch can be isolated when the matching focused on/off pair is available. Sparse k and tested finite hierarchies, not total matter transfer or full physical convergence.")
 
 
+def read_history_columns(p):
+    """Bind focused history columns to one complete numbered CLASS header."""
+    with p.open() as f:
+        headers=[line for line in f if re.match(r"^#\s*[0-9]+:",line)]
+    if len(headers)!=1:
+        raise ValueError(f"{p}: missing or ambiguous CLASS perturbation header")
+    header=headers[0][1:].strip()
+    marks=list(re.finditer(r"(?:^|\s)([0-9]+):",header))
+    labels=[header[m.end():marks[i+1].start() if i+1<len(marks) else len(header)].strip()
+            for i,m in enumerate(marks)]
+    # Native CLASS calls conformal time 'tau [Mpc]'; retain the bare legacy label.
+    labels=["tau" if label=="tau [Mpc]" else label for label in labels]
+    keys=("tau","a","delta_cdm","delta_ncdm[0]","cs2_ncdm[0]")
+    if ([m.group(1) for m in marks]!=[str(i) for i in range(1,len(labels)+1)] or
+        any(not label or ':' in label for label in labels) or len(set(labels))!=len(labels) or
+        not all(key in labels for key in keys)):
+        raise ValueError(f"{p}: inconsistent or duplicate CLASS perturbation columns")
+    table=np.loadtxt(p,ndmin=2)
+    if table.shape[1]!=len(labels):
+        raise ValueError(f"{p}: CLASS perturbation header/table width mismatch")
+    return table[:,[labels.index(key) for key in keys]]
+
+
 def history(native):
     match(native,"joined_on_l36","joined_off_l36","ncdm_fluid_approximation")
     noms=[LABELS[k] for k in ("joined_on_l36","joined_off_l36")]
@@ -162,8 +185,7 @@ def history(native):
                 mode=re.search(r"k = (\S+)",r.readline())
             if mode is None or not abs(float(mode[1])/k-1.)<1e-10:
                 raise ValueError(f"{f}: unexpected perturbation k")
-            names=indices(f,"delta_ncdm[0]")
-            X=np.loadtxt(f,usecols=[names[q] for q in ("tau","a","delta_cdm","delta_ncdm[0]","cs2_ncdm[0]")],ndmin=2)
+            X=read_history_columns(f)
             if (X.shape[0]<2 or not np.all(np.isfinite(X)) or np.any(X[:,:2]<=0.) or
                 np.any(X[:,2]>=0.)):
                 raise ValueError(f"{f}: invalid perturbation table domain")
