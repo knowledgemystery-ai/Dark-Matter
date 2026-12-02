@@ -96,6 +96,19 @@ k_min_tau0 = 100
 
 
 def compare(out,eos,cases):
+    # This wrapper compares the two histories and two smoothing controls
+    # emitted by the finite-cooling exporters, in one mixture mode at a time.
+    # A nonempty subset is permitted; names alone do not authenticate payloads.
+    cases=list(cases)
+    case_modes={f"finite_cooling{mode}_tracer_{tag}_s{width}_sync":mode
+                for mode in ("","_pairmix") for tag in ("instant","ratio5")
+                for width in (10,14)}
+    if not cases or any(not isinstance(c,str) or c not in case_modes for c in cases):
+        raise ValueError("unknown finite-cooling tracer case; use exporter case names")
+    if len(set(cases))!=len(cases):
+        raise ValueError("duplicate finite-cooling tracer control")
+    if len({case_modes[c] for c in cases})!=1:
+        raise ValueError("cannot compare prompt-only and pair-mixture controls together")
     ai=float(Background(eos).scale(.001))
     v=extract(out,cases,ai)
     for r in v["anchor_diagnostics"]:
