@@ -19,7 +19,8 @@ def export(p,w,ai,T0,mass,sigma,nx,out):
     prob=w/w.sum()
     c=np.cumsum(prob)
     ii=(c>=1e-13)&(np.r_[0.,c[:-1]]<=1.-1e-13)&(prob>0.)
-    assert np.sum(prob[~ii])<3e-12
+    if not np.sum(prob[~ii])<3e-12:
+        raise ValueError("PSD remap clipped probability exceeds its tolerance")
     x=np.linspace(np.log(q[ii].min())-.55,np.log(q[ii].max())+.55,nx)
     dx=x[1]-x[0]
     u=(np.log(q[ii])-x[0])/dx
@@ -36,10 +37,12 @@ def export(p,w,ai,T0,mass,sigma,nx,out):
     F*=w.sum()*(ai/T0)**3/(4*np.pi*np.trapezoid(qp**2*F,qp))
     cs=CubicSpline(qp,F)
     tst=(qp[:-1,None]*np.array([.8,.5,.2])+qp[1:,None]*np.array([.2,.5,.8])).ravel()
-    assert np.min(cs(tst))>0. and F[-1]<F[-2]
+    if not (np.min(cs(tst))>0. and F[-1]<F[-2]):
+        raise ValueError("PSD remap failed sampled spline positivity or decreasing tail")
     ratio=np.array([np.trapezoid(qp**(2+k)*F,qp)/np.trapezoid(qp**2*F,qp)/(prob@q**k)
                     for k in (1,2,3)])
-    assert max(abs(ratio-1.))<.0012
+    if not max(abs(ratio-1.))<.0012:
+        raise ValueError("PSD remap moment drift exceeds its tolerance")
     np.savetxt(out,np.column_stack([qp,F]),fmt="%.16e")
     return dict(file=out.name,mass_eV=mass*1e9,q_max_recommended=float(qp[-1]),
                 rest_number_per_today_Tgamma_cube=float(w.sum()*(ai/T0)**3),
