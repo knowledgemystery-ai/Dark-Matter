@@ -77,6 +77,28 @@ def exercise(module, root, pairmix, fault, position):
     return dict(error=error,result=result,unchanged=before=={p.name:p.read_bytes() for p in root.iterdir()},calls=len(calls))
 
 
+def exercise_case_list(module,root,cases):
+    values=[dict(case=name,native_k_h_per_Mpc=[.01,20.],
+                 native_delta_scalar_over_delta_cdm=[.1+.001*i,.1+.001*i])
+            for i,name in enumerate(cases)]
+    source=dict(rows=[dict(z=0,cases=values,probe_max_variant_spread=0.)],
+                anchor_diagnostics=[],scope="fixture")
+    calls=[]
+    def extract(out,names,anchor):
+        calls.append(list(names))
+        return copy.deepcopy(source)
+    before={p.name:p.read_bytes() for p in root.iterdir()}
+    result=None
+    error=None
+    with patch.object(module,"Background",StubBackground),patch.object(module,"extract",side_effect=extract):
+        try:
+            result=json.dumps(module.compare(root,root/"eos.dat",cases),sort_keys=True,allow_nan=False)
+        except Exception as exc:
+            error=type(exc).__name__
+    return dict(error=error,result=result,calls=len(calls),
+                unchanged=before=={p.name:p.read_bytes() for p in root.iterdir()})
+
+
 class CompareGuardTests(unittest.TestCase):
     def test_reject_existing_comparison_gates(self):
         for pairmix in (False,True):
@@ -107,6 +129,38 @@ class CompareGuardTests(unittest.TestCase):
                                 self.assertEqual(c["smoothing_control_count"],1 if fault=="single_control" else 2)
                                 self.assertLess(c["max_spread_between_shape_and_momentum_grid_controls"],.016)
                         self.assertEqual("first-order prompt plus pre-anchor spontaneous pair count" in result["scope"],pairmix)
+
+
+    def test_invalid_case_contract_is_rejected_before_extract(self):
+        prompt="finite_cooling_tracer"
+        pairmix="finite_cooling_pairmix_tracer"
+        invalid=(
+            ("duplicate", [f"{prompt}_instant_s10_sync",f"{prompt}_instant_s10_sync"]),
+            ("more_than_two", [f"{prompt}_instant_s10_sync",f"{prompt}_instant_s14_sync",f"{prompt}_instant_s18_sync"]),
+            ("mixed_modes", [f"{prompt}_instant_s10_sync",f"{pairmix}_instant_s14_sync"]),
+            ("unknown_history", [f"{prompt}_unlisted_s10_sync"]),
+        )
+        for name,cases in invalid:
+            with self.subTest(name=name),tempfile.TemporaryDirectory() as d:
+                v=exercise_case_list(target,Path(d),cases)
+            self.assertEqual(v["error"],"ValueError")
+            self.assertIsNone(v["result"])
+            self.assertEqual(v["calls"],0)
+            self.assertTrue(v["unchanged"])
+
+    def test_single_history_single_control_remains_valid(self):
+        cases=["finite_cooling_pairmix_tracer_ratio5_s14_sync"]
+        with tempfile.TemporaryDirectory() as d:
+            v=exercise_case_list(target,Path(d),cases)
+        self.assertIsNone(v["error"])
+        self.assertEqual(v["calls"],1)
+        self.assertTrue(v["unchanged"])
+        result=json.loads(v["result"])
+        self.assertEqual(len(result["rows"][0]["per_history_control_comparison"]),1)
+        control=result["rows"][0]["per_history_control_comparison"][0]
+        self.assertEqual(control["history"],"ratio5")
+        self.assertEqual(control["smoothing_control_count"],1)
+        self.assertIn("first-order prompt plus pre-anchor spontaneous pair count",result["scope"])
 
 
 if __name__=="__main__":
