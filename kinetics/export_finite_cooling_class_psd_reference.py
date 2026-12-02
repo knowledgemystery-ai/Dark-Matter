@@ -90,11 +90,33 @@ def epoch_totals(case):
     return N,P2
 
 
+def validate_prompt_metadata(raw,cases):
+    """Admit the producer's anchor, ordered species and positive abundances."""
+    anchor=raw.get("anchor_temperature_GeV")
+    if not (type(anchor) in (int,float) and anchor==TF):
+        raise ValueError("prompt anchor temperature does not match the shared producer TF")
+    if raw.get("species_order")!=["86 eV scalar","stable fermion"]:
+        raise ValueError("prompt species order does not match the producer")
+    for _,case in cases:
+        species=case.get("species")
+        if not (isinstance(species,list) and len(species)==2 and
+                all(isinstance(row,dict) for row in species)):
+            raise ValueError("prompt history must contain the two ordered species objects")
+        for row in species:
+            omega=row.get("Omega_h2")
+            if not (type(omega) in (int,float) and 0<omega<=float(np.finfo(float).max)):
+                raise ValueError("prompt species abundance must be a positive finite JSON number")
+
+
 def write(eos,distribution,out,nodes):
     raw=json.loads(Path(distribution).read_text())
-    if raw["eos_sha256"]!=checksum(eos):
+    if not isinstance(raw,dict):
+        raise ValueError("prompt receipt must be an object")
+    if raw.get("eos_sha256")!=checksum(eos):
         raise ValueError("distribution EOS SHA-256 mismatch")
-    cases=[(label,case,*epoch_totals(case)) for label,case in labeled_cases(raw.get("cases"))]
+    histories=labeled_cases(raw.get("cases"))
+    validate_prompt_metadata(raw,histories)
+    cases=[(label,case,*epoch_totals(case)) for label,case in histories]
     b=Background(eos)
     factor=(2*np.pi**2/45)*b.gs0/conversion(eos)["Omega_h2_per_GeV_times_yield"]
     q_factor=float(b.scale(TF))*TF/b.T0
