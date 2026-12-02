@@ -85,6 +85,21 @@ def recoil_edges(values):
     return np.r_[v,np.inf]
 
 
+def prompt_mean_bounds(stream):
+    """Apply the existing prompt producer's Jensen bracket contract before mixing."""
+    if not isinstance(stream,dict):
+        raise ValueError("prompt streaming receipt must be an object")
+    raw=stream.get("mean_Mpc")
+    whole=stream.get("global_Jensen_upper_Mpc")
+    limit=float(np.finfo(float).max)
+    if not (isinstance(raw,list) and len(raw)==2 and
+            all(type(v) in (int,float) and 0.<=v<=limit for v in raw) and
+            type(whole) in (int,float) and 0.<=whole<=limit and
+            0.<=raw[0]<=raw[1]<=whole*(1+1e-12)):
+        raise ValueError("prompt mean streaming bounds violate the existing Jensen ordering")
+    return np.asarray(raw,dtype=float)
+
+
 def run(eos,prompt,pair):
     a,b=[json.loads(p.read_text()) for p in (prompt,pair)]
     esh=sha(eos)
@@ -112,6 +127,7 @@ def run(eos,prompt,pair):
                 np.all(n>=0.) and np.all(p2>=0.) and abs(n.sum()-1.)<COUNT_CLOSURE_TOL):
             raise ValueError("recoil count or squared momentum violates admission")
         old=p["species"][0]
+        old_bounds=prompt_mean_bounds(old.get("streaming"))
         omega=np.asarray(y["new_scalar_omega"],dtype=float)
         if not (omega.ndim==2 and omega.shape[0]==counts.shape[0] and omega.shape[1]>0 and
                 np.all(np.isfinite(omega[:,0])) and np.all(omega[:,0]>=0.)):
@@ -142,7 +158,7 @@ def run(eos,prompt,pair):
                 np.ndim(whole)==0 and np.isfinite(whole) and
                 0.<=bounds[0]<=bounds[1]<=whole*(1+1e-12)):
             raise ValueError("recoil mean streaming bounds violate the existing Jensen ordering")
-        bb=np.asarray(old["streaming"]["mean_Mpc"])*(1-first)+np.asarray(streams["mean_Mpc"])*first
+        bb=old_bounds*(1-first)+np.asarray(streams["mean_Mpc"])*first
         ans.append(dict(T_R_GeV=p["T_R_GeV"],Tmax_GeV=p["Tmax_GeV"],
            conditional_mixture_scalar_Omega_h2=N,pair_fraction_of_two_component_count=first,
            cdf_thresholds_p_over_T=cut.tolist(),prompt_CDF=c0.tolist(),pair_CDF=c1.tolist(),
