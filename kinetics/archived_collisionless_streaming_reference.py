@@ -14,8 +14,28 @@ from three_species_decay_onsager_reference import m,mp
 
 
 class Background:
+    """Massive test-particle reference in a nonnegative radiation/matter/Lambda background.
+
+    Existing high-temperature EOS extrapolation/clipping is not a certified
+    extension of the table; the sampled radiation-bound check is not a proof.
+    """
+    @staticmethod
+    def _positive_scalar(value,name):
+        v=np.asarray(value)
+        if v.ndim!=0 or v.dtype.kind not in "iuf" or not np.isfinite(v) or v<=0:
+            raise ValueError(f"{name} must be a finite positive real scalar")
+        return value
+
     def __init__(self,path,T_kelvin=2.72548,H0=67.36,omega_m=.3153):
-        t,s,g=np.loadtxt(path).T
+        T_kelvin=self._positive_scalar(T_kelvin,"T_kelvin")
+        H0=self._positive_scalar(H0,"H0")
+        omega_m=self._positive_scalar(omega_m,"omega_m")
+        table=np.loadtxt(path,ndmin=2)
+        if table.ndim!=2 or table.shape[1]!=3 or len(table)<3 or not np.all(np.isfinite(table)):
+            raise ValueError("EOS requires at least three finite three-column rows")
+        t,s,g=table.T
+        if np.any(np.diff(t)<=0) or np.any(t[1:]<=0) or np.any(s<=0) or np.any(g<=0):
+            raise ValueError("EOS requires increasing temperatures and positive degrees of freedom")
         if not (t[0]==0 and s[0]==s[1] and g[0]==g[1]):
             raise ValueError("late EOS requires a zero-temperature row and matching first positive-temperature entropy and radiation degrees")
         self.T0=constants.k*T_kelvin/(1e9*constants.e)
@@ -30,6 +50,9 @@ class Background:
         self.ol=1-self.om-self.or0
         self.aeq=self.or0/self.om
         self.D0=constants.c/1000/H0
+        if (not np.all(np.isfinite([self.T0,self.ogamma,self.or0,self.ol,self.aeq,self.D0]))
+                or min(self.T0,self.ogamma,self.or0,self.aeq,self.D0)<=0 or self.ol<0):
+            raise ValueError("reference background requires finite positive radiation and matter and nonnegative Lambda")
         self.u=np.log(t[1:])
         self.v=np.log(self.T0)+np.log(self.gs0/s[1:])/3-self.u
         self.v_to_u=PchipInterpolator(self.v[::-1],self.u[::-1],extrapolate=False)
@@ -37,11 +60,15 @@ class Background:
         self.gr=PchipInterpolator(self.u,np.log(g[1:]))
 
     def scale(self,T):
+        T=self._positive_scalar(T,"temperature")
         u=np.log(T)
         gs=self.gs(u) if u>=self.u[0] else np.log(self.gs0)
         return self.T0/T*np.exp((np.log(self.gs0)-gs)/3)
 
     def weighted_radiation(self,a):
+        a=np.asarray(a)
+        if a.dtype.kind not in "iuf" or not np.all(np.isfinite(a)) or np.any(a<=0):
+            raise ValueError("scale factors must be finite positive real values")
         v=np.log(a)
         lv=np.clip(v,self.v[-1],self.v[0])
         u=self.v_to_u(lv)
@@ -49,7 +76,15 @@ class Background:
         return np.where(v>self.v[0],self.or0,res)
 
     def streams(self,q,mass,ai,af,n):
-        assert ai<af and np.all(q>=0.)
+        ai=self._positive_scalar(ai,"initial scale factor")
+        af=self._positive_scalar(af,"final scale factor")
+        mass=self._positive_scalar(mass,"mass")
+        q=np.asarray(q)
+        if (ai>=af or q.ndim!=1 or q.dtype.kind not in "iuf"
+                or not np.all(np.isfinite(q)) or np.any(q<0)):
+            raise ValueError("streaming requires ordered scales and finite nonnegative 1-D momenta")
+        if isinstance(n,(bool,np.bool_)) or not isinstance(n,(int,np.integer)) or n<1:
+            raise ValueError("quadrature order must be a positive integer")
         vv=np.log([ai,af])
         # Resolve EOS knots even if the species traverses the MeV period
         # in a small fraction of its eventual comoving path.
@@ -60,12 +95,24 @@ class Background:
         u=((l+r)+(r-l)*dx)/2
         a=np.exp(u.ravel())
         weights=((r-l)/2*dw).ravel()*a
-        den=np.sqrt(self.weighted_radiation(a)+self.om*a+self.ol*a**4)
-        vel=q[:,None]/np.hypot(q[:,None],mass*a)
+        radiation=self.weighted_radiation(a)
+        den=np.sqrt(radiation+self.om*a+self.ol*a**4)
+        if (not np.all(np.isfinite(radiation)) or np.any(radiation<=0)
+                or not np.all(np.isfinite(den)) or np.any(den<=0)):
+            raise ValueError("nonpositive or nonfinite reference expansion")
+        momentum_norm=np.hypot(q[:,None],mass*a)
+        vel=np.divide(q[:,None],momentum_norm,
+                      out=np.zeros_like(momentum_norm),where=q[:,None]>0)
         result=self.D0*(vel@(weights/den))
-        rmin=self.weighted_radiation(a).min()
-        ultra_rad=self.D0*(q/mass)*(np.arcsinh(af*mass/q)-np.arcsinh(ai*mass/q))/np.sqrt(rmin)
-        assert np.all(result<=ultra_rad*(1+1e-10))
+        rmin=radiation.min()
+        # At q=0 the exact massive geodesic displacement is zero; avoid 0*inf.
+        positive=q>0
+        qp=q[positive]
+        ultra_rad=self.D0*(qp/mass)*(np.arcsinh(af*mass/qp)-np.arcsinh(ai*mass/qp))/np.sqrt(rmin)
+        if (not np.all(np.isfinite(result)) or np.any(result<0)
+                or not np.all(np.isfinite(ultra_rad)) or np.any(ultra_rad<0)
+                or not np.all(result[positive]<=ultra_rad*(1+1e-10))):
+            raise ValueError("streaming failed the existing sampled radiation-bound check")
         return result
 
 
