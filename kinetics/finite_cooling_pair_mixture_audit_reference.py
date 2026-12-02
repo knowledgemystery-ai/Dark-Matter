@@ -44,8 +44,25 @@ def paired_histories(a,b,esh):
     return zip(prompt,pairs)
 
 
+def finite_json_number(value):
+    """A producer JSON number, not a bool or a coercible string."""
+    limit=float(np.finfo(float).max)
+    return type(value) in (int,float) and -limit<=value<=limit
+
+
+def numeric_vector(values):
+    return isinstance(values,list) and all(finite_json_number(v) for v in values)
+
+
+def numeric_matrix(values):
+    return (isinstance(values,list) and bool(values) and
+            all(numeric_vector(row) and len(row)==len(values[0]) for row in values))
+
+
 def probe_indices(grid,cut):
     """Require an ordered probe grid and exact in-range cut membership."""
+    if not numeric_vector(grid):
+        raise ValueError("CDF probe grid must contain finite JSON numbers")
     grid=np.asarray(grid,dtype=float)
     if not (grid.ndim==1 and grid.size and np.all(np.isfinite(grid)) and np.all(grid[1:]>grid[:-1])):
         raise ValueError("CDF probe grid must be finite and strictly increasing")
@@ -60,6 +77,8 @@ COUNT_CLOSURE_TOL=3e-12
 
 def source_cdf(values,grid_size):
     """A source CDF must itself be valid, not only its weighted mixture."""
+    if not numeric_vector(values):
+        raise ValueError("source CDF must contain finite JSON numbers")
     v=np.asarray(values)
     if not (v.ndim==1 and v.size==grid_size and v.dtype.kind in "iuf" and
             np.all(np.isfinite(v)) and np.all(v>=0.) and np.all(v-1.<COUNT_CLOSURE_TOL) and
@@ -70,6 +89,8 @@ def source_cdf(values,grid_size):
 
 def epoch_matrix(values,label):
     """Reject negative or nonfinite contributions before summing epochs."""
+    if not numeric_matrix(values):
+        raise ValueError(f"{label} must contain rectangular finite JSON numbers")
     v=np.asarray(values,dtype=float)
     if not (v.ndim==2 and v.shape[0]>0 and v.shape[1]>0 and
             np.all(np.isfinite(v)) and np.all(v>=0.)):
@@ -78,6 +99,8 @@ def epoch_matrix(values,label):
 
 
 def recoil_edges(values):
+    if not numeric_vector(values):
+        raise ValueError("recoil lower edges must contain finite JSON numbers")
     v=np.asarray(values,dtype=float)
     if not (v.ndim==1 and v.size>=2 and np.all(np.isfinite(v)) and
             v[0]==0. and np.all(v[1:]>v[:-1])):
@@ -141,14 +164,20 @@ def run(eos,prompt,pair):
             raise ValueError("recoil count or squared momentum violates admission")
         old=p["species"][0]
         old_bounds=prompt_mean_bounds(old.get("streaming"))
-        omega=np.asarray(y["new_scalar_omega"],dtype=float)
+        raw_omega=y["new_scalar_omega"]
+        if not numeric_matrix(raw_omega):
+            raise ValueError("scalar abundance epochs must contain rectangular finite JSON numbers")
+        omega=np.asarray(raw_omega,dtype=float)
         if not (omega.ndim==2 and omega.shape[0]==counts.shape[0] and omega.shape[1]>0 and
                 np.all(np.isfinite(omega[:,0])) and np.all(omega[:,0]>=0.)):
             raise ValueError("scalar abundance epochs must match recoil epochs and be finite and nonnegative")
         new=float(np.sum(omega[:,0]))
-        N=old["Omega_h2"]+new
-        if not (np.isfinite(old["Omega_h2"]) and np.isfinite(new) and np.isfinite(N) and
-                old["Omega_h2"]>=0. and new>=0. and N>0.):
+        old_omega=old["Omega_h2"]
+        if not finite_json_number(old_omega) or np.asarray(old_omega).dtype.kind not in "iuf":
+            raise ValueError("prompt abundance must be a finite JSON number of a supported numeric dtype")
+        N=old_omega+new
+        if not (np.isfinite(new) and np.isfinite(N) and
+                old_omega>=0. and new>=0. and N>0.):
             raise ValueError("mixture abundances must be finite, nonnegative, and have positive total")
         first=new/N
         c0=source_cdf(old["CDF_at_probes"],len(a["cdf_thresholds_p_over_T"]))[ia]
