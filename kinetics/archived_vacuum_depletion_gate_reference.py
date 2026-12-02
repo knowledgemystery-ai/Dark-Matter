@@ -54,27 +54,52 @@ def archived_cap(snapshot,minimum_energy):
     return cap
 
 
+def _positive_scalar(value, name):
+    a=np.asarray(value)
+    if a.ndim!=0 or a.dtype.kind not in "iuf" or not np.isfinite(a) or a<=0:
+        raise ValueError(f"{name} must be a finite positive real scalar")
+    return value
+
+
 def comparison(radiation, normalization, shapes, target=.120):
-    fac=conversion(radiation)["Omega_h2_per_GeV_times_yield"]
-    table=TabulatedRadiation(radiation,.05)
-    t,gs,_=np.loadtxt(radiation).T
+    target=_positive_scalar(target,"benchmark target")
+    data=np.loadtxt(radiation,ndmin=2)
+    if data.ndim!=2 or data.shape[1]!=3 or len(data)<3 or not np.all(np.isfinite(data)):
+        raise ValueError("radiation table requires at least three finite three-column rows")
+    t,gs,gr=data.T
+    if np.any(t[1:]<=t[:-1]) or np.any(gs<=0) or np.any(gr<=0):
+        raise ValueError("radiation table requires increasing temperatures and positive degrees of freedom")
     # Upper across 0 <= T <= 50 MeV, including the T=0 endpoint. PCHIP
     # of log(g_s) has no overshoot between knots. Extend by constant g_s
     # below the first positive table knot; its value equals the T=0 row.
-    assert t[0]==0. and gs[0]==gs[1]
+    if t[0]!=0. or gs[0]!=gs[1]:
+        raise ValueError("radiation table requires a zero endpoint with matching entropy degrees")
+    retained=t[(t>0.)&(t<=1.1)]
+    if len(retained)<2 or not retained[0]<.05<retained[-1]:
+        raise ValueError("radiation table does not bracket the 50 MeV reference")
+    fac=_positive_scalar(conversion(radiation)["Omega_h2_per_GeV_times_yield"],"relic conversion")
+    table=TabulatedRadiation(radiation,.05)
+    if not table.lo<table.initial<table.sg.x[-1]:
+        raise ValueError("radiation table does not bracket the 50 MeV reference")
     x,w=roots_legendre(12)
     K=y**4/(8*np.pi*M*M)
     a_gamma=np.sqrt(2*C/3)/MPL
     out=[]
     for row,path in zip(normalization,shapes,strict=True):
         snap=json.loads(Path(path).read_text())["snapshots"][-1]
-        end=row["final_visible_temperature_GeV"]
-        assert abs(snap["T_visible_GeV"]/end-1.)<1e-8
+        end=_positive_scalar(row["final_visible_temperature_GeV"],"normalization temperature")
+        snap_end=_positive_scalar(snap["T_visible_GeV"],"snapshot temperature")
+        if not abs(snap_end/end-1.)<1e-8:
+            raise ValueError("snapshot and normalization temperatures disagree")
+        if not table.lo<=np.log(end)<=table.initial:
+            raise ValueError("checkpoint temperature outside represented comparison domain")
         gmax=float(gs[:np.searchsorted(t,end,side="right")+1].max())
         # Total stable particle+antiparticle Y, for a charge-symmetric gas.
-        Y=row["yield_per_retained_species"][1]
-        initial=fac*m*Y
-        assert abs(initial/row["conditional_Omega_h2"][1]-1.)<2e-14
+        Y=_positive_scalar(row["yield_per_retained_species"][1],"stable yield")
+        omega=_positive_scalar(row["conditional_Omega_h2"][1],"stable normalization Omega")
+        initial=_positive_scalar(fac*m*Y,"fixed-count Omega")
+        if not abs(initial/omega-1.)<2e-14:
+            raise ValueError("stable yield and normalization Omega disagree")
         optical_upper=K*Y/2*(4*C/3)*gmax*end/a_gamma
         # Sharper control uses a radiation-only H, still deliberately
         # dropping matter and all post-checkpoint additional injection.
@@ -90,7 +115,11 @@ def comparison(radiation, normalization, shapes, target=.120):
         g_r=float(np.exp(table.rg(lower)))
         integ+=(4*C/3)*gs[1]*np.exp(lower)/(np.sqrt(C*g_r/3)/MPL)
         optical_rad=K*Y/2*integ
-        assert 0.<optical_rad<optical_upper
+        if not (np.isfinite(optical_upper) and np.isfinite(optical_rad)
+                and 0.<optical_rad<optical_upper):
+            raise ValueError("radiation optical depth failed the existing ordered positive bound")
+        if not initial/(1+optical_upper)>target:
+            raise ValueError("photon-only lower bound does not exceed target")
         pmax=snap["lab_momentum_edges_GeV"][-1]
         # Each final scalar lies above this energy on the initial retained
         # incoming support; one of the two necessarily has E >= m.
@@ -98,8 +127,9 @@ def comparison(radiation, normalization, shapes, target=.120):
         Emin=m*m/max_Etot
         F=archived_cap(snap,Emin)
         Fhard=archived_cap(snap,m)
-        assert 0.<=Fhard<=F
-        out.append(dict(final_visible_temperature_GeV=end, stable_fixed_count_Omega_h2=initial,
+        if not 0.<=Fhard<=F:
+            raise ValueError("hard occupation cap exceeds full occupation cap")
+        result=dict(final_visible_temperature_GeV=end, stable_fixed_count_Omega_h2=initial,
             upper_optical_depth_photon_only=optical_upper, radiation_table_optical_depth=optical_rad,
             lower_Omega_h2_photon_bound=initial/(1+optical_upper),
             lower_Omega_h2_radiation_table=initial/(1+optical_rad),
@@ -110,10 +140,14 @@ def comparison(radiation, normalization, shapes, target=.120):
             archived_hard_scalar_occupation_cap_on_retained_initial_final_support=Fhard,
             archived_max_Bose_multiplier_retained_initial_with_vacuum_exterior=(1+F)*(1+Fhard),
             conservative_scalar_min_lab_energy_GeV=Emin,
-            corresponding_scalar_min_lab_momentum_GeV=np.sqrt((Emin-mp)*(Emin+mp))))
-    assert min(r["lower_Omega_h2_photon_bound"] for r in out)>target
+            corresponding_scalar_min_lab_momentum_GeV=np.sqrt((Emin-mp)*(Emin+mp)))
+        if not np.all(np.isfinite(list(result.values()))):
+            raise ValueError("nonfinite represented comparison result")
+        out.append(result)
+    if not out or not min(r["lower_Omega_h2_photon_bound"] for r in out)>target:
+        raise ValueError("comparison requires a nonempty archive set with photon bounds above target")
     return dict(vacuum_sigma_v_upper_GeV_minus2=K, benchmark_target=target, rows=out,
-        scope="Symmetric retained stable archive counts, adiabatic visible entropy and expanding radiation floor; only vacuum chi2-antichi2 to two phi, with deliberately maximal removal and no source after the archive. Neither general model exclusion nor a prediction with stimulation or other loss/dilution.")
+        scope="Symmetric retained stable archive counts, adiabatic visible entropy and expanding radiation floor; only vacuum chi2-antichi2 to two phi, with deliberately maximal removal and no source after the archive. Neither general model exclusion nor a prediction with stimulation or other loss/dilution. Temperature and yield-to-Omega checks do not establish common archive provenance.")
 
 
 if __name__=="__main__":
