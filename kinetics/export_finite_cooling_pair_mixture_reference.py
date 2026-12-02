@@ -70,6 +70,69 @@ def validate_export_metadata(prompt, histories):
                 raise ValueError("pair mode resolution or epoch labels do not match the producer")
 
 
+def nonnegative_vector(raw):
+    return (isinstance(raw,list) and bool(raw) and
+            all(finite_json_number(v) and v>=0. for v in raw))
+
+
+def nonnegative_matrix(raw, rows):
+    return (isinstance(raw,list) and len(raw)==rows and
+            all(nonnegative_vector(row) and len(row)==len(raw[0]) for row in raw))
+
+
+def scalar_prompt_tensor(raw):
+    if not (isinstance(raw,list) and len(raw)==2 and
+            all(nonnegative_matrix(epoch,2) and len(epoch[0])==len(raw[0][0]) for epoch in raw)):
+        raise ValueError("prompt epoch/species bins must be rectangular, finite and nonnegative JSON numbers")
+    return np.asarray(raw,dtype=float)
+
+
+def recoil_matrix(raw):
+    if not nonnegative_matrix(raw,2):
+        raise ValueError("pair recoil epoch bins must be rectangular, finite and nonnegative JSON numbers")
+    return np.asarray(raw,dtype=float)
+
+
+def pair_vacuum_epochs(mode):
+    raw=mode.get("new_scalar_omega")
+    if not (nonnegative_matrix(raw,2) and len(raw[0])==2):
+        raise ValueError("pair abundance must be a finite and nonnegative two-epoch by two-channel matrix")
+    return np.asarray(raw,dtype=float)[:,0]
+
+
+def validated_inputs(p,episode):
+    """Validate raw producer cells before any epoch reduction or Background."""
+    v=episode["modes"][-1]
+    sm=v["new_scalar_recoil_shape"]
+    pg=scalar_prompt_tensor(p.get("count_fraction_per_epoch_species_bin"))
+    p2=scalar_prompt_tensor(p.get("p_over_T_squared_fractional_number_moment_per_epoch_species_bin"))
+    S=recoil_matrix(sm.get("count_fraction_by_epoch"))
+    S2=recoil_matrix(sm.get("q2_weighted_count_fraction_by_epoch"))
+    if pg.shape!=p2.shape or S.shape!=S2.shape:
+        raise ValueError("number and squared momentum bin shapes differ")
+    n0=p["species"][0].get("Omega_h2")
+    rms=v.get("first_order_mixture_scalar_rms_p_over_TF")
+    if not (finite_json_number(n0) and n0>=0. and finite_json_number(rms) and rms>0.):
+        raise ValueError("prompt scalar abundance and mixture RMS must be finite JSON numbers in their physical domains")
+    coarse,fine=map(pair_vacuum_epochs,episode["modes"])
+    positive=fine>0.
+    # Same relative gate as the producer and mixture audit reader (#96).
+    if np.any(positive):
+        with np.errstate(over="ignore",divide="ignore",invalid="ignore"):
+            change=np.max(np.abs(coarse[positive]/fine[positive]-1.))
+        if not change<.006:
+            raise ValueError("pair vacuum abundance resolution disagreement exceeds producer tolerance")
+    elif np.any(coarse>0.):
+        raise ValueError("zero fine vacuum abundance has no converged coarse comparison")
+    with np.errstate(over="ignore",invalid="ignore"):
+        pg,p2,S,S2=pg.sum(axis=0)[0],p2.sum(axis=0)[0],S.sum(axis=0),S2.sum(axis=0)
+        n1=fine.sum()
+        total=n0+n1
+    if not (all(np.all(np.isfinite(x)) for x in (pg,p2,S,S2)) and np.isfinite(total)):
+        raise ValueError("epoch-reduced scalar bins or abundance are not finite")
+    return pg,p2,S,S2,n0,n1,rms
+
+
 def run(eos,prompt,pairs,out,nodes):
     a,b=[json.loads(f.read_text()) for f in (prompt,pairs)]
     if not (isinstance(a,dict) and isinstance(b,dict)):
@@ -88,27 +151,20 @@ def run(eos,prompt,pairs,out,nodes):
         if not (isinstance(modes,list) and modes and isinstance(modes[-1],dict) and
                 isinstance(modes[-1].get("new_scalar_recoil_shape"),dict)):
             raise ValueError("last mode lacks a scalar recoil shape")
+    inputs=[validated_inputs(p,episode) for _,p,episode in histories]
     bg=Background(eos)
     B=float(bg.scale(TF))*TF/bg.T0
     U=(2*np.pi**2/45)*bg.gs0/(mp*conversion(eos)["Omega_h2_per_GeV_times_yield"])
     # Complete all numerical admission checks before publishing any table.
     prepared=[]
     summary=[]
-    for shape,p,s in histories:
-        v=s["modes"][-1]
-        sm=v["new_scalar_recoil_shape"]
-        pg=np.sum(p["count_fraction_per_epoch_species_bin"],axis=0)[0]
-        p2=np.sum(p["p_over_T_squared_fractional_number_moment_per_epoch_species_bin"],axis=0)[0]
-        S=np.sum(sm["count_fraction_by_epoch"],axis=0)
-        S2=np.sum(sm["q2_weighted_count_fraction_by_epoch"],axis=0)
-        n0=p["species"][0]["Omega_h2"]
-        n1=np.sum(np.array(v["new_scalar_omega"])[:,0])
+    for (shape,_,_), (pg,p2,S,S2,n0,n1,rms) in zip(histories,inputs):
         q0,g0=support(pg,p2,U*n0)
         q1,g1=support(S,S2,U*n1)
         q=np.r_[q0,q1]*B
         n=np.r_[g0,g1]
         source_rms=np.sqrt((n@(q*q))/n.sum())/B
-        if not abs(source_rms/v["first_order_mixture_scalar_rms_p_over_TF"]-1.)<2e-5:
+        if not abs(source_rms/rms-1.)<2e-5:
             raise ValueError("source RMS drift exceeds tolerance")
         for sigma in (.10,.14):
             xx,f=smooth(q,n,sigma,nodes)
