@@ -99,7 +99,8 @@ def write(eos,distribution,out,nodes):
     factor=(2*np.pi**2/45)*b.gs0/conversion(eos)["Omega_h2_per_GeV_times_yield"]
     q_factor=float(b.scale(TF))*TF/b.T0
     root=Path(out)
-    root.mkdir(parents=True,exist_ok=True)
+    # Complete every numerical gate before touching the destination.
+    pending=[]
     result=[]
     for val,case,N,P2 in cases:
         for j,(mass,name) in enumerate(((mp,"scalar"),(m,"stable"))):
@@ -125,13 +126,17 @@ def write(eos,distribution,out,nodes):
                     raise ValueError("number or squared momentum drift exceeds tolerance")
                 fname=f"{val}-{name}-sigma{sigma:.2f}.dat"
                 path=root/fname
-                np.savetxt(path,np.column_stack([q,f]),fmt="%.16e")
+                pending.append((path,np.column_stack([q,f])))
                 result.append(dict(case=val,species=name,mass_eV=mass*1e9,actual_fixed_count_Omega_h2=omega,
-                     file=fname,sha256=checksum(path),sigma_ln_q=sigma,
+                     file=fname,sha256=None,sigma_ln_q=sigma,
                      expected_number_and_q2_moment_per_Tgamma3=expect,
                      relative_table_trapezoid_defects=defect.tolist(),
                      support_q_min_max=q[[0,-1]].tolist(),clipped_number_fraction=float(np.sum(allprob[~keep])),
                      number_weighted_q4_smoothing_factor=float(np.exp(4*sigma*sigma))))
+    root.mkdir(parents=True,exist_ok=True)
+    for (path,table),record in zip(pending,result):
+        np.savetxt(path,table,fmt="%.16e")
+        record["sha256"]=checksum(path)
     return dict(eos_sha256=checksum(eos),distribution_sha256=checksum(distribution),q_from_p_over_T=q_factor,
                 components=result,scope="Numerical positive moment reconstruction of the recorded bins. It preserves total number and squared momentum, and is not an exact within-bin shape, a transfer computation, or a coupled production history.")
 
