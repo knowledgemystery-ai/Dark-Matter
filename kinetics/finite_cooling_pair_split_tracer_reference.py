@@ -30,6 +30,41 @@ def fields(path):
                                           if l.strip() and not l.lstrip().startswith("#"))}
 
 
+def single_species_ini(settings, label):
+    """Admit the single file-backed 86 eV species emitted by the native producer."""
+    keys=("N_ncdm","m_ncdm","T_ncdm","deg_ncdm","use_ncdm_psd_files",
+          "ncdm_psd_filenames","omega_ncdm","ncdm_quadrature_strategy",
+          "ncdm_maximum_q","ncdm_N_momentum_bins")
+    for key in keys:
+        value=settings.get(key,"").strip()
+        if not value or "," in value:
+            raise ValueError(f"{label}: expected one nonempty value for {key}")
+    import re
+    def integer(key):
+        value=settings[key]
+        if not re.fullmatch(r"[+-]?[0-9]+",value):
+            raise ValueError(f"{label}: invalid integer {key}")
+        return int(value)
+    def number(key):
+        value=settings[key]
+        if not re.fullmatch(r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?",value):
+            raise ValueError(f"{label}: invalid number {key}")
+        return float(value)
+    for key,expected in (("N_ncdm",1),("use_ncdm_psd_files",1),("ncdm_quadrature_strategy",2)):
+        if integer(key)!=expected:
+            raise ValueError(f"{label}: incompatible {key}")
+    for key,expected in (("m_ncdm",86.),("deg_ncdm",1.),("ncdm_maximum_q",20.)):
+        if number(key)!=expected:
+            raise ValueError(f"{label}: incompatible {key}")
+    for key in ("T_ncdm","omega_ncdm"):
+        value=number(key)
+        if not (np.isfinite(value) and value>0.):
+            raise ValueError(f"{label}: invalid {key}")
+    if integer("ncdm_N_momentum_bins")<=0:
+        raise ValueError(f"{label}: invalid ncdm_N_momentum_bins")
+    # File-name cardinality is not a source identity or same-run proof.
+
+
 def prepare(eos,pair,joined,prompt,dest):
     raw=json.loads(pair.read_text())
     if sha(eos)!=raw["eos_sha256"]:
@@ -45,6 +80,8 @@ def prepare(eos,pair,joined,prompt,dest):
     f*=w.sum()/(4*np.pi*np.trapezoid(q*q*f,q))
     P=fields(prompt/(PROMPT+".ini"))
     J=fields(joined/(ONE+".ini"))
+    single_species_ini(P,"prompt")
+    single_species_ini(J,"joined")
     match=("output","P_k_max_h/Mpc","z_pk","h","T_cmb","omega_b","A_s","n_s","tau_reio","N_ur",
            "gauge","omega_cdm","l_max_ncdm","ncdm_fluid_trigger_tau_over_tau_k")
     if not all(P[k]==J[k] for k in match):
@@ -56,6 +93,8 @@ def prepare(eos,pair,joined,prompt,dest):
     from tempfile import TemporaryDirectory
     fs=dest/"finite_pair_only_ratio5_s14.dat"
     hot=dest/"finite_pair_only_ratio5_s14_remapped.dat"
+    if "," in str(hot):
+        raise ValueError("split-tracer hot PSD path contains a list separator")
     with TemporaryDirectory() as tmp:
         staged=Path(tmp)/fs.name
         np.savetxt(staged,np.c_[q,f],fmt="%.16e")
