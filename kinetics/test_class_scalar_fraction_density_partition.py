@@ -17,7 +17,7 @@ VALID=(2e-8,.118)
 def fixture(fine,stable):
     q=np.geomspace(1e-5,100.,10001)
     f=np.exp(-q)
-    np.savetxt(fine/'scalar.dat',np.c_[q,f],fmt="%.16e")
+    np.savetxt(fine/'scalar.dat',np.c_[q,f],fmt='%.16e')
     count=float(4*np.pi*np.trapezoid(q*q*f,q))
     scalar=3e-10*(stable/.118)
     (fine/'manifest.json').write_text(json.dumps({'components':[
