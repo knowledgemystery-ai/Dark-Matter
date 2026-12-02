@@ -193,12 +193,15 @@ def history(native):
         before=float(np.max(abs(diff[tau<switch])))
         if not before<1e-5:
             raise ValueError(f"focused history k={k}: excessive preswitch ratio difference")
-        t20=np.exp(np.interp(np.log(1/21),np.log(controls[1][1]),np.log(controls[1][0])))
-        if not lo<=t20<=hi:
+        ell20=np.interp(np.log(1/21),np.log(controls[1][1]),np.log(controls[1][0]))
+        loglo,loghi=np.log(lo),np.log(hi)
+        if not loglo<=ell20<=loghi:
             raise ValueError(f"focused history k={k}: z=20 time outside common time domain")
+        # Keep the prior round-trip readout, bounded only after the log-domain check.
+        q20=np.clip(np.log(np.exp(ell20)),loglo,loghi)
         with np.errstate(over="ignore",divide="ignore",invalid="ignore"):
             cdm_change=C0(ell)/C1(ell)-1.
-            cdm_z20=C0(np.log(t20))/C1(np.log(t20))-1.
+            cdm_z20=C0(q20)/C1(q20)-1.
         case=dict(k_Mpc_minus1=k,fluid_switch_tau_Mpc=switch,scale_factor_at_switch=float(A(np.log(switch))),
             max_preswitch_ratio_difference=before,tau_probes_in_switch_units=(tau[-10:]/switch).tolist(),
             on_ratio_through_switch=D0(ell[-10:]).tolist(),off_ratio_through_switch=D1(ell[-10:]).tolist(),
@@ -206,7 +209,7 @@ def history(native):
             off_pressure_perturbation_over_rho_scalar_and_cdm_delta=P1(ell[-10:]).tolist(),
             max_relative_cdm_change_in_switch_probes=float(np.max(np.abs(cdm_change))),
             relative_cdm_change_z20=float(cdm_z20),
-            z20_trace_on_off=[float(c(np.log(t20))) for c in (D0,D1)])
+            z20_trace_on_off=[float(c(q20)) for c in (D0,D1)])
         if not all(np.all(np.isfinite(value)) for value in case.values()):
             raise ValueError(f"focused history k={k}: nonfinite interpolated diagnostics")
         out.append(case)
