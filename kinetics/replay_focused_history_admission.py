@@ -51,6 +51,9 @@ def fixture(p,mutation):
             a=np.geomspace(.001,.1,81)
             c=-1.-np.log(t)/10
             d=.8*c
+            if mutation=='z20_endpoint_roundoff':
+                t=np.geomspace(1,900,81); a=np.geomspace(.001,1/21,81)
+                c=-1.-np.log(t)/10; d=.8*c
             cs=np.full_like(t,.02)
             X=np.column_stack((t,a,c,d,cs)); header=k
             if i==0 and n=='off':
@@ -81,7 +84,7 @@ def fixture(p,mutation):
                 if mutation=='early_z20': X[:,1]=np.geomspace(.04,1.,81)
                 if mutation=='unequal_grid': X=X[np.r_[0:81:2]]
             if i==0 and n=='on':
-                if mutation=='z20_time_outside_on': X=X[:79]
+                if mutation=='z20_time_outside_on': X=X[:80]
                 if mutation=='late_on_start': X=X[10:]
                 if mutation=='early_z20': X=X[10:]
             # Place z20 above the on time range while all switch probes remain bracketed.
@@ -108,7 +111,7 @@ def run(fn,case):
 if __name__=='__main__':
     old,new=map(load,sys.argv[1:3])
     adverse=['duplicate_switch','missing_switch','negative_switch','zero_switch','overflow_switch','wrong_k','nan_k','missing_k','short_tail','late_start','z20_above','z20_below','nonmonotone_scale','zero_scale','negative_scale','negative_time','zero_time','nan_delta','inf_cs','inf_scale','positive_cdm','zero_cdm','ratio_overflow','pressure_overflow','preswitch_defect','conflicting_duplicate','one_row','early_z20','z20_time_outside_on']
-    valid=['baseline','exact_duplicate','reverse_input','unequal_grid','late_on_start']
+    valid=['baseline','exact_duplicate','reverse_input','unequal_grid','late_on_start','z20_endpoint_roundoff']
     rows=[]
     for case in adverse+valid:
         a,b=run(old,case),run(new,case)
