@@ -62,13 +62,14 @@ perturbations remain separate checks.
 
 Build unmodified [CLASS v3.3.4](https://github.com/lesgourg/class_public/tree/v3.3.4)
 and use the [official radiation table as described in the setup](INDEPENDENT-BENCHMARK-SETUP.md).
+Use the late extract `EOS.late.dat` (including the zero-temperature row and the full late temperature coverage), not the warm-only `EOS.dat` extract. Verify the late-file SHA-256 given in the setup before generating the PSDs.
 Work from this directory:
 
 ```sh
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 snap=results/low-reheat-quantum-bridge-wide-shape-2026-11-26.json
-python -W error export_archived_class_psd_reference.py EOS.dat "$snap" standard --sigma .010 --nodes 3200
-python -W error export_archived_class_psd_reference.py EOS.dat "$snap" fine --sigma .006 --nodes 6200
+python -W error export_archived_class_psd_reference.py EOS.late.dat "$snap" standard --sigma .010 --nodes 3200
+python -W error export_archived_class_psd_reference.py EOS.late.dat "$snap" fine --sigma .006 --nodes 6200
 python -W error archived_class_pressure_balanced_reference.py native \
     --standard-export standard --fine-export fine --audit input-audit.json
 for c in cdm_true_sync cdm_balanced_grid_sync psd_true_sync_base psd_raw64_matched_sync psd_balanced_sync; do
