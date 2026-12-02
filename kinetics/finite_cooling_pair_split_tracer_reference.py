@@ -256,11 +256,40 @@ def transfer(p, z=None, expected_species=None):
 
 def audit(joined,split,prompt,joined_psd,prompt_psd,eos=None):
     extra=split/"finite_pair_only_ratio5_s14.dat"
-    A=[np.loadtxt(f).T for f in (joined_psd,prompt_psd,extra)]
+    A=[]
+    for p in (joined_psd,prompt_psd,extra):
+        table=np.loadtxt(p,ndmin=2)
+        if (table.shape[1]!=2 or table.shape[0]<2 or
+            not np.all(np.isfinite(table)) or np.any(table<0.) or
+            not np.all(table[:-1,0]<table[1:,0])):
+            raise ValueError(f"{p}: invalid split-tracer PSD table")
+        A.append(table.T)
     x=np.unique(np.concatenate([a[0] for a in A]))
-    d=np.array([np.nan_to_num(CubicSpline(q,F,extrapolate=False)(x),nan=0.) for q,F in A])
-    err=[float(np.trapezoid(x**(q+2)*abs(d[0]-d[1]-d[2]),x)/np.trapezoid(x**(q+2)*d[0],x)) for q in (0,1,2,4)]
-    assert max(err)<2e-7
+    dense=[]
+    for q,F in A:
+        try:
+            with np.errstate(over="raise",invalid="raise",divide="raise",under="ignore"):
+                y=CubicSpline(q,F,extrapolate=False)(x)
+        except FloatingPointError as exc:
+            raise ValueError("unrepresentable split-tracer PSD interpolation") from exc
+        inside=(x>=q[0])&(x<=q[-1])
+        if not np.all(np.isfinite(y[inside])):
+            raise ValueError("nonfinite interpolated split-tracer PSD")
+        dense.append(np.nan_to_num(y,nan=0.))
+    d=np.array(dense)
+    err=[]
+    with np.errstate(over="ignore",invalid="ignore",divide="ignore",under="ignore"):
+        for q in (0,1,2,4):
+            num=np.trapezoid(x**(q+2)*abs(d[0]-d[1]-d[2]),x)
+            den=np.trapezoid(x**(q+2)*d[0],x)
+            if not (np.isfinite(num) and num>=0. and np.isfinite(den) and den>0.):
+                raise ValueError("invalid split-tracer PSD moment normalization")
+            ratio=float(num/den)
+            if not np.isfinite(ratio):
+                raise ValueError("nonfinite split-tracer PSD moment error")
+            err.append(ratio)
+    if not max(err)<2e-7:
+        raise ValueError("split-tracer PSD moment gate failed")
     file=split/(TWO+"_00_background.dat")
     a,frac=split_background(file)
     rows=[]
