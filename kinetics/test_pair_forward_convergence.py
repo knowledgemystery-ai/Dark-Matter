@@ -26,7 +26,7 @@ def inputs(eos):
     q=dict(T_R_GeV=.01,Tmax_GeV=.01,max_relative_forward_change=0.,
            modes=[dict(copy.deepcopy(mode),steps=32,incoming_momentum_bins=42,epoch_order=['pre','post']),
                   dict(copy.deepcopy(mode),steps=64,incoming_momentum_bins=56,epoch_order=['pre','post'])])
-    return (dict(**ref,species_order=['86 eV scalar','stable fermion'],cdf_thresholds_p_over_T=CUT.copy(),cases=[p]),
+    return (dict(**ref,anchor_temperature_GeV=.001,species_order=['86 eV scalar','stable fermion'],cdf_thresholds_p_over_T=CUT.copy(),cases=[p]),
             dict(**ref,recoil_shape_probe_thresholds=CUT.copy(),recoil_p_over_TF_lower_edges=[0.,1.,2.],episodes=[q]))
 
 

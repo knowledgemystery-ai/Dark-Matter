@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from archived_collisionless_streaming_reference import Background
-from finite_cooling_reheat_distribution_reference import stream_bounds
+from finite_cooling_reheat_distribution_reference import TF, stream_bounds
 from three_species_decay_onsager_reference import mp
 
 
@@ -39,6 +39,9 @@ def paired_histories(a,b,esh):
     if not (isinstance(reference,str) and len(reference)==64 and
             all(c in "0123456789abcdef" for c in reference) and reference==b.get("reference_sha256")):
         raise ValueError("prompt and pair reference SHA-256 missing, invalid or mismatched")
+    anchor=a.get("anchor_temperature_GeV")
+    if not (finite_json_number(anchor) and anchor==TF):
+        raise ValueError("prompt anchor temperature does not match the shared producer TF")
     if a.get("species_order")!=["86 eV scalar","stable fermion"]:
         raise ValueError("prompt species order does not match the producer")
     prompt,pairs=a.get("cases"),b.get("episodes")

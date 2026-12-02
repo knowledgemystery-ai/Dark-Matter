@@ -19,7 +19,7 @@ STREAM=dict(mean_Mpc=[.2,.3],global_Jensen_upper_Mpc=.4,
 
 def inputs(eos):
     ref=dict(eos_sha256=hashlib.sha256(eos.read_bytes()).hexdigest(),reference_sha256='a'*64)
-    a=dict(**ref,species_order=ORDER.copy(),cdf_thresholds_p_over_T=CUT.copy(),cases=[])
+    a=dict(**ref,anchor_temperature_GeV=.001,species_order=ORDER.copy(),cdf_thresholds_p_over_T=CUT.copy(),cases=[])
     b=dict(**ref,recoil_shape_probe_thresholds=CUT.copy(),recoil_p_over_TF_lower_edges=[0.,1.,2.],episodes=[])
     for tr,tm in ((.01,.01),(.006,.03)):
         scalar=dict(Omega_h2=.12,CDF_at_probes=CDF.copy(),streaming=dict(mean_Mpc=[.1,.2],global_Jensen_upper_Mpc=.3))
