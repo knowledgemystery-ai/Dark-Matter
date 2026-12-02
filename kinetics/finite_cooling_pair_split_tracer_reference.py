@@ -32,7 +32,8 @@ def fields(path):
 
 def prepare(eos,pair,joined,prompt,dest):
     raw=json.loads(pair.read_text())
-    assert sha(eos)==raw["eos_sha256"]
+    if sha(eos)!=raw["eos_sha256"]:
+        raise ValueError("split-tracer EOS SHA-256 mismatch")
     bg=Background(eos)
     qfac=bg.scale(.001)*.001/bg.T0
     fac=(2*np.pi**2/45)*bg.gs0/(mp*conversion(eos)["Omega_h2_per_GeV_times_yield"])
@@ -42,23 +43,35 @@ def prepare(eos,pair,joined,prompt,dest):
     p,w=support(np.sum(M["count_fraction_by_epoch"],axis=0),np.sum(M["q2_weighted_count_fraction_by_epoch"],axis=0),fac*omega)
     q,f=smooth(qfac*p,w,.14,5200)
     f*=w.sum()/(4*np.pi*np.trapezoid(q*q*f,q))
-    dest.mkdir(parents=True,exist_ok=True)
-    fs=dest/"finite_pair_only_ratio5_s14.dat"
-    np.savetxt(fs,np.c_[q,f],fmt="%.16e")
-    for n in (160,224,320):
-        control=scan(fs,n)["best"]
-        if control["maximum_residual"]<1e-7:
-            break
-    assert control["maximum_residual"]<1e-7
-    S=control["scale"]
-    hot=dest/"finite_pair_only_ratio5_s14_remapped.dat"
-    np.savetxt(hot,np.c_[q/S,f],fmt="%.16e")
     P=fields(prompt/(PROMPT+".ini"))
     J=fields(joined/(ONE+".ini"))
     match=("output","P_k_max_h/Mpc","z_pk","h","T_cmb","omega_b","A_s","n_s","tau_reio","N_ur",
            "gauge","omega_cdm","l_max_ncdm","ncdm_fluid_trigger_tau_over_tau_k")
-    assert all(P[k]==J[k] for k in match)
-    assert abs((float(P["omega_ncdm"])+omega)/float(J["omega_ncdm"])-1.)<1e-13
+    if not all(P[k]==J[k] for k in match):
+        raise ValueError("split-tracer native INI settings mismatch")
+    if not abs((float(P["omega_ncdm"])+omega)/float(J["omega_ncdm"])-1.)<1e-13:
+        raise ValueError("split-tracer total density mismatch")
+    # The scan reads the serialized table. Stage it outside the destination
+    # so a failed numerical gate cannot publish or overwrite a benchmark.
+    from tempfile import TemporaryDirectory
+    fs=dest/"finite_pair_only_ratio5_s14.dat"
+    hot=dest/"finite_pair_only_ratio5_s14_remapped.dat"
+    with TemporaryDirectory() as tmp:
+        staged=Path(tmp)/fs.name
+        np.savetxt(staged,np.c_[q,f],fmt="%.16e")
+        for n in (160,224,320):
+            control=scan(staged,n)["best"]
+            if 0.<=control["maximum_residual"]<1e-7:
+                break
+        if not 0.<=control["maximum_residual"]<1e-7:
+            raise ValueError("split-tracer external moment gate failed")
+        S=control["scale"]
+        if not (np.isfinite(S) and S>0.):
+            raise ValueError("invalid split-tracer remap scale")
+        raw_table=staged.read_bytes()
+        mapped=Path(tmp)/hot.name
+        np.savetxt(mapped,np.c_[q/S,f],fmt="%.16e")
+        mapped_table=mapped.read_bytes()
     P["root"]=str(dest/(TWO+"_"))
     P["N_ncdm"]="2"
     extra={"m_ncdm":86,"T_ncdm":S,"deg_ncdm":1,"use_ncdm_psd_files":1,
@@ -66,6 +79,9 @@ def prepare(eos,pair,joined,prompt,dest):
            "ncdm_maximum_q":20,"ncdm_N_momentum_bins":n}
     for k,v in extra.items():
         P[k]=f"{P[k]},{v}"
+    dest.mkdir(parents=True,exist_ok=True)
+    fs.write_bytes(raw_table)
+    hot.write_bytes(mapped_table)
     (dest/(TWO+".ini")).write_text("".join(f"{k} = {v}\n" for k,v in P.items()))
     return dict(pair_input_record_sha256=sha(pair),raw_hot_psd_sha256=sha(fs),mapped_hot_psd_sha256=sha(hot),
                 hot_Omega_h2=omega,hot_momentum_nodes=n,external_hot_grid_screen=control,
