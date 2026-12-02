@@ -180,6 +180,41 @@ def indices(p,match):
     return {k:int(i)-1 for i,k in re.findall(r"(\d+):(\S+)",l)}
 
 
+def split_background(p):
+    """Admit the native two-species energy table before interpolating weights."""
+    # CLASS background labels may contain spaces, unlike transfer labels.
+    with p.open() as f:
+        headers=[line for line in f if re.match(r"^#\s*[0-9]+:",line)]
+    if len(headers)!=1:
+        raise ValueError(f"{p}: missing or ambiguous CLASS background header")
+    header=headers[0][1:].strip()
+    matches=list(re.finditer(r"(?:^|\s)([0-9]+):",header))
+    labels=[header[m.end():matches[i+1].start() if i+1<len(matches) else len(header)].strip()
+            for i,m in enumerate(matches)]
+    x=np.loadtxt(p,ndmin=2)
+    if (x.shape[0]<2 or len(labels)!=x.shape[1] or
+        [m.group(1) for m in matches]!=[str(i) for i in range(1,x.shape[1]+1)] or
+        any(not label or ':' in label for label in labels) or len(set(labels))!=len(labels)):
+        raise ValueError(f"{p}: inconsistent or duplicate CLASS background columns")
+    keys=("z","(.)rho_ncdm[0]","(.)rho_ncdm[1]")
+    species={label for label in labels if "rho_ncdm[" in label}
+    if keys[0] not in labels or species!=set(keys[1:]):
+        raise ValueError(f"{p}: unexpected CLASS background species labels")
+    a=x[:,[labels.index(key) for key in keys]]
+    z=a[:,0]
+    if (not np.all(np.isfinite(a)) or np.any(z<=-1.) or
+        not np.all(z[:-1]>z[1:]) or z[0]<20. or z[-1]>0. or
+        np.any(a[:,1:]<=0.)):
+        raise ValueError(f"{p}: invalid CLASS background redshift or component energy domain")
+    with np.errstate(over="ignore",divide="ignore",invalid="ignore",under="ignore"):
+        total=a[:,1]+a[:,2]
+        frac=a[:,2]/total
+    if (not np.all(np.isfinite(total)) or not np.all(np.isfinite(frac)) or
+        np.any(frac<=0.) or np.any(frac>=1.)):
+        raise ValueError(f"{p}: unrepresentable CLASS background component fraction")
+    return a,frac
+
+
 def transfer(p, z=None, expected_species=None):
     """Read native CLASS density ratios in species-index order, not header order."""
     from decimal import Decimal
@@ -227,9 +262,7 @@ def audit(joined,split,prompt,joined_psd,prompt_psd,eos=None):
     err=[float(np.trapezoid(x**(q+2)*abs(d[0]-d[1]-d[2]),x)/np.trapezoid(x**(q+2)*d[0],x)) for q in (0,1,2,4)]
     assert max(err)<2e-7
     file=split/(TWO+"_00_background.dat")
-    k=indices(file,"rho_ncdm[0]")
-    a=np.loadtxt(file,usecols=[k[f] for f in ("z","(.)rho_ncdm[0]","(.)rho_ncdm[1]")])
-    frac=a[:,2]/(a[:,1]+a[:,2])
+    a,frac=split_background(file)
     rows=[]
     for i,z in enumerate((0,5,20),1):
         w=float(np.interp(np.log1p(z),np.log1p(a[::-1,0]),frac[::-1]))

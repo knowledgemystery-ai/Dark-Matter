@@ -11,7 +11,7 @@ from scipy.interpolate import CubicSpline, PchipInterpolator
 
 
 def load(path):
-    names={'indices','transfer','audit'}
+    names={'indices','split_background','transfer','audit'}
     nodes=[n for n in ast.parse(path.read_text()).body if isinstance(n,ast.FunctionDef) and n.name in names]
     ns=dict(np=np,re=re,CubicSpline=CubicSpline,PchipInterpolator=PchipInterpolator,
             PREFIX='finite_cooling_pairmix_tracer_ratio5_s14',
