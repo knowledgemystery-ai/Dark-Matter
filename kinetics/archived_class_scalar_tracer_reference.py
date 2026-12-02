@@ -15,23 +15,48 @@ from archived_class_manual_momentum_gate_reference import audit
 
 
 def generate(fine,out):
-    q,f=np.loadtxt(fine/"scalar.dat").T
+    table=np.loadtxt(fine/"scalar.dat",ndmin=2)
+    if (table.shape[0]<3 or table.shape[1]!=2 or
+        not np.all(np.isfinite(table)) or np.any(table<=0.)):
+        raise ValueError("scalar PSD requires at least three finite positive (q,f) rows")
+    q,f=table.T
     u=np.log(q)
-    assert np.ptp(np.diff(u))<1e-12 and np.min(f)>0
+    du=np.diff(u)
+    if np.any(du<=0.) or not np.ptp(du)<1e-12:
+        raise ValueError("scalar PSD requires a strictly increasing uniform log-q grid")
+    J=json.loads((fine/"manifest.json").read_text())["components"]
+    stable=float(J[0]["omega_h2_from_retained_rest_count"])
+    omega=float(J[1]["omega_h2_from_retained_rest_count"])
+    om=stable+1e-8
+    if (not np.all(np.isfinite([stable,omega,om])) or stable<=0. or
+        omega<=0. or om-omega<=0. or not 0.<omega/om<3e-9):
+        raise ValueError("scalar tracer requires finite positive densities and 0 < fraction < 3e-9")
     sigma=.055
     g=q*np.exp(-sigma*sigma)
     w=gaussian_filter1d(q**3*f,sigma/(u[1]-u[0]),mode="constant",truncate=10)/g**3
     w+=w.max()*1e-18*np.exp(-g/24)
-    w*=np.trapezoid(q*q*f,q)/np.trapezoid(g*g*w,g)
-    moments=[float(np.trapezoid(g**(j+2)*w,g)/np.trapezoid(q**(j+2)*f,q)) for j in range(5)]
-    assert abs(moments[2]-1)<6e-6
-    assert np.min(CubicSpline(g,w)((g[1:]+g[:-1])/2))>0 and w[-1]<w[-2]
+    raw_number=np.trapezoid(q*q*f,q)
+    smooth_number=np.trapezoid(g*g*w,g)
+    if not np.all(np.isfinite([raw_number,smooth_number])) or min(raw_number,smooth_number)<=0.:
+        raise ValueError("scalar PSD smoothing number normalization is not finite and positive")
+    w*=raw_number/smooth_number
+    if not np.all(np.isfinite(w)) or np.any(w<=0.):
+        raise ValueError("normalized scalar PSD is not finite and positive")
+    moments=[]
+    for j in range(5):
+        raw=np.trapezoid(q**(j+2)*f,q)
+        smooth=np.trapezoid(g**(j+2)*w,g)
+        if not np.all(np.isfinite([raw,smooth])) or min(raw,smooth)<=0.:
+            raise ValueError("scalar PSD moment is not finite and positive")
+        moments.append(float(smooth/raw))
+    if (not np.all(np.isfinite(moments)) or min(moments)<=0. or
+        not abs(moments[2]-1)<6e-6):
+        raise ValueError("scalar PSD smoothing failed the existing pressure-moment gate")
+    mid=CubicSpline(g,w)((g[1:]+g[:-1])/2)
+    if not np.all(np.isfinite(mid)) or np.min(mid)<=0. or not w[-1]<w[-2]:
+        raise ValueError("smoothed scalar PSD failed the existing midpoint or tail gate")
     psd=out/"scalar-balanced.dat"
     np.savetxt(psd,np.c_[g,w],fmt="%.16e")
-    J=json.loads((fine/"manifest.json").read_text())["components"]
-    om=float(J[0]["omega_h2_from_retained_rest_count"])+1e-8
-    omega=float(J[1]["omega_h2_from_retained_rest_count"])
-    assert omega/om<3e-9 and omega>0.
     cases=[
       ("scalar_tracer_smooth128_sync",128,10,12,psd,1,18,96.),
       ("scalar_tracer_smooth256_sync",256,14,20,psd,1,18,96.),
