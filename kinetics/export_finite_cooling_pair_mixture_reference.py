@@ -60,7 +60,8 @@ def run(eos,prompt,pairs,out,nodes):
     bg=Background(eos)
     B=float(bg.scale(TF))*TF/bg.T0
     U=(2*np.pi**2/45)*bg.gs0/(mp*conversion(eos)["Omega_h2_per_GeV_times_yield"])
-    out.mkdir(parents=True,exist_ok=True)
+    # Complete all numerical admission checks before publishing any table.
+    prepared=[]
     summary=[]
     for shape,p,s in histories:
         v=s["modes"][-1]
@@ -89,11 +90,16 @@ def run(eos,prompt,pairs,out,nodes):
             if not (np.min(CubicSpline(xx,f)(a1))>0 and 0<f[-1]<f[-2]):
                 raise ValueError("sampled spline positivity or decreasing tail failed")
             fp=out/f"{shape}-scalar-pair-mix-sigma{sigma:.2f}.dat"
-            np.savetxt(fp,np.column_stack([xx,f]),fmt="%.16e")
-            summary.append(dict(case=shape,species="scalar",file=fp.name,sha256=sha(fp),
+            prepared.append((fp,np.column_stack([xx,f])))
+            summary.append(dict(case=shape,species="scalar",file=fp.name,sha256=None,
                 actual_fixed_count_Omega_h2=n0+n1,prompt_omega_h2=n0,first_order_pair_omega_h2=n1,
                 sigma_ln_q=sigma,reconstruction_anchor_p_over_T_rms=float(source_rms),
                 relative_second_moment_defect=float(m2/(n@(q*q))-1.)))
+    # This protects against numerical rejection, not I/O failure or concurrent writers.
+    out.mkdir(parents=True,exist_ok=True)
+    for (fp,table),row in zip(prepared,summary):
+        np.savetxt(fp,table,fmt="%.16e")
+        row["sha256"]=sha(fp)
     return dict(eos_sha256=esh,prompt_sha256=sha(prompt),pairs_sha256=sha(pairs),q_from_p_over_T=B,
        components=summary,scope="Positive provisional first-order shape at 1 MeV: prompt sample plus spontaneous pairs before the anchor, no depleted stable source or feedback, no pair reactions after anchor. Normalizes its own counts, not a coupled physical outcome.")
 
