@@ -167,10 +167,28 @@ def summarize(bg,p,w,ai,mass,order):
 def archive(bg,paths):
     out=[]
     for path in paths:
-        s=json.loads(Path(path).read_text())["snapshots"][-1]
-        T=s["T_visible_GeV"]
-        ai=float(bg.scale(T))
-        ed=np.array(s["lab_momentum_edges_GeV"])
+        snapshots=json.loads(Path(path).read_text())["snapshots"]
+        if not isinstance(snapshots,list) or not snapshots or not isinstance(snapshots[-1],dict):
+            raise ValueError("archive requires a nonempty snapshot list ending in a mapping")
+        s=snapshots[-1]
+        T=Background._positive_scalar(s["T_visible_GeV"],"snapshot temperature")
+        ai=float(Background._positive_scalar(bg.scale(T),"snapshot background scale"))
+        scale=Background._positive_scalar(s["scale_factor"],"archived scale factor")
+        ed=np.asarray(s["lab_momentum_edges_GeV"])
+        if (ed.ndim!=1 or ed.size<2 or ed.dtype.kind not in "iuf"
+                or not np.all(np.isfinite(ed)) or np.any(ed<0) or np.any(ed[1:]<=ed[:-1])):
+            raise ValueError("archive requires finite nonnegative strictly increasing momentum edges")
+        for key in ("entropy_variable_scalar","entropy_variable_fermion"):
+            th=np.asarray(s[key])
+            if th.shape!=(2,ed.size-1) or th.dtype.kind not in "iuf" or not np.all(np.isfinite(th)):
+                raise ValueError("archive requires two finite real entropy coefficients per cell")
+        counts=np.asarray(s["represented_species_count_a3"])
+        if counts.shape!=(2,) or counts.dtype.kind not in "iuf" or not np.all(np.isfinite(counts)) or np.any(counts<=0):
+            raise ValueError("archive requires two finite positive represented counts")
+        with np.errstate(over="ignore",under="ignore",invalid="ignore",divide="ignore"):
+            ref=counts/np.float64(scale)**3
+        if not np.all(np.isfinite(ref)) or np.any(ref<=0):
+            raise ValueError("archive requires finite positive represented density targets")
         fp,_,fc,_=snapshot_functions(s)
         rows=[]
         for rad,ti in ((12,4),(32,7)):
@@ -179,8 +197,8 @@ def archive(bg,paths):
                 p,_,w=points(ed,mass,f,rad)
                 zz.append(summarize(bg,p,w*g,ai,mass,ti))
             n=np.array([z["initial_number_density_GeV3"] for z in zz])
-            ref=np.array(s["represented_species_count_a3"])/s["scale_factor"]**3
-            assert max(abs(n/ref-1))<3e-8
+            if not np.all(np.isfinite(n)) or np.any(n<=0) or not np.all(abs(n/ref-1)<3e-8):
+                raise ValueError("archive failed the existing represented density check")
             check_T=.001
             if T>=check_T:
                 ab=bg.scale(check_T)
@@ -195,13 +213,16 @@ def archive(bg,paths):
                               collisionless_represented_energy_fraction_of_visible_radiation_at_1_MeV=ene))
         for key in ("scalar","stable"):
             fld="mean_comoving_distance_to_equality_Mpc"
-            assert abs(rows[0][key][fld]/rows[1][key][fld]-1.)<3e-7
+            low,high=(rows[i][key][fld] for i in (0,1))
+            if not (np.isfinite(low) and np.isfinite(high) and low>=0 and high>0 and abs(low/high-1.)<3e-7):
+                raise ValueError("archive failed the existing streaming resolution check")
         out.append(dict(snapshot=Path(path).name,T_visible_GeV=T,a_snapshot=ai,controls=rows))
     return out
 
 
 def thermal_control(bg,table,mass=5.7e-6):
-    fac=conversion(table)["Omega_h2_per_GeV_times_yield"]
+    mass=Background._positive_scalar(mass,"thermal reference mass")
+    fac=Background._positive_scalar(conversion(table)["Omega_h2_per_GeV_times_yield"],"thermal conversion factor")
     Y=.120/(mass*fac)
     entropy=2*np.pi**2/45*bg.gs0*bg.T0**3
     temperature=(entropy*Y*(4*np.pi**2)/(3*zeta(3,1)*2))**(1/3)
@@ -209,7 +230,9 @@ def thermal_control(bg,table,mass=5.7e-6):
     p,_,w=points(temperature/ai*np.r_[0.,np.geomspace(.01,80.,40)],mass,
             lambda e:expit(-np.sqrt(np.maximum((e-mass)*(e+mass),0.))*ai/temperature),14)
     r=summarize(bg,p,w*2,ai,mass,7)
-    assert abs(r["initial_number_density_GeV3"]*ai**3/(entropy*Y)-1.)<1e-6
+    target=Background._positive_scalar(entropy*Y,"thermal represented number target")
+    if not abs(r["initial_number_density_GeV3"]*ai**3/target-1.)<1e-6:
+        raise ValueError("thermal reference failed the existing normalization check")
     return dict(species_mass_GeV=mass,present_reference_distribution_temperature_GeV=temperature,
                 assumed_full_thermal_Omega_h2=.120,**r)
 
