@@ -9,7 +9,7 @@ from scipy.interpolate import CubicSpline
 
 from archived_collisionless_streaming_reference import Background
 from conditional_relic_normalization_reference import conversion
-from export_finite_cooling_class_psd_reference import smooth
+from export_finite_cooling_class_psd_reference import labeled_cases, smooth
 from finite_cooling_reheat_portal_reference import TF
 from three_species_decay_onsager_reference import mp
 
@@ -26,18 +26,32 @@ def support(n,p2,target):
     return np.sqrt(p2[k]/n[k]),target*n[k]/n[k].sum()
 
 
+def paired_histories(a,b):
+    """Require one-to-one, ordered identity of the two producer histories."""
+    prompt=labeled_cases(a.get("cases"))
+    pairs=labeled_cases(b.get("episodes"))
+    if len(prompt)!=len(pairs):
+        raise ValueError("prompt and pair history counts differ")
+    result=[]
+    for (label,p),(other,s) in zip(prompt,pairs):
+        if label!=other or any(p[k]!=s[k] for k in ("T_R_GeV","Tmax_GeV")):
+            raise ValueError("prompt and pair history temperatures differ")
+        result.append((label,p,s))
+    return result
+
+
 def run(eos,prompt,pairs,out,nodes):
     a,b=[json.loads(f.read_text()) for f in (prompt,pairs)]
     esh=sha(eos)
     assert a["eos_sha256"]==b["eos_sha256"]==esh
+    histories=paired_histories(a,b)
     assert b["episodes"][0]["modes"][-1]["new_scalar_recoil_shape"] is not None
     bg=Background(eos)
     B=float(bg.scale(TF))*TF/bg.T0
     U=(2*np.pi**2/45)*bg.gs0/(mp*conversion(eos)["Omega_h2_per_GeV_times_yield"])
     out.mkdir(parents=True,exist_ok=True)
     summary=[]
-    for p,s in zip(a["cases"],b["episodes"]):
-        assert abs(p["T_R_GeV"]/s["T_R_GeV"]-1.)<1e-13
+    for shape,p,s in histories:
         v=s["modes"][-1]
         sm=v["new_scalar_recoil_shape"]
         pg=np.sum(p["count_fraction_per_epoch_species_bin"],axis=0)[0]
@@ -52,7 +66,6 @@ def run(eos,prompt,pairs,out,nodes):
         n=np.r_[g0,g1]
         source_rms=np.sqrt((n@(q*q))/n.sum())/B
         assert abs(source_rms/v["first_order_mixture_scalar_rms_p_over_TF"]-1.)<2e-5
-        shape="instant" if p["T_R_GeV"]==p["Tmax_GeV"] else "ratio5"
         for sigma in (.10,.14):
             xx,f=smooth(q,n,sigma,nodes)
             r=n.sum()/(4*np.pi*np.trapezoid(xx*xx*f,xx))
