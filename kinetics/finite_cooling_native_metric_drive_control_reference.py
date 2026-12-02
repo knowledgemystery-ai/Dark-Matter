@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 
 import numpy as np
@@ -9,23 +10,52 @@ from scipy.integrate import cumulative_simpson
 from scipy.interpolate import CubicSpline,PchipInterpolator
 
 from archived_collisionless_streaming_reference import Background
-from finite_cooling_pair_split_tracer_reference import indices
 from three_species_decay_onsager_reference import mp
+
+
+def metric_table(metric,k0,a_min,a_max):
+    """Require an unambiguous, finite, in-domain recorded metric drive."""
+    with metric.open() as f:
+        first=f.readline()
+        headers=[line for line in f if line.startswith("#") and "delta_ncdm[0]" in line]
+    modes=re.findall(r"\bk\s*=\s*(\S+)",first)
+    if len(modes)!=1:
+        raise ValueError(f"{metric}: expected one metric wavenumber")
+    mode=float(modes[0])
+    if not np.isfinite(mode) or not abs(mode/k0-1)<1e-13:
+        raise ValueError(f"{metric}: unexpected metric wavenumber")
+    if len(headers)!=1:
+        raise ValueError(f"{metric}: missing or ambiguous metric header")
+    pairs=re.findall(r"(\d+):(\S+)",headers[0])
+    tab=np.loadtxt(metric,ndmin=2)
+    labels=[name for _,name in pairs]
+    cols=[int(i)-1 for i,_ in pairs]
+    keys=("tau","a","psi","delta_ncdm[0]")
+    if (len(cols)!=tab.shape[1] or len(set(cols))!=len(cols) or
+        set(cols)!=set(range(tab.shape[1])) or len(set(labels))!=len(labels) or
+        any(key not in labels for key in keys)):
+        raise ValueError(f"{metric}: inconsistent metric column identity")
+    tab=tab[:,[cols[labels.index(key)] for key in keys[:3]]]
+    if tab.shape[0]<2 or not np.all(np.isfinite(tab)) or np.any(tab[:,1]<=0.):
+        raise ValueError(f"{metric}: invalid metric time/scale/potential table")
+    _,j,inverse=np.unique(tab[:,1],return_index=True,return_inverse=True)
+    if not np.array_equal(tab,tab[j][inverse]):
+        raise ValueError(f"{metric}: conflicting rows at repeated scale factor")
+    tab=tab[j]
+    if (tab.shape[0]<2 or not np.all(np.diff(tab[:,0])>0.) or
+        tab[0,1]>a_min or tab[-1,1]<a_max):
+        raise ValueError(f"{metric}: nonmonotone time or incomplete scale-factor coverage")
+    return tab
 
 
 def run(eos,metric,files):
     bg=Background(eos)
-    lab=indices(metric,"delta_ncdm[0]")
-    tab=np.loadtxt(metric,usecols=[lab[k] for k in ("tau","a","psi")])
     k0=6.736
-    with metric.open() as f:
-        assert abs(float(f.readline().split("k = ")[1].split()[0])/k0-1)<1e-13
-    _,j=np.unique(tab[:,1],return_index=True)
-    tab=tab[j]
+    tab=metric_table(metric,k0,.001,1/21)
     ua=np.log(tab[:,1])
-    ts=PchipInterpolator(ua,tab[:,0])
+    ts=PchipInterpolator(ua,tab[:,0],extrapolate=False)
     vel=ts.derivative()
-    psi=PchipInterpolator(ua,tab[:,2])
+    psi=PchipInterpolator(ua,tab[:,2],extrapolate=False)
     raw=[np.loadtxt(p).T for p in files]
     N0=np.array([np.trapezoid(F*x*x,x) for x,F in raw])
     spline=[CubicSpline(q,F,extrapolate=False) for q,F in raw]
@@ -47,14 +77,19 @@ def run(eos,metric,files):
             a=np.exp(u)
             dv=vel(u)
             x=psi(u)
-            assert np.all(dv>0.) and np.all(x*x[0]>0.)
+            if (not np.all(np.isfinite(dv)) or not np.all(np.isfinite(x)) or
+                not np.all(dv>0.) or not np.all(x*x[0]>0.)):
+                raise ValueError("invalid sampled metric drive derivative or sign")
             # tau derivative dz/dln(a), then ds=d tau/a.
             sn=-cumulative_simpson((dv/a)[::-1],x=-u[::-1],initial=0.)[::-1]
             travel=-sn
-            assert travel.max()>0. and travel.min()>=0.
+            if not np.all(np.isfinite(travel)) or not (travel.max()>0. and travel.min()>=0.):
+                raise ValueError("invalid metric-driven travel distance")
             weight=a*dv*x*travel
             ker=np.sinc((k0*bg.T0/(np.pi*mp))*q[:,None]*travel[None,:])
             norm=np.trapezoid(weight,u)
+            if not np.isfinite(norm) or norm==0.:
+                raise ValueError("nonfinite or zero metric-drive normalization")
             resp=np.trapezoid(ker*weight,u,axis=1)/norm
             d=np.trapezoid(w*resp[None,:],q,axis=1)/N
             weighted=np.average(d[1:],weights=N[1:])
