@@ -180,12 +180,44 @@ def indices(p,match):
     return {k:int(i)-1 for i,k in re.findall(r"(\d+):(\S+)",l)}
 
 
-def transfer(p):
-    k=indices(p,"d_ncdm[0]")
-    x=np.loadtxt(p)
-    assert np.all(x[:,k["d_cdm"]]<0.)
-    return x[:,0],np.column_stack([x[:,i]/x[:,k["d_cdm"]] for key,i in k.items() if key.startswith("d_ncdm[")])
-
+def transfer(p, z=None, expected_species=None):
+    """Read native CLASS density ratios in species-index order, not header order."""
+    from decimal import Decimal
+    from itertools import chain
+    with p.open() as f:
+        first=f.readline()
+        if z is not None:
+            tokens=re.findall(r"\bredshift z=(\S+)",first)
+            if (len(tokens)!=1 or
+                re.fullmatch(r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?",tokens[0]) is None or
+                Decimal(tokens[0])!=Decimal(str(z))):
+                raise ValueError(f"{p}: transfer redshift does not match requested z={z}")
+        headers=[line for line in chain((first,),f) if line.startswith("#") and "d_ncdm[0]" in line and "d_cdm" in line]
+    x=np.loadtxt(p,ndmin=2)
+    if (x.shape[0]<2 or x.shape[1]<3 or not np.all(np.isfinite(x)) or
+        np.any(x[:,0]<=0.) or np.any(np.diff(x[:,0])<=0.)):
+        raise ValueError(f"{p}: invalid transfer table or k grid")
+    if (len(headers)!=1 or re.fullmatch(r"#\s*1:k\s+\(h/Mpc\)(?:\s+[1-9][0-9]*:[^\s:]+)*\s*",headers[0]) is None):
+        raise ValueError(f"{p}: invalid or ambiguous CLASS transfer column header")
+    pairs=re.findall(r"([0-9]+):(\S+)",headers[0])
+    cols={name:int(i)-1 for i,name in pairs}
+    if ([int(i) for i,_ in pairs]!=list(range(1,x.shape[1]+1)) or
+        len(cols)!=len(pairs) or "d_cdm" not in cols):
+        raise ValueError(f"{p}: inconsistent or duplicate CLASS transfer columns")
+    species={name for name in cols if name.startswith("d_ncdm[")}
+    count=len(species)
+    ordered=[f"d_ncdm[{i}]" for i in range(count)]
+    if (not count or species!=set(ordered) or
+        (expected_species is not None and count!=expected_species)):
+        raise ValueError(f"{p}: unexpected ncdm density species labels")
+    den=x[:,cols["d_cdm"]]
+    if np.any(den>=0.):
+        raise ValueError(f"{p}: CDM contrast must be strictly negative")
+    with np.errstate(over="ignore",divide="ignore",invalid="ignore"):
+        ratios=np.column_stack([x[:,cols[key]]/den for key in ordered])
+    if not np.all(np.isfinite(ratios)):
+        raise ValueError(f"{p}: nonfinite scalar/CDM contrast ratio")
+    return x[:,0],ratios
 
 def audit(joined,split,prompt,joined_psd,prompt_psd,eos=None):
     extra=split/"finite_pair_only_ratio5_s14.dat"
@@ -202,9 +234,13 @@ def audit(joined,split,prompt,joined_psd,prompt_psd,eos=None):
     for i,z in enumerate((0,5,20),1):
         w=float(np.interp(np.log1p(z),np.log1p(a[::-1,0]),frac[::-1]))
         paths=[r/f"{t}_00_z{i}_tk.dat" for r,t in ((joined,ONE),(split,TWO),(prompt,PROMPT))]
-        cur=[transfer(p) for p in paths]
+        cur=[transfer(p,z,n) for p,n in zip(paths,(1,2,1))]
         kk=np.unique(np.r_[np.geomspace(.015,10,420),[.3,1.,2.,4.,8.,10.]])
-        ss=[PchipInterpolator(np.log(q),S,axis=0)(np.log(kk)) for q,S in cur]
+        if any(kk[0]<q[0] or kk[-1]>q[-1] for q,_ in cur):
+            raise ValueError("split-tracer requested k outside transfer domain")
+        ss=[PchipInterpolator(np.log(q),S,axis=0,extrapolate=False)(np.log(kk)) for q,S in cur]
+        if not all(np.all(np.isfinite(S)) for S in ss):
+            raise ValueError("nonfinite interpolated split-tracer transfer")
         s=ss[1]@np.array([1-w,w])
         e=ss[0][:,0]-s
         j=int(np.argmax(abs(e)))
