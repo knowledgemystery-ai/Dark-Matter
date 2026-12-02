@@ -9,7 +9,7 @@ from scipy.interpolate import CubicSpline
 
 from archived_collisionless_streaming_reference import Background
 from conditional_relic_normalization_reference import conversion
-from export_finite_cooling_class_psd_reference import labeled_cases, smooth
+from export_finite_cooling_class_psd_reference import labeled_cases, smooth, positive_scalar, validate_nodes
 from finite_cooling_reheat_portal_reference import TF
 from three_species_decay_onsager_reference import mp
 
@@ -133,7 +133,25 @@ def validated_inputs(p,episode):
     return pg,p2,S,S2,n0,n1,rms
 
 
+def normalization(eos):
+    """Admit physical normalization inputs before cancellation or squaring."""
+    bg=Background(eos)
+    scale=positive_scalar(bg.scale(TF),"Background.scale(TF)")
+    T0=positive_scalar(bg.T0,"Background.T0")
+    gs0=positive_scalar(bg.gs0,"Background.gs0")
+    try:
+        value=conversion(eos)["Omega_h2_per_GeV_times_yield"]
+    except (KeyError,TypeError):
+        raise ValueError("missing Omega_h2_per_GeV_times_yield") from None
+    conv=positive_scalar(value,"Omega_h2_per_GeV_times_yield")
+    B=positive_scalar(scale*TF/T0,"q_from_p_over_T")
+    denom=positive_scalar(mp*conv,"mass times yield conversion")
+    U=positive_scalar((2*np.pi**2/45)*gs0/denom,"number normalization factor")
+    return B,U
+
+
 def run(eos,prompt,pairs,out,nodes):
+    nodes=validate_nodes(nodes)
     a,b=[json.loads(f.read_text()) for f in (prompt,pairs)]
     if not (isinstance(a,dict) and isinstance(b,dict)):
         raise ValueError("prompt and pair receipts must be objects")
@@ -152,18 +170,21 @@ def run(eos,prompt,pairs,out,nodes):
                 isinstance(modes[-1].get("new_scalar_recoil_shape"),dict)):
             raise ValueError("last mode lacks a scalar recoil shape")
     inputs=[validated_inputs(p,episode) for _,p,episode in histories]
-    bg=Background(eos)
-    B=float(bg.scale(TF))*TF/bg.T0
-    U=(2*np.pi**2/45)*bg.gs0/(mp*conversion(eos)["Omega_h2_per_GeV_times_yield"])
+    B,U=normalization(eos)
     # Complete all numerical admission checks before publishing any table.
     prepared=[]
     summary=[]
     for (shape,_,_), (pg,p2,S,S2,n0,n1,rms) in zip(histories,inputs):
         q0,g0=support(pg,p2,U*n0)
         q1,g1=support(S,S2,U*n1)
-        q=np.r_[q0,q1]*B
+        with np.errstate(over="ignore",under="ignore",invalid="ignore"):
+            q=np.r_[q0,q1]*B
+            q2=q*q
+        if not (np.all(np.isfinite(q)) and np.all(q>0.) and
+                np.all(np.isfinite(q2)) and np.all(q2>0.)):
+            raise ValueError("scaled momentum and squared momentum must be finite and positive")
         n=np.r_[g0,g1]
-        source_rms=np.sqrt((n@(q*q))/n.sum())/B
+        source_rms=np.sqrt((n@q2)/n.sum())/B
         if not abs(source_rms/rms-1.)<2e-5:
             raise ValueError("source RMS drift exceeds tolerance")
         for sigma in (.10,.14):
@@ -171,7 +192,7 @@ def run(eos,prompt,pairs,out,nodes):
             r=n.sum()/(4*np.pi*np.trapezoid(xx*xx*f,xx))
             f*=r
             m2=4*np.pi*np.trapezoid(xx**4*f,xx)
-            if not abs(m2/(n@(q*q))-1.)<1e-7:
+            if not abs(m2/(n@q2)-1.)<1e-7:
                 raise ValueError("squared momentum drift exceeds tolerance")
             a1=(xx[:-1,None]*np.array([.8,.5,.2])+xx[1:,None]*np.array([.2,.5,.8])).ravel()
             if not (np.min(CubicSpline(xx,f)(a1))>0 and 0<f[-1]<f[-2]):
@@ -181,7 +202,7 @@ def run(eos,prompt,pairs,out,nodes):
             summary.append(dict(case=shape,species="scalar",file=fp.name,sha256=None,
                 actual_fixed_count_Omega_h2=n0+n1,prompt_omega_h2=n0,first_order_pair_omega_h2=n1,
                 sigma_ln_q=sigma,reconstruction_anchor_p_over_T_rms=float(source_rms),
-                relative_second_moment_defect=float(m2/(n@(q*q))-1.)))
+                relative_second_moment_defect=float(m2/(n@q2)-1.)))
     # This protects against numerical rejection, not I/O failure or concurrent writers.
     out.mkdir(parents=True,exist_ok=True)
     for (fp,table),row in zip(prepared,summary):
