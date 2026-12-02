@@ -50,7 +50,10 @@ def independent_no_event(mu,e0,P,extra):
 
 def run(shape,audit):
     s=json.loads(shape.read_text())["snapshots"][-1]
-    a=json.loads(audit.read_text())["chained_endpoint_cases"][-1]
+    audit_data=json.loads(audit.read_text())
+    if audit_data.get("conditional_on_unchanged_visible_entropy") is not True:
+        raise ValueError("count audit must explicitly identify an unchanged-visible-entropy fixed-count proxy")
+    a=audit_data["chained_endpoint_cases"][-1]
     assert s["steps"]==a["n_steps"] and abs(s["T_visible_GeV"]/a["temperature_GeV"]-1.)<1e-12
     T=s["T_visible_GeV"]
     q=np.asarray(s["lab_momentum_edges_GeV"])
@@ -87,7 +90,7 @@ def run(shape,audit):
                 occupation_cap_necessary_for_target=ceiling,controls=[pack(F) for F in (0.,.001,1.,2.,10.,40.)]))
     return dict(T_anchor_GeV=T,input_sha256=[sha(shape),sha(audit)],initial_active_E_per_stable_rest_mass=e0,
         initial_active_stable_n_GeV3=N,old_inert_tail_Omega=inert,active_upper_incident_p_GeV=P,rows=rows,
-        scope="Conditional expansion bound: isolated positive-pressure active dark reservoir may redistribute energy or include inverse gains, but has neither external injection nor re-entry of old tails, stable number loss is only the specified capped isotropic pair channel, and incident support cools as P/b. Fixed photon floor and future Bose occupation cap assumed. ODE values are numerical comparison quadratures, not verified roundoff interval arithmetic or a full simulation.")
+        scope="Conditional expansion bound: isolated positive-pressure active dark reservoir may redistribute energy or include inverse gains, but has neither external injection nor re-entry of old tails, stable number loss is only the specified capped isotropic pair channel, and incident support cools as P/b. Fixed photon floor and future Bose occupation cap assumed. All Omega values and the cap threshold are fixed-count proxies conditional on unchanged visible comoving entropy; the photon floor alone does not ensure this. The moment-loss-only comparison additionally assumes no redistribution or inverse gains. ODE values are numerical comparison quadratures, not verified roundoff interval arithmetic or a full simulation.")
 
 
 if __name__=="__main__":
