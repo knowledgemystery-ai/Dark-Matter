@@ -155,6 +155,36 @@ def validate_nodes(nodes):
     return nodes
 
 
+def prompt_support(allprob,raw_p2,q_squared,factor,omega,mass):
+    """Refuse unrepresentable support before applying the existing clipping gates."""
+    with np.errstate(over="ignore",under="ignore",invalid="ignore"):
+        allp2=raw_p2*q_squared
+    if not np.all(np.isfinite(allp2)):
+        raise ValueError("scaled squared momentum must be finite")
+    keep=(allprob>1e-15)&(allp2>0.)
+    with np.errstate(over="ignore",invalid="ignore"):
+        total_n,total_p2=allprob.sum(),allp2.sum()
+        kept_n=allprob[keep].sum()
+        clipped_n,clipped_p2=np.sum(allprob[~keep]),np.sum(allp2[~keep])
+    if not (all(np.isfinite(x) for x in (total_n,total_p2,kept_n,clipped_n,clipped_p2))
+            and total_p2>0. and kept_n>0.):
+        raise ValueError("support sums must be finite with positive retained number and squared momentum")
+    if not (clipped_n<1e-12 and clipped_p2/total_p2<1e-11):
+        raise ValueError("clipped number or squared momentum exceeds tolerance")
+    with np.errstate(over="ignore",under="ignore",divide="ignore",invalid="ignore"):
+        p=np.sqrt(allp2[keep]/allprob[keep])
+        n=allprob[keep]*(factor*omega/(mass*kept_n))
+        p2=p*p
+    if not (np.all(np.isfinite(p)) and np.all(p>0.) and np.all(np.isfinite(p2))
+            and np.all(p2>0.) and np.all(np.isfinite(n)) and np.all(n>0.)):
+        raise ValueError("support momenta and positive weights must be representable")
+    with np.errstate(over="ignore",under="ignore",invalid="ignore"):
+        expect=[float(n.sum()),float(n@p2)]
+    if not all(math.isfinite(x) and x>0. for x in expect):
+        raise ValueError("expected number and squared momentum must be finite and positive")
+    return p,n,expect,float(clipped_n)
+
+
 def write(eos,distribution,out,nodes):
     nodes=validate_nodes(nodes)
     raw=json.loads(Path(distribution).read_text())
@@ -172,14 +202,8 @@ def write(eos,distribution,out,nodes):
     result=[]
     for val,case,N,P2 in cases:
         for j,(mass,name) in enumerate(((mp,"scalar"),(m,"stable"))):
-            allprob,allp2=N[j],P2[j]*q_squared
-            keep=(allprob>1e-15)&(allp2>0.)
-            if not (np.sum(allprob[~keep])<1e-12 and np.sum(allp2[~keep])/allp2.sum()<1e-11):
-                raise ValueError("clipped number or squared momentum exceeds tolerance")
-            p=np.sqrt(allp2[keep]/allprob[keep])
             omega=case["species"][j]["Omega_h2"]
-            n=allprob[keep]*(factor*omega/(mass*allprob[keep].sum()))
-            expect=[float(n.sum()),float(n@(p*p))]
+            p,n,expect,clipped_n=prompt_support(N[j],P2[j],q_squared,factor,omega,mass)
             for sigma in (.10,.14):
                 q,f=smooth(p,n,sigma,nodes)
                 fr=n.sum()/(4*np.pi*np.trapezoid(q*q*f,q))
@@ -199,7 +223,7 @@ def write(eos,distribution,out,nodes):
                      file=fname,sha256=None,sigma_ln_q=sigma,
                      expected_number_and_q2_moment_per_Tgamma3=expect,
                      relative_table_trapezoid_defects=defect.tolist(),
-                     support_q_min_max=q[[0,-1]].tolist(),clipped_number_fraction=float(np.sum(allprob[~keep])),
+                     support_q_min_max=q[[0,-1]].tolist(),clipped_number_fraction=clipped_n,
                      number_weighted_q4_smoothing_factor=float(np.exp(4*sigma*sigma))))
     root.mkdir(parents=True,exist_ok=True)
     for (path,table),record in zip(pending,result):
