@@ -1,7 +1,15 @@
 # Closed-reservoir depletion bound and the inherited stimulating band
 
 These are two separate checks of the warm late pair channel.
-Neither computes the fully coupled evolution.
+Neither computes the fully coupled evolution. All abundance values and
+occupation-cap thresholds below are fixed-count proxies conditional on
+unchanged visible comoving entropy, as explicitly marked by the input
+count audit and assumed in the earlier finite-support comparison. A
+lower bound on the photon temperature is not an upper bound on visible
+entropy production. For a later visible-entropy increase by a factor
+D, at fixed stable mass and late conversion convention the corresponding
+count-based abundance floor is divided by D; this does not compute D
+or establish that any particular entropy history is realized.
 
 ## Energy and support bound with internal redistribution
 
@@ -38,7 +46,7 @@ no-event ODE calculation checks the crossing implementation.
 The initial (E_0/(mN_0)) from the 1.206 MeV resolved state is 1.23923.
 
 At nominal photon floor and F=1, equal charge populations give
-a conditional final stable Ωh² floor **29.05**, versus **27.12**
+a conditional fixed-count stable Ωh² proxy floor **29.05**, versus **27.12**
 for the support-only comparison at the same inert tail. The
 loss-only fixed-moment result **52.10** is stronger but requires
 the extra no-redistribution assumption. In the energy bound,
