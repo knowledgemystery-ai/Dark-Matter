@@ -7,6 +7,10 @@ to remove any retained parent, but assume the survivors only redshift:
 no inverse gains, elastic redistribution, new incident population, or
 re-entry. The previously excluded count is inert. Apply the same
 assumed photon floor and a cap F on future final-state Bose occupation.
+All quoted stable Ωh² values and necessary occupation caps are
+fixed-count proxies conditional on unchanged visible comoving entropy,
+as in the finite-support comparison. A photon floor alone does not
+establish this condition.
 
 The retained comoving sum of squared momenta can therefore only
 decrease, even if the particles are lost selectively. The moment per

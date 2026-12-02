@@ -33,6 +33,7 @@ def test(P, C):
 
 
 def report(shape, stable_omega, exterior_omega, target=.120, photon_factor=1.):
+    """Fixed-count comparison; callers supplying raw Omega values assume unchanged visible comoving entropy."""
     a = shape["scale_factor"]
     P = shape["lab_momentum_edges_GeV"][-1]
     assert 0 <= exterior_omega < stable_omega
@@ -52,7 +53,7 @@ def report(shape, stable_omega, exterior_omega, target=.120, photon_factor=1.):
     tau = n*C*P*P/(384*np.pi*m*m*H)
     necessary = stable_omega/target-1.
     caps = [0.,.001,1.,2.]
-    return dict(temperature_GeV=T, support_upper_GeV=P, initial_inclusive_stable_number_GeV3=float(n),
+    return dict(conditional_on_unchanged_visible_entropy=True,temperature_GeV=T, support_upper_GeV=P, initial_inclusive_stable_number_GeV3=float(n),
             spin_averaged_amplitude2_over_pCM2_bound_GeV_minus2=C,
             sampled_max_amplitude_fraction_of_analytic_bound=test(P,C),
             assumed_minimum_comoving_photon_temperature_ratio=photon_factor,
@@ -72,8 +73,11 @@ if __name__=="__main__":
     p.add_argument("--photon-factor",type=float,default=1.)
     a=p.parse_args()
     s=json.loads(a.shape.read_text())["snapshots"][-1]
-    r=json.loads(a.count_audit.read_text())["chained_endpoint_cases"][-1]
+    audit_data=json.loads(a.count_audit.read_text())
+    if audit_data.get("conditional_on_unchanged_visible_entropy") is not True:
+        raise ValueError("count audit must explicitly identify an unchanged-visible-entropy fixed-count proxy")
+    r=audit_data["chained_endpoint_cases"][-1]
     assert s["steps"]==r["n_steps"] and abs(s["T_visible_GeV"]/r["temperature_GeV"]-1.)<1e-12
     v=report(s,r["retained_and_all_particle_tail_Omega_h2"][1],r["all_tail_Omega_h2"][1],photon_factor=a.photon_factor)
-    v["scope"]="Post-anchor stable pair removal only. No new incident populations or impacts from exterior re-entry; future comoving incident support stays inside the archived support. Photon floor and scalar occupation cap assumed, not established by the snapshot. Dark self-scattering, number-changing processes or portal depletion that invalidate these conditions are outside the bound."
+    v["scope"]="Post-anchor stable pair removal only. No new incident populations or impacts from exterior re-entry; future comoving incident support stays inside the archived support. Photon floor and scalar occupation cap assumed, not established by the snapshot. Dark self-scattering, number-changing processes or portal depletion that invalidate these conditions are outside the bound. All Omega values and occupation-cap thresholds are fixed-count proxies conditional on unchanged visible comoving entropy; the photon floor alone does not ensure this."
     print(json.dumps(v,indent=2,allow_nan=False))
