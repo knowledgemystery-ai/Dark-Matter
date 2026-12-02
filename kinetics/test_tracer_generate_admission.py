@@ -26,7 +26,17 @@ def run(m,case):
         elif case=='pressure_gate': q=np.geomspace(1e-5,3,10001); f=np.exp(-q)
         elif case=='valid_scaled': f*=1e-8;omega=1e-12
         elif case=='valid_other_grid': q=np.geomspace(1e-6,90,12001);f=np.exp(-q)
-        np.savetxt(fine/'scalar.dat',np.c_[q,f]);(fine/'manifest.json').write_text(json.dumps({'components':[{'omega_h2_from_retained_rest_count':stable},{'omega_h2_from_retained_rest_count':omega}]}))
+        np.savetxt(fine/'scalar.dat',np.c_[q,f])
+        with np.errstate(all='ignore'):
+            scalar_count=float(4*np.pi*np.trapezoid(q*q*f,q))
+        # The fixtures model relative count-to-density consistency, not a physical abundance.
+        if np.isfinite(scalar_count) and scalar_count>0 and 0<stable<1e100 and 1e-100<omega<1e100:
+            stable_count=scalar_count*(stable/omega)*(86./20e6)
+        else:
+            stable_count=1.
+        (fine/'manifest.json').write_text(json.dumps({'components':[
+            {'file':'stable.dat','mass_eV':20e6,'rest_number_per_today_Tgamma_cube':stable_count,'omega_h2_from_retained_rest_count':stable},
+            {'file':'scalar.dat','mass_eV':86.,'rest_number_per_today_Tgamma_cube':scalar_count,'omega_h2_from_retained_rest_count':omega}]}))
         with warnings.catch_warnings():
             warnings.simplefilter('ignore',RuntimeWarning)
             try:

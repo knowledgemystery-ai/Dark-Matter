@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import math
 import re
 from decimal import Decimal
 from pathlib import Path
@@ -15,6 +16,57 @@ from scipy.ndimage import gaussian_filter1d
 from archived_class_manual_momentum_gate_reference import audit
 
 
+def manifest_densities(path, raw_number):
+    """Validate the two-component archived PSD exporter contract."""
+    def unique_keys(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError("duplicate manifest key: " + key)
+            result[key] = value
+        return result
+
+    def positive_number(row, key):
+        value = row.get(key)
+        if type(value) not in (int, float):
+            raise ValueError("manifest requires numeric " + key)
+        try:
+            value = float(value)
+        except OverflowError as exc:
+            raise ValueError("unrepresentable manifest " + key) from exc
+        if not math.isfinite(value) or value <= 0.:
+            raise ValueError("manifest requires finite positive " + key)
+        return value
+
+    manifest = json.loads(path.read_text(), object_pairs_hook=unique_keys)
+    rows = manifest.get("components") if isinstance(manifest, dict) else None
+    if not isinstance(rows, list) or len(rows) != 2:
+        raise ValueError("manifest requires exactly stable and scalar components")
+    densities, counts, factors = [], [], []
+    for row, (name, mass) in zip(rows, (("stable.dat", 20e6), ("scalar.dat", 86.))):
+        if not isinstance(row, dict) or row.get("file") != name:
+            raise ValueError("manifest component identity/order differs from PSD exporter")
+        if positive_number(row, "mass_eV") != mass:
+            raise ValueError("manifest mass differs from PSD exporter")
+        count = positive_number(row, "rest_number_per_today_Tgamma_cube")
+        density = positive_number(row, "omega_h2_from_retained_rest_count")
+        factor = density / count / mass
+        if not math.isfinite(factor) or factor <= 0.:
+            raise ValueError("manifest count-to-density factor is not representable")
+        densities.append(density)
+        counts.append(count)
+        factors.append(factor)
+    # Both producer rows use the same fac/g0; the PSD normalization is
+    # 4*pi*integral(q^2*f dq). Relative-only consistency is not a hash
+    # or an independent proof of absolute normalization / run identity.
+    table_count = 4. * math.pi * float(raw_number)
+    if (not math.isfinite(table_count) or table_count <= 0. or
+        not math.isclose(table_count, counts[1], rel_tol=1e-12, abs_tol=0.) or
+        not math.isclose(factors[0], factors[1], rel_tol=1e-12, abs_tol=0.)):
+        raise ValueError("manifest count/density or scalar PSD number mismatch")
+    return tuple(densities)
+
+
 def generate(fine,out):
     table=np.loadtxt(fine/"scalar.dat",ndmin=2)
     if (table.shape[0]<3 or table.shape[1]!=2 or
@@ -25,9 +77,8 @@ def generate(fine,out):
     du=np.diff(u)
     if np.any(du<=0.) or not np.ptp(du)<1e-12:
         raise ValueError("scalar PSD requires a strictly increasing uniform log-q grid")
-    J=json.loads((fine/"manifest.json").read_text())["components"]
-    stable=float(J[0]["omega_h2_from_retained_rest_count"])
-    omega=float(J[1]["omega_h2_from_retained_rest_count"])
+    raw_number=np.trapezoid(q*q*f,q)
+    stable,omega=manifest_densities(fine/"manifest.json",raw_number)
     om=stable+1e-8
     if (not np.all(np.isfinite([stable,omega,om])) or stable<=0. or
         omega<=0. or om-omega<=0. or not 0.<omega/om<3e-9):
@@ -36,7 +87,6 @@ def generate(fine,out):
     g=q*np.exp(-sigma*sigma)
     w=gaussian_filter1d(q**3*f,sigma/(u[1]-u[0]),mode="constant",truncate=10)/g**3
     w+=w.max()*1e-18*np.exp(-g/24)
-    raw_number=np.trapezoid(q*q*f,q)
     smooth_number=np.trapezoid(g*g*w,g)
     if not np.all(np.isfinite([raw_number,smooth_number])) or min(raw_number,smooth_number)<=0.:
         raise ValueError("scalar PSD smoothing number normalization is not finite and positive")
