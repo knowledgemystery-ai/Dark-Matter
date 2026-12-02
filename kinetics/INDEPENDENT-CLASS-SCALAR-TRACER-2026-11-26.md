@@ -46,9 +46,18 @@ the six probes the largest absolute ratio spreads are
 At k=1 h/Mpc the raw 384 values are 0.969771, 0.908875 and
 0.801930. These extra controls do not extend the 384-node
 result beyond k=1 h/Mpc.
-At the archived scale factor,
-the largest wide mode has kτ ≈ 0.00206 in this background; standard
-adiabatic perturbations are initialized later with kτ ≤ 0.0701.
+At the archived scale factor, the largest **parsed initialization-log**
+wavenumber of the wide runs gives kτ ≈ 0.00206 in this background;
+for the parsed initialization records, start times are later than the
+archive and the largest reported kτ is ≤ 0.0701 (rounded log values).
+The extractor's record-count check is not a completeness check: duplicated
+or missing interior wavenumbers can preserve the count and both maxima.
+The transfer grid and the initialization log share the CLASS scalar
+wavenumber population for a single adiabatic initial condition, but
+complete per-mode coverage and same-run provenance of the archived logs
+have not been established by these summaries. These values therefore do
+not certify the start of every mode. The transfer-ratio and amplitude-half
+values above are unchanged by this limitation.
 The scalar tracer increasingly follows CDM at late
 times in this conditional linear history, but still loses
 contrast on small scales. The amplitude-half crossing applies
