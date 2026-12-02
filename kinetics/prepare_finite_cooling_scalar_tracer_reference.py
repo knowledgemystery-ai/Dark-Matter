@@ -53,6 +53,35 @@ def prepare(psd,manifest,out):
         scalar_rows.append(a)
     if not scalar_rows:
         raise ValueError("finite-cooling manifest requires at least one scalar component")
+    # Both native exporters emit this marker; minimal legacy test manifests
+    # intentionally do not. This checks internal metadata, not authenticity.
+    native="q_from_p_over_T" in source
+    native_abundances={}
+    if native:
+        q_factor=source["q_from_p_over_T"]
+        if not (type(q_factor) in (int,float) and 0<q_factor<float("inf")):
+            raise ValueError("invalid native finite-cooling momentum scale")
+        for a in scalar_rows:
+            key,sigma=a["case"],a["sigma_ln_q"]
+            suffix="-pair-mix" if pairmix else ""
+            expected=f"{key}-scalar{suffix}-sigma{sigma:.2f}.dat"
+            if a.get("file")!=expected:
+                raise ValueError("native scalar PSD filename does not match row identity")
+            abundance=a.get("actual_fixed_count_Omega_h2")
+            if not (type(abundance) in (int,float) and 0<abundance<(4e-9 if pairmix else 2.4e-9)):
+                raise ValueError("invalid native scalar abundance")
+            if key in native_abundances and native_abundances[key]!=abundance:
+                raise ValueError("native smoothing controls disagree on fixed count")
+            native_abundances[key]=abundance
+            if pairmix:
+                parts=(a.get("prompt_omega_h2"),a.get("first_order_pair_omega_h2"))
+                if not (all(type(v) in (int,float) and 0<=v<=abundance for v in parts)
+                        and sum(parts)==abundance):
+                    raise ValueError("native pair-mixture abundance disagrees with components")
+            else:
+                mass=a.get("mass_eV")
+                if not (type(mass) in (int,float) and mass==86):
+                    raise ValueError("native scalar mass does not match tracer mass")
     prepared=[]
     for a in scalar_rows:
         key,sigma=a["case"],a["sigma_ln_q"]
