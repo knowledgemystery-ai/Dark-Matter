@@ -55,12 +55,42 @@ def probe_indices(grid,cut):
     return idx
 
 
+COUNT_CLOSURE_TOL=3e-12
+
+
+def source_cdf(values,grid_size):
+    """A source CDF must itself be valid, not only its weighted mixture."""
+    v=np.asarray(values)
+    if not (v.ndim==1 and v.size==grid_size and v.dtype.kind in "iuf" and
+            np.all(np.isfinite(v)) and np.all(v>=0.) and np.all(v-1.<COUNT_CLOSURE_TOL) and
+            np.all(v[1:]>=v[:-1])):
+        raise ValueError("source CDF must match its probe grid and be finite, nondecreasing and in [0,1] within count closure tolerance")
+    return v
+
+
+def epoch_matrix(values,label):
+    """Reject negative or nonfinite contributions before summing epochs."""
+    v=np.asarray(values,dtype=float)
+    if not (v.ndim==2 and v.shape[0]>0 and v.shape[1]>0 and
+            np.all(np.isfinite(v)) and np.all(v>=0.)):
+        raise ValueError(f"{label} must be a finite nonnegative nonempty epoch matrix")
+    return v
+
+
+def recoil_edges(values):
+    v=np.asarray(values,dtype=float)
+    if not (v.ndim==1 and v.size>=2 and np.all(np.isfinite(v)) and
+            v[0]==0. and np.all(v[1:]>v[:-1])):
+        raise ValueError("recoil lower edges must start at zero and be finite and strictly increasing")
+    return np.r_[v,np.inf]
+
+
 def run(eos,prompt,pair):
     a,b=[json.loads(p.read_text()) for p in (prompt,pair)]
     esh=sha(eos)
     histories=paired_histories(a,b,esh)
     cut=np.array([.05,.1,.2,.5,1.,2.,4.,8.,16.])
-    edges=np.r_[b["recoil_p_over_TF_lower_edges"],np.inf]
+    edges=recoil_edges(b["recoil_p_over_TF_lower_edges"])
     ia=probe_indices(a["cdf_thresholds_p_over_T"],cut)
     ib=probe_indices(b["recoil_shape_probe_thresholds"],cut)
     B=Background(eos)
@@ -69,27 +99,40 @@ def run(eos,prompt,pair):
         x,y=q["modes"]
         sx,sy=[z["new_scalar_recoil_shape"] for z in (x,y)]
         S=sy
-        n=np.sum(S["count_fraction_by_epoch"],axis=0)
-        p2=np.sum(S["q2_weighted_count_fraction_by_epoch"],axis=0)
+        counts=epoch_matrix(S["count_fraction_by_epoch"],"recoil count")
+        moments=epoch_matrix(S["q2_weighted_count_fraction_by_epoch"],"recoil squared momentum")
+        if counts.shape!=moments.shape:
+            raise ValueError("recoil count and squared momentum epoch shapes must agree")
+        n=np.sum(counts,axis=0)
+        p2=np.sum(moments,axis=0)
         if not (n.ndim==1 and p2.shape==n.shape and len(n)==len(edges)-1 and
                 np.all(np.isfinite(n)) and np.all(np.isfinite(p2)) and
-                np.all(n>=0.) and np.all(p2>=0.) and abs(n.sum()-1.)<3e-12):
+                np.all(n>=0.) and np.all(p2>=0.) and abs(n.sum()-1.)<COUNT_CLOSURE_TOL):
             raise ValueError("recoil count or squared momentum violates admission")
         old=p["species"][0]
-        new=float(np.sum(np.array(y["new_scalar_omega"])[:,0]))
+        omega=np.asarray(y["new_scalar_omega"],dtype=float)
+        if not (omega.ndim==2 and omega.shape[0]==counts.shape[0] and omega.shape[1]>0 and
+                np.all(np.isfinite(omega[:,0])) and np.all(omega[:,0]>=0.)):
+            raise ValueError("scalar abundance epochs must match recoil epochs and be finite and nonnegative")
+        new=float(np.sum(omega[:,0]))
         N=old["Omega_h2"]+new
         if not (np.isfinite(old["Omega_h2"]) and np.isfinite(new) and np.isfinite(N) and
                 old["Omega_h2"]>=0. and new>=0. and N>0.):
             raise ValueError("mixture abundances must be finite, nonnegative, and have positive total")
         first=new/N
-        c0=np.asarray(old["CDF_at_probes"])[ia]
-        c1=np.asarray(S["fraction_below_thresholds"])[ib]
-        maxdiff=np.max(np.abs(np.array(sx["fraction_below_thresholds"])-np.array(sy["fraction_below_thresholds"])))
+        c0=source_cdf(old["CDF_at_probes"],len(a["cdf_thresholds_p_over_T"]))[ia]
+        coarse=source_cdf(sx["fraction_below_thresholds"],len(b["recoil_shape_probe_thresholds"]))
+        fine=source_cdf(sy["fraction_below_thresholds"],len(b["recoil_shape_probe_thresholds"]))
+        c1=fine[ib]
+        maxdiff=np.max(np.abs(coarse-fine))
         if not maxdiff<.012:
             raise ValueError("pair CDF probe disagreement exceeds tolerance")
         mix=c0*(1-first)+c1*first
         if not (np.all(np.diff(mix)>=0.) and 0<=mix.min()<=mix.max()<=1.):
             raise ValueError("mixture CDF must be nondecreasing and in [0,1]")
+        cf=np.cumsum(n)/n.sum()
+        if np.any(np.searchsorted(cf,[.1,.5,.9],side="left")+1>=len(edges)-1):
+            raise ValueError("recoil quantile bracket reaches the open final bin")
         streams=stream_bounds(B,edges,n,p2,mp,8)
         bb=np.asarray(old["streaming"]["mean_Mpc"])*(1-first)+np.asarray(streams["mean_Mpc"])*first
         ans.append(dict(T_R_GeV=p["T_R_GeV"],Tmax_GeV=p["Tmax_GeV"],
