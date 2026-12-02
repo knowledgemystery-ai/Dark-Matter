@@ -26,6 +26,7 @@ def validate_pair_modes(row):
                 type(mode.get("incoming_momentum_bins")) is int and mode["incoming_momentum_bins"]==bins and
                 mode.get("epoch_order")==["pre","post"]):
             raise ValueError("pair mode resolution or epoch labels do not match the producer")
+        pair_vacuum_epochs(mode)
 
 
 def paired_histories(a,b,esh):
@@ -119,14 +120,13 @@ def epoch_matrix(values,label):
 
 
 def pair_vacuum_epochs(mode):
-    """Admit the primary vacuum abundance column for both resolution modes."""
+    """Admit the producer's pre/post by full-kernel/approximation matrix."""
     raw=mode.get("new_scalar_omega")
     if not numeric_matrix(raw):
         raise ValueError("scalar abundance epochs must contain rectangular finite JSON numbers")
     omega=np.asarray(raw,dtype=float)
-    if not (omega.ndim==2 and omega.shape[0]==2 and omega.shape[1]>0 and
-            np.all(np.isfinite(omega[:,0])) and np.all(omega[:,0]>=0.)):
-        raise ValueError("scalar abundance epochs must match recoil epochs and be finite and nonnegative")
+    if not (omega.shape==(2,2) and np.all(np.isfinite(omega)) and np.all(omega>=0.)):
+        raise ValueError("pair abundance must be a finite nonnegative two-epoch by two-channel matrix")
     return omega[:,0]
 
 

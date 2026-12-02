@@ -21,7 +21,7 @@ def inputs(eos):
     shape=dict(count_fraction_by_epoch=[[.25,.2,.025],[.25,.25,.025]],
                q2_weighted_count_fraction_by_epoch=[[.0625,.45,.125],[.0625,.45,.125]],
                fraction_below_thresholds=CDF.copy())
-    mode=dict(new_scalar_recoil_shape=shape,new_scalar_omega=[[.015],[.015]])
+    mode=dict(new_scalar_recoil_shape=shape,new_scalar_omega=[[.015,.01],[.015,.01]])
     p=dict(T_R_GeV=.01,Tmax_GeV=.01,species=[old,dict(Omega_h2=.57,CDF_at_probes=[0.]*len(CUT),streaming=dict(mean_Mpc=[.01,.02],global_Jensen_upper_Mpc=.03))])
     q=dict(T_R_GeV=.01,Tmax_GeV=.01,modes=[dict(copy.deepcopy(mode),steps=32,incoming_momentum_bins=42,epoch_order=["pre","post"]),dict(copy.deepcopy(mode),steps=64,incoming_momentum_bins=56,epoch_order=["pre","post"])])
     return (dict(**ref,species_order=["86 eV scalar","stable fermion"],cdf_thresholds_p_over_T=CUT.copy(),cases=[p]),
@@ -71,7 +71,7 @@ class PromptStreamingTests(unittest.TestCase):
                 (.12,.03,dict(PROMPT,mean_Mpc=[.1,.3*(1+1e-12)]))):
             x,y=copy.deepcopy(self.a),copy.deepcopy(self.b)
             x['cases'][0]['species'][0].update(Omega_h2=prompt,streaming=bracket)
-            for mode in y['episodes'][0]['modes']: mode['new_scalar_omega']=[[pair/2],[pair/2]]
+            for mode in y['episodes'][0]['modes']: mode['new_scalar_omega']=[[pair/2,.01],[pair/2,.01]]
             with self.subTest(prompt=prompt,pair=pair,bracket=bracket),patch.object(audit,'Background'),patch.object(audit,'stream_bounds',return_value=STREAM) as stream:
                 r=self.run_case(x,y)['cases'][0]
                 w=pair/(prompt+pair)
