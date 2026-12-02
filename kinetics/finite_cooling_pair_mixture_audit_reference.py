@@ -103,6 +103,8 @@ def run(eos,prompt,pair):
         moments=epoch_matrix(S["q2_weighted_count_fraction_by_epoch"],"recoil squared momentum")
         if counts.shape!=moments.shape:
             raise ValueError("recoil count and squared momentum epoch shapes must agree")
+        if np.any((counts==0.) & (moments!=0.)):
+            raise ValueError("zero-count recoil epoch bin has nonzero squared momentum")
         n=np.sum(counts,axis=0)
         p2=np.sum(moments,axis=0)
         if not (n.ndim==1 and p2.shape==n.shape and len(n)==len(edges)-1 and
@@ -134,6 +136,12 @@ def run(eos,prompt,pair):
         if np.any(np.searchsorted(cf,[.1,.5,.9],side="left")+1>=len(edges)-1):
             raise ValueError("recoil quantile bracket reaches the open final bin")
         streams=stream_bounds(B,edges,n,p2,mp,8)
+        bounds=np.asarray(streams["mean_Mpc"],dtype=float)
+        whole=streams["global_Jensen_upper_Mpc"]
+        if not (bounds.shape==(2,) and np.all(np.isfinite(bounds)) and
+                np.ndim(whole)==0 and np.isfinite(whole) and
+                0.<=bounds[0]<=bounds[1]<=whole*(1+1e-12)):
+            raise ValueError("recoil mean streaming bounds violate the existing Jensen ordering")
         bb=np.asarray(old["streaming"]["mean_Mpc"])*(1-first)+np.asarray(streams["mean_Mpc"])*first
         ans.append(dict(T_R_GeV=p["T_R_GeV"],Tmax_GeV=p["Tmax_GeV"],
            conditional_mixture_scalar_Omega_h2=N,pair_fraction_of_two_component_count=first,
