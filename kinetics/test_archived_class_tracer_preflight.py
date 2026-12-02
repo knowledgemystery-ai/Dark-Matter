@@ -16,10 +16,16 @@ def snapshot(directory):
 
 def write_input(fine, scale):
     q = np.geomspace(1e-5 * scale, 100 * scale, 10001)
-    np.savetxt(fine / "scalar.dat", np.c_[q, np.exp(-q / scale)], fmt="%.16e")
+    f = np.exp(-q / scale)
+    np.savetxt(fine / "scalar.dat", np.c_[q, f], fmt="%.16e")
+    scalar_count = float(4*np.pi*np.trapezoid(q*q*f, q))
     (fine / "manifest.json").write_text(json.dumps({"components": [
-        {"omega_h2_from_retained_rest_count": .118},
-        {"omega_h2_from_retained_rest_count": 3e-10}]}))
+        {"file": "stable.dat", "mass_eV": 20e6,
+         "rest_number_per_today_Tgamma_cube": scalar_count*(.118/3e-10)*(86./20e6),
+         "omega_h2_from_retained_rest_count": .118},
+        {"file": "scalar.dat", "mass_eV": 86.,
+         "rest_number_per_today_Tgamma_cube": scalar_count,
+         "omega_h2_from_retained_rest_count": 3e-10}]}))
 
 
 class PreflightTest(unittest.TestCase):
