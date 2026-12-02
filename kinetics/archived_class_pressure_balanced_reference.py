@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import math
 import tempfile
 from pathlib import Path
 
@@ -10,6 +11,63 @@ from scipy.interpolate import CubicSpline, PchipInterpolator
 from scipy.ndimage import gaussian_filter1d
 
 from archived_class_manual_momentum_gate_reference import audit
+
+
+def stable_manifest_density(export, psd):
+    """Check the stable row against the pinned two-component PSD exporter."""
+    def unique_keys(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError("duplicate manifest key: " + key)
+            result[key] = value
+        return result
+
+    def positive_number(row, key):
+        value = row.get(key)
+        if type(value) not in (int, float):
+            raise ValueError("manifest requires numeric " + key)
+        try:
+            value = float(value)
+        except OverflowError as exc:
+            raise ValueError("unrepresentable manifest " + key) from exc
+        if not math.isfinite(value) or value <= 0.:
+            raise ValueError("manifest requires finite positive " + key)
+        return value
+
+    manifest = json.loads((export/"manifest.json").read_text(), object_pairs_hook=unique_keys)
+    rows = manifest.get("components") if isinstance(manifest, dict) else None
+    if not isinstance(rows, list) or len(rows) != 2:
+        raise ValueError("manifest requires exactly stable and scalar components")
+    densities, counts, factors = [], [], []
+    for row, (name, mass) in zip(rows, (("stable.dat", 20e6), ("scalar.dat", 86.))):
+        if not isinstance(row, dict) or row.get("file") != name:
+            raise ValueError("manifest component identity/order differs from PSD exporter")
+        if positive_number(row, "mass_eV") != mass:
+            raise ValueError("manifest mass differs from PSD exporter")
+        count = positive_number(row, "rest_number_per_today_Tgamma_cube")
+        density = positive_number(row, "omega_h2_from_retained_rest_count")
+        factor = density / count / mass
+        if not math.isfinite(factor) or factor <= 0.:
+            raise ValueError("manifest count-to-density factor is not representable")
+        densities.append(density)
+        counts.append(count)
+        factors.append(factor)
+    table = np.loadtxt(psd, ndmin=2)
+    if (table.shape[0] < 2 or table.shape[1] != 2 or
+            not np.all(np.isfinite(table)) or np.any(table <= 0.) or
+            np.any(np.diff(table[:,0]) <= 0.)):
+        raise ValueError("stable PSD requires finite positive rows on an increasing grid")
+    q, f = table.T
+    with np.errstate(over="ignore", under="ignore", invalid="ignore"):
+        table_count = 4. * math.pi * float(np.trapezoid(q*q*f,q))
+    # Same relative serialization check as the scalar tracer, not an
+    # independent proof of absolute conversion or same-run provenance.
+    if (not math.isfinite(table_count) or table_count <= 0. or
+            not math.isclose(table_count, counts[0], rel_tol=1e-12, abs_tol=0.) or
+            not math.isclose(factors[0], factors[1], rel_tol=1e-12, abs_tol=0.)):
+        raise ValueError("manifest count/density or stable PSD number mismatch")
+    return densities[0]
 
 
 def smoothing(path, output, sigma=.055):
@@ -215,11 +273,11 @@ if __name__=="__main__":
     else:
         raw=(a.fine_export/"stable.dat").resolve()
         ref=(a.standard_export/"stable.dat").resolve()
-        def density(sub):
-            return json.loads((sub/"manifest.json").read_text())["components"][0]["omega_h2_from_retained_rest_count"]
-        om=density(a.fine_export)
-        om0=density(a.standard_export)
-        assert abs(om/om0-1.)<2e-6
+        om=stable_manifest_density(a.fine_export,raw)
+        om0=stable_manifest_density(a.standard_export,ref)
+        ratio=om/om0
+        if not math.isfinite(ratio) or not abs(ratio-1.)<2e-6:
+            raise ValueError("CLASS stable densities failed the existing export agreement gate")
         result=smoothing(raw,a.out/"balanced-0.055.dat")
         conf=(("cdm_balanced_grid_sync",om,None,None,False,8),
               ("cdm_true_sync",om,None,None,True,8),
