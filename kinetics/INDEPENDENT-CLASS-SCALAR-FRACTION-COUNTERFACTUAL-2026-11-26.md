@@ -90,3 +90,18 @@ python -W error class_archived_scalar_fraction_counterfactual_reference.py nativ
 python -W error class_archived_scalar_fraction_counterfactual_reference.py native fine \
     --large-fraction-controls 050 all
 ~~~
+
+## Analysis-only manifest admission
+
+The default analysis CLI reads the two ordered component rows emitted by
+`export_archived_class_psd_reference.py`: stable.dat (20 MeV), then scalar.dat
+(86 eV). It rejects duplicate JSON keys, incorrect component identity/mass,
+nonpositive or nonfinite counts/densities and inconsistent relative
+count-to-density conversion (the existing generator tolerance, 1e-12).
+Analysis-only use does not require the PSD files themselves. This check
+is not an absolute-density proof, PSD normalization check, or a binding of
+the manifest to the particular CLASS runs. The old one-row synthetic test
+fixture is supported only by explicit Python API opt-in
+`analyze(..., allow_legacy_density_only=True)`, with an unverified-metadata
+scope label in its receipt; it is not a native manifest fallback. The
+native numerical results and tolerances are unchanged for admitted inputs.
