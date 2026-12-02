@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import math
 from pathlib import Path
 
 import numpy as np
@@ -28,18 +29,45 @@ def smooth(p,n,sigma,grid):
     return np.exp(u),f
 
 
+def labeled_cases(cases):
+    """Preflight the two supported producer histories before writing any tables."""
+    if not isinstance(cases, list) or not cases:
+        raise ValueError("expected a nonempty list of finite-cooling histories")
+    seen=set()
+    result=[]
+    for case in cases:
+        try:
+            tmax,tr=case["Tmax_GeV"],case["T_R_GeV"]
+            valid=all(type(t) in (int,float) and math.isfinite(t) and t>0 for t in (tmax,tr))
+        except (KeyError,TypeError,OverflowError):
+            valid=False
+        if not valid:
+            raise ValueError("finite-cooling temperatures must be positive finite numbers")
+        if tmax==tr:
+            label="instant"
+        elif tmax==5*tr:
+            label="ratio5"
+        else:
+            raise ValueError("unsupported finite-cooling history: expected Tmax=TR or Tmax=5*TR")
+        if label in seen:
+            raise ValueError(f"duplicate finite-cooling history label: {label}")
+        seen.add(label)
+        result.append((label,case))
+    return result
+
+
 def write(eos,distribution,out,nodes):
     raw=json.loads(Path(distribution).read_text())
     if raw["eos_sha256"]!=checksum(eos):
         raise ValueError("distribution EOS SHA-256 mismatch")
+    cases=labeled_cases(raw.get("cases"))
     b=Background(eos)
     factor=(2*np.pi**2/45)*b.gs0/conversion(eos)["Omega_h2_per_GeV_times_yield"]
     q_factor=float(b.scale(TF))*TF/b.T0
     root=Path(out)
     root.mkdir(parents=True,exist_ok=True)
     result=[]
-    for case in raw["cases"]:
-        val="instant" if case["Tmax_GeV"]==case["T_R_GeV"] else "ratio5"
+    for val,case in cases:
         N=np.sum(case["count_fraction_per_epoch_species_bin"],axis=0)
         P2=np.sum(case["p_over_T_squared_fractional_number_moment_per_epoch_species_bin"],axis=0)
         for j,(mass,name) in enumerate(((mp,"scalar"),(m,"stable"))):
