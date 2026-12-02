@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -12,26 +13,52 @@ from archived_class_manual_momentum_gate_reference import audit
 
 
 def smoothing(path, output, sigma=.055):
-    q, f = np.loadtxt(path).T
+    path, output = Path(path), Path(output)
+    if (path.resolve() == output.resolve() or output.is_symlink() or
+            (output.exists() and path.samefile(output))):
+        raise ValueError("smoothing requires a distinct, non-symlink output")
+    table = np.loadtxt(path, ndmin=2)
+    if (table.shape[0] < 2 or table.shape[1] != 2 or
+            not np.all(np.isfinite(table)) or np.any(table <= 0.)):
+        raise ValueError("smoothing requires finite positive q and PSD in two columns")
+    if not np.isfinite(sigma) or sigma <= 0.:
+        raise ValueError("smoothing requires finite positive sigma")
+    q, f = table.T
     x = np.log(q)
     d = np.diff(x)
-    assert d.min() > 0 and np.ptp(d) < 1e-12 and np.min(f) > 0
+    if not (d.min() > 0 and np.ptp(d) < 1e-12):
+        raise ValueError("smoothing requires the existing uniform log-q grid")
+    if not np.isfinite(sigma/d[0]):
+        raise ValueError("smoothing requires finite filter width in grid units")
     measure = q**3 * f
     norm = np.trapezoid(f*q*q,q)
+    if not np.isfinite(norm) or norm <= 0. or not np.all(np.isfinite(measure)):
+        raise ValueError("smoothing requires finite positive input normalization")
     m = np.array([np.trapezoid(q**(2+j) * f, q) / norm for j in range(1,5)])
+    if not np.all(np.isfinite(m)) or np.any(m <= 0.):
+        raise ValueError("smoothing requires finite positive input moments")
     # A Gaussian log shift multiplies <q^j> by exp(j^2*sigma^2/2).
     # The compensating shift preserves the q^2 pressure moment.
     g = q * np.exp(-sigma**2)
+    if not np.all(np.isfinite(g)) or np.any(g <= 0.) or np.any(np.diff(g) <= 0.):
+        raise ValueError("smoothing requires finite positive increasing output grid")
     h = gaussian_filter1d(measure, sigma/d[0], mode="constant", truncate=10.) / g**3
     h += h.max() * 1e-18 * np.exp(-g/8)
-    h *= norm / np.trapezoid(h*g*g,g)
+    raw_norm = np.trapezoid(h*g*g,g)
+    if not np.isfinite(raw_norm) or raw_norm <= 0.:
+        raise ValueError("smoothing requires finite positive output normalization")
+    h *= norm / raw_norm
+    if not np.all(np.isfinite(h)) or np.any(h <= 0.):
+        raise ValueError("smoothing requires finite positive output PSD")
     values = CubicSpline(g,h)((g[:-1,None]*np.array([.2,.5,.8])
                               +g[1:,None]*np.array([.8,.5,.2])).ravel())
-    assert np.min(values) > 0 and h[-1] < h[-2]
+    if not np.all(np.isfinite(values)) or not (np.min(values) > 0 and h[-1] < h[-2]):
+        raise ValueError("smoothing failed the existing spline sample or tail gate")
     moments = np.array([np.trapezoid(g**(2+j)*h,g)/norm for j in range(1,5)])
     ratio = moments/m
-    assert abs(ratio[1]-1.) < 6e-6
-    np.savetxt(output,np.c_[g,h],fmt="%.16e")
+    if (not np.all(np.isfinite(ratio)) or np.any(ratio <= 0.) or
+            not abs(ratio[1]-1.) < 6e-6):
+        raise ValueError("smoothing failed the existing pressure-moment gate")
     spec = [64,96,128,160,256]
     # Homogeneous moments use q_i^2 times f0, epsilon=sqrt(q^2+(am/T0)^2).
     # This is a tabulated-shape check, not a Friedmann or production run.
@@ -43,18 +70,35 @@ def smoothing(path, output, sigma=.055):
         wt=nodes**2*distribution
         return np.column_stack([np.trapezoid(eps*wt,nodes,axis=1),
                                 np.trapezoid(wt*nodes**2/(3*eps),nodes,axis=1)])
-    comparison=ratios(g,h)/ratios(q,f)-1.
+    after, before = ratios(g,h), ratios(q,f)
+    if (not np.all(np.isfinite(after)) or not np.all(np.isfinite(before)) or
+            np.any(after <= 0.) or np.any(before <= 0.)):
+        raise ValueError("smoothing requires finite positive background moments")
+    comparison=after/before-1.
+    if not np.all(np.isfinite(comparison)):
+        raise ValueError("smoothing requires finite background drifts")
+    output_norm = np.trapezoid(g**2*h,g)
+    if not np.isfinite(output_norm) or output_norm <= 0. or not np.isfinite(norm/output_norm):
+        raise ValueError("smoothing requires finite positive output normalization ratio")
     background=[dict(scale_factor=float(a[j]),relative_drift=dict(density=float(v[0]),pressure=float(v[1])))
                 for j,v in enumerate(comparison)]
-    return dict(sigma_log_q=sigma,
-                input_and_output_sha256=[hashlib.sha256(Path(z).read_bytes()).hexdigest()
-                                         for z in (path,output)],
-                raw_over_output_number=float(norm/np.trapezoid(g**2*h,g)),
-                q_moments_after_over_before=ratio.tolist(),
-                maximum_background_density_and_pressure_drift=np.max(np.abs(comparison),axis=0).tolist(),
-                background_moment_drift=background,
-                raw_manual=audit(path,spec,20.)["results"],
-                smoothed_manual=audit(output,spec,20.)["results"])
+    # Audit the exact serialized PSD before replacing the destination.
+    with tempfile.TemporaryDirectory(dir=output.parent, prefix=".pressure-smoothing-") as tmp:
+        staged = Path(tmp) / output.name
+        np.savetxt(staged,np.c_[g,h],fmt="%.16e")
+        result = dict(sigma_log_q=sigma,
+                    input_and_output_sha256=[hashlib.sha256(Path(z).read_bytes()).hexdigest()
+                                             for z in (path,staged)],
+                    raw_over_output_number=float(norm/output_norm),
+                    q_moments_after_over_before=ratio.tolist(),
+                    maximum_background_density_and_pressure_drift=np.max(np.abs(comparison),axis=0).tolist(),
+                    background_moment_drift=background,
+                    raw_manual=audit(path,spec,20.)["results"],
+                    smoothed_manual=audit(staged,spec,20.)["results"])
+        json.dumps(result, allow_nan=False)
+        staged.replace(output)
+    return result
+
 
 
 def config(out,name,dark_density,psd=None,n=None,high_sampling=False,trigger=8,qmax=20.):
