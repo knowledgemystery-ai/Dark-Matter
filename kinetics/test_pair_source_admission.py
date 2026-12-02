@@ -89,7 +89,7 @@ class SourceAdmissionTests(unittest.TestCase):
         for prompt,pair in ((.12,.03),(.12,0.),(0.,.03)):
             x,y=copy.deepcopy(self.a),copy.deepcopy(self.b)
             x['cases'][0]['species'][0]['Omega_h2']=prompt
-            y['episodes'][0]['modes'][1]['new_scalar_omega']=[[pair/2],[pair/2]]
+            for mode in y['episodes'][0]['modes']: mode['new_scalar_omega']=[[pair/2],[pair/2]]
             with self.subTest(prompt=prompt,pair=pair),patch.object(audit,'Background'),patch.object(audit,'stream_bounds',return_value=STREAM) as stream:
                 r=self.run_case(x,y)['cases'][0]
                 self.assertEqual(r['pair_fraction_of_two_component_count'],pair/(prompt+pair))

@@ -55,7 +55,7 @@ class ModeMetadataTests(unittest.TestCase):
         for row in b['episodes']:
             coarse=row['modes'][0]
             coarse['new_scalar_recoil_shape']['fraction_below_thresholds'][0]=.011
-            coarse['new_scalar_omega'][0][0]=.031
+            coarse['new_scalar_omega'][0][0]=.0301
         with patch.object(audit,'Background'),patch.object(audit,'stream_bounds',return_value=fixtures.STREAM) as stream:
             result=self.run_case(self.a,b)
             self.assertEqual(stream.call_count,2)

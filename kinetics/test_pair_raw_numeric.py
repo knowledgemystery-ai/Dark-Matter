@@ -71,7 +71,7 @@ def mutations(eos):
 def valid_inputs(eos):
     for prompt,pair in ((.12,.03),(.12,0.),(0,.03),(1,1)):
         a,b=inputs(eos); a['cases'][0]['species'][0]['Omega_h2']=prompt
-        b['episodes'][0]['modes'][1]['new_scalar_omega'][0][0]=pair
+        for mode in b['episodes'][0]['modes']: mode['new_scalar_omega'][0][0]=pair
         yield f'weights {prompt},{pair}',a,b
     a,b=inputs(eos)
     b['recoil_shape_probe_thresholds'].append(110)

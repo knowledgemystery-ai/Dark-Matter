@@ -71,7 +71,7 @@ class PromptStreamingTests(unittest.TestCase):
                 (.12,.03,dict(PROMPT,mean_Mpc=[.1,.3*(1+1e-12)]))):
             x,y=copy.deepcopy(self.a),copy.deepcopy(self.b)
             x['cases'][0]['species'][0].update(Omega_h2=prompt,streaming=bracket)
-            y['episodes'][0]['modes'][1]['new_scalar_omega']=[[pair/2],[pair/2]]
+            for mode in y['episodes'][0]['modes']: mode['new_scalar_omega']=[[pair/2],[pair/2]]
             with self.subTest(prompt=prompt,pair=pair,bracket=bracket),patch.object(audit,'Background'),patch.object(audit,'stream_bounds',return_value=STREAM) as stream:
                 r=self.run_case(x,y)['cases'][0]
                 w=pair/(prompt+pair)

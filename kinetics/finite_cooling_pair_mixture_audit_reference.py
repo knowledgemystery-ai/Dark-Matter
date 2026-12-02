@@ -118,6 +118,33 @@ def epoch_matrix(values,label):
     return v
 
 
+def pair_vacuum_epochs(mode):
+    """Admit the primary vacuum abundance column for both resolution modes."""
+    raw=mode.get("new_scalar_omega")
+    if not numeric_matrix(raw):
+        raise ValueError("scalar abundance epochs must contain rectangular finite JSON numbers")
+    omega=np.asarray(raw,dtype=float)
+    if not (omega.ndim==2 and omega.shape[0]==2 and omega.shape[1]>0 and
+            np.all(np.isfinite(omega[:,0])) and np.all(omega[:,0]>=0.)):
+        raise ValueError("scalar abundance epochs must match recoil epochs and be finite and nonnegative")
+    return omega[:,0]
+
+
+def converged_vacuum_epochs(coarse_mode,fine_mode):
+    """Recheck the producer's existing relative forward gate on positive fine epochs."""
+    coarse,fine=map(pair_vacuum_epochs,(coarse_mode,fine_mode))
+    positive=fine>0.
+    if np.any(positive):
+        with np.errstate(over="ignore",divide="ignore",invalid="ignore"):
+            change=np.max(np.abs(coarse[positive]/fine[positive]-1.))
+        if not change<.006:
+            raise ValueError("pair vacuum abundance resolution disagreement exceeds producer tolerance")
+    elif np.any(coarse>0.):
+        raise ValueError("zero fine vacuum abundance has no converged coarse comparison")
+    # Preserve the consumer's exact zero-weight endpoint when both modes are zero.
+    return fine
+
+
 def recoil_edges(values):
     if not numeric_vector(values):
         raise ValueError("recoil lower edges must contain finite JSON numbers")
@@ -184,14 +211,7 @@ def run(eos,prompt,pair):
             raise ValueError("recoil count or squared momentum violates admission")
         old=p["species"][0]
         old_bounds=prompt_mean_bounds(old.get("streaming"))
-        raw_omega=y["new_scalar_omega"]
-        if not numeric_matrix(raw_omega):
-            raise ValueError("scalar abundance epochs must contain rectangular finite JSON numbers")
-        omega=np.asarray(raw_omega,dtype=float)
-        if not (omega.ndim==2 and omega.shape[0]==counts.shape[0] and omega.shape[1]>0 and
-                np.all(np.isfinite(omega[:,0])) and np.all(omega[:,0]>=0.)):
-            raise ValueError("scalar abundance epochs must match recoil epochs and be finite and nonnegative")
-        new=float(np.sum(omega[:,0]))
+        new=float(np.sum(converged_vacuum_epochs(x,y)))
         old_omega=old["Omega_h2"]
         if not finite_json_number(old_omega) or np.asarray(old_omega).dtype.kind not in "iuf":
             raise ValueError("prompt abundance must be a finite JSON number of a supported numeric dtype")
