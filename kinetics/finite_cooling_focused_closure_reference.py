@@ -226,27 +226,39 @@ def history(native):
 def wider_default(native):
     B=PREFIX+"_wide_higher_sync"
     a,b=[fields(native/(n+".ini")) for n in (ONE,B)]
+    if a.keys()!=b.keys():
+        raise ValueError("wide comparison: unmatched INI keys")
     D={k:[a[k],b[k]] for k in a if a[k]!=b[k] and k!="root"}
-    assert set(D)=={"P_k_max_h/Mpc","l_max_ncdm","ncdm_fluid_trigger_tau_over_tau_k"}
+    if set(D)!={"P_k_max_h/Mpc","l_max_ncdm","ncdm_fluid_trigger_tau_over_tau_k"}:
+        raise ValueError("wide comparison: unexpected changed INI settings")
     rows=[]
     for i,z in enumerate((0,5,20),1):
         name=lambda c:native/f"{c}_00_z{i}_tk.dat"
-        q,u=transfer(name(ONE))
-        s,v=transfer(name(B))
-        I,W=[PchipInterpolator(np.log(x),y[:,0]) for x,y in ((q,u),(s,v))]
+        q,u=transfer(name(ONE),z=z,expected_species=1)
+        s,v=transfer(name(B),z=z,expected_species=1)
         grid=np.geomspace(.015,10.,501)
         probes=np.array([4.,8.,10.,16.,20.,22.])
-        assert s[-1]>=22
-        dif=W(np.log(grid))-I(np.log(grid))
+        if not (q[0]<=grid[0] and q[-1]>=grid[-1] and
+                s[0]<=grid[0] and s[-1]>=max(grid[-1],probes[-1])):
+            raise ValueError(f"wide comparison z={z}: overlap or probes outside native k domain")
+        I,W=[PchipInterpolator(np.log(x),y[:,0],extrapolate=False) for x,y in ((q,u),(s,v))]
+        with np.errstate(over="ignore",invalid="ignore"):
+            dif=W(np.log(grid))-I(np.log(grid))
+            wide_probes=W(np.log(probes))
+        if not (np.all(np.isfinite(dif)) and np.all(np.isfinite(wide_probes))):
+            raise ValueError(f"wide comparison z={z}: nonfinite interpolated diagnostic")
         j=int(np.argmax(np.abs(dif)))
         ind=np.flatnonzero((s<22)&(v[:,0]<.5))
         if len(ind):
             m=int(ind[0])
-            assert m and v[m-1,0]>.5
+            if not (m and v[m-1,0]>.5):
+                raise ValueError(f"wide comparison z={z}: no strict downward half-crossing bracket")
             half=float(np.exp(brentq(lambda r:float(W(r))-.5,np.log(s[m-1]),np.log(s[m]))))
+            if not (np.isfinite(half) and half>0.):
+                raise ValueError(f"wide comparison z={z}: nonfinite or nonpositive half crossing")
         else:
             half=None
-        rows.append(dict(z=z,probes=probes.tolist(),wide_higher_delta_over_cdm=W(np.log(probes)).tolist(),
+        rows.append(dict(z=z,probes=probes.tolist(),wide_higher_delta_over_cdm=wide_probes.tolist(),
             max_overlap_abs_defect=float(abs(dif[j])),overlap_k_at_max_h_per_Mpc=float(grid[j]),
             absolute_difference_at_k10=float(dif[-1]),wide_fluid_first_half_h_per_Mpc=half))
     return dict(changes=D,data=rows,scope="Closure retained; later switch, higher lmax and wider native k grid changed together. Any half crossing remains numerical and is not a physical transfer cutoff.")
