@@ -95,7 +95,44 @@ k_min_tau0 = 100
     return dict(cases=rows,**({"first_order_pair_mixture":True} if pairmix else {}),scope="Adiabatic collisionless scalar tracer after 1 MeV. The dominant 20 MeV species is replaced by a cold component, not evolved jointly; reconstructed smoothing and external quadrature checks do not certify perturbations.")
 
 
+def _validate_compare_cases(cases):
+    """Enforce the case namespace emitted by the finite-cooling exporters."""
+    if not isinstance(cases,(list,tuple)) or not cases:
+        raise ValueError("compare requires a nonempty case list")
+    if any(not isinstance(case,str) or not case for case in cases):
+        raise ValueError("compare case labels must be nonempty strings")
+    if len(set(cases))!=len(cases):
+        raise ValueError("duplicate finite-cooling tracer case label")
+
+    # The producer emits only instant/ratio5 histories and sigma 0.10/0.14.
+    # A one-control subset remains valid; two controls must be the distinct pair.
+    pattern=re.compile(r"finite_cooling_(pairmix_)?tracer_(instant|ratio5)_s(10|14)_sync")
+    mode=None
+    controls={"instant":[],"ratio5":[]}
+    for case in cases:
+        match=pattern.fullmatch(case)
+        if match is None:
+            raise ValueError(f"unsupported finite-cooling tracer case label: {case}")
+        current="pairmix" if match.group(1) else "prompt"
+        if mode is None:
+            mode=current
+        elif current!=mode:
+            raise ValueError("cannot mix prompt-only and pair-mixture tracer cases")
+        history,sigma=match.group(2),match.group(3)
+        selected=controls[history]
+        if len(selected)>=2:
+            raise ValueError(f"{history}: more than two smoothing controls are not supported")
+        if sigma in selected:
+            raise ValueError(f"{history}: duplicate smoothing control s{sigma}")
+        selected.append(sigma)
+    for history,selected in controls.items():
+        if len(selected)==2 and set(selected)!={"10","14"}:
+            raise ValueError(f"{history}: two smoothing controls must be s10 and s14")
+    return mode=="pairmix"
+
+
 def compare(out,eos,cases):
+    pairmix=_validate_compare_cases(cases)
     ai=float(Background(eos).scale(.001))
     v=extract(out,cases,ai)
     for r in v["anchor_diagnostics"]:
@@ -132,7 +169,6 @@ def compare(out,eos,cases):
         for c in row["cases"]:
             c["native_k_max_h_per_Mpc"]=c["native_k_h_per_Mpc"][-1]
             del c["native_k_h_per_Mpc"],c["native_delta_scalar_over_delta_cdm"]
-    pairmix=any("pairmix" in c for c in cases)
     mode="first-order prompt plus pre-anchor spontaneous pair count" if pairmix else "actual prompt-only scalar density"
     v["scope"]=f"Adiabatic collisionless scalar tracer: scalar contrast relative to CDM in the same run, cold approximation for dominant stable matter, {mode}. Not total-matter suppression, pre-1MeV perturbations, a dominant scalar transfer, or an observational constraint."
     return v
