@@ -56,20 +56,52 @@ def labeled_cases(cases):
     return result
 
 
+def epoch_totals(case):
+    """Admit the producer's two-epoch, two-species nonnegative JSON tensors."""
+    def tensor(key):
+        try:
+            value=case[key]
+            if not isinstance(value,list) or len(value)!=2:
+                raise ValueError
+            width=None
+            for epoch in value:
+                if not isinstance(epoch,list) or len(epoch)!=2:
+                    raise ValueError
+                for bins in epoch:
+                    if not isinstance(bins,list) or not bins:
+                        raise ValueError
+                    if width is None:
+                        width=len(bins)
+                    if len(bins)!=width or not all(type(x) in (int,float) and math.isfinite(x) and x>=0 for x in bins):
+                        raise ValueError
+            array=np.asarray(value,dtype=float)
+        except (KeyError,TypeError,ValueError,OverflowError):
+            raise ValueError(f"invalid finite-cooling epoch tensor: {key}") from None
+        return array
+    counts=tensor("count_fraction_per_epoch_species_bin")
+    moments=tensor("p_over_T_squared_fractional_number_moment_per_epoch_species_bin")
+    if counts.shape!=moments.shape:
+        raise ValueError("finite-cooling epoch tensor shape mismatch")
+    with np.errstate(over="ignore",invalid="ignore"):
+        N=counts.sum(axis=0)
+        P2=moments.sum(axis=0)
+    if not (np.isfinite(N).all() and np.isfinite(P2).all()):
+        raise ValueError("nonfinite finite-cooling epoch totals")
+    return N,P2
+
+
 def write(eos,distribution,out,nodes):
     raw=json.loads(Path(distribution).read_text())
     if raw["eos_sha256"]!=checksum(eos):
         raise ValueError("distribution EOS SHA-256 mismatch")
-    cases=labeled_cases(raw.get("cases"))
+    cases=[(label,case,*epoch_totals(case)) for label,case in labeled_cases(raw.get("cases"))]
     b=Background(eos)
     factor=(2*np.pi**2/45)*b.gs0/conversion(eos)["Omega_h2_per_GeV_times_yield"]
     q_factor=float(b.scale(TF))*TF/b.T0
     root=Path(out)
     root.mkdir(parents=True,exist_ok=True)
     result=[]
-    for val,case in cases:
-        N=np.sum(case["count_fraction_per_epoch_species_bin"],axis=0)
-        P2=np.sum(case["p_over_T_squared_fractional_number_moment_per_epoch_species_bin"],axis=0)
+    for val,case,N,P2 in cases:
         for j,(mass,name) in enumerate(((mp,"scalar"),(m,"stable"))):
             allprob,allp2=N[j],P2[j]*q_factor**2
             keep=(allprob>1e-15)&(allp2>0.)
