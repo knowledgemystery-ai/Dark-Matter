@@ -15,6 +15,19 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def validate_pair_modes(row):
+    """Require the pinned pair producer's ordered coarse/fine mode metadata."""
+    modes=row.get("modes")
+    if not (isinstance(modes,list) and len(modes)==2):
+        raise ValueError("pair history must contain exactly two ordered modes")
+    for mode,(steps,bins) in zip(modes,((32,42),(64,56))):
+        if not (isinstance(mode,dict) and
+                type(mode.get("steps")) is int and mode["steps"]==steps and
+                type(mode.get("incoming_momentum_bins")) is int and mode["incoming_momentum_bins"]==bins and
+                mode.get("epoch_order")==["pre","post"]):
+            raise ValueError("pair mode resolution or epoch labels do not match the producer")
+
+
 def paired_histories(a,b,esh):
     """Admit only complete, ordered producer histories with matching lineage."""
     if not (isinstance(a,dict) and isinstance(b,dict)):
@@ -40,6 +53,7 @@ def paired_histories(a,b,esh):
         key=identity(p)
         if key!=identity(q) or key in seen:
             raise ValueError("prompt and pair histories must match in order without duplicates")
+        validate_pair_modes(q)
         seen.add(key)
     return zip(prompt,pairs)
 
@@ -152,8 +166,8 @@ def run(eos,prompt,pair):
         S=sy
         counts=epoch_matrix(S["count_fraction_by_epoch"],"recoil count")
         moments=epoch_matrix(S["q2_weighted_count_fraction_by_epoch"],"recoil squared momentum")
-        if counts.shape!=moments.shape:
-            raise ValueError("recoil count and squared momentum epoch shapes must agree")
+        if counts.shape!=moments.shape or counts.shape[0]!=2:
+            raise ValueError("recoil count and squared momentum must match the two producer epochs")
         if np.any((counts==0.) & (moments!=0.)):
             raise ValueError("zero-count recoil epoch bin has nonzero squared momentum")
         n=np.sum(counts,axis=0)

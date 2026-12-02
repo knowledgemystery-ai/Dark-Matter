@@ -18,12 +18,12 @@ STREAM=dict(mean_Mpc=[.2,.3],global_Jensen_upper_Mpc=.4,
 def inputs(eos):
     ref=dict(eos_sha256=hashlib.sha256(eos.read_bytes()).hexdigest(),reference_sha256='a'*64)
     old=dict(Omega_h2=.12,CDF_at_probes=CDF,streaming=dict(mean_Mpc=[.1,.2],global_Jensen_upper_Mpc=.3))
-    shape=dict(count_fraction_by_epoch=[[.5,.45,.05]],
-               q2_weighted_count_fraction_by_epoch=[[.125,.9,.25]],fraction_below_thresholds=CDF)
-    mode=dict(new_scalar_recoil_shape=shape,new_scalar_omega=[[.03]])
+    shape=dict(count_fraction_by_epoch=[[.5,.45,.05],[0.,0.,0.]],
+               q2_weighted_count_fraction_by_epoch=[[.125,.9,.25],[0.,0.,0.]],fraction_below_thresholds=CDF)
+    mode=dict(new_scalar_recoil_shape=shape,new_scalar_omega=[[.03],[0.]])
     return (dict(**ref,cdf_thresholds_p_over_T=CUT,cases=[dict(T_R_GeV=.01,Tmax_GeV=.01,species=[old])]),
             dict(**ref,recoil_shape_probe_thresholds=CUT,recoil_p_over_TF_lower_edges=[0.,1.,2.],
-                 episodes=[dict(T_R_GeV=.01,Tmax_GeV=.01,modes=[copy.deepcopy(mode),copy.deepcopy(mode)])]))
+                 episodes=[dict(T_R_GeV=.01,Tmax_GeV=.01,modes=[dict(copy.deepcopy(mode),steps=32,incoming_momentum_bins=42,epoch_order=["pre","post"]),dict(copy.deepcopy(mode),steps=64,incoming_momentum_bins=56,epoch_order=["pre","post"])])]))
 
 
 def bad_streams():
