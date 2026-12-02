@@ -48,7 +48,39 @@ def metric_table(metric,k0,a_min,a_max):
     return tab
 
 
+def psd_inputs(files):
+    """Read exactly joined, prompt, recoil tables with physical tabulated support."""
+    if len(files)!=3:
+        raise ValueError("expected exactly joined, prompt and recoil PSDs")
+    raw=[]
+    for p in files:
+        tab=np.loadtxt(p,ndmin=2)
+        if tab.shape[0]<2 or tab.shape[1]!=2 or not np.all(np.isfinite(tab)):
+            raise ValueError(f"{p}: expected a finite two-column PSD table")
+        q,F=tab.T
+        if np.any(q<=0.) or not np.all(np.diff(q)>0.) or np.any(F<0.):
+            raise ValueError(f"{p}: PSD requires positive increasing q and nonnegative occupation")
+        raw.append((q,F))
+    return raw
+
+
+def psd_weights(raw,spline,q):
+    weights=[]
+    for (grid,_),s in zip(raw,spline):
+        inside=(q>=grid[0]) & (q<=grid[-1])
+        values=s(q)
+        if not np.all(np.isfinite(values[inside])):
+            raise ValueError("nonfinite in-support PSD interpolation")
+        weights.append(np.maximum(0.,np.where(inside,values,0.))*q*q)
+    w=np.array(weights)
+    if not np.all(np.isfinite(w)):
+        raise ValueError("nonfinite PSD quadrature weights")
+    return w
+
+
 def run(eos,metric,files):
+    files=tuple(files)
+    raw=psd_inputs(files)
     bg=Background(eos)
     k0=6.736
     tab=metric_table(metric,k0,.001,1/21)
@@ -56,8 +88,9 @@ def run(eos,metric,files):
     ts=PchipInterpolator(ua,tab[:,0],extrapolate=False)
     vel=ts.derivative()
     psi=PchipInterpolator(ua,tab[:,2],extrapolate=False)
-    raw=[np.loadtxt(p).T for p in files]
     N0=np.array([np.trapezoid(F*x*x,x) for x,F in raw])
+    if not np.all(np.isfinite(N0)) or not np.all(N0>0.):
+        raise ValueError("PSD raw number moments must be finite and positive")
     spline=[CubicSpline(q,F,extrapolate=False) for q,F in raw]
     floor=min(q[0] for q,_ in raw)
     ceiling=max(q[-1] for q,_ in raw)
@@ -65,12 +98,18 @@ def run(eos,metric,files):
     out=[]
     for a0 in (.001,.005,.01):
         cut=min(ceiling,.10*mp*a0/bg.T0)
+        if not np.isfinite(cut) or not floor<cut<=ceiling:
+            raise ValueError("nonrelativistic PSD cutoff leaves no positive integration interval")
         q=np.geomspace(floor,cut,2300)
-        w=np.array([np.maximum(0.,np.nan_to_num(s(q),nan=0.))*q*q for s in spline])
+        w=psd_weights(raw,spline,q)
         N=np.trapezoid(w,q,axis=1)
+        if (not np.all(np.isfinite(N)) or not np.all(N>0.) or
+            not np.isfinite(np.sum(N[1:]))):
+            raise ValueError("PSD retained number moments must be finite and positive")
         qtail=np.geomspace(cut,ceiling,1500)
-        loss=np.array([np.trapezoid(np.maximum(0.,np.nan_to_num(s(qtail),nan=0.))*qtail*qtail,qtail) for s in spline])/N0
-        assert np.max(loss)<1e-7
+        loss=np.array([np.trapezoid(wtail,qtail) for wtail in psd_weights(raw,spline,qtail)])/N0
+        if not np.all(np.isfinite(loss)) or not np.all((loss>=0.) & (loss<1e-7)):
+            raise ValueError("PSD removed number fraction fails the existing tail-loss gate")
         S=[]
         for n in (380,970):
             u=np.linspace(np.log(a0),uf,n)
@@ -94,10 +133,13 @@ def run(eos,metric,files):
             d=np.trapezoid(w*resp[None,:],q,axis=1)/N
             weighted=np.average(d[1:],weights=N[1:])
             es=abs(d[0]-weighted)
-            assert es<4e-7 and np.min(d)>-.218 and np.max(d)<1.0000001
+            if (not np.all(np.isfinite(d)) or not np.isfinite(weighted) or
+                not es<4e-7 or not np.min(d)>-.218 or not np.max(d)<1.0000001):
+                raise ValueError("PSD response fails the existing additivity or range gate")
             S.append((d,weighted,es,float(norm)))
         residual=max(abs(S[0][0]-S[1][0]))
-        assert residual<4e-5
+        if not np.isfinite(residual) or not residual<4e-5:
+            raise ValueError("PSD response fails the existing time-quadrature gate")
         v,p,e,n0=S[1]
         out.append(dict(a_start=a0,z_final=20,k_Mpc_minus1=k0,
             normalized_joined_prompt_recoil_late_response=v.tolist(),weighted_split_response=float(p),
