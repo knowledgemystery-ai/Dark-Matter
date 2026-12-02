@@ -9,7 +9,7 @@ import numpy as np
 from scipy.interpolate import PchipInterpolator
 from scipy.optimize import brentq
 
-from finite_cooling_pair_split_tracer_reference import ONE, TWO, PREFIX, fields, indices, transfer
+from finite_cooling_pair_split_tracer_reference import ONE, TWO, PREFIX, fields, indices, split_background, transfer
 
 LABELS={
     "joined_on_l36":PREFIX+"_nfaon_l36_focus_sync",
@@ -106,14 +106,19 @@ def compare(native,requested):
             f=None
         else:
             bg=native/f"{name}_00_background.dat"
-            lab=indices(bg,"rho_ncdm[0]")
-            tab=np.loadtxt(bg,usecols=[lab[q] for q in ("z","(.)rho_ncdm[0]","(.)rho_ncdm[1]")])
-            hot=tab[:,2]/(tab[:,1]+tab[:,2])
+            tab,hot=split_background(bg)
             f=float(np.interp(np.log(21),np.log1p(tab[::-1,0]),hot[::-1]))
-            t=x@np.array([1-f,f])
+            if not (np.isfinite(f) and 0.<f<1.):
+                raise ValueError(f"{name}: invalid interpolated focused tracer energy fraction")
+            with np.errstate(over="ignore",invalid="ignore"):
+                t=x@np.array([1-f,f])
+        with np.errstate(over="ignore",invalid="ignore"):
+            difference=t-v0
+        if not (np.all(np.isfinite(t)) and np.all(np.isfinite(difference))):
+            raise ValueError(f"{name}: nonfinite derived focused tracer contrast")
         rows.append(dict(case=key,lmax=int(ini["l_max_ncdm"]),ncdm_fluid_approximation=int(ini["ncdm_fluid_approximation"]),
              native_k=a.tolist(),component_delta_over_cdm=x.tolist(),summed_tracer_delta_over_cdm=t.tolist(),
-             hot_energy_fraction=f,explicit_rk=ini.get("evolver")=="0",difference_from_wide_default=(t-v0).tolist()))
+             hot_energy_fraction=f,explicit_rk=ini.get("evolver")=="0",difference_from_wide_default=difference.tolist()))
     return dict(z=20,probe_k_h_per_Mpc=probes.tolist(),wide_default_reference=v0.tolist(),cases=rows,
         scope="Diagnostic native sensitivity of an extremely subdominant scalar tracer; the configuration switch can be isolated when the matching focused on/off pair is available. Sparse k and tested finite hierarchies, not total matter transfer or full physical convergence.")
 
