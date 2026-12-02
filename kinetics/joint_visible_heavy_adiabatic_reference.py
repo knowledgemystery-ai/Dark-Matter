@@ -225,23 +225,40 @@ def shell_test(eos,row):
 def snapshot_functions(snapshot, exterior="vacuum"):
     """Read represented entropy cells with an explicit exterior convention."""
     p=np.asarray(snapshot["lab_momentum_edges_GeV"])
-    assert exterior=="vacuum"
+    if not isinstance(exterior,str) or exterior!="vacuum":
+        raise ValueError("snapshot supports only the vacuum exterior convention")
+    if (p.ndim!=1 or p.size<2 or p.dtype.kind not in "iuf"
+            or not np.all(np.isfinite(p)) or np.any(p<0) or np.any(p[1:]<=p[:-1])):
+        raise ValueError("snapshot requires finite nonnegative strictly increasing momentum edges")
     def cells(mass,key,BE):
         th=np.asarray(snapshot[key])
+        if th.shape!=(2,p.size-1) or th.dtype.kind not in "iuf" or not np.all(np.isfinite(th)):
+            raise ValueError("snapshot requires two finite real entropy coefficients per cell")
         edge=np.hypot(mass,p)
         lo= p[:-1]**2/(edge[:-1]+mass)
         dk= p[1:]**2/(edge[1:]+mass)-lo
         def fn(E):
+            query=np.asarray(E)
+            if query.dtype.kind not in "iuf" or not np.all(np.isfinite(query)):
+                raise ValueError("snapshot requires finite real query energies")
             j=np.searchsorted(edge,E,"right")-1
             c=np.clip(j,0,len(lo)-1)
+            if not np.all(np.isfinite(dk[c])) or np.any(dk[c]<=0):
+                raise ValueError("snapshot query requires finite positive represented kinetic width")
             u=np.clip(((E-mass)-lo[c])/dk[c],0.,1.)
             z=th[0,c]+th[1,c]*u
+            if not np.all(np.isfinite(z)):
+                raise ValueError("snapshot requires finite evaluated entropy coordinates")
             if BE:
-                assert np.min(z)>0.
+                if z.size==0 or np.any(z<=0.):
+                    raise ValueError("Bose entropy coordinate must be positive at queried points")
                 f=np.exp(-z)/(-np.expm1(-z))
             else:
                 f=expit(-z)
-            return np.where((j>=0)&(j<len(lo)), f, 0.)
+            result=np.where((j>=0)&(j<len(lo)), f, 0.)
+            if not np.all(np.isfinite(result)):
+                raise ValueError("snapshot requires finite represented occupations")
+            return result
         return fn,edge
     return (*cells(mp,"entropy_variable_scalar",True),*cells(m,"entropy_variable_fermion",False))
 
