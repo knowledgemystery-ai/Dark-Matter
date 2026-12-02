@@ -89,12 +89,26 @@ def density_ratio(path,z):
     with path.open() as f:
         h=f.readline()
         assert re.search(rf"redshift z={z}(?:[\s.]|$)",h)
-        labels=next(x for x in f if x.startswith("#") and "d_ncdm[0]" in x and "d_cdm" in x)
-    cols={name:int(idx)-1 for idx,name in re.findall(r'(\d+):(\S+)',labels)}
-    a=np.loadtxt(path)
+        headers=[x for x in f if x.startswith("#") and "d_ncdm[0]" in x and "d_cdm" in x]
+    a=np.loadtxt(path,ndmin=2)
+    if (a.shape[0]<2 or a.shape[1]<3 or not np.all(np.isfinite(a)) or
+        np.any(a[:,0]<=0.) or np.any(np.diff(a[:,0])<=0.)):
+        raise ValueError(f"{path}: invalid transfer table or k grid")
+    if (len(headers)!=1 or re.fullmatch(r"#\s*1:k\s+\(h/Mpc\)(?:\s+[1-9][0-9]*:[^\s:]+)*\s*",headers[0]) is None):
+        raise ValueError(f"{path}: invalid or ambiguous CLASS transfer column header")
+    pairs=re.findall(r"([0-9]+):(\S+)",headers[0])
+    cols={name:int(idx)-1 for idx,name in pairs}
+    if ([int(idx) for idx,_ in pairs]!=list(range(1,a.shape[1]+1)) or
+        len(cols)!=len(pairs) or not {"d_cdm","d_ncdm[0]"}<=cols.keys()):
+        raise ValueError(f"{path}: inconsistent or duplicate CLASS transfer columns")
     den=a[:,cols["d_cdm"]]
-    assert den.min()<0 and np.max(den)<0
-    return a[:,0],a[:,cols["d_ncdm[0]"]]/den
+    if np.any(den>=0.):
+        raise ValueError(f"{path}: CDM contrast must be strictly negative")
+    with np.errstate(over="ignore",divide="ignore",invalid="ignore"):
+        ratio=a[:,cols["d_ncdm[0]"]]/den
+    if not np.all(np.isfinite(ratio)):
+        raise ValueError(f"{path}: nonfinite scalar/CDM contrast ratio")
+    return a[:,0],ratio
 
 
 def extract(out,cases,anchor=None):
