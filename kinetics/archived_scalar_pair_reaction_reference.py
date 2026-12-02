@@ -197,9 +197,19 @@ def thermal_check():
 
 def cropped(snapshot,cut):
     p=np.asarray(snapshot["lab_momentum_edges_GeV"])
+    if (p.ndim!=1 or p.size<3 or p.dtype.kind not in "iuf"
+            or not np.all(np.isfinite(p)) or np.any(p<0) or np.any(p[1:]<=p[:-1])):
+        raise ValueError("crop requires finite nonnegative strictly increasing momentum edges and an interior edge")
+    for value in (cut,snapshot["T_initial_GeV"],snapshot["scale_factor"]):
+        v=np.asarray(value)
+        if v.ndim!=0 or v.dtype.kind not in "iuf" or not np.isfinite(v) or v<=0:
+            raise ValueError("crop requires positive finite real cut, initial temperature and scale factor")
     cap=cut*snapshot["T_initial_GeV"]/snapshot["scale_factor"]
+    if not np.isfinite(cap) or cap<=0:
+        raise ValueError("crop requires a positive finite represented cutoff")
     k=np.argmin(abs(p/cap-1.))
-    assert 0<k<len(p)-1 and abs(p[k]/cap-1.)<1e-12
+    if not (0<k<len(p)-1 and abs(p[k]/cap-1.)<1e-12):
+        raise ValueError("crop cutoff must match an interior momentum edge")
     other=dict(snapshot)
     other["lab_momentum_edges_GeV"]=p[:k+1]
     for key in ("entropy_variable_scalar","entropy_variable_fermion"):
