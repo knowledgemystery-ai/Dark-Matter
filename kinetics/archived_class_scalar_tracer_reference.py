@@ -67,7 +67,42 @@ def manifest_densities(path, raw_number):
     return tuple(densities)
 
 
+def _tracer_cases(fine,out):
+    psd=out/"scalar-balanced.dat"
+    return [
+      ("scalar_tracer_smooth128_sync",128,10,12,psd,1,18,96.),
+      ("scalar_tracer_smooth256_sync",256,14,20,psd,1,18,96.),
+      ("scalar_tracer_raw384_sync",384,14,20,fine/"scalar.dat",1,18,96.),
+      ("scalar_tracer_raw160_q638_sync",160,14,20,fine/"scalar.dat",1,18,63.8376753507014),
+      ("scalar_tracer_raw160_q638_wide_sync",160,14,20,fine/"scalar.dat",12,14,63.8376753507014),
+      ("scalar_tracer_smooth128_wide_sync",128,10,12,psd,12,14,96.),
+      ("scalar_tracer_smooth128_wide_delayed_sync",128,14,20,psd,12,14,96.)]
+
+
+def _tracer_outputs(out,cases):
+    return [out/"scalar-balanced.dat"]+[out/(case[0]+".ini") for case in cases]
+
+
+def _preflight_destinations(fine,destinations):
+    """Reject known path conflicts before any generation artifact is written."""
+    sources=[fine/name for name in ("stable.dat","scalar.dat","manifest.json")]
+    if any(p.is_symlink() or (p.exists() and not p.is_file()) or not p.parent.is_dir()
+           for p in destinations):
+        raise ValueError("generation requires regular, non-symlink output paths with existing parents")
+    resolved=[p.resolve() for p in destinations]
+    if (len(set(resolved))!=len(resolved) or
+            set(resolved).intersection(p.resolve() for p in sources)):
+        raise ValueError("generation requires distinct output paths separate from exports")
+    existing_sources=[p for p in sources if p.exists()]
+    existing_destinations=[p for p in destinations if p.exists()]
+    for i,p in enumerate(existing_destinations):
+        if any(p.samefile(q) for q in existing_sources+existing_destinations[:i]):
+            raise ValueError("generation output aliases an export or another output")
+
+
 def generate(fine,out):
+    cases=_tracer_cases(fine,out)
+    _preflight_destinations(fine,_tracer_outputs(out,cases))
     table=np.loadtxt(fine/"scalar.dat",ndmin=2)
     if (table.shape[0]<3 or table.shape[1]!=2 or
         not np.all(np.isfinite(table)) or np.any(table<=0.)):
@@ -120,14 +155,6 @@ def generate(fine,out):
         json.dumps(result,allow_nan=False)
         psd_bytes=staged.read_bytes()
     psd.write_bytes(psd_bytes)
-    cases=[
-      ("scalar_tracer_smooth128_sync",128,10,12,psd,1,18,96.),
-      ("scalar_tracer_smooth256_sync",256,14,20,psd,1,18,96.),
-      ("scalar_tracer_raw384_sync",384,14,20,fine/"scalar.dat",1,18,96.),
-      ("scalar_tracer_raw160_q638_sync",160,14,20,fine/"scalar.dat",1,18,63.8376753507014),
-      ("scalar_tracer_raw160_q638_wide_sync",160,14,20,fine/"scalar.dat",12,14,63.8376753507014),
-      ("scalar_tracer_smooth128_wide_sync",128,10,12,psd,12,14,96.),
-      ("scalar_tracer_smooth128_wide_delayed_sync",128,14,20,psd,12,14,96.)]
     for name,n,l,trigger,path,kmax,nk,qmax in cases:
         s=f"""output = mPk,dTk
 P_k_max_h/Mpc = {kmax}
