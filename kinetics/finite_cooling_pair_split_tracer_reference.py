@@ -11,7 +11,7 @@ from scipy.interpolate import CubicSpline, PchipInterpolator
 from archived_collisionless_streaming_reference import Background
 from class_exact_coordinate_remap_reference import scan
 from conditional_relic_normalization_reference import conversion
-from export_finite_cooling_class_psd_reference import smooth
+from export_finite_cooling_class_psd_reference import labeled_cases, smooth
 from export_finite_cooling_pair_mixture_reference import support
 from three_species_decay_onsager_reference import mp
 
@@ -92,14 +92,32 @@ def native_psd_path(settings, directory, name):
     # guarantee that CLASS subsequently consumes these bytes.
 
 
+def ratio5_fine_mode(raw):
+    """Select the producer's ratio5 history and admit its ordered fine mode."""
+    cases=dict(labeled_cases(raw.get("episodes")))
+    if "ratio5" not in cases:
+        raise ValueError("split-tracer requires the ratio5 pair history")
+    modes=cases["ratio5"].get("modes")
+    if not (isinstance(modes,list) and len(modes)==2):
+        raise ValueError("split-tracer requires two ordered pair modes")
+    for mode,(steps,bins) in zip(modes,((32,42),(64,56))):
+        if not (isinstance(mode,dict) and
+                type(mode.get("steps")) is int and mode["steps"]==steps and
+                type(mode.get("incoming_momentum_bins")) is int and mode["incoming_momentum_bins"]==bins and
+                mode.get("epoch_order")==["pre","post"]):
+            raise ValueError("split-tracer pair mode resolution or epoch identity mismatch")
+    # These labels do not authenticate recoil payloads or same-run provenance.
+    return modes[-1]
+
+
 def prepare(eos,pair,joined,prompt,dest):
     raw=json.loads(pair.read_text())
     if sha(eos)!=raw["eos_sha256"]:
         raise ValueError("split-tracer EOS SHA-256 mismatch")
+    v=ratio5_fine_mode(raw)
     bg=Background(eos)
     qfac=bg.scale(.001)*.001/bg.T0
     fac=(2*np.pi**2/45)*bg.gs0/(mp*conversion(eos)["Omega_h2_per_GeV_times_yield"])
-    v=raw["episodes"][-1]["modes"][-1]
     M=v["new_scalar_recoil_shape"]
     omega=float(np.sum(np.asarray(v["new_scalar_omega"])[:,0]))
     p,w=support(np.sum(M["count_fraction_by_epoch"],axis=0),np.sum(M["q2_weighted_count_fraction_by_epoch"],axis=0),fac*omega)
