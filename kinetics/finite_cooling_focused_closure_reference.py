@@ -145,43 +145,71 @@ def history(native):
     for i,k in enumerate([2.6944,6.736]):
         filt=re.compile(r"Mode k=([.0-9e+\-]+): switch on ncdm fluid approximation at tau=([.0-9e+\-]+)")
         times=[float(tau) for kn,tau in filt.findall(log) if abs(float(kn)/k-1.)<1e-8]
-        assert len(times)==1
+        if len(times)!=1 or not np.isfinite(times[0]) or times[0]<=0.:
+            raise ValueError(f"focused history k={k}: expected one positive finite switch time")
         switch=times[0]
         controls=[]
         for n in noms:
             f=native/f"{n}_00_perturbations_k{i}_s.dat"
             with f.open() as r:
-                assert abs(float(re.search(r"k = (\S+)",r.readline())[1])/k-1.)<1e-10
+                mode=re.search(r"k = (\S+)",r.readline())
+            if mode is None or not abs(float(mode[1])/k-1.)<1e-10:
+                raise ValueError(f"{f}: unexpected perturbation k")
             names=indices(f,"delta_ncdm[0]")
-            X=np.loadtxt(f,usecols=[names[q] for q in ("tau","a","delta_cdm","delta_ncdm[0]","cs2_ncdm[0]")])
-            _,j=np.unique(X[:,0],return_index=True)
+            X=np.loadtxt(f,usecols=[names[q] for q in ("tau","a","delta_cdm","delta_ncdm[0]","cs2_ncdm[0]")],ndmin=2)
+            if (X.shape[0]<2 or not np.all(np.isfinite(X)) or np.any(X[:,:2]<=0.) or
+                np.any(X[:,2]>=0.)):
+                raise ValueError(f"{f}: invalid perturbation table domain")
+            _,j,inverse=np.unique(X[:,0],return_index=True,return_inverse=True)
+            if not np.array_equal(X,X[j[inverse]]):
+                raise ValueError(f"{f}: conflicting duplicate time samples")
             X=X[j]
-            assert np.all(X[:,2]<0.)
-            D=X[:,3]/X[:,2]
-            controls.append((X[:,0],X[:,1],D,X[:,2],D*X[:,4]))
-        tau=np.unique(np.r_[np.geomspace(max(x[0][0] for x in controls)*1.001,switch*.995,240),
+            if len(X)<2 or not np.all(np.diff(X[:,1])>0.):
+                raise ValueError(f"{f}: invalid scale-factor order")
+            with np.errstate(over="ignore",divide="ignore",invalid="ignore"):
+                D=X[:,3]/X[:,2]
+                P=D*X[:,4]
+            if not (np.all(np.isfinite(D)) and np.all(np.isfinite(P))):
+                raise ValueError(f"{f}: nonfinite derived perturbation history")
+            controls.append((X[:,0],X[:,1],D,X[:,2],P))
+        lo=max(x[0][0] for x in controls)
+        hi=min(x[0][-1] for x in controls)
+        if not (lo*1.001<=switch*.995 and switch*90.<=hi):
+            raise ValueError(f"focused history k={k}: switch probes outside common time domain")
+        if not controls[1][1][0]<=1/21<=controls[1][1][-1]:
+            raise ValueError(f"focused history k={k}: z=20 outside scale-factor domain")
+        tau=np.unique(np.r_[np.geomspace(lo*1.001,switch*.995,240),
                        switch*np.array([.999,1.001,1.01,1.1,1.5,2.,4.,10.,30.,90.])])
         ell=np.log(tau)
         def interp(row,idx):
             x,y=np.log(row[0]),row[idx]
-            keep=np.isfinite(y)
-            return PchipInterpolator(x[keep],y[keep])
+            return PchipInterpolator(x,y,extrapolate=False)
         D0,D1=[interp(row,2) for row in controls]
         A=interp(controls[0],1)
         C0,C1=[interp(row,3) for row in controls]
         P0,P1=[interp(row,4) for row in controls]
-        diff=D1(ell)-D0(ell)
+        with np.errstate(over="ignore",invalid="ignore"):
+            diff=D1(ell)-D0(ell)
         before=float(np.max(abs(diff[tau<switch])))
-        assert before<1e-5
+        if not before<1e-5:
+            raise ValueError(f"focused history k={k}: excessive preswitch ratio difference")
         t20=np.exp(np.interp(np.log(1/21),np.log(controls[1][1]),np.log(controls[1][0])))
-        out.append(dict(k_Mpc_minus1=k,fluid_switch_tau_Mpc=switch,scale_factor_at_switch=float(A(np.log(switch))),
+        if not lo<=t20<=hi:
+            raise ValueError(f"focused history k={k}: z=20 time outside common time domain")
+        with np.errstate(over="ignore",divide="ignore",invalid="ignore"):
+            cdm_change=C0(ell)/C1(ell)-1.
+            cdm_z20=C0(np.log(t20))/C1(np.log(t20))-1.
+        case=dict(k_Mpc_minus1=k,fluid_switch_tau_Mpc=switch,scale_factor_at_switch=float(A(np.log(switch))),
             max_preswitch_ratio_difference=before,tau_probes_in_switch_units=(tau[-10:]/switch).tolist(),
             on_ratio_through_switch=D0(ell[-10:]).tolist(),off_ratio_through_switch=D1(ell[-10:]).tolist(),
             on_pressure_perturbation_over_rho_scalar_and_cdm_delta=P0(ell[-10:]).tolist(),
             off_pressure_perturbation_over_rho_scalar_and_cdm_delta=P1(ell[-10:]).tolist(),
-            max_relative_cdm_change_in_switch_probes=float(np.max(np.abs(C0(ell)/C1(ell)-1.))),
-            relative_cdm_change_z20=float(C0(np.log(t20))/C1(np.log(t20))-1.),
-            z20_trace_on_off=[float(c(np.log(t20))) for c in (D0,D1)]))
+            max_relative_cdm_change_in_switch_probes=float(np.max(np.abs(cdm_change))),
+            relative_cdm_change_z20=float(cdm_z20),
+            z20_trace_on_off=[float(c(np.log(t20))) for c in (D0,D1)])
+        if not all(np.all(np.isfinite(value)) for value in case.values()):
+            raise ValueError(f"focused history k={k}: nonfinite interpolated diagnostics")
+        out.append(case)
     return dict(scope="Matched native time-resolved switch control, same scalar f0 and lmax=36; switch time read from solver logs. Not a tensor hierarchy convergence certificate.",cases=out)
 
 
