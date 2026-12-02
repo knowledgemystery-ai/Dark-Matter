@@ -68,7 +68,7 @@ def main():
     prev=a.old.read_text() if a.old else subprocess.check_output(['git','show',BASE+':'+FOCUS],cwd=root,text=True)
     curr=a.new.read_text() if a.new else (root/FOCUS).read_text()
     dep=a.dependency.read_text() if a.dependency else (root/DEPENDENCY).read_text()
-    extract(dep,('fields','indices','transfer'))
+    extract(dep,('fields','indices','split_background','transfer'))
     extract(prev,('match','compare'));old=compare
     extract(curr,('compare',));new=compare
     J='joined_on_l36';S='split_off_l36';D='duplicate_on_l36'
