@@ -76,6 +76,22 @@ def single_species_ini(settings, label):
     # File-name cardinality is not a source identity or same-run proof.
 
 
+def native_psd_path(settings, directory, name):
+    """Require the regular PSD path emitted by the native case producer."""
+    # Resolve the directory, not the expected filename: a redirected case
+    # file must not make an unrelated target appear to be the expected one.
+    expected=directory.resolve(strict=True)/(name+".dat")
+    supplied=Path(settings["ncdm_psd_filenames"])
+    try:
+        actual=supplied.resolve(strict=True)
+    except (OSError,RuntimeError,ValueError) as exc:
+        raise ValueError(f"{name}: unavailable native PSD path") from exc
+    if actual!=expected or not actual.is_file():
+        raise ValueError(f"{name}: native PSD path does not match case file")
+    # Path integrity is not payload identity, receipt authenticity, or a
+    # guarantee that CLASS subsequently consumes these bytes.
+
+
 def prepare(eos,pair,joined,prompt,dest):
     raw=json.loads(pair.read_text())
     if sha(eos)!=raw["eos_sha256"]:
@@ -93,6 +109,8 @@ def prepare(eos,pair,joined,prompt,dest):
     J=fields(joined/(ONE+".ini"))
     single_species_ini(P,"prompt")
     single_species_ini(J,"joined")
+    native_psd_path(P,prompt,PROMPT)
+    native_psd_path(J,joined,ONE)
     match=("output","P_k_max_h/Mpc","z_pk","h","T_cmb","omega_b","A_s","n_s","tau_reio","N_ur",
            "gauge","omega_cdm","l_max_ncdm","ncdm_fluid_trigger_tau_over_tau_k")
     if not all(P[k]==J[k] for k in match):

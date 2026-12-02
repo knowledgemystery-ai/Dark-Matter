@@ -33,6 +33,17 @@ def run(case,config,base,existing):
     if 'ini' in config: j[config['ini']]='different'
     if 'missing' in config: p.pop(config['missing'])
     for path,fields in ((prompt/(PROMPT+'.ini'),p),(joined/(ONE+'.ini'),j)):
+        psd=path.with_suffix('.dat')
+        psd.write_bytes(b'1 1\n2 0.5\n3 0.1\n')
+        fields['ncdm_psd_filenames']=str(psd)
+        if config.get('psd_side')==path.parent.name:
+            if config['psd_kind']=='missing': psd.unlink()
+            elif config['psd_kind']=='swapped':
+                other=joined/(ONE+'.dat') if path.parent==prompt else prompt/(PROMPT+'.dat')
+                fields['ncdm_psd_filenames']=str(other)
+            elif config['psd_kind']=='wrong_name':
+                wrong=psd.with_name('renamed.dat'); wrong.write_bytes(psd.read_bytes())
+                fields['ncdm_psd_filenames']=str(wrong)
         path.write_text(''.join(f'{k} = {v}\n' for k,v in fields.items()))
     before=snapshot(dest); calls=[]
     def scan(path,n):
@@ -59,6 +70,15 @@ class SplitTracerPrepare(unittest.TestCase):
                         result=run(case,config,Path(d),existing)
                         self.assertEqual(result['outcome'],'refused')
                         self.assertFalse(result['changed'])
+    def test_native_psd_paths_refused_before_scan_or_write(self):
+        for side in ('prompt','joined'):
+            for kind in ('missing','swapped','wrong_name'):
+                for existing in (False,True):
+                    with self.subTest(side=side,kind=kind,existing=existing), tempfile.TemporaryDirectory() as d:
+                        result=run('psd',dict(psd_side=side,psd_kind=kind),Path(d),existing)
+                        self.assertEqual(result['outcome'],'refused')
+                        self.assertFalse(result['changed'])
+                        self.assertFalse(result['scan_calls'])
     def test_valid_fallback_and_serialization(self):
         with tempfile.TemporaryDirectory() as d:
             for case,nodes in (('valid_160',160),('valid_224',224),('valid_320',320)):
