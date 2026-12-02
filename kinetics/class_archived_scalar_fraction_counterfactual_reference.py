@@ -186,6 +186,17 @@ def analyze(out,codes,raw_codes,fine):
        scope="Counterfactual frozen scalar shape, fixed total dark density and adiabatic CLASS histories. Each fraction changes the gravitational background and growth. None of these fractions is the actual low-reheat production result (fraction about 2.53e-9). Growth/weight decomposition uses the synchronous late matter contrasts, not a fit or a Ly-alpha comparison.")
 
 def check_large_fraction(out,names):
+    def ratio(file,cold,k):
+        numerator,denominator=at(file,k),at(cold,k)
+        if (not np.all(np.isfinite(numerator)) or not np.all(numerator>0.) or
+            not np.all(np.isfinite(denominator)) or not np.all(denominator>0.)):
+            raise ValueError("CLASS large-fraction powers must be finite and positive")
+        with np.errstate(over="ignore",under="ignore",divide="ignore",invalid="ignore"):
+            value=numerator/denominator
+        if not np.all(np.isfinite(value)) or not np.all(value>0.):
+            raise ValueError("CLASS large-fraction power ratio must be represented as finite positive values")
+        return value
+
     result=[]
     k=np.geomspace(.04,.85,150)
     probes=np.array([.08,.10,.15,.2,.3,.5])
@@ -194,19 +205,20 @@ def check_large_fraction(out,names):
         lines=[]
         for a in names:
             files=[read(out,case_name(a),i),read(out,f"scalar_fraction_{a}_raw_short",i)]
-            R=[at(v,k)/at(cold,k) for v in files]
+            R=[ratio(v,cold,k) for v in files]
             half=[]
             for r,file in zip(R,files):
                 jj=np.flatnonzero((r[:-1]>.5)&(r[1:]<=.5))
-                assert len(jj)==1,(z,a,jj)
+                if r[0]<=.5 or len(jj)!=1:
+                    raise ValueError(f"{z=}, {a=}: expected one sampled downward half-power bracket starting above half power")
                 j=jj[0]
-                v=brentq(lambda p: float((at(file,[p])/at(cold,[p]))[0]-.5),k[j],k[j+1])
+                v=brentq(lambda p: float(ratio(file,cold,[p])[0]-.5),k[j],k[j+1])
                 half.append(v)
             positive=R[0]>.05
             lines.append(dict(model=a,first_matter_power_half_smooth_then_raw_h_per_Mpc=half,
                 half_scale_fractional_shift=half[1]/half[0]-1.,
                 k_probe_h_per_Mpc=probes.tolist(),
-                native_ratio_smooth_then_raw=[(at(v,probes)/at(cold,probes)).tolist() for v in files],
+                native_ratio_smooth_then_raw=[ratio(v,cold,probes).tolist() for v in files],
                 max_absolute_power_ratio_difference_above_0p05=float(np.max(abs(R[0]-R[1])[positive]))))
         result.append(dict(z=z,controls=lines))
     return dict(rows=result,scope="Use matched dark total with original scalar momentum shape; short raw and wide smoothed native tests compare around first P/P_CDM=.5. No claim about extremely small, numerically unresolved large-k power.")
