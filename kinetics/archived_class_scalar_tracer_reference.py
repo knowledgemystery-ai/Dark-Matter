@@ -146,20 +146,58 @@ def extract(out,cases,anchor=None):
     if anchor is not None:
         for c in cases:
             p=out/f"{c}_00_background.dat"
+            if (isinstance(anchor,(bool,np.bool_)) or
+                not isinstance(anchor,(int,float,np.integer,np.floating)) or
+                not np.isfinite(anchor) or anchor<=0.):
+                raise ValueError(f"{p}: archive scale factor must be positive and finite")
             with p.open() as f:
-                label=next(x for x in f if "rho_ncdm[0]" in x and "conf. time" in x)
-            assert "3:conf. time [Mpc]" in label
-            cols={name:int(idx)-1 for idx,name in re.findall(r'(\d+):(\S+)',label)}
-            x=np.loadtxt(p,usecols=(0,2,3,cols["(.)rho_ncdm[0]"]))
+                labels=[x for x in f if x.startswith("#") and "rho_ncdm[0]" in x and "conf. time" in x]
+            if len(labels)!=1:
+                raise ValueError(f"{p}: missing or ambiguous background column header")
+            label=labels[0][1:].strip()
+            pairs=re.findall(r"(?:^|\s)([0-9]+):\s*(.*?)(?=\s+[0-9]+:|$)",label)
+            names=[" ".join(name.split()) for _,name in pairs]
+            table=np.loadtxt(p,ndmin=2)
+            if (not label.startswith("1:") or table.shape[0]<2 or
+                [int(idx) for idx,_ in pairs]!=list(range(1,table.shape[1]+1)) or
+                len(names)<5 or len(set(names))!=len(names) or not all(names) or
+                names[0]!="z" or names[2]!="conf. time [Mpc]" or names[3]!="H [1/Mpc]" or
+                "(.)rho_ncdm[0]" not in names):
+                raise ValueError(f"{p}: inconsistent CLASS background columns")
+            x=table[:,[0,2,3,names.index("(.)rho_ncdm[0]")]]
+            if (not np.all(np.isfinite(x)) or np.any(x[:,0]<=-1.) or
+                np.any(x[:,1]<0.) or np.any(np.diff(x[:,1])<0.) or
+                x[-1,2]<=0. or x[-1,3]<=0.):
+                raise ValueError(f"{p}: invalid background diagnostic values")
             a=-np.log1p(x[:,0])
-            tau=float(np.interp(np.log(anchor),a,x[:,1]))
+            query=np.log(anchor)
+            # Compare in scale factor: equivalent log endpoints can round differently.
+            amin,amax=1./(1.+x[[0,-1],0])
+            if np.any(np.diff(a)<=0.) or anchor<amin or anchor>amax:
+                raise ValueError(f"{p}: archive scale factor outside an increasing background domain")
+            tau=float(np.interp(query,a,x[:,1]))
             l=(out/(c+".log")).read_text()
-            u=np.array(re.findall(r'Mode k=([.e+\-\d]+): initializing vector at tau=([.e+\-\d]+)',l),float)
-            assert len(u)>20 and np.min(u[:,1])>tau
-            w=.6736**2*x[-1,3]/x[-1,2]**2
+            number=r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?"
+            starts=[]
+            for line in l.splitlines():
+                if "initializing vector at tau=" in line:
+                    m=re.fullmatch(rf"Mode k=({number}): initializing vector at tau=({number})",line.strip())
+                    if m is None:
+                        raise ValueError(f"{c}: malformed CLASS perturbation initialization record")
+                    starts.append(m.groups())
+            u=np.array(starts,float)
+            if (len(u)<=20 or not np.all(np.isfinite(u)) or np.any(u<=0.) or
+                not np.isfinite(tau) or tau<=0. or np.min(u[:,1])<=tau):
+                raise ValueError(f"{c}: insufficient or invalid post-archive perturbation starts")
+            with np.errstate(over="ignore",divide="ignore",invalid="ignore",under="ignore"):
+                w=.6736**2*x[-1,3]/x[-1,2]**2
+                archive_ktau=float(np.max(u[:,0])*tau)
+                start_ktau=float(np.max(u[:,0]*u[:,1]))
+            if not np.all(np.isfinite([w,archive_ktau,start_ktau])) or min(w,archive_ktau,start_ktau)<=0.:
+                raise ValueError(f"{c}: nonpositive or nonfinite anchor diagnostics")
             details.append(dict(case=c,tau_at_archive_Mpc=tau,
-                  largest_mode_k_times_tau_at_archive=float(np.max(u[:,0])*tau),
-                  largest_k_times_tau_at_native_perturbation_start=float(np.max(u[:,0]*u[:,1])),
+                  largest_mode_k_times_tau_at_archive=archive_ktau,
+                  largest_k_times_tau_at_native_perturbation_start=start_ktau,
                   present_NATIVE_energy_density_omega_h2=float(w)))
     return dict(rows=rows,anchor_diagnostics=details,scope="Scalar contrast relative to CDM in the same synchronous adiabatic CLASS run, with dominant stable matter treated as cold. Physical scalar abundance fixed at its tiny retained value. Not a prediction in which the scalar makes all dark matter.")
 
