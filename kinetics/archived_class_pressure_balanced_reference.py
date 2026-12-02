@@ -159,6 +159,14 @@ def at(table,k):
     return np.exp(PchipInterpolator(np.log(table[:,0]),np.log(table[:,1]))(np.log(k)))
 
 
+def _positive_power_ratio(numerator, denominator):
+    with np.errstate(over="ignore", under="ignore", divide="ignore", invalid="ignore"):
+        ratio = numerator / denominator
+    if not np.all(np.isfinite(ratio)) or not np.all(ratio > 0.):
+        raise ValueError("CLASS power ratio must be finite and strictly positive")
+    return ratio
+
+
 def spectrum(out,others):
     rows=[]
     for i,z in enumerate((0,5),1):
@@ -167,23 +175,27 @@ def spectrum(out,others):
         b=read(out,"psd_balanced_sync",i)
         mask=(cd[:,0]>=.012)&(cd[:,0]<=2.9)
         k,P=cd[mask].T
-        assert len(k)>20 and b.shape==cd.shape
+        if not (len(k)>20 and b.shape==cd.shape):
+            raise ValueError("CLASS matched-grid comparison requires more than 20 reference modes and equal table shapes")
         PB=at(b,k)
-        delta0=np.max(np.abs(b[:,0]/cd[:,0]-1.))
-        shift=np.max(np.abs(PB/b[mask,1]-1.))
-        assert delta0<1e-6 and shift<1e-5
-        trial={c:at(read(out,c,i),k)/P for c in others}
+        delta0=np.max(np.abs(_positive_power_ratio(b[:,0],cd[:,0])-1.))
+        shift=np.max(np.abs(_positive_power_ratio(PB,b[mask,1])-1.))
+        if not (delta0<1e-6 and shift<1e-5):
+            raise ValueError("CLASS matched-grid comparison failed the existing node-shift or self-interpolation gate")
+        balanced=_positive_power_ratio(PB,P)
+        alternative=_positive_power_ratio(at(rr,k),P)
+        trial={c:_positive_power_ratio(at(read(out,c,i),k),P) for c in others}
         rows.append(dict(z=z,mode_count=len(k),k_bounds_h_per_Mpc=[k[0],k[-1]],
                          max_relative_native_node_shift=float(delta0),
                          max_smooth_self_interpolation_effect=float(shift),
-                         max_CDM_grid_interpolation_plus_solver_difference=float(np.max(np.abs(at(rr,k)/P-1.))),
+                         max_CDM_grid_interpolation_plus_solver_difference=float(np.max(np.abs(alternative-1.))),
                          archived_ratio_curve_on_reference_nodes=dict(k_h_per_Mpc=k.tolist(),
-                             balanced_over_CDM=(PB/P).tolist(),
-                             alternative_CDM_over_CDM=(at(rr,k)/P).tolist(),
+                             balanced_over_CDM=balanced.tolist(),
+                             alternative_CDM_over_CDM=alternative.tolist(),
                              other_cases_over_CDM={c:v.tolist() for c,v in trial.items()}),
-                         max_pressure_balanced_P_over_matched_CDM_minus_one=float(np.max(np.abs(PB/P-1.))),
+                         max_pressure_balanced_P_over_matched_CDM_minus_one=float(np.max(np.abs(balanced-1.))),
                          control_cases={c:dict(max_P_over_matched_CDM_minus_one=float(np.max(np.abs(v-1.))),
-                                               max_pressure_balanced_minus_case_over_CDM=float(np.max(np.abs(PB/P-v))))
+                                               max_pressure_balanced_minus_case_over_CDM=float(np.max(np.abs(balanced-v))))
                                         for c,v in trial.items()}))
     return rows
 
