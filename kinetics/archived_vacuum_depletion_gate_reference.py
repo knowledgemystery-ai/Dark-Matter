@@ -14,17 +14,44 @@ from three_species_decay_onsager_reference import M, m, mp, y
 
 def archived_cap(snapshot,minimum_energy):
     p=np.asarray(snapshot["lab_momentum_edges_GeV"])
-    kinetic=p*p/(np.hypot(p,mp)+mp)
-    a,b=np.asarray(snapshot["entropy_variable_scalar"])
+    if (p.ndim!=1 or p.size<2 or p.dtype.kind not in "iuf"
+            or not np.all(np.isfinite(p)) or np.any(p<0) or np.any(p[1:]<=p[:-1])):
+        raise ValueError("archive cap requires finite nonnegative strictly increasing momentum edges")
+    th=np.asarray(snapshot["entropy_variable_scalar"])
+    if th.shape!=(2,p.size-1) or th.dtype.kind not in "iuf" or not np.all(np.isfinite(th)):
+        raise ValueError("archive cap requires two finite real entropy coefficients per cell")
+    threshold=np.asarray(minimum_energy)
+    if (threshold.ndim!=0 or threshold.dtype.kind not in "iuf"
+            or not np.isfinite(threshold) or threshold<0):
+        raise ValueError("archive cap requires a finite nonnegative real energy threshold")
+    if p.dtype.kind in "iu":
+        p=p.astype(float)
+    if th.dtype.kind in "iu":
+        th=th.astype(float)
+    with np.errstate(over="ignore",invalid="ignore",divide="ignore"):
+        kinetic=p*p/(np.hypot(p,mp)+mp)
+        dk=np.diff(kinetic)
+    if not np.all(np.isfinite(kinetic)) or not np.all(np.isfinite(dk)) or np.any(dk<=0):
+        raise ValueError("archive cap requires finite positive represented kinetic widths")
+    a,b=th
     low=np.maximum(minimum_energy-mp,kinetic[:-1])
     use=low<kinetic[1:]
     if not np.any(use):
         return 0.
     # Entropy exponent is affine in kinetic energy on each cell.
-    z=a+b*np.clip((low-kinetic[:-1])/np.diff(kinetic),0.,1.)
-    zmin=float(np.minimum(z,a+b)[use].min())
-    assert zmin>0.
-    return float(np.exp(-zmin)/(-np.expm1(-zmin)))
+    with np.errstate(over="ignore",invalid="ignore",divide="ignore"):
+        z=a[use]+b[use]*np.clip((low[use]-kinetic[:-1][use])/dk[use],0.,1.)
+        right=a[use]+b[use]
+    if not np.all(np.isfinite(z)) or not np.all(np.isfinite(right)):
+        raise ValueError("archive cap requires finite entropy coordinates on selected cells")
+    zmin=float(np.minimum(z,right).min())
+    if not np.isfinite(zmin) or zmin<=0.:
+        raise ValueError("archive cap requires a positive finite minimum Bose coordinate")
+    with np.errstate(over="ignore",invalid="ignore",divide="ignore"):
+        cap=float(np.exp(-zmin)/(-np.expm1(-zmin)))
+    if not np.isfinite(cap):
+        raise ValueError("archive cap requires finite represented occupation")
+    return cap
 
 
 def comparison(radiation, normalization, shapes, target=.120):
