@@ -34,9 +34,9 @@ class NumericalAdmissionTests(unittest.TestCase):
             ('probe disagreement',lambda x,y:shape(y,0)['fraction_below_thresholds'].__setitem__(4,.45)),
             ('descending mix',lambda x,y:(source(x)['CDF_at_probes'].__setitem__(4,.9),shape(y,0)['fraction_below_thresholds'].__setitem__(4,.9),shape(y)['fraction_below_thresholds'].__setitem__(4,.9))),
             ('mix above one',lambda x,y:(source(x)['CDF_at_probes'].__setitem__(-1,1.2),shape(y,0)['fraction_below_thresholds'].__setitem__(-1,1.2),shape(y)['fraction_below_thresholds'].__setitem__(-1,1.2))),
-            ('negative pair abundance',lambda x,y:mode(y).update(new_scalar_omega=[[-.03],[0.]])),
+            ('negative pair abundance',lambda x,y:mode(y).update(new_scalar_omega=[[-.03,.02],[0.,0.]])),
             ('negative prompt abundance',lambda x,y:source(x).update(Omega_h2=-.01)),
-            ('zero total',lambda x,y:mode(y).update(new_scalar_omega=[[-.12],[0.]])),
+            ('zero total',lambda x,y:mode(y).update(new_scalar_omega=[[-.12,.02],[0.,0.]])),
             ('negative count',lambda x,y:shape(y).update(count_fraction_by_epoch=[[-.2,1.15,.05],[0.,0.,0.]])),
             ('negative q2',lambda x,y:shape(y).update(q2_weighted_count_fraction_by_epoch=[[-.125,.9,.25],[0.,0.,0.]])),
         ]
@@ -50,7 +50,7 @@ class NumericalAdmissionTests(unittest.TestCase):
         for prompt,pair,w in ((.12,.03,.2),(.12,0.,0.),(0.,.03,1.)):
             x,y=copy.deepcopy(self.a),copy.deepcopy(self.b)
             x['cases'][0]['species'][0]['Omega_h2']=prompt
-            for mode in y['episodes'][0]['modes']: mode['new_scalar_omega']=[[pair],[0.]]
+            for mode in y['episodes'][0]['modes']: mode['new_scalar_omega']=[[pair,.02],[0.,0.]]
             with self.subTest(weight=w),patch.object(audit,'Background'),patch.object(audit,'stream_bounds',return_value=STREAM) as stream:
                 r=self.run_case(x,y)
                 self.assertEqual(r['cases'][0]['pair_fraction_of_two_component_count'],w)

@@ -20,7 +20,7 @@ def inputs(eos):
     old=dict(Omega_h2=.12,CDF_at_probes=CDF,streaming=dict(mean_Mpc=[.1,.2],global_Jensen_upper_Mpc=.3))
     shape=dict(count_fraction_by_epoch=[[.5,.45,.05],[0.,0.,0.]],
                q2_weighted_count_fraction_by_epoch=[[.125,.9,.25],[0.,0.,0.]],fraction_below_thresholds=CDF)
-    mode=dict(new_scalar_recoil_shape=shape,new_scalar_omega=[[.03],[0.]])
+    mode=dict(new_scalar_recoil_shape=shape,new_scalar_omega=[[.03,.02],[0.,0.]])
     return (dict(**ref,species_order=["86 eV scalar","stable fermion"],cdf_thresholds_p_over_T=CUT,cases=[dict(T_R_GeV=.01,Tmax_GeV=.01,species=[old,dict(Omega_h2=.57,CDF_at_probes=[0.]*len(CUT),streaming=dict(mean_Mpc=[.01,.02],global_Jensen_upper_Mpc=.03))])]),
             dict(**ref,recoil_shape_probe_thresholds=CUT,recoil_p_over_TF_lower_edges=[0.,1.,2.],
                  episodes=[dict(T_R_GeV=.01,Tmax_GeV=.01,modes=[dict(copy.deepcopy(mode),steps=32,incoming_momentum_bins=42,epoch_order=["pre","post"]),dict(copy.deepcopy(mode),steps=64,incoming_momentum_bins=56,epoch_order=["pre","post"])])]))

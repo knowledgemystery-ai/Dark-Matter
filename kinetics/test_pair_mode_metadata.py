@@ -44,7 +44,7 @@ class ModeMetadataTests(unittest.TestCase):
             for k in ('count_fraction_by_epoch','q2_weighted_count_fraction_by_epoch'):
                 if extra: shape[k].append([0.,0.,0.])
                 else: shape[k].pop()
-            if extra: mode['new_scalar_omega'].append([0.])
+            if extra: mode['new_scalar_omega'].append([0.,0.])
             else: mode['new_scalar_omega'].pop()
             with self.subTest(extra=extra),patch.object(audit,'Background'),patch.object(audit,'stream_bounds',return_value=fixtures.STREAM) as stream:
                 with self.assertRaises(ValueError): self.run_case(self.a,b)
