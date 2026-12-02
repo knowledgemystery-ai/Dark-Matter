@@ -159,7 +159,7 @@ def smoothing(path, output, sigma=.055):
 
 
 
-def config(out,name,dark_density,psd=None,n=None,high_sampling=False,trigger=8,qmax=20.):
+def config(out,name,dark_density,psd=None,n=None,high_sampling=False,trigger=8,qmax=20.,*,destination=None):
     anchor=1e-8
     conf=f"""output = mPk
 P_k_max_h/Mpc = 3
@@ -202,7 +202,8 @@ ncdm_N_momentum_bins = {n}
 ncdm_fluid_trigger_tau_over_tau_k = {trigger}
 l_max_ncdm = 8
 """
-    (out/(name+".ini")).write_text(conf)
+    # Keep final solver paths in the text even when staging the file.
+    ((out if destination is None else destination)/(name+".ini")).write_text(conf)
 
 
 def read(out, case, redshift_index):
@@ -271,6 +272,8 @@ if __name__=="__main__":
     if a.compare is not None:
         print(json.dumps(dict(rows=spectrum(a.out,a.compare)),indent=2,allow_nan=False))
     else:
+        if a.fine_export is None or a.standard_export is None or a.audit is None:
+            raise ValueError("generation requires both exports and an audit destination")
         raw=(a.fine_export/"stable.dat").resolve()
         ref=(a.standard_export/"stable.dat").resolve()
         om=stable_manifest_density(a.fine_export,raw)
@@ -278,7 +281,6 @@ if __name__=="__main__":
         ratio=om/om0
         if not math.isfinite(ratio) or not abs(ratio-1.)<2e-6:
             raise ValueError("CLASS stable densities failed the existing export agreement gate")
-        result=smoothing(raw,a.out/"balanced-0.055.dat")
         conf=(("cdm_balanced_grid_sync",om,None,None,False,8),
               ("cdm_true_sync",om,None,None,True,8),
               ("psd_balanced_sync",om,a.out/"balanced-0.055.dat",256,False,8),
@@ -288,6 +290,35 @@ if __name__=="__main__":
               ("psd_raw256_matched_sync",om,raw,256,False,8),
               ("psd_raw128_matched_sync",om,raw,128,False,8),
               ("psd_raw128_q2137_matched_sync",om,raw,128,False,8,21.370224719101124))
-        result["qmax_phase_controls"]=[audit(raw,[128],q) for q in (20.,21.370224719101124)]
-        for args in conf: config(a.out,*args)
-        a.audit.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
+        # Preflight all published paths; do not replace exported input files or
+        # publish a receipt at one of the generated data/config destinations.
+        destinations=[a.out/"balanced-0.055.dat"]+[a.out/(args[0]+".ini") for args in conf]+[a.audit]
+        sources=[root/name for root in (a.fine_export,a.standard_export)
+                 for name in ("stable.dat","scalar.dat","manifest.json")]
+        if any(p.is_symlink() or (p.exists() and not p.is_file()) or not p.parent.is_dir()
+               for p in destinations):
+            raise ValueError("generation requires regular, non-symlink output paths with existing parents")
+        resolved=[p.resolve() for p in destinations]
+        if (len(set(resolved)) != len(resolved) or
+                set(resolved).intersection(p.resolve() for p in sources)):
+            raise ValueError("generation requires distinct output paths separate from exports")
+        existing_sources=[p for p in sources if p.exists()]
+        existing_destinations=[p for p in destinations if p.exists()]
+        for i,p in enumerate(existing_destinations):
+            if any(p.samefile(q) for q in existing_sources+existing_destinations[:i]):
+                raise ValueError("generation output aliases an export or another output")
+
+        # All numerical checks, config writes and strict receipt serialization
+        # precede the first replacement. This is not a multi-file transaction:
+        # a filesystem failure during final replacement may still publish a subset.
+        with tempfile.TemporaryDirectory(dir=a.out,prefix=".pressure-generation-") as tmp, \
+                tempfile.TemporaryDirectory(dir=a.audit.parent,prefix=".pressure-receipt-") as receipt_tmp:
+            staged=Path(tmp)
+            staged_receipt=Path(receipt_tmp)/a.audit.name
+            result=smoothing(raw,staged/"balanced-0.055.dat")
+            result["qmax_phase_controls"]=[audit(raw,[128],q) for q in (20.,21.370224719101124)]
+            for args in conf: config(a.out,*args,destination=staged)
+            staged_receipt.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
+            for target in destinations[:-1]:
+                (staged/target.name).replace(target)
+            staged_receipt.replace(a.audit)
