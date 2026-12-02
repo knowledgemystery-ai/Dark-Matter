@@ -95,7 +95,28 @@ def transfer(out,case,i,z,k):
 
 def analyze(out,codes,raw_codes,fine):
     p=json.loads((fine/"manifest.json").read_text())
-    om=p["components"][0]["omega_h2_from_retained_rest_count"]+1e-8
+    retained=p["components"][0]["omega_h2_from_retained_rest_count"]
+    if type(retained) not in (int,float):
+        raise ValueError("retained dark density must be numeric")
+    try:
+        retained=float(retained)
+    except OverflowError as exc:
+        raise ValueError("retained dark density is not representable") from exc
+    if not np.isfinite(retained) or retained<=0.:
+        raise ValueError("retained dark density must be finite and positive")
+    om=retained+1e-8
+    if not np.isfinite(om) or om<=1e-8:
+        raise ValueError("total dark density must resolve the retained component")
+
+    def power_ratio(numerator,denominator):
+        if (not np.all(np.isfinite(numerator)) or not np.all(numerator>0.) or
+            not np.all(np.isfinite(denominator)) or not np.all(denominator>0.)):
+            raise ValueError("CLASS power inputs must be finite and positive")
+        with np.errstate(over="ignore",under="ignore",divide="ignore",invalid="ignore"):
+            ratio=numerator/denominator
+        if not np.all(np.isfinite(ratio)) or not np.all(ratio>0.):
+            raise ValueError("CLASS power ratio is not represented as finite positive values")
+        return ratio
     pr=np.array([.1,.3,1.,2.,4.,8.,10.])
     k=np.unique(np.r_[np.geomspace(.03,12.,90),pr])
     q=np.searchsorted(k,pr)
@@ -105,36 +126,60 @@ def analyze(out,codes,raw_codes,fine):
     for i,z in enumerate((0,5,20),1):
         A=at(read(out,p0,i),k)
         b0,c0,_=transfer(out,p0,i,z,k)
-        total0=OMEGA_B*b0+om*c0
-        assert np.all(total0<0)
+        with np.errstate(over="ignore",invalid="ignore"):
+            total0=OMEGA_B*b0+om*c0
+        if not np.all(np.isfinite(total0)) or not np.all(total0<0.):
+            raise ValueError(f"z={z}: baseline matter contrast must be finite and negative")
         d={}
         for a,israw in choices:
             n=case_name(a,israw)
             f=FRACTIONS[a]
             cd=max(om*(1.-f),1e-8)
             frac=(om-cd)/om
-            P=at(read(out,n,i),k)/A
+            P=power_ratio(at(read(out,n,i),k),A)
             b,c,s=transfer(out,n,i,z,k)
-            cold=OMEGA_B*b+om*c
-            growth=cold/total0
-            weight=1.+(om-cd)*(s-c)/cold
-            signed=growth*weight
+            if s is None:
+                raise ValueError(f"{n}, z={z}: scalar transfer is missing")
+            with np.errstate(over="ignore",invalid="ignore"):
+                cold=OMEGA_B*b+om*c
+            if not np.all(np.isfinite(cold)) or np.any(cold==0.):
+                raise ValueError(f"{n}, z={z}: cold matter contrast must be finite and nonzero")
+            with np.errstate(over="ignore",under="ignore",divide="ignore",invalid="ignore"):
+                growth=cold/total0
+                weight=1.+(om-cd)*(s-c)/cold
+                signed=growth*weight
+            if not all(np.all(np.isfinite(v)) for v in (growth,weight,signed)):
+                raise ValueError(f"{n}, z={z}: nonfinite growth or matter weighting")
+            mask=P[q]>.05
+            with np.errstate(over="ignore",under="ignore",divide="ignore",invalid="ignore"):
+                error=abs((signed[q][mask]**2)/P[q][mask]-1.)
+            if not np.all(np.isfinite(error)):
+                raise ValueError(f"{n}, z={z}: nonfinite synchronous power comparison")
             half=np.where((P[:-1]>.5)&(P[1:]<=.5))[0]
             p_half=None if not len(half) else float(brentq(
-                lambda x: float(at(read(out,n,i),np.array([x]))[0]/at(read(out,p0,i),np.array([x]))[0])-.5,
+                lambda x: float(power_ratio(at(read(out,n,i),np.array([x])),
+                                             at(read(out,p0,i),np.array([x])))[0])-.5,
                 k[half[0]],k[half[0]+1]))
             d[n]=dict(actual_scalar_fraction=frac,
                 total_linear_power_ratio=P[q].tolist(),
                 change_in_cold_and_baryon_growth_amplitude=growth[q].tolist(),
                 direct_matter_weighting_amplitude=weight[q].tolist(),
                 synchronous_weighted_vs_native_power_ratio_max_error_probes_above_0p05=
-                    float(max(abs(((signed[q]**2)/P[q]-1)[P[q]>.05]),default=0.)),
+                    float(max(error,default=0.)),
                 probes_below_0p05_count=int(np.count_nonzero(P[q]<=.05)),
                 first_bracketed_power_half_h_per_Mpc=p_half,
                 dense_power_ratio=[float("%.8g"%v) for v in P])
         small=[case_name(a) for a in ("0002","001") if case_name(a) in d]
-        slopes={n:(np.log(np.asarray(d[n]["total_linear_power_ratio"]))/d[n]["actual_scalar_fraction"]).tolist()
-                for n in small}
+        slopes={}
+        for n in small:
+            frac=d[n]["actual_scalar_fraction"]
+            if not np.isfinite(frac) or frac<=0.:
+                raise ValueError(f"{n}, z={z}: small scalar fraction is not resolved")
+            with np.errstate(over="ignore",under="ignore",divide="ignore",invalid="ignore"):
+                slope=np.log(np.asarray(d[n]["total_linear_power_ratio"]))/frac
+            if not np.all(np.isfinite(slope)):
+                raise ValueError(f"{n}, z={z}: nonfinite small-fraction log-power slope")
+            slopes[n]=slope.tolist()
         rows.append(dict(z=z,k_h_per_Mpc=pr.tolist(),dense_k_grid_h_per_Mpc=[float("%.8g"%v) for v in k],
                          finite_small_fraction_log_power_slopes=slopes,cases=d))
     return dict(omega_dark=om,omega_b=OMEGA_B,rows=rows,
