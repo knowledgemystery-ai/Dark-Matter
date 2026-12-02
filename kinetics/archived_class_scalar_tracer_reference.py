@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import re
+from decimal import Decimal
 from pathlib import Path
 
 import numpy as np
@@ -87,8 +88,12 @@ k_min_tau0 = 100
 
 def density_ratio(path,z):
     with path.open() as f:
-        h=f.readline()
-        assert re.search(rf"redshift z={z}(?:[\s.]|$)",h)
+        tokens=re.findall(r"\bredshift z=(\S+)",f.readline())
+        # Match the complete numeric token, as in the scalar-fraction reader.
+        if (len(tokens)!=1 or
+            re.fullmatch(r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?",tokens[0]) is None or
+            Decimal(tokens[0])!=Decimal(str(z))):
+            raise ValueError(f"{path}: transfer redshift does not match requested z={z}")
         headers=[x for x in f if x.startswith("#") and "d_ncdm[0]" in x and "d_cdm" in x]
     a=np.loadtxt(path,ndmin=2)
     if (a.shape[0]<2 or a.shape[1]<3 or not np.all(np.isfinite(a)) or
@@ -119,8 +124,9 @@ def extract(out,cases,anchor=None):
         for x in cases:
             f=out/f"{x}_00_z{i}_tk.dat"
             q,r=density_ratio(f,z)
-            assert np.min(q)<=grid.min()<=grid.max()<=np.max(q)
-            interp=PchipInterpolator(np.log(q),r)
+            if grid.min()<q[0] or grid.max()>q[-1]:
+                raise ValueError(f"{f}: requested probes outside transfer k domain")
+            interp=PchipInterpolator(np.log(q),r,extrapolate=False)
             values=interp(np.log(grid))
             extra=np.array([2.,4.,8.,10.])
             high=extra[extra<=q.max()]
