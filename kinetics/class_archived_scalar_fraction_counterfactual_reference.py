@@ -71,13 +71,19 @@ def transfer(out,case,i,z,k):
             re.fullmatch(r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?",tokens[0]) is None or
             Decimal(tokens[0])!=Decimal(str(z))):
             raise ValueError(f"{p}: transfer redshift does not match requested z={z}")
-        labels=next(x for x in f if x.startswith("#") and "d_b" in x and "d_cdm" in x)
-    names={j:int(i)-1 for i,j in re.findall(r'(\d+):(\S+)',labels)}
+        headers=[x for x in f if x.startswith("#") and "d_b" in x and "d_cdm" in x]
     a=np.loadtxt(p,ndmin=2)
     k=np.asarray(k,dtype=float)
     if (a.shape[0]<2 or a.shape[1]<2 or not np.all(np.isfinite(a)) or
         np.any(a[:,0]<=0.) or np.any(np.diff(a[:,0])<=0.)):
         raise ValueError(f"{p}: invalid transfer table or k grid")
+    if (len(headers)!=1 or re.fullmatch(r"#\s*1:k\s+\(h/Mpc\)(?:\s+[1-9][0-9]*:[^\s:]+)*\s*",headers[0]) is None):
+        raise ValueError(f"{p}: invalid or ambiguous CLASS transfer column header")
+    pairs=re.findall(r"([0-9]+):(\S+)",headers[0])
+    names={name:int(idx)-1 for idx,name in pairs}
+    if ([int(idx) for idx,_ in pairs]!=list(range(1,a.shape[1]+1)) or
+        len(names)!=len(pairs) or not {"d_b","d_cdm"}<=names.keys()):
+        raise ValueError(f"{p}: inconsistent or duplicate CLASS transfer columns")
     if (k.ndim!=1 or k.size==0 or not np.all(np.isfinite(k)) or
         np.any(k<=0.) or np.min(k)<a[0,0] or np.max(k)>a[-1,0]):
         raise ValueError(f"{p}: requested k outside finite positive transfer domain")
