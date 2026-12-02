@@ -109,6 +109,13 @@ def compare(native,requested):
         switched="switch on ncdm fluid" in log
         if switched==off or ini.get("ncdm_fluid_approximation")!=("3" if off else "2"):
             raise ValueError(f"{name}: inconsistent fluid switch log or INI setting")
+        expected_lmax="50" if key.endswith("50") else "36"
+        if ini.get("l_max_ncdm")!=expected_lmax:
+            raise ValueError(f"{name}: INI hierarchy does not match focused case")
+        evolver=ini.get("evolver")
+        if ((key.endswith("_rk") and evolver!="0") or
+            (not key.endswith("_rk") and evolver not in (None,"1"))):
+            raise ValueError(f"{name}: INI evolver does not match focused case")
         expected_species=2 if key.startswith(("split","duplicate")) else 1
         a,b=transfer(native/f"{name}_00_tk.dat",z=20,expected_species=expected_species)
         j=np.searchsorted(a,probes)
