@@ -102,8 +102,10 @@ def compare(out,eos,cases):
         line=(out/(r["case"]+".ini")).read_text()
         a=float(re.search(r"(?m)^omega_ncdm = ([^\n]+)$",line)[1])
         e=abs(r["present_NATIVE_energy_density_omega_h2"]/a-1.)
-        assert e<2e-9
-        assert r["largest_mode_k_times_tau_at_archive"]<.001
+        if not e<2e-9:
+            raise ValueError(f"{r['case']}: native density consistency gate failed: relative defect {e} >= 2e-9")
+        if not r["largest_mode_k_times_tau_at_archive"]<.001:
+            raise ValueError(f"{r['case']}: archive start-clock gate failed: k*tau={r['largest_mode_k_times_tau_at_archive']} >= 0.001")
         r["target_fixed_count_scalar_omega_h2"]=a
         r["relative_native_density_defect"]=e
     for row in v["rows"]:
@@ -113,14 +115,15 @@ def compare(out,eos,cases):
             if not picks:
                 continue
             lo,hi=max(c["native_k_h_per_Mpc"][0] for c in picks),min(c["native_k_h_per_Mpc"][-1] for c in picks)
-            assert lo<.015 and hi>10.
+            if not (lo<.015 and hi>10.):
+                raise ValueError(f"{tag} common native k-range gate failed: [{lo}, {hi}] h/Mpc does not cover (.015, 10.)")
             from scipy.interpolate import PchipInterpolator
             grid=np.geomspace(.015,10.,201)
             q=np.array([PchipInterpolator(np.log(c["native_k_h_per_Mpc"]),
                                 c["native_delta_scalar_over_delta_cdm"])(np.log(grid)) for c in picks])
             e=float(np.max(np.ptp(q,axis=0)))
-            if len(picks)==2:
-                assert e<.016
+            if len(picks)==2 and not e<.016:
+                raise ValueError(f"{tag} two-control spread gate failed: {e} >= 0.016")
             rows.append(dict(history=tag,smoothing_control_count=len(picks),max_spread_between_shape_and_momentum_grid_controls=e,
                     common_test_range_h_per_Mpc=[.015,10.],minimum_amplitude_on_control_grid=float(q.min())))
         row["per_history_control_comparison"]=rows
