@@ -13,16 +13,16 @@ from class_exact_coordinate_remap_reference import scan
 
 
 def prepare(psd,manifest,out):
-    out.mkdir(parents=True,exist_ok=True)
     source=json.loads(manifest.read_text())
     pairmix=("pairs_sha256" in source and "prompt_sha256" in source)
-    rows=[]
+    prepared=[]
     for a in source["components"]:
         if a["species"]!="scalar":
             continue
         key,sigma=a["case"],a["sigma_ln_q"]
         p=psd/a["file"]
-        assert hashlib.sha256(p.read_bytes()).hexdigest()==a["sha256"]
+        if hashlib.sha256(p.read_bytes()).hexdigest()!=a["sha256"]:
+            raise ValueError(f"input PSD SHA-256 mismatch: {p}")
         n=160 if sigma==.10 else 224
         if pairmix:
             for n in (n,320,448):
@@ -32,17 +32,18 @@ def prepare(psd,manifest,out):
         else:
             rank=scan(p,n)
             g=rank["at_native_scale_1"] if key=="instant" else rank["best"]
-        assert g["maximum_residual"]<1e-6,(key,sigma,n,g)
+        if not g["maximum_residual"]<1e-6:
+            raise ValueError(f"external moment gate failed: {(key,sigma,n,g)}")
         scale=g["scale"]
         prefix="finite_cooling_pairmix_tracer" if pairmix else "finite_cooling_tracer"
         name=f"{prefix}_{key}_s{round(sigma*100)}_sync"
         dst=out/(name+".dat")
         dat=np.loadtxt(p)
         dat[:,0]/=scale
-        np.savetxt(dst,dat,fmt="%.16e")
         abundance=a["actual_fixed_count_Omega_h2"]
-        assert 0<abundance<(4e-9 if pairmix else 2.4e-9)
-        (out/(name+".ini")).write_text(f"""output = mPk,dTk
+        if not 0<abundance<(4e-9 if pairmix else 2.4e-9):
+            raise ValueError(f"fixed-count abundance outside benchmark domain: {abundance}")
+        ini=f"""output = mPk,dTk
 P_k_max_h/Mpc = 10
 z_pk = 0,5,20
 h = 0.6736
@@ -77,10 +78,20 @@ ncdm_N_momentum_bins = {n}
 ncdm_fluid_trigger_tau_over_tau_k = 20
 l_max_ncdm = 14
 k_min_tau0 = 100
-""")
-        rows.append(dict(name=name,case=key,sigma=sigma,native_momentum_nodes=n,
-            input_sha256=a["sha256"],remap_sha256=hashlib.sha256(dst.read_bytes()).hexdigest(),
-            momentum_scale=scale,fixed_omega_h2=abundance,external_moment_gate=g))
+"""
+        prepared.append((dst,dat,out/(name+".ini"),ini,dict(
+            name=name,case=key,sigma=sigma,native_momentum_nodes=n,
+            input_sha256=a["sha256"],remap_sha256=None,
+            momentum_scale=scale,fixed_omega_h2=abundance,external_moment_gate=g)))
+    # Finish the existing numerical and input-integrity gates before writing.
+    # This is not an I/O transaction or a concurrency guarantee.
+    out.mkdir(parents=True,exist_ok=True)
+    rows=[]
+    for dst,dat,ini_path,ini,row in prepared:
+        np.savetxt(dst,dat,fmt="%.16e")
+        ini_path.write_text(ini)
+        row["remap_sha256"]=hashlib.sha256(dst.read_bytes()).hexdigest()
+        rows.append(row)
     return dict(cases=rows,**({"first_order_pair_mixture":True} if pairmix else {}),scope="Adiabatic collisionless scalar tracer after 1 MeV. The dominant 20 MeV species is replaced by a cold component, not evolved jointly; reconstructed smoothing and external quadrature checks do not certify perturbations.")
 
 
