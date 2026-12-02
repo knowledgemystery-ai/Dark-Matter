@@ -170,6 +170,13 @@ def read_history_columns(p):
 def history(native):
     match(native,"joined_on_l36","joined_off_l36","ncdm_fluid_approximation")
     noms=[LABELS[k] for k in ("joined_on_l36","joined_off_l36")]
+    # Pairwise equality alone does not bind either INI to its case label.
+    for name,expected_fluid in zip(noms,("2","3")):
+        ini=fields(native/(name+".ini"))
+        if (ini.get("ncdm_fluid_approximation")!=expected_fluid or
+            ini.get("l_max_ncdm")!="36" or
+            ini.get("evolver") not in (None,"1")):
+            raise ValueError(f"{name}: INI settings do not match focused history case")
     log=(native/(noms[0]+".log")).read_text()
     out=[]
     for i,k in enumerate([2.6944,6.736]):
