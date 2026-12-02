@@ -20,9 +20,11 @@ def sha(p):
 
 def support(n,p2,target):
     n,p2=np.asarray(n),np.asarray(p2)
-    assert np.all(n>=0.) and np.all(p2>=0.)
+    if not (np.all(np.isfinite(n)) and np.all(np.isfinite(p2)) and np.all(n>=0.) and np.all(p2>=0.)):
+        raise ValueError("number and squared momentum must be finite and nonnegative")
     k=(n>1e-15)&(p2>0.)
-    assert n[~k].sum()<1e-12 and p2[~k].sum()<1e-11*p2.sum()
+    if not (n[~k].sum()<1e-12 and p2[~k].sum()<1e-11*p2.sum()):
+        raise ValueError("clipped number or squared momentum exceeds tolerance")
     return np.sqrt(p2[k]/n[k]),target*n[k]/n[k].sum()
 
 
@@ -43,9 +45,18 @@ def paired_histories(a,b):
 def run(eos,prompt,pairs,out,nodes):
     a,b=[json.loads(f.read_text()) for f in (prompt,pairs)]
     esh=sha(eos)
-    assert a["eos_sha256"]==b["eos_sha256"]==esh
+    if not a.get("eos_sha256")==b.get("eos_sha256")==esh:
+        raise ValueError("prompt or pair EOS SHA-256 mismatch")
+    reference=a.get("reference_sha256")
+    if not (isinstance(reference,str) and len(reference)==64 and
+            all(c in "0123456789abcdef" for c in reference) and reference==b.get("reference_sha256")):
+        raise ValueError("prompt and pair reference SHA-256 missing, invalid or mismatched")
     histories=paired_histories(a,b)
-    assert b["episodes"][0]["modes"][-1]["new_scalar_recoil_shape"] is not None
+    for _,_,episode in histories:
+        modes=episode.get("modes")
+        if not (isinstance(modes,list) and modes and isinstance(modes[-1],dict) and
+                isinstance(modes[-1].get("new_scalar_recoil_shape"),dict)):
+            raise ValueError("last mode lacks a scalar recoil shape")
     bg=Background(eos)
     B=float(bg.scale(TF))*TF/bg.T0
     U=(2*np.pi**2/45)*bg.gs0/(mp*conversion(eos)["Omega_h2_per_GeV_times_yield"])
@@ -65,15 +76,18 @@ def run(eos,prompt,pairs,out,nodes):
         q=np.r_[q0,q1]*B
         n=np.r_[g0,g1]
         source_rms=np.sqrt((n@(q*q))/n.sum())/B
-        assert abs(source_rms/v["first_order_mixture_scalar_rms_p_over_TF"]-1.)<2e-5
+        if not abs(source_rms/v["first_order_mixture_scalar_rms_p_over_TF"]-1.)<2e-5:
+            raise ValueError("source RMS drift exceeds tolerance")
         for sigma in (.10,.14):
             xx,f=smooth(q,n,sigma,nodes)
             r=n.sum()/(4*np.pi*np.trapezoid(xx*xx*f,xx))
             f*=r
             m2=4*np.pi*np.trapezoid(xx**4*f,xx)
-            assert abs(m2/(n@(q*q))-1.)<1e-7
+            if not abs(m2/(n@(q*q))-1.)<1e-7:
+                raise ValueError("squared momentum drift exceeds tolerance")
             a1=(xx[:-1,None]*np.array([.8,.5,.2])+xx[1:,None]*np.array([.2,.5,.8])).ravel()
-            assert np.min(CubicSpline(xx,f)(a1))>0 and 0<f[-1]<f[-2]
+            if not (np.min(CubicSpline(xx,f)(a1))>0 and 0<f[-1]<f[-2]):
+                raise ValueError("sampled spline positivity or decreasing tail failed")
             fp=out/f"{shape}-scalar-pair-mix-sigma{sigma:.2f}.dat"
             np.savetxt(fp,np.column_stack([xx,f]),fmt="%.16e")
             summary.append(dict(case=shape,species="scalar",file=fp.name,sha256=sha(fp),
