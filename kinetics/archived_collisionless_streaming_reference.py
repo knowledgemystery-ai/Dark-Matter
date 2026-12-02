@@ -117,25 +117,51 @@ class Background:
 
 
 def summarize(bg,p,w,ai,mass,order):
-    n=w.sum()
-    w=w/n
-    q=p*ai
-    assert bg.scale(bg.T0)<=1.+1e-12
-    ae=bg.aeq
-    distances=bg.streams(q,mass,ai,ae,order)
-    v=q/np.hypot(q,mass*ae)
-    cf=(np.cumsum(w)-w/2)
-    assert np.all(np.diff(distances)>=0.)
-    sa=np.array([.1,.5,.9])
-    return dict(initial_number_density_GeV3=n,
-        comoving_particle_momentum_over_present_photon_T_mean=float(w@q/bg.T0),
-        comoving_particle_momentum_over_present_photon_T_rms=float(np.sqrt(w@(q*q))/bg.T0),
-        mean_comoving_distance_to_equality_Mpc=float(w@distances),
-        characteristic_quantiles_probability=sa.tolist(),
-        free_stream_distance_quantiles_Mpc=np.interp(sa,cf,distances).tolist(),
-        rms_speed_at_equality_over_c=float(np.sqrt(w@(v*v))),
-        rho_over_rest_density_at_equality=float(w@np.hypot(1.,q/(mass*ae))),
-        kinetic_pressure_over_energy_at_equality=float((w@((v*v)*np.hypot(1.,q/(mass*ae))))/(3*(w@np.hypot(1.,q/(mass*ae))))))
+    p,w=np.asarray(p),np.asarray(w)
+    if (p.ndim!=1 or w.shape!=p.shape or p.size==0
+            or p.dtype.kind not in "iuf" or w.dtype.kind not in "iuf"
+            or not np.all(np.isfinite(p)) or not np.all(np.isfinite(w))
+            or np.any(p<0) or np.any(w<0) or np.any(p[1:]<p[:-1])):
+        raise ValueError("summary requires aligned, ordered finite nonnegative momenta and weights")
+    ai=Background._positive_scalar(ai,"initial scale factor")
+    mass=Background._positive_scalar(mass,"mass")
+    # Integer inputs must not sum or multiply in an overflowing integer dtype.
+    if p.dtype.kind in "iu":
+        p=p.astype(float)
+    if w.dtype.kind in "iu":
+        w=w.astype(float)
+    with np.errstate(over="ignore",invalid="ignore",divide="ignore",under="ignore"):
+        n=w.sum()
+        if not np.isfinite(n) or n<=0:
+            raise ValueError("summary requires finite positive represented number")
+        w=w/n
+        q=p*ai
+        if not np.all(np.isfinite(q)):
+            raise ValueError("nonfinite comoving momentum")
+        T0=Background._positive_scalar(bg.T0,"present photon temperature")
+        anchor=Background._positive_scalar(bg.scale(T0),"present scale anchor")
+        if anchor>1.+1e-12:
+            raise ValueError("summary failed the existing present scale anchor check")
+        ae=Background._positive_scalar(bg.aeq,"equality scale factor")
+        distances=bg.streams(q,mass,ai,ae,order)
+        if (np.shape(distances)!=p.shape or not np.all(np.isfinite(distances))
+                or np.any(distances<0) or not np.all(np.diff(distances)>=0.)):
+            raise ValueError("summary requires finite nonnegative ordered streaming distances")
+        v=q/np.hypot(q,mass*ae)
+        cf=(np.cumsum(w)-w/2)
+        sa=np.array([.1,.5,.9])
+        out=dict(initial_number_density_GeV3=n,
+            comoving_particle_momentum_over_present_photon_T_mean=float(w@q/T0),
+            comoving_particle_momentum_over_present_photon_T_rms=float(np.sqrt(w@(q*q))/T0),
+            mean_comoving_distance_to_equality_Mpc=float(w@distances),
+            characteristic_quantiles_probability=sa.tolist(),
+            free_stream_distance_quantiles_Mpc=np.interp(sa,cf,distances).tolist(),
+            rms_speed_at_equality_over_c=float(np.sqrt(w@(v*v))),
+            rho_over_rest_density_at_equality=float(w@np.hypot(1.,q/(mass*ae))),
+            kinetic_pressure_over_energy_at_equality=float((w@((v*v)*np.hypot(1.,q/(mass*ae))))/(3*(w@np.hypot(1.,q/(mass*ae))))))
+        if not all(np.all(np.isfinite(value)) for value in out.values()):
+            raise ValueError("nonfinite represented summary moment")
+    return out
 
 
 def archive(bg,paths):
