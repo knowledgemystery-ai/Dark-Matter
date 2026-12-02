@@ -4,6 +4,9 @@ import math
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
+
+import numpy as np
 
 import export_finite_cooling_pair_mixture_reference as export
 
@@ -36,12 +39,16 @@ class Pairing(unittest.TestCase):
         self.a,self.b=history(.01,.01)
         self.c,self.d=history(.05,.01)
 
-    def run_export(self,cases,episodes):
+    def run_export(self,cases,episodes,*,pair_eos=None,prompt_reference="a"*64,pair_reference="a"*64,nodes=5200):
         a,b=self.root/"a.json",self.root/"b.json"
         esh=export.sha(self.eos)
-        a.write_text(json.dumps(dict(eos_sha256=esh,cases=cases)))
-        b.write_text(json.dumps(dict(eos_sha256=esh,episodes=episodes)))
-        return export.run(self.eos,a,b,self.out,5200)
+        prompt=dict(eos_sha256=esh,reference_sha256=prompt_reference,cases=cases)
+        pairs=dict(eos_sha256=esh if pair_eos is None else pair_eos,episodes=episodes)
+        if pair_reference is not None:
+            pairs["reference_sha256"]=pair_reference
+        a.write_text(json.dumps(prompt))
+        b.write_text(json.dumps(pairs))
+        return export.run(self.eos,a,b,self.out,nodes)
 
     def check_valid(self,cases,episodes,labels):
         result=self.run_export(cases,episodes)
@@ -51,13 +58,13 @@ class Pairing(unittest.TestCase):
         for r in rows:
             self.assertEqual(export.sha(self.out/r["file"]),r["sha256"])
 
-    def check_rejected(self,cases,episodes,pattern):
+    def check_rejected(self,cases,episodes,pattern,**kwargs):
         self.out.mkdir(exist_ok=True)
         sentinel=self.out/"instant-scalar-pair-mix-sigma0.10.dat"
         sentinel.write_bytes(b"existing output must not change\n")
         before={p.name:p.read_bytes() for p in self.out.iterdir()}
         with self.assertRaisesRegex(ValueError,pattern):
-            self.run_export(cases,episodes)
+            self.run_export(cases,episodes,**kwargs)
         self.assertEqual({p.name:p.read_bytes() for p in self.out.iterdir()},before)
 
     def test_archived_temperatures(self):
@@ -98,6 +105,51 @@ class Pairing(unittest.TestCase):
 
     def test_empty_histories(self):
         self.check_rejected([],[],"nonempty list")
+
+
+    def test_eos_mismatch(self):
+        self.check_rejected([self.a],[self.b],"EOS SHA-256 mismatch",pair_eos="b"*64)
+
+    def test_reference_mismatch(self):
+        self.check_rejected([self.a],[self.b],"reference SHA-256",pair_reference="b"*64)
+
+    def test_reference_missing(self):
+        self.check_rejected([self.a],[self.b],"reference SHA-256",pair_reference=None)
+
+    def test_reference_malformed(self):
+        self.check_rejected([self.a],[self.b],"reference SHA-256",prompt_reference="invalid",pair_reference="invalid")
+
+    def test_later_missing_recoil(self):
+        self.d["modes"][-1]["new_scalar_recoil_shape"]=None
+        self.check_rejected([self.a,self.c],[self.b,self.d],"last mode lacks a scalar recoil shape")
+
+    def test_negative_support(self):
+        for key in ("count_fraction_per_epoch_species_bin","p_over_T_squared_fractional_number_moment_per_epoch_species_bin"):
+            for ep in self.a[key]:
+                ep[0].append(-.1)
+                ep[1].append(0.)
+        self.check_rejected([self.a],[self.b],"finite and nonnegative")
+
+    def test_clipped_support(self):
+        for ep in self.a["count_fraction_per_epoch_species_bin"]:
+            ep[0].append(.01)
+            ep[1].append(0.)
+        for ep in self.a["p_over_T_squared_fractional_number_moment_per_epoch_species_bin"]:
+            ep[0].append(0.)
+            ep[1].append(0.)
+        self.check_rejected([self.a],[self.b],"clipped number or squared momentum")
+
+    def test_rms_mismatch(self):
+        self.b["modes"][-1]["first_order_mixture_scalar_rms_p_over_TF"]*=1.1
+        self.check_rejected([self.a],[self.b],"source RMS drift")
+
+    def test_coarse_second_moment(self):
+        self.check_rejected([self.a],[self.b],"squared momentum drift",nodes=20)
+
+    def test_sampled_spline_rejected(self):
+        # Inject a failing sampled spline diagnostic; this is not a native spline counterexample.
+        with patch.object(export,"CubicSpline",return_value=lambda x: -np.ones_like(x)):
+            self.check_rejected([self.a],[self.b],"sampled spline positivity")
 
 
 if __name__=="__main__":
