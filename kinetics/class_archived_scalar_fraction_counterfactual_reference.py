@@ -40,31 +40,35 @@ def _raw_config(s,fine,out):
 
 
 def prepare(out,fine):
-    from archived_class_scalar_tracer_reference import generate
+    from archived_class_scalar_tracer_reference import (
+        generate,_tracer_cases,_tracer_outputs,_preflight_destinations)
+    cases=[(a,f,raw,case_name(a,raw)) for a,f in FRACTIONS.items()
+           for raw in ((False,True) if a in ("001","010") else (False,))]
+    short=[(case_name(a),f"scalar_fraction_{a}_raw_short") for a in ("050","all")]
+    destinations=_tracer_outputs(out,_tracer_cases(fine,out))
+    destinations += [out/(name+".ini") for _,_,_,name in cases]
+    destinations += [out/(name+".ini") for _,name in short]
+    _preflight_destinations(fine,destinations)
     values=generate(fine,out)
     om=values["dark_density_omega_h2"]
     base=(out/"scalar_tracer_smooth128_wide_sync.ini").read_text()
     ref="scalar_tracer_smooth128_wide_sync"
     paths=[]
-    for a,f in FRACTIONS.items():
-        for raw in (False,True) if a in ("001","010") else (False,):
-            name=case_name(a,raw)
-            s=_replace_config_field(base,"root",f"{out}/{name}_",f"{out}/{ref}_")
-            c=max(om*(1-f),1e-8)
-            if f==0.:
-                s=_replace_config_field(s,"omega_cdm",f"{om:.17g}")
-                s=s[:s.index("\nomega_cdm = ")+1]+f"omega_cdm = {om:.17g}\nk_min_tau0 = 100\n"
-            else:
-                s=_replace_config_field(s,"omega_cdm",f"{c:.17g}")
-                s=_replace_config_field(s,"omega_ncdm",f"{om-c:.17g}")
-            if raw:
-                s=_raw_config(s,fine,out)
-            p=out/(name+".ini")
-            p.write_text(s)
-            paths.append(str(p))
-    for a in ("050","all"):
-        old=case_name(a)
-        n=f"scalar_fraction_{a}_raw_short"
+    for a,f,raw,name in cases:
+        s=_replace_config_field(base,"root",f"{out}/{name}_",f"{out}/{ref}_")
+        c=max(om*(1-f),1e-8)
+        if f==0.:
+            s=_replace_config_field(s,"omega_cdm",f"{om:.17g}")
+            s=s[:s.index("\nomega_cdm = ")+1]+f"omega_cdm = {om:.17g}\nk_min_tau0 = 100\n"
+        else:
+            s=_replace_config_field(s,"omega_cdm",f"{c:.17g}")
+            s=_replace_config_field(s,"omega_ncdm",f"{om-c:.17g}")
+        if raw:
+            s=_raw_config(s,fine,out)
+        p=out/(name+".ini")
+        p.write_text(s)
+        paths.append(str(p))
+    for old,n in short:
         s=_replace_config_field((out/(old+".ini")).read_text(),"root",f"{out}/{n}_",f"{out}/{old}_")
         s=_raw_config(s,fine,out)
         s=_replace_config_field(s,"P_k_max_h/Mpc",1,12)
