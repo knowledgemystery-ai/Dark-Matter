@@ -61,6 +61,10 @@ def match(native,a,b,only):
 
 
 def compare(native,requested):
+    if (not isinstance(requested,(list,tuple)) or not requested or
+        any(not isinstance(key,str) or key not in LABELS for key in requested) or
+        len(set(requested))!=len(requested)):
+        raise ValueError("focused tracer requires a nonempty unique list of known cases")
     probes=np.array([4.,10.])
     if {"joined_on_l36","joined_off_l36"}.issubset(requested):
         match(native,"joined_on_l36","joined_off_l36","ncdm_fluid_approximation")
@@ -75,8 +79,12 @@ def compare(native,requested):
         assert all([A[k],A[k]]==B[k].split(",") for k in names)
         assert all(abs(2*float(y)/float(A["omega_ncdm"])-1.)<1e-14 for y in B["omega_ncdm"].split(","))
     wide=native/f"{ONE}_00_z3_tk.dat"
-    k,v=transfer(wide)
-    v0=PchipInterpolator(np.log(k),v[:,0])(np.log(probes))
+    k,v=transfer(wide,z=20,expected_species=1)
+    if probes[0]<k[0] or probes[-1]>k[-1]:
+        raise ValueError("focused tracer probes outside wide reference k domain")
+    v0=PchipInterpolator(np.log(k),v[:,0],extrapolate=False)(np.log(probes))
+    if not np.all(np.isfinite(v0)):
+        raise ValueError("nonfinite focused tracer wide reference")
     rows=[]
     for key in requested:
         name=LABELS[key]
@@ -87,15 +95,16 @@ def compare(native,requested):
             assert "switch on ncdm fluid" not in log and ini["ncdm_fluid_approximation"]=="3"
         else:
             assert "switch on ncdm fluid" in log and ini["ncdm_fluid_approximation"]=="2"
-        a,b=transfer(native/f"{name}_00_tk.dat")
+        expected_species=2 if key.startswith(("split","duplicate")) else 1
+        a,b=transfer(native/f"{name}_00_tk.dat",z=20,expected_species=expected_species)
         j=np.searchsorted(a,probes)
-        assert np.array_equal(a[j],probes)
+        if np.any(j>=len(a)) or not np.array_equal(a[j],probes):
+            raise ValueError(f"{name}: missing exact focused tracer k probe")
         x=b[j,:]
-        if x.shape[1]==1:
+        if expected_species==1:
             t=x[:,0]
             f=None
         else:
-            assert key.startswith(("split","duplicate"))
             bg=native/f"{name}_00_background.dat"
             lab=indices(bg,"rho_ncdm[0]")
             tab=np.loadtxt(bg,usecols=[lab[q] for q in ("z","(.)rho_ncdm[0]","(.)rho_ncdm[1]")])
