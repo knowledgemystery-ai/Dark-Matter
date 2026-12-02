@@ -22,10 +22,32 @@ def support(n,p2,target):
     n,p2=np.asarray(n),np.asarray(p2)
     if not (np.all(np.isfinite(n)) and np.all(np.isfinite(p2)) and np.all(n>=0.) and np.all(p2>=0.)):
         raise ValueError("number and squared momentum must be finite and nonnegative")
+    if not (np.isfinite(target) and target>=0.):
+        raise ValueError("support target must be finite and nonnegative")
     k=(n>1e-15)&(p2>0.)
-    if not (n[~k].sum()<1e-12 and p2[~k].sum()<1e-11*p2.sum()):
+    with np.errstate(over="ignore",invalid="ignore"):
+        total_n,total_p2=n.sum(),p2.sum()
+        kept_n=n[k].sum()
+        clipped_n,clipped_p2=n[~k].sum(),p2[~k].sum()
+    if not (all(np.isfinite(x) for x in (total_n,total_p2,kept_n,clipped_n,clipped_p2)) and kept_n>0.):
+        raise ValueError("support sums must be finite with positive retained number")
+    if not (clipped_n<1e-12 and clipped_p2<1e-11*total_p2):
         raise ValueError("clipped number or squared momentum exceeds tolerance")
-    return np.sqrt(p2[k]/n[k]),target*n[k]/n[k].sum()
+    with np.errstate(over="ignore",under="ignore",divide="ignore",invalid="ignore"):
+        q=np.sqrt(p2[k]/n[k])
+        weights=target*n[k]/kept_n
+    if not (np.all(np.isfinite(q)) and np.all(q>0.) and np.all(np.isfinite(weights)) and
+            np.all(weights>=0.) and (target==0. or np.all(weights>0.))):
+        raise ValueError("support momenta and weights are not representable")
+    return q,weights
+
+
+def support_target(U,abundance):
+    with np.errstate(over="ignore",under="ignore",invalid="ignore"):
+        target=U*abundance
+    if not (np.isfinite(target) and target>=0. and (abundance==0. or target>0.)):
+        raise ValueError("component support target is not representable")
+    return target
 
 
 def paired_histories(a,b):
@@ -175,8 +197,8 @@ def run(eos,prompt,pairs,out,nodes):
     prepared=[]
     summary=[]
     for (shape,_,_), (pg,p2,S,S2,n0,n1,rms) in zip(histories,inputs):
-        q0,g0=support(pg,p2,U*n0)
-        q1,g1=support(S,S2,U*n1)
+        q0,g0=support(pg,p2,support_target(U,n0))
+        q1,g1=support(S,S2,support_target(U,n1))
         with np.errstate(over="ignore",under="ignore",invalid="ignore"):
             q=np.r_[q0,q1]*B
             q2=q*q
