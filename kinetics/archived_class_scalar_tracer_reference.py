@@ -5,6 +5,7 @@ import json
 import re
 from decimal import Decimal
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import numpy as np
 from scipy.interpolate import CubicSpline, PchipInterpolator
@@ -56,7 +57,19 @@ def generate(fine,out):
     if not np.all(np.isfinite(mid)) or np.min(mid)<=0. or not w[-1]<w[-2]:
         raise ValueError("smoothed scalar PSD failed the existing midpoint or tail gate")
     psd=out/"scalar-balanced.dat"
-    np.savetxt(psd,np.c_[g,w],fmt="%.16e")
+    # Validate the exact serialized PSD before touching any final output.
+    with TemporaryDirectory() as scratch:
+        staged=Path(scratch)/psd.name
+        np.savetxt(staged,np.c_[g,w],fmt="%.16e")
+        result=dict(scalar_density_omega_h2=omega,dark_density_omega_h2=om,
+                    scalar_fraction_of_dark_density=omega/om,smoothing_moment_ratios_upto4=moments,
+                    psd_sha256=[hashlib.sha256(p.read_bytes()).hexdigest() for p in (fine/"scalar.dat",staged)],
+                    smooth_manual_quadratures=audit(staged,[128,256],96.)["results"],
+                    raw_manual_quadratures=audit(fine/"scalar.dat",[128,384],96.)["results"],
+                    independent_shifted_raw160_moment_control=audit(fine/"scalar.dat",[160],63.8376753507014))
+        json.dumps(result,allow_nan=False)
+        psd_bytes=staged.read_bytes()
+    psd.write_bytes(psd_bytes)
     cases=[
       ("scalar_tracer_smooth128_sync",128,10,12,psd,1,18,96.),
       ("scalar_tracer_smooth256_sync",256,14,20,psd,1,18,96.),
@@ -103,12 +116,7 @@ l_max_ncdm = {l}
 k_min_tau0 = 100
 """
         (out/(name+".ini")).write_text(s)
-    return dict(scalar_density_omega_h2=omega,dark_density_omega_h2=om,
-                scalar_fraction_of_dark_density=omega/om,smoothing_moment_ratios_upto4=moments,
-                psd_sha256=[hashlib.sha256(p.read_bytes()).hexdigest() for p in (fine/"scalar.dat",psd)],
-                smooth_manual_quadratures=audit(psd,[128,256],96.)["results"],
-                raw_manual_quadratures=audit(fine/"scalar.dat",[128,384],96.)["results"],
-                independent_shifted_raw160_moment_control=audit(fine/"scalar.dat",[160],63.8376753507014))
+    return result
 
 
 def density_ratio(path,z):
