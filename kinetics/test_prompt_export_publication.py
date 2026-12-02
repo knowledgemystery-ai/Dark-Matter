@@ -38,7 +38,8 @@ def scenario(root,mode,existing,number=2):
                 for sigma in (.10,.14):
                     (out/f"{label}-{species}-sigma{sigma:.2f}.dat").write_bytes(b"previous")
         (out/"unrelated.txt").write_bytes(b"untouched")
-    source.write_text(json.dumps({"eos_sha256":export.checksum(eos),"cases":cases},allow_nan=False))
+    source.write_text(json.dumps({"eos_sha256":export.checksum(eos),"anchor_temperature_GeV":export.TF,
+                                  "species_order":["86 eV scalar","stable fermion"],"cases":cases},allow_nan=False))
     before=snapshot(out)
     smooth=export.smooth
     calls=0

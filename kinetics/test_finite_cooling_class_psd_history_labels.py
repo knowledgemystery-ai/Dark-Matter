@@ -26,7 +26,8 @@ class HistoryLabels(unittest.TestCase):
         self.eos=self.root/"eos.dat"
         self.eos.write_text("0 3.93 3.38\n1e-5 3.93 3.38\n1e-4 4.8 4.3\n1e-3 10.5 10.5\n")
         self.out=self.root/"out"
-        self.raw=dict(eos_sha256=export.checksum(self.eos),cases=[])
+        self.raw=dict(eos_sha256=export.checksum(self.eos),anchor_temperature_GeV=export.TF,
+                      species_order=["86 eV scalar","stable fermion"],cases=[])
 
     def run_export(self,cases):
         self.raw["cases"]=cases

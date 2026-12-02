@@ -29,6 +29,8 @@ class FiniteCoolingClassPsdExportAdmission(unittest.TestCase):
         self.eos = self.root / "synthetic-late-eos.dat"
         self.eos.write_text("0 3.93 3.38\n1e-5 3.93 3.38\n1e-4 4.8 4.3\n1e-3 10.5 10.5\n")
         self.valid = dict(eos_sha256=hashlib.sha256(self.eos.read_bytes()).hexdigest(),
+                          anchor_temperature_GeV=export.TF,
+                          species_order=["86 eV scalar","stable fermion"],
                           cases=[make_case(.01,.01), make_case(.05,.01)])
 
     def run_export(self, raw, nodes=5200):

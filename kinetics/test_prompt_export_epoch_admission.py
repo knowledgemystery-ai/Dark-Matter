@@ -47,7 +47,8 @@ class PromptEpochAdmission(unittest.TestCase):
                                 for epoch in t:
                                     for bins in epoch: bins.append(.1)
                             elif mode=="overflow": t[0][0][0]=t[1][0][0]=1e308
-                            source.write_text(json.dumps({"eos_sha256":export.checksum(eos),"cases":cases},allow_nan=False))
+                            source.write_text(json.dumps({"eos_sha256":export.checksum(eos),"anchor_temperature_GeV":export.TF,
+                                                         "species_order":["86 eV scalar","stable fermion"],"cases":cases},allow_nan=False))
                             with patch.object(export,"Background") as background:
                                 with self.assertRaises(ValueError): export.write(eos,source,out,5200)
                                 background.assert_not_called()
