@@ -38,6 +38,8 @@ def paired_histories(a,b,esh):
     if not (isinstance(reference,str) and len(reference)==64 and
             all(c in "0123456789abcdef" for c in reference) and reference==b.get("reference_sha256")):
         raise ValueError("prompt and pair reference SHA-256 missing, invalid or mismatched")
+    if a.get("species_order")!=["86 eV scalar","stable fermion"]:
+        raise ValueError("prompt species order does not match the producer")
     prompt,pairs=a.get("cases"),b.get("episodes")
     if not (isinstance(prompt,list) and isinstance(pairs,list) and prompt and len(prompt)==len(pairs)):
         raise ValueError("prompt and pair histories must be nonempty lists of equal length")
@@ -53,6 +55,10 @@ def paired_histories(a,b,esh):
         key=identity(p)
         if key!=identity(q) or key in seen:
             raise ValueError("prompt and pair histories must match in order without duplicates")
+        species=p.get("species")
+        if not (isinstance(species,list) and len(species)==2 and
+                all(isinstance(row,dict) for row in species)):
+            raise ValueError("prompt history must contain the two ordered species objects")
         validate_pair_modes(q)
         seen.add(key)
     return zip(prompt,pairs)
