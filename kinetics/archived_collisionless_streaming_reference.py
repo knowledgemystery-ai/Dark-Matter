@@ -16,7 +16,8 @@ from three_species_decay_onsager_reference import m,mp
 class Background:
     def __init__(self,path,T_kelvin=2.72548,H0=67.36,omega_m=.3153):
         t,s,g=np.loadtxt(path).T
-        assert t[0]==0 and s[0]==s[1] and g[0]==g[1]
+        if not (t[0]==0 and s[0]==s[1] and g[0]==g[1]):
+            raise ValueError("late EOS requires a zero-temperature row and matching first positive-temperature entropy and radiation degrees")
         self.T0=constants.k*T_kelvin/(1e9*constants.e)
         self.gs0=s[0]
         self.gr0=g[0]
