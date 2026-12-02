@@ -100,7 +100,7 @@ def _preflight_destinations(fine,destinations):
             raise ValueError("generation output aliases an export or another output")
 
 
-def generate(fine,out):
+def generate(fine,out,*,validate_dark_density=None):
     cases=_tracer_cases(fine,out)
     _preflight_destinations(fine,_tracer_outputs(out,cases))
     table=np.loadtxt(fine/"scalar.dat",ndmin=2)
@@ -118,6 +118,10 @@ def generate(fine,out):
     if (not np.all(np.isfinite([stable,omega,om])) or stable<=0. or
         omega<=0. or om-omega<=0. or not 0.<omega/om<3e-9):
         raise ValueError("scalar tracer requires finite positive densities and 0 < fraction < 3e-9")
+    # The fraction sweep must reject invalid partitions before publication.
+    # Standalone tracer callers retain their existing admission contract.
+    if validate_dark_density is not None:
+        validate_dark_density(om)
     sigma=.055
     g=q*np.exp(-sigma*sigma)
     w=gaussian_filter1d(q**3*f,sigma/(u[1]-u[0]),mode="constant",truncate=10)/g**3

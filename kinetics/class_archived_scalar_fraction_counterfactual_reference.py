@@ -15,6 +15,26 @@ FRACTIONS={"000":0.,"0002":.002,"001":.01,"010":.10,"050":.50,"all":1.}
 OMEGA_B=.02237
 
 
+def _fraction_partitions(om,codes):
+    """Validate the existing binary64 density split without changing its floor."""
+    if not np.isfinite(om) or om<=1e-8:
+        raise ValueError("total dark density must resolve the retained component")
+    parts={}
+    previous=0.
+    for a in sorted(set(codes)|{"000"},key=FRACTIONS.__getitem__):
+        f=FRACTIONS[a]
+        ideal=om*(1.-f)
+        cd=max(ideal,1e-8)
+        scalar=om-cd
+        actual=scalar/om
+        if f!=0.:
+            if (f<1. and ideal<1e-8) or not previous<actual<=1.:
+                raise ValueError(f"{a}: scalar fraction is clamped or not distinct at this dark density")
+            previous=actual
+        parts[a]=(cd,scalar)
+    return parts
+
+
 def case_name(a,raw=False):
     return f"scalar_fraction_{a}"+("_raw" if raw else "_smooth")
 
@@ -49,20 +69,21 @@ def prepare(out,fine):
     destinations += [out/(name+".ini") for _,_,_,name in cases]
     destinations += [out/(name+".ini") for _,name in short]
     _preflight_destinations(fine,destinations)
-    values=generate(fine,out)
+    values=generate(fine,out,validate_dark_density=lambda om: _fraction_partitions(om,FRACTIONS))
     om=values["dark_density_omega_h2"]
+    partitions=_fraction_partitions(om,FRACTIONS)
     base=(out/"scalar_tracer_smooth128_wide_sync.ini").read_text()
     ref="scalar_tracer_smooth128_wide_sync"
     paths=[]
     for a,f,raw,name in cases:
         s=_replace_config_field(base,"root",f"{out}/{name}_",f"{out}/{ref}_")
-        c=max(om*(1-f),1e-8)
+        c,scalar=partitions[a]
         if f==0.:
             s=_replace_config_field(s,"omega_cdm",f"{om:.17g}")
             s=s[:s.index("\nomega_cdm = ")+1]+f"omega_cdm = {om:.17g}\nk_min_tau0 = 100\n"
         else:
             s=_replace_config_field(s,"omega_cdm",f"{c:.17g}")
-            s=_replace_config_field(s,"omega_ncdm",f"{om-c:.17g}")
+            s=_replace_config_field(s,"omega_ncdm",f"{scalar:.17g}")
         if raw:
             s=_raw_config(s,fine,out)
         p=out/(name+".ini")
@@ -76,7 +97,8 @@ def prepare(out,fine):
         f=out/(n+".ini")
         f.write_text(s)
         paths.append(str(f))
-    return dict(generated_inputs=paths,dark_density_omega_h2=om)
+    return dict(generated_inputs=paths,dark_density_omega_h2=om,
+                actual_scalar_fractions={a:s/om for a,(_,s) in partitions.items()})
 
 
 def transfer(out,case,i,z,k):
@@ -168,8 +190,8 @@ def analyze(out,codes,raw_codes,fine,*,allow_legacy_density_only=False):
             raise ValueError("manifest relative count/density conversion mismatch")
         retained=densities[0]
     om=retained+1e-8
-    if not np.isfinite(om) or om<=1e-8:
-        raise ValueError("total dark density must resolve the retained component")
+    choices=[(a,False) for a in codes]+[(a,True) for a in raw_codes]
+    partitions=_fraction_partitions(om,[a for a,_ in choices])
 
     def power_ratio(numerator,denominator):
         if (not np.all(np.isfinite(numerator)) or not np.all(numerator>0.) or
@@ -185,7 +207,6 @@ def analyze(out,codes,raw_codes,fine,*,allow_legacy_density_only=False):
     q=np.searchsorted(k,pr)
     p0=case_name("000")
     rows=[]
-    choices=[(a,False) for a in codes]+[(a,True) for a in raw_codes]
     for i,z in enumerate((0,5,20),1):
         A=at(read(out,p0,i),k)
         b0,c0,_=transfer(out,p0,i,z,k)
@@ -196,9 +217,8 @@ def analyze(out,codes,raw_codes,fine,*,allow_legacy_density_only=False):
         d={}
         for a,israw in choices:
             n=case_name(a,israw)
-            f=FRACTIONS[a]
-            cd=max(om*(1.-f),1e-8)
-            frac=(om-cd)/om
+            cd,scalar=partitions[a]
+            frac=scalar/om
             P=power_ratio(at(read(out,n,i),k),A)
             b,c,s=transfer(out,n,i,z,k)
             if s is None:
@@ -209,7 +229,7 @@ def analyze(out,codes,raw_codes,fine,*,allow_legacy_density_only=False):
                 raise ValueError(f"{n}, z={z}: cold matter contrast must be finite and nonzero")
             with np.errstate(over="ignore",under="ignore",divide="ignore",invalid="ignore"):
                 growth=cold/total0
-                weight=1.+(om-cd)*(s-c)/cold
+                weight=1.+scalar*(s-c)/cold
                 signed=growth*weight
             if not all(np.all(np.isfinite(v)) for v in (growth,weight,signed)):
                 raise ValueError(f"{n}, z={z}: nonfinite growth or matter weighting")
@@ -246,7 +266,7 @@ def analyze(out,codes,raw_codes,fine,*,allow_legacy_density_only=False):
         rows.append(dict(z=z,k_h_per_Mpc=pr.tolist(),dense_k_grid_h_per_Mpc=[float("%.8g"%v) for v in k],
                          finite_small_fraction_log_power_slopes=slopes,cases=d))
     result=dict(omega_dark=om,omega_b=OMEGA_B,rows=rows,
-       scope="Counterfactual frozen scalar shape, fixed total dark density and adiabatic CLASS histories. Each fraction changes the gravitational background and growth. None of these fractions is the actual low-reheat production result (fraction about 2.53e-9). Growth/weight decomposition uses the synchronous late matter contrasts, not a fit or a Ly-alpha comparison.")
+       scope="Counterfactual frozen scalar shape, fixed total dark density and adiabatic CLASS histories. Nominal tags use the existing cold-density floor; all is a floor-limited case, not necessarily close to unit scalar fraction. The reported actual_scalar_fraction is computed from the manifest partition, not verified CLASS run provenance. These are conditional responses, not a determination of the physical low-reheat production fraction. Growth/weight decomposition uses the synchronous late matter contrasts, not a fit or a Ly-alpha comparison.")
     if legacy:
         result["scope"]+=" Legacy density-only input explicitly selected; producer metadata unverified."
     return result
@@ -287,7 +307,7 @@ def check_large_fraction(out,names):
                 native_ratio_smooth_then_raw=[ratio(v,cold,probes).tolist() for v in files],
                 max_absolute_power_ratio_difference_above_0p05=float(np.max(abs(R[0]-R[1])[positive]))))
         result.append(dict(z=z,controls=lines))
-    return dict(rows=result,scope="Use matched dark total with original scalar momentum shape; short raw and wide smoothed native tests compare around first P/P_CDM=.5. No claim about extremely small, numerically unresolved large-k power.")
+    return dict(rows=result,scope="Use matched dark total with original scalar momentum shape; short raw and wide smoothed native tests compare around first P/P_CDM=.5. The model names are nominal file tags; this receipt does not verify their realized scalar fractions or same-run density provenance. No claim about extremely small, numerically unresolved large-k power.")
 
 
 if __name__=="__main__":
