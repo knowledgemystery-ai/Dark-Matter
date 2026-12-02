@@ -2,6 +2,8 @@
 import argparse
 import hashlib
 import json
+import re
+from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
 import numpy as np
@@ -103,16 +105,47 @@ l_max_ncdm = 8
     (out/(name+".ini")).write_text(conf)
 
 
-def read(out, case, redshift_index):
-    table = np.loadtxt(out/f"{case}_00_z{redshift_index}_pk.dat")
-    assert table.shape[1] == 2 and np.all(table > 0)
-    assert np.all(np.diff(table[:,0]) > 0.)
+def _power_table(table):
+    table = np.asarray(table)
+    if (table.ndim != 2 or table.shape[1] != 2 or table.shape[0] < 2
+            or table.dtype.kind not in "fiu" or not np.all(np.isfinite(table))
+            or not np.all(table > 0) or not np.all(table[1:,0] > table[:-1,0])):
+        raise ValueError("CLASS power table must have two finite positive columns and strictly increasing k")
     return table
 
 
+def read(out, case, redshift_index):
+    # All current callers request z_pk = 0,5 or 0,5,20, in that order.
+    if (isinstance(redshift_index, (bool, np.bool_))
+            or not isinstance(redshift_index, (int, np.integer))
+            or redshift_index not in (1, 2, 3)):
+        raise ValueError("unsupported archived CLASS redshift index")
+    expected = (0, 5, 20)[redshift_index-1]
+    path = out/f"{case}_00_z{redshift_index}_pk.dat"
+    with path.open() as f:
+        header = f.readline()
+        match = re.fullmatch(r"# Matter power spectrum P\(k\) .*?redshift z=([+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?)\s*", header)
+        try:
+            correct = (match is not None and header.count("redshift z=") == 1
+                       and Decimal(match.group(1)) == expected)
+        except InvalidOperation:
+            correct = False
+        if not correct:
+            raise ValueError(f"CLASS power header does not identify expected redshift z={expected}: {path}")
+        table = np.loadtxt(f, ndmin=2)
+    return _power_table(table)
+
+
 def at(table,k):
-    assert table[0,0] <= np.min(k) <= np.max(k) <= table[-1,0]
-    return np.exp(PchipInterpolator(np.log(table[:,0]),np.log(table[:,1]))(np.log(k)))
+    table = _power_table(table)
+    k = np.asarray(k)
+    if (k.size == 0 or k.dtype.kind not in "fiu" or not np.all(np.isfinite(k))
+            or not np.all(k > 0) or np.min(k) < table[0,0] or np.max(k) > table[-1,0]):
+        raise ValueError("CLASS power query must be finite, positive and inside the tabulated k domain")
+    values = np.exp(PchipInterpolator(np.log(table[:,0]),np.log(table[:,1]),extrapolate=False)(np.log(k)))
+    if not np.all(np.isfinite(values)) or not np.all(values > 0):
+        raise ValueError("interpolated CLASS power must be finite and positive")
+    return values
 
 
 def spectrum(out,others):
