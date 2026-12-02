@@ -15,10 +15,39 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def paired_histories(a,b,esh):
+    """Admit only complete, ordered producer histories with matching lineage."""
+    if not (isinstance(a,dict) and isinstance(b,dict)):
+        raise ValueError("prompt and pair receipts must be objects")
+    if not a.get("eos_sha256")==b.get("eos_sha256")==esh:
+        raise ValueError("prompt or pair EOS SHA-256 mismatch")
+    reference=a.get("reference_sha256")
+    if not (isinstance(reference,str) and len(reference)==64 and
+            all(c in "0123456789abcdef" for c in reference) and reference==b.get("reference_sha256")):
+        raise ValueError("prompt and pair reference SHA-256 missing, invalid or mismatched")
+    prompt,pairs=a.get("cases"),b.get("episodes")
+    if not (isinstance(prompt,list) and isinstance(pairs,list) and prompt and len(prompt)==len(pairs)):
+        raise ValueError("prompt and pair histories must be nonempty lists of equal length")
+    def identity(row):
+        if not isinstance(row,dict):
+            raise ValueError("history must be an object")
+        values=tuple(row.get(k) for k in ("T_R_GeV","Tmax_GeV"))
+        if not all(type(v) in (int,float) and 0<v<=float(np.finfo(float).max) for v in values):
+            raise ValueError("history temperatures must be finite positive numbers")
+        return values
+    seen=set()
+    for p,q in zip(prompt,pairs):
+        key=identity(p)
+        if key!=identity(q) or key in seen:
+            raise ValueError("prompt and pair histories must match in order without duplicates")
+        seen.add(key)
+    return zip(prompt,pairs)
+
+
 def run(eos,prompt,pair):
     a,b=[json.loads(p.read_text()) for p in (prompt,pair)]
     esh=sha(eos)
-    assert a["eos_sha256"]==b["eos_sha256"]==esh
+    histories=paired_histories(a,b,esh)
     B=Background(eos)
     cut=np.array([.05,.1,.2,.5,1.,2.,4.,8.,16.])
     edges=np.r_[b["recoil_p_over_TF_lower_edges"],np.inf]
@@ -27,8 +56,7 @@ def run(eos,prompt,pair):
     assert np.array_equal(np.asarray(a["cdf_thresholds_p_over_T"])[ia],cut)
     assert np.array_equal(np.asarray(b["recoil_shape_probe_thresholds"])[ib],cut)
     ans=[]
-    for p,q in zip(a["cases"],b["episodes"]):
-        assert p["T_R_GeV"]==q["T_R_GeV"]
+    for p,q in histories:
         x,y=q["modes"]
         sx,sy=[z["new_scalar_recoil_shape"] for z in (x,y)]
         S=sy
