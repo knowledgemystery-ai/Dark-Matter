@@ -170,6 +170,11 @@ def extract(out,cases,anchor=None):
                 x[-1,2]<=0. or x[-1,3]<=0.):
                 raise ValueError(f"{p}: invalid background diagnostic values")
             a=-np.log1p(x[:,0])
+            # CLASS v3.3.4 samples log(a/a0) up to 0; the terminal z can
+            # differ from zero by roundoff in the grid and exp/reciprocal.
+            today_z_tol=8.*np.finfo(float).eps*max(1.,abs(a[0]))
+            if abs(x[-1,0])>today_z_tol:
+                raise ValueError(f"{p}: final background row is not at the present epoch")
             query=np.log(anchor)
             # Compare in scale factor: equivalent log endpoints can round differently.
             amin,amax=1./(1.+x[[0,-1],0])
