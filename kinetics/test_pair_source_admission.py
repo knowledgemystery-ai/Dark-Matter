@@ -16,7 +16,7 @@ STREAM={"mean_Mpc":[.2,.3],"global_Jensen_upper_Mpc":.4,"quantile_brackets_Mpc":
 
 def inputs(eos):
     ref=dict(eos_sha256=hashlib.sha256(eos.read_bytes()).hexdigest(),reference_sha256='a'*64)
-    old=dict(Omega_h2=.12,CDF_at_probes=CDF.copy(),streaming={'mean_Mpc':[.1,.2]})
+    old=dict(Omega_h2=.12,CDF_at_probes=CDF.copy(),streaming={'mean_Mpc':[.1,.2],'global_Jensen_upper_Mpc':.3})
     shape=dict(count_fraction_by_epoch=[[.25,.2,.025],[.25,.25,.025]],
                q2_weighted_count_fraction_by_epoch=[[.0625,.45,.125],[.0625,.45,.125]],
                fraction_below_thresholds=CDF.copy())

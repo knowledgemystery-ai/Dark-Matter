@@ -20,7 +20,7 @@ def inputs(eos):
     a=dict(eos_sha256=digest,reference_sha256=REF,cdf_thresholds_p_over_T=CUT,cases=[])
     b=dict(eos_sha256=digest,reference_sha256=REF,recoil_p_over_TF_lower_edges=[0.,1.,2.],recoil_shape_probe_thresholds=CUT,episodes=[])
     for tr,tm in [(0.009019069895524137,0.009019069895524137),(0.006236182402767521,0.031180912013837606)]:
-        a["cases"].append(dict(T_R_GeV=tr,Tmax_GeV=tm,species=[dict(Omega_h2=.12,CDF_at_probes=CDF,streaming={"mean_Mpc":[.1,.2]})]))
+        a["cases"].append(dict(T_R_GeV=tr,Tmax_GeV=tm,species=[dict(Omega_h2=.12,CDF_at_probes=CDF,streaming={"mean_Mpc":[.1,.2],"global_Jensen_upper_Mpc":.3})]))
         shape=dict(count_fraction_by_epoch=[[.5,.45,.05]],q2_weighted_count_fraction_by_epoch=[[.125,.9,.25]],fraction_below_thresholds=CDF)
         mode=dict(new_scalar_recoil_shape=shape,new_scalar_omega=[[.03]])
         b["episodes"].append(dict(T_R_GeV=tr,Tmax_GeV=tm,modes=[copy.deepcopy(mode),copy.deepcopy(mode)]))
