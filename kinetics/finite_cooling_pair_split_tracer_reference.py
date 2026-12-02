@@ -26,8 +26,19 @@ def sha(p):
 
 
 def fields(path):
-    return {k.strip():v.strip() for k,v in (l.split("=",1) for l in path.read_text().splitlines()
-                                          if l.strip() and not l.lstrip().startswith("#"))}
+    """Parse the producer's single-assignment INI without silent key overwrites."""
+    result={}
+    for lineno,line in enumerate(path.read_text().splitlines(),1):
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        key,separator,value=line.partition("=")
+        key=key.strip()
+        if not separator or not key:
+            raise ValueError(f"{path}: invalid INI assignment on line {lineno}")
+        if key in result:
+            raise ValueError(f"{path}: duplicate INI key {key!r} on line {lineno}")
+        result[key]=value.strip()
+    return result
 
 
 def single_species_ini(settings, label):
