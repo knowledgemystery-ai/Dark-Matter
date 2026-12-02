@@ -1,5 +1,5 @@
 """Prepare-only admission regression with injected numerical dependencies."""
-import hashlib,json,tempfile,unittest
+import hashlib,json,math,tempfile,unittest
 from pathlib import Path
 import numpy as np
 ROOT=Path(__file__).parent
@@ -28,7 +28,19 @@ def run(case,config,base,existing):
     if existing:
         dest.mkdir()
         for name in (RAW,MAPPED,INI,'unrelated.txt'): (dest/name).write_bytes(('sentinel:'+name).encode())
-    raw={'eos_sha256':digest(eos.read_bytes()) if config.get('eos',True) else '0'*64,'episodes':[{'modes':[{'new_scalar_omega':[[2e-10,0],[3e-10,0]],'new_scalar_recoil_shape':{'count_fraction_by_epoch':[[.2,.1],[.3,.4]],'q2_weighted_count_fraction_by_epoch':[[.2,.1],[.3,.4]]}}]}]}
+    fine=dict(steps=64,incoming_momentum_bins=56,epoch_order=['pre','post'],new_scalar_omega=[[2e-10,0],[3e-10,0]],new_scalar_recoil_shape={'count_fraction_by_epoch':[[.2,.1],[.3,.4]],'q2_weighted_count_fraction_by_epoch':[[.2,.1],[.3,.4]]})
+    coarse=dict(fine,steps=32,incoming_momentum_bins=42,new_scalar_recoil_shape={'count_fraction_by_epoch':[[.2,.1],[.3,.4]],'q2_weighted_count_fraction_by_epoch':[[.4,.2],[.6,.8]]})
+    ratio=dict(T_R_GeV=.006,Tmax_GeV=5*.006,modes=[coarse,fine])
+    instant=dict(T_R_GeV=.009,Tmax_GeV=.009,modes=[coarse,dict(fine,new_scalar_recoil_shape=coarse['new_scalar_recoil_shape'])])
+    histories=[instant,ratio]
+    variant=config.get('identity')
+    if variant=='instant_only': histories=[instant]
+    elif variant=='duplicate_ratio5': histories=[ratio,ratio]
+    elif variant=='reversed_histories': histories=[ratio,instant]
+    elif variant=='swapped_modes': ratio['modes']=[fine,coarse]
+    elif variant=='single_mode': ratio['modes']=[fine]
+    elif variant=='wrong_epoch': ratio['modes']=[coarse,dict(fine,epoch_order=['post','pre'])]
+    raw={'eos_sha256':digest(eos.read_bytes()) if config.get('eos',True) else '0'*64,'episodes':histories}
     pair.write_text(json.dumps(raw)); p=dict(MATCH,**EXTRA); j=dict(p); j['omega_ncdm']=str(config.get('density',float(p['omega_ncdm'])+5e-10))
     if 'ini' in config: j[config['ini']]='different'
     if 'missing' in config: p.pop(config['missing'])
@@ -51,15 +63,22 @@ def run(case,config,base,existing):
         check(np.loadtxt(path).shape==(3,2),'scanner input malformed')
         r=config.get('residuals',[5e-8]); val=r[min(len(calls)-1,len(r)-1)]
         return {'best':{'scale':config.get('scale',.75),'maximum_residual':val,'energy_pressure_residual':[abs(val),abs(val)],'dilation_residual':[abs(val),abs(val)]}}
-    ns=dict(hashlib=hashlib,json=json,np=np,Path=Path,Background=Background,conversion=conversion,mp=1.,support=support,smooth=smooth,scan=scan,ONE=ONE,TWO=TWO,PROMPT=PROMPT)
+    supports=[]
+    def record_support(n,p2,target):
+        supports.append((n.tolist(),p2.tolist(),target))
+        return support(n,p2,target)
+    ns=dict(hashlib=hashlib,json=json,math=math,np=np,Path=Path,Background=Background,conversion=conversion,mp=1.,support=record_support,smooth=smooth,scan=scan,ONE=ONE,TWO=TWO,PROMPT=PROMPT)
     source=(ROOT/'finite_cooling_pair_split_tracer_reference.py').read_text()
     start=source.index('def sha('); end=source.index('\ndef indices(',start)
+    labels=(ROOT/'export_finite_cooling_class_psd_reference.py').read_text()
+    a=labels.index('def labeled_cases('); b=labels.index('\ndef epoch_totals(',a)
+    exec(compile(labels[a:b],'labeled_cases_excerpt','exec'),ns)
     exec(compile(source[start:end],'split_tracer_prepare_excerpt','exec'),ns)
     try:
         receipt=ns['prepare'](eos,pair,joined,prompt,dest); outcome='returned'; error=None
     except Exception as e:
         outcome='refused'; receipt=None; error=type(e).__name__+': '+str(e)
-    return dict(outcome=outcome,error=error,receipt=receipt,before=before,after=snapshot(dest),changed=snapshot(dest)!=before,scan_calls=calls)
+    return dict(outcome=outcome,error=error,receipt=receipt,before=before,after=snapshot(dest),changed=snapshot(dest)!=before,scan_calls=calls,support_calls=supports)
 class SplitTracerPrepare(unittest.TestCase):
     def test_failed_admission_preserves_destination(self):
         with tempfile.TemporaryDirectory() as d:
@@ -79,6 +98,25 @@ class SplitTracerPrepare(unittest.TestCase):
                         self.assertEqual(result['outcome'],'refused')
                         self.assertFalse(result['changed'])
                         self.assertFalse(result['scan_calls'])
+    def test_pair_identity_refused_before_support_scan_or_write(self):
+        for identity in ('instant_only','duplicate_ratio5','swapped_modes','single_mode','wrong_epoch'):
+            for existing in (False,True):
+                with self.subTest(identity=identity,existing=existing), tempfile.TemporaryDirectory() as d:
+                    result=run('identity',dict(identity=identity),Path(d),existing)
+                    self.assertEqual(result['outcome'],'refused')
+                    self.assertTrue(result['error'].startswith('ValueError:'))
+                    self.assertFalse(result['changed'])
+                    self.assertFalse(result['scan_calls'])
+                    self.assertFalse(result['support_calls'])
+    def test_ratio5_selected_independently_of_history_order(self):
+        with tempfile.TemporaryDirectory() as d:
+            ordered=run('ordered',{},Path(d),False)
+            reversed_=run('reversed',dict(identity='reversed_histories'),Path(d),False)
+            self.assertEqual(ordered['outcome'],'returned')
+            self.assertEqual(reversed_['outcome'],'returned')
+            self.assertEqual(ordered['support_calls'],reversed_['support_calls'])
+            self.assertEqual(ordered['after'],reversed_['after'])
+
     def test_valid_fallback_and_serialization(self):
         with tempfile.TemporaryDirectory() as d:
             for case,nodes in (('valid_160',160),('valid_224',224),('valid_320',320)):
