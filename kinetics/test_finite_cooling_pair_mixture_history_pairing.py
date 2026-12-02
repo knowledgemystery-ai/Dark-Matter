@@ -1,4 +1,5 @@
 """Pair-mixture history identity, completeness and preflight regression."""
+import copy
 import json
 import math
 from pathlib import Path
@@ -24,7 +25,10 @@ def history(tmax,tr,omega=1e-9):
     mode=dict(new_scalar_recoil_shape=dict(count_fraction_by_epoch=[[.2,.3],[.2,.3]],
                   q2_weighted_count_fraction_by_epoch=[[.2,.3*1.2**2],[.2,.3*1.2**2]]),
               new_scalar_omega=[[n1/2,0],[n1/2,0]],first_order_mixture_scalar_rms_p_over_TF=rms)
-    s=dict(Tmax_GeV=tmax,T_R_GeV=tr,modes=[mode])
+    coarse=copy.deepcopy(mode)
+    coarse.update(steps=32,incoming_momentum_bins=42,epoch_order=["pre","post"])
+    mode.update(steps=64,incoming_momentum_bins=56,epoch_order=["pre","post"])
+    s=dict(Tmax_GeV=tmax,T_R_GeV=tr,modes=[coarse,mode])
     return p,s
 
 
@@ -42,7 +46,8 @@ class Pairing(unittest.TestCase):
     def run_export(self,cases,episodes,*,pair_eos=None,prompt_reference="a"*64,pair_reference="a"*64,nodes=5200):
         a,b=self.root/"a.json",self.root/"b.json"
         esh=export.sha(self.eos)
-        prompt=dict(eos_sha256=esh,reference_sha256=prompt_reference,cases=cases)
+        prompt=dict(eos_sha256=esh,reference_sha256=prompt_reference,cases=cases,
+                    anchor_temperature_GeV=export.TF,species_order=["86 eV scalar","stable fermion"])
         pairs=dict(eos_sha256=esh if pair_eos is None else pair_eos,episodes=episodes)
         if pair_reference is not None:
             pairs["reference_sha256"]=pair_reference

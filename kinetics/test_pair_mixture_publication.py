@@ -22,7 +22,8 @@ class Publication(unittest.TestCase):
                 s["modes"][-1]["first_order_mixture_scalar_rms_p_over_TF"] *= 1.1
             if failure == "late_support":
                 s["modes"][-1]["new_scalar_recoil_shape"]["count_fraction_by_epoch"][0][0] = -1.
-            a.write_text(json.dumps(dict(eos_sha256=export.sha(eos), reference_sha256="a" * 64, cases=[p, r])))
+            a.write_text(json.dumps(dict(eos_sha256=export.sha(eos), reference_sha256="a" * 64, cases=[p, r],
+                                         anchor_temperature_GeV=export.TF, species_order=["86 eV scalar","stable fermion"])))
             b.write_text(json.dumps(dict(eos_sha256=export.sha(eos), reference_sha256="a" * 64, episodes=[q, s])))
             if existing:
                 out.mkdir()
