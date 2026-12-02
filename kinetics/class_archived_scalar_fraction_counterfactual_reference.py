@@ -93,17 +93,62 @@ def transfer(out,case,i,z,k):
     return [v[:,names[key]-1] if key in names else None for key in ("d_b","d_cdm","d_ncdm[0]")]
 
 
-def analyze(out,codes,raw_codes,fine):
-    p=json.loads((fine/"manifest.json").read_text())
-    retained=p["components"][0]["omega_h2_from_retained_rest_count"]
-    if type(retained) not in (int,float):
-        raise ValueError("retained dark density must be numeric")
-    try:
-        retained=float(retained)
-    except OverflowError as exc:
-        raise ValueError("retained dark density is not representable") from exc
-    if not np.isfinite(retained) or retained<=0.:
-        raise ValueError("retained dark density must be finite and positive")
+def analyze(out,codes,raw_codes,fine,*,allow_legacy_density_only=False):
+    import math
+
+    density_key="omega_h2_from_retained_rest_count"
+    def unique_keys(pairs):
+        result={}
+        for key,value in pairs:
+            if key in result:
+                raise ValueError("duplicate manifest key: "+key)
+            result[key]=value
+        return result
+
+    def positive_number(row,key):
+        value=row.get(key)
+        if type(value) not in (int,float):
+            raise ValueError("manifest requires numeric "+key)
+        try:
+            value=float(value)
+        except OverflowError as exc:
+            raise ValueError("unrepresentable manifest "+key) from exc
+        if not math.isfinite(value) or value<=0.:
+            raise ValueError("manifest requires finite positive "+key)
+        return value
+
+    p=json.loads((fine/"manifest.json").read_text(),object_pairs_hook=unique_keys)
+    components=p.get("components") if isinstance(p,dict) else None
+    # The earlier synthetic density-only fixture remains an explicit API-only
+    # opt-in, never a fallback for a malformed native producer manifest.
+    legacy=(allow_legacy_density_only is True and isinstance(p,dict) and
+            set(p)=={"components"} and isinstance(components,list) and
+            len(components)==1 and isinstance(components[0],dict) and
+            set(components[0])=={density_key})
+    if legacy:
+        retained=positive_number(components[0],density_key)
+    else:
+        if not isinstance(components,list) or len(components)!=2:
+            raise ValueError("manifest requires exactly stable and scalar components")
+        densities,factors=[],[]
+        for row,(name,mass) in zip(components,(("stable.dat",20e6),("scalar.dat",86.))):
+            if not isinstance(row,dict) or row.get("file")!=name:
+                raise ValueError("manifest component identity/order differs from PSD exporter")
+            if positive_number(row,"mass_eV")!=mass:
+                raise ValueError("manifest mass differs from PSD exporter")
+            count=positive_number(row,"rest_number_per_today_Tgamma_cube")
+            density=positive_number(row,density_key)
+            factor=density/count/mass
+            if not math.isfinite(factor) or factor<=0.:
+                raise ValueError("manifest count-to-density factor is not representable")
+            densities.append(density)
+            factors.append(factor)
+        # Same relative serialization tolerance as tracer/pressure generation.
+        # Analysis-only: this does not require PSD files or certify absolute
+        # normalization, PSD number consistency, or same-run CLASS provenance.
+        if not math.isclose(factors[0],factors[1],rel_tol=1e-12,abs_tol=0.):
+            raise ValueError("manifest relative count/density conversion mismatch")
+        retained=densities[0]
     om=retained+1e-8
     if not np.isfinite(om) or om<=1e-8:
         raise ValueError("total dark density must resolve the retained component")
@@ -182,8 +227,11 @@ def analyze(out,codes,raw_codes,fine):
             slopes[n]=slope.tolist()
         rows.append(dict(z=z,k_h_per_Mpc=pr.tolist(),dense_k_grid_h_per_Mpc=[float("%.8g"%v) for v in k],
                          finite_small_fraction_log_power_slopes=slopes,cases=d))
-    return dict(omega_dark=om,omega_b=OMEGA_B,rows=rows,
+    result=dict(omega_dark=om,omega_b=OMEGA_B,rows=rows,
        scope="Counterfactual frozen scalar shape, fixed total dark density and adiabatic CLASS histories. Each fraction changes the gravitational background and growth. None of these fractions is the actual low-reheat production result (fraction about 2.53e-9). Growth/weight decomposition uses the synchronous late matter contrasts, not a fit or a Ly-alpha comparison.")
+    if legacy:
+        result["scope"]+=" Legacy density-only input explicitly selected; producer metadata unverified."
+    return result
 
 def check_large_fraction(out,names):
     def ratio(file,cold,k):
