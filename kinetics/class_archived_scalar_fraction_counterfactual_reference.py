@@ -19,6 +19,26 @@ def case_name(a,raw=False):
     return f"scalar_fraction_{a}"+("_raw" if raw else "_smooth")
 
 
+def _replace_config_field(s,key,value,expected=None):
+    """Replace one complete producer field, never text inside a path."""
+    matches=list(re.finditer(rf"(?m)^{re.escape(key)} = ([^\n]+)$",s))
+    if len(matches)!=1 or (expected is not None and matches[0].group(1)!=str(expected)):
+        raise ValueError(f"expected one matching CLASS config field: {key}")
+    match=matches[0]
+    return s[:match.start()]+f"{key} = {value}"+s[match.end():]
+
+
+def _raw_config(s,fine,out):
+    s=_replace_config_field(s,"ncdm_psd_filenames",fine/"scalar.dat",out/"scalar-balanced.dat")
+    for key,old,new in (
+        ("ncdm_N_momentum_bins",128,160),
+        ("ncdm_maximum_q",96,"63.8376753507014"),
+        ("l_max_ncdm",10,14),
+        ("ncdm_fluid_trigger_tau_over_tau_k",12,20)):
+        s=_replace_config_field(s,key,new,old)
+    return s
+
+
 def prepare(out,fine):
     from archived_class_scalar_tracer_reference import generate
     values=generate(fine,out)
@@ -29,32 +49,26 @@ def prepare(out,fine):
     for a,f in FRACTIONS.items():
         for raw in (False,True) if a in ("001","010") else (False,):
             name=case_name(a,raw)
-            s=base.replace(ref+"_",name+"_")
+            s=_replace_config_field(base,"root",f"{out}/{name}_",f"{out}/{ref}_")
             c=max(om*(1-f),1e-8)
             if f==0.:
-                s=s[:s.index("omega_cdm =")]+f"omega_cdm = {om:.17g}\nk_min_tau0 = 100\n"
+                s=_replace_config_field(s,"omega_cdm",f"{om:.17g}")
+                s=s[:s.index("\nomega_cdm = ")+1]+f"omega_cdm = {om:.17g}\nk_min_tau0 = 100\n"
             else:
-                s=re.sub(r"omega_cdm = [^\n]+",f"omega_cdm = {c:.17g}",s)
-                s=re.sub(r"omega_ncdm = [^\n]+",f"omega_ncdm = {om-c:.17g}",s)
+                s=_replace_config_field(s,"omega_cdm",f"{c:.17g}")
+                s=_replace_config_field(s,"omega_ncdm",f"{om-c:.17g}")
             if raw:
-                s=re.sub(r"ncdm_psd_filenames = [^\n]+",f"ncdm_psd_filenames = {fine/'scalar.dat'}",s)
-                s=s.replace("ncdm_N_momentum_bins = 128","ncdm_N_momentum_bins = 160")
-                s=s.replace("ncdm_maximum_q = 96","ncdm_maximum_q = 63.8376753507014")
-                s=s.replace("l_max_ncdm = 10","l_max_ncdm = 14")
-                s=s.replace("ncdm_fluid_trigger_tau_over_tau_k = 12","ncdm_fluid_trigger_tau_over_tau_k = 20")
+                s=_raw_config(s,fine,out)
             p=out/(name+".ini")
             p.write_text(s)
             paths.append(str(p))
     for a in ("050","all"):
         old=case_name(a)
         n=f"scalar_fraction_{a}_raw_short"
-        s=(out/(old+".ini")).read_text().replace(old+"_",n+"_")
-        s=re.sub(r"ncdm_psd_filenames = [^\n]+",f"ncdm_psd_filenames = {fine/'scalar.dat'}",s)
-        s=s.replace("ncdm_N_momentum_bins = 128","ncdm_N_momentum_bins = 160")
-        s=s.replace("ncdm_maximum_q = 96","ncdm_maximum_q = 63.8376753507014")
-        s=s.replace("l_max_ncdm = 10","l_max_ncdm = 14")
-        s=s.replace("ncdm_fluid_trigger_tau_over_tau_k = 12","ncdm_fluid_trigger_tau_over_tau_k = 20")
-        s=s.replace("P_k_max_h/Mpc = 12","P_k_max_h/Mpc = 1").replace("k_per_decade_for_pk = 14","k_per_decade_for_pk = 25")
+        s=_replace_config_field((out/(old+".ini")).read_text(),"root",f"{out}/{n}_",f"{out}/{old}_")
+        s=_raw_config(s,fine,out)
+        s=_replace_config_field(s,"P_k_max_h/Mpc",1,12)
+        s=_replace_config_field(s,"k_per_decade_for_pk",25,14)
         f=out/(n+".ini")
         f.write_text(s)
         paths.append(str(f))
