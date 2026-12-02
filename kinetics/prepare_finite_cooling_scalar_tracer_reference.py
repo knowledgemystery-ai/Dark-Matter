@@ -12,14 +12,29 @@ from archived_collisionless_streaming_reference import Background
 from class_exact_coordinate_remap_reference import scan
 
 
+def unique_manifest_keys(pairs):
+    result={}
+    for key,value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate finite-cooling manifest key: {key}")
+        result[key]=value
+    return result
+
+
 def prepare(psd,manifest,out):
-    source=json.loads(manifest.read_text())
+    source=json.loads(manifest.read_text(),object_pairs_hook=unique_manifest_keys)
     # The producer contract has two histories and two exact smoothing widths.
     # Preflight identity before scanning or writing any of the requested subset.
     if not isinstance(source,dict) or not isinstance(source.get("components"),list):
         raise ValueError("finite-cooling manifest requires component rows")
     if ("pairs_sha256" in source)!=("prompt_sha256" in source):
         raise ValueError("incomplete pair-mixture manifest markers")
+    # Source digest strings are provenance metadata, not authenticated inputs.
+    # Keep minimal legacy manifests valid; validate each digest when present.
+    for field in ("eos_sha256","distribution_sha256","prompt_sha256","pairs_sha256"):
+        if field in source and (not isinstance(source[field],str) or
+                                re.fullmatch(r"[0-9a-fA-F]{64}",source[field]) is None):
+            raise ValueError(f"invalid finite-cooling manifest source digest: {field}")
     pairmix=("pairs_sha256" in source and "prompt_sha256" in source)
     scalar_rows=[]
     identities=set()
