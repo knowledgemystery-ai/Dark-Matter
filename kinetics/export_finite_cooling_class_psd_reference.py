@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import math
+import operator
 from pathlib import Path
 
 import numpy as np
@@ -108,7 +109,54 @@ def validate_prompt_metadata(raw,cases):
                 raise ValueError("prompt species abundance must be a positive finite JSON number")
 
 
+def positive_scalar(value,name):
+    """Admit real scalar values from the Background/conversion interface."""
+    if isinstance(value,(bool,np.bool_)) or not isinstance(value,(int,float,np.integer,np.floating)):
+        raise ValueError(f"{name} must be a positive finite real scalar")
+    try:
+        value=float(value)
+    except (TypeError,ValueError,OverflowError):
+        raise ValueError(f"{name} must be a positive finite real scalar") from None
+    if not (math.isfinite(value) and value>0.):
+        raise ValueError(f"{name} must be a positive finite real scalar")
+    return value
+
+
+def normalization(eos):
+    """Check the normalization domain before signed factors can cancel or be squared."""
+    b=Background(eos)
+    gs0=positive_scalar(b.gs0,"Background.gs0")
+    T0=positive_scalar(b.T0,"Background.T0")
+    scale=positive_scalar(b.scale(TF),"Background.scale(TF)")
+    try:
+        value=conversion(eos)["Omega_h2_per_GeV_times_yield"]
+    except (KeyError,TypeError):
+        raise ValueError("missing Omega_h2_per_GeV_times_yield") from None
+    conv=positive_scalar(value,"Omega_h2_per_GeV_times_yield")
+    factor=positive_scalar((2*np.pi**2/45)*gs0/conv,"number normalization factor")
+    q_factor=positive_scalar(scale*TF/T0,"q_from_p_over_T")
+    try:
+        q_squared=q_factor**2
+    except OverflowError:
+        raise ValueError("squared q_from_p_over_T is not representable") from None
+    return factor,q_factor,positive_scalar(q_squared,"squared q_from_p_over_T")
+
+
+def validate_nodes(nodes):
+    """Keep NumPy's integer-index protocol, excluding booleans and undersized grids."""
+    if isinstance(nodes,(bool,np.bool_)):
+        raise ValueError("nodes must be an integer >= 2")
+    try:
+        nodes=operator.index(nodes)
+    except TypeError:
+        raise ValueError("nodes must be an integer >= 2") from None
+    if nodes<2:
+        raise ValueError("nodes must be an integer >= 2")
+    return nodes
+
+
 def write(eos,distribution,out,nodes):
+    nodes=validate_nodes(nodes)
     raw=json.loads(Path(distribution).read_text())
     if not isinstance(raw,dict):
         raise ValueError("prompt receipt must be an object")
@@ -117,16 +165,14 @@ def write(eos,distribution,out,nodes):
     histories=labeled_cases(raw.get("cases"))
     validate_prompt_metadata(raw,histories)
     cases=[(label,case,*epoch_totals(case)) for label,case in histories]
-    b=Background(eos)
-    factor=(2*np.pi**2/45)*b.gs0/conversion(eos)["Omega_h2_per_GeV_times_yield"]
-    q_factor=float(b.scale(TF))*TF/b.T0
+    factor,q_factor,q_squared=normalization(eos)
     root=Path(out)
     # Complete every numerical gate before touching the destination.
     pending=[]
     result=[]
     for val,case,N,P2 in cases:
         for j,(mass,name) in enumerate(((mp,"scalar"),(m,"stable"))):
-            allprob,allp2=N[j],P2[j]*q_factor**2
+            allprob,allp2=N[j],P2[j]*q_squared
             keep=(allprob>1e-15)&(allp2>0.)
             if not (np.sum(allprob[~keep])<1e-12 and np.sum(allp2[~keep])/allp2.sum()<1e-11):
                 raise ValueError("clipped number or squared momentum exceeds tolerance")
