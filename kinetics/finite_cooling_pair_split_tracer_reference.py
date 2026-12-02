@@ -267,7 +267,11 @@ def audit(joined,split,prompt,joined_psd,prompt_psd,eos=None):
     x=np.unique(np.concatenate([a[0] for a in A]))
     dense=[]
     for q,F in A:
-        y=CubicSpline(q,F,extrapolate=False)(x)
+        try:
+            with np.errstate(over="raise",invalid="raise",divide="raise",under="ignore"):
+                y=CubicSpline(q,F,extrapolate=False)(x)
+        except FloatingPointError as exc:
+            raise ValueError("unrepresentable split-tracer PSD interpolation") from exc
         inside=(x>=q[0])&(x<=q[-1])
         if not np.all(np.isfinite(y[inside])):
             raise ValueError("nonfinite interpolated split-tracer PSD")
