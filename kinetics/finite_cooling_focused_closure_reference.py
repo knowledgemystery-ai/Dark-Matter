@@ -177,7 +177,19 @@ def history(native):
             ini.get("l_max_ncdm")!="36" or
             ini.get("evolver") not in (None,"1")):
             raise ValueError(f"{name}: INI settings do not match focused history case")
-    log=(native/(noms[0]+".log")).read_text()
+    # Use the same focused solver-log admission as compare() for both cases.
+    logs=[]
+    for name,off in zip(noms,(False,True)):
+        try:
+            case_log=(native/(name+".log")).read_text()
+        except FileNotFoundError as exc:
+            raise ValueError(f"{name}: missing focused history solver log") from exc
+        if len(re.findall("evolving mode k=",case_log))!=6:
+            raise ValueError(f"{name}: expected six evolving-mode log entries")
+        if ("switch on ncdm fluid" in case_log)==off:
+            raise ValueError(f"{name}: inconsistent focused history fluid switch log")
+        logs.append(case_log)
+    log=logs[0]
     out=[]
     for i,k in enumerate([2.6944,6.736]):
         filt=re.compile(r"Mode k=([.0-9e+\-]+): switch on ncdm fluid approximation at tau=([.0-9e+\-]+)")
