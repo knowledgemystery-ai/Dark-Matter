@@ -303,14 +303,18 @@ def audit(joined,split,prompt,joined_psd,prompt_psd,eos=None):
         ss=[PchipInterpolator(np.log(q),S,axis=0,extrapolate=False)(np.log(kk)) for q,S in cur]
         if not all(np.all(np.isfinite(S)) for S in ss):
             raise ValueError("nonfinite interpolated split-tracer transfer")
-        s=ss[1]@np.array([1-w,w])
-        e=ss[0][:,0]-s
+        with np.errstate(over="ignore",invalid="ignore"):
+            s=ss[1]@np.array([1-w,w])
+            e=ss[0][:,0]-s
+            prompt_diff=ss[1][:,0]-ss[2][:,0]
+        if not all(np.all(np.isfinite(v)) for v in (s,e,prompt_diff)):
+            raise ValueError("nonfinite derived split-tracer transfer diagnostic")
         j=int(np.argmax(abs(e)))
         rows.append(dict(z=z,hot_energy_fraction=w,prompt_native_k10=float(ss[2][-1,0]),
             joined_k10=float(ss[0][-1,0]),cold_part_split_k10=float(ss[1][-1,0]),
             hot_part_split_k10=float(ss[1][-1,1]),energy_weighted_split_k10=float(s[-1]),
             joined_minus_split_k10=float(e[-1]),max_abs_joined_minus_split=float(abs(e[j])),
-            k_at_max_h_per_Mpc=float(kk[j]),max_prompt_split_vs_separate=float(np.max(abs(ss[1][:,0]-ss[2][:,0])))))
+            k_at_max_h_per_Mpc=float(kk[j]),max_prompt_split_vs_separate=float(np.max(abs(prompt_diff)))))
     pressure=None
     if eos is not None:
         bg=Background(eos)
