@@ -24,7 +24,7 @@ def inputs(eos):
     mode=dict(new_scalar_recoil_shape=shape,new_scalar_omega=[[.03,.02],[0,0]])
     return (dict(**ref,cdf_thresholds_p_over_T=CUT.copy(),cases=[dict(T_R_GeV=.01,Tmax_GeV=.01,species=[old])]),
             dict(**ref,recoil_shape_probe_thresholds=CUT.copy(),recoil_p_over_TF_lower_edges=[0.,1.,2.],
-                 episodes=[dict(T_R_GeV=.01,Tmax_GeV=.01,modes=[copy.deepcopy(mode),copy.deepcopy(mode)])]))
+                 episodes=[dict(T_R_GeV=.01,Tmax_GeV=.01,modes=[dict(copy.deepcopy(mode),steps=32,incoming_momentum_bins=42,epoch_order=["pre","post"]),dict(copy.deepcopy(mode),steps=64,incoming_momentum_bins=56,epoch_order=["pre","post"])])]))
 
 
 def mutations(eos):
