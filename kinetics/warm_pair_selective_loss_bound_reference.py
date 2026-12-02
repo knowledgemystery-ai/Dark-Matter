@@ -65,7 +65,10 @@ def angle_identity(P):
 
 def run(shape,audit):
     s=json.loads(shape.read_text())["snapshots"][-1]
-    d=json.loads(audit.read_text())["chained_endpoint_cases"][-1]
+    audit_data=json.loads(audit.read_text())
+    if audit_data.get("conditional_on_unchanged_visible_entropy") is not True:
+        raise ValueError("count audit must explicitly identify an unchanged-visible-entropy fixed-count proxy")
+    d=audit_data["chained_endpoint_cases"][-1]
     assert s["steps"]==d["n_steps"] and abs(s["T_visible_GeV"]/d["temperature_GeV"]-1.)<1e-12
     total=d["retained_and_all_particle_tail_Omega_h2"][1]
     ext=d["all_tail_Omega_h2"][1]
@@ -107,12 +110,12 @@ def run(shape,audit):
                 moment_exposure_at_zero_cap=tau*r,ratio_moment_to_support=r,transition_mu=t,
                 occupation_cap_necessary_for_target=float(np.sqrt(req/tau)-1.),
                 floor_ODE_independent_integration_defect=chk,cases=lim))
-    return dict(input_sha256=[sha(shape),sha(audit)],temperature_GeV=T,retained_number_GeV3_at_anchor=N,
+    return dict(conditional_on_unchanged_visible_entropy=True,input_sha256=[sha(shape),sha(audit)],temperature_GeV=T,retained_number_GeV3_at_anchor=N,
                 stable_retained_p2_GeV2_lower_reconstruction_upper=limits,
                 maximum_event_angle_average_pCM2_over_moment_bound=angle_identity(P),
                 sampled_amp_coefficient_fraction=test(P,C),
                 anchor_inclusive_omega=total,inert_exterior_omega=ext,target_omega=target,controls=stats,
-                scope="Post-anchor isotropic uncorrelated forward pair annihilation only on freely redshifting retained particles. Allows selective destruction (no renormalized-moment assumption), no inverse, redistribution, gains, re-entry or initial-tail gravity correction. Fixed photon floor and a cap on future scalar occupations are assumptions. Not a bound for the general signed coupled model.")
+                scope="Post-anchor isotropic uncorrelated forward pair annihilation only on freely redshifting retained particles. Allows selective destruction (no renormalized-moment assumption), no inverse, redistribution, gains, re-entry or initial-tail gravity correction. Fixed photon floor and a cap on future scalar occupations are assumptions. Not a bound for the general signed coupled model. All Omega values and occupation-cap thresholds are fixed-count proxies conditional on unchanged visible comoving entropy; the photon floor alone does not ensure this.")
 
 
 if __name__=="__main__":
