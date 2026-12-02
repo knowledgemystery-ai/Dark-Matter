@@ -56,8 +56,8 @@ def prepare(native,out):
 
 def match(native,a,b,only):
     A,B=[fields(native/(LABELS[q]+".ini")) for q in (a,b)]
-    assert set(A)==set(B)
-    assert {k for k in A if A[k]!=B[k]}=={"root",only}
+    if set(A)!=set(B) or {k for k in A if A[k]!=B[k]}!={"root",only}:
+        raise ValueError(f"focused tracer INI pair {a}/{b}: expected only root and {only} to differ")
 
 
 def compare(native,requested):
@@ -74,10 +74,23 @@ def compare(native,requested):
         A,B=[fields(native/(LABELS[q]+".ini")) for q in ("joined_on_l36_rk","duplicate_on_l36_rk")]
         names=("m_ncdm","T_ncdm","deg_ncdm","use_ncdm_psd_files","ncdm_psd_filenames",
                "ncdm_quadrature_strategy","ncdm_maximum_q","ncdm_N_momentum_bins")
-        assert A.keys()==B.keys() and A["N_ncdm"]=="1" and B["N_ncdm"]=="2"
-        assert all(A[k]==B[k] for k in A if k not in (*names,"root","N_ncdm","omega_ncdm"))
-        assert all([A[k],A[k]]==B[k].split(",") for k in names)
-        assert all(abs(2*float(y)/float(A["omega_ncdm"])-1.)<1e-14 for y in B["omega_ncdm"].split(","))
+        required={"root","N_ncdm","omega_ncdm",*names}
+        if (A.keys()!=B.keys() or not required.issubset(A) or
+            A["N_ncdm"]!="1" or B["N_ncdm"]!="2"):
+            raise ValueError("focused duplicate INI pair: inconsistent keys or species count")
+        if any(A[k]!=B[k] for k in A if k not in (*names,"root","N_ncdm","omega_ncdm")):
+            raise ValueError("focused duplicate INI pair: unmatched fixed parameters")
+        if any([A[k],A[k]]!=B[k].split(",") for k in names):
+            raise ValueError("focused duplicate INI pair: unmatched duplicated parameters")
+        parts=B["omega_ncdm"].split(",")
+        if len(parts)!=2:
+            raise ValueError("focused duplicate INI pair: expected two density entries")
+        omega=float(A["omega_ncdm"])
+        densities=[float(y) for y in parts]
+        if (not np.isfinite(omega) or omega<=0. or
+            any(not np.isfinite(y) or y<=0. for y in densities) or
+            not all(abs(2*y/omega-1.)<1e-14 for y in densities)):
+            raise ValueError("focused duplicate INI pair: each density must be a positive finite half of the joined density")
     wide=native/f"{ONE}_00_z3_tk.dat"
     k,v=transfer(wide,z=20,expected_species=1)
     if probes[0]<k[0] or probes[-1]>k[-1]:
@@ -90,11 +103,12 @@ def compare(native,requested):
         name=LABELS[key]
         log=(native/(name+".log")).read_text()
         ini=fields(native/(name+".ini"))
-        assert len(re.findall("evolving mode k=",log))==6
-        if "_off_" in key:
-            assert "switch on ncdm fluid" not in log and ini["ncdm_fluid_approximation"]=="3"
-        else:
-            assert "switch on ncdm fluid" in log and ini["ncdm_fluid_approximation"]=="2"
+        if len(re.findall("evolving mode k=",log))!=6:
+            raise ValueError(f"{name}: expected six evolving-mode log entries")
+        off="_off_" in key
+        switched="switch on ncdm fluid" in log
+        if switched==off or ini.get("ncdm_fluid_approximation")!=("3" if off else "2"):
+            raise ValueError(f"{name}: inconsistent fluid switch log or INI setting")
         expected_species=2 if key.startswith(("split","duplicate")) else 1
         a,b=transfer(native/f"{name}_00_tk.dat",z=20,expected_species=expected_species)
         j=np.searchsorted(a,probes)
