@@ -42,8 +42,38 @@ def paired_histories(a,b):
     return result
 
 
+def finite_json_number(value):
+    limit=float(np.finfo(float).max)
+    return type(value) in (int,float) and -limit<=value<=limit
+
+
+def validate_export_metadata(prompt, histories):
+    """Check producer labels before selecting the fine mode and scalar species."""
+    anchor=prompt.get("anchor_temperature_GeV")
+    if not (finite_json_number(anchor) and anchor==TF):
+        raise ValueError("prompt anchor temperature does not match the shared producer TF")
+    if prompt.get("species_order")!=["86 eV scalar","stable fermion"]:
+        raise ValueError("prompt species order does not match the producer")
+    for _,p,episode in histories:
+        species=p.get("species")
+        if not (isinstance(species,list) and len(species)==2 and
+                all(isinstance(row,dict) for row in species)):
+            raise ValueError("prompt history must contain the two ordered species objects")
+        modes=episode.get("modes")
+        if not (isinstance(modes,list) and len(modes)==2):
+            raise ValueError("pair history must contain exactly two ordered modes")
+        for mode,(steps,bins) in zip(modes,((32,42),(64,56))):
+            if not (isinstance(mode,dict) and
+                    type(mode.get("steps")) is int and mode["steps"]==steps and
+                    type(mode.get("incoming_momentum_bins")) is int and mode["incoming_momentum_bins"]==bins and
+                    mode.get("epoch_order")==["pre","post"]):
+                raise ValueError("pair mode resolution or epoch labels do not match the producer")
+
+
 def run(eos,prompt,pairs,out,nodes):
     a,b=[json.loads(f.read_text()) for f in (prompt,pairs)]
+    if not (isinstance(a,dict) and isinstance(b,dict)):
+        raise ValueError("prompt and pair receipts must be objects")
     esh=sha(eos)
     if not a.get("eos_sha256")==b.get("eos_sha256")==esh:
         raise ValueError("prompt or pair EOS SHA-256 mismatch")
@@ -52,6 +82,7 @@ def run(eos,prompt,pairs,out,nodes):
             all(c in "0123456789abcdef" for c in reference) and reference==b.get("reference_sha256")):
         raise ValueError("prompt and pair reference SHA-256 missing, invalid or mismatched")
     histories=paired_histories(a,b)
+    validate_export_metadata(a,histories)
     for _,_,episode in histories:
         modes=episode.get("modes")
         if not (isinstance(modes,list) and modes and isinstance(modes[-1],dict) and
