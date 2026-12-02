@@ -22,23 +22,66 @@ def conversion(table,T0=2.72548):
                 Omega_h2_per_GeV_times_yield=entropy*unit/critical)
 
 
+def _finite_scalar(value,name,positive=False):
+    if isinstance(value,(bool,np.bool_)) or not isinstance(value,(int,float,np.integer,np.floating)):
+        raise ValueError(f"{name} must be a real numeric scalar")
+    try:
+        value=float(value)
+    except (OverflowError,ValueError) as exc:
+        raise ValueError(f"{name} must be representable") from exc
+    if not np.isfinite(value) or (positive and value<=0.):
+        raise ValueError(f"{name} must be finite" + (" and positive" if positive else ""))
+    return value
+
+
+def _retained_pair(values):
+    # Preserve the existing positional contract: scalar, stable fermion.
+    # Shape/type checks cannot authenticate the upstream species identity.
+    if not isinstance(values,(list,tuple,np.ndarray)) or len(np.shape(values))!=1 or len(values)!=2:
+        raise ValueError("retained yields must be a two-element vector")
+    pair=np.array([_finite_scalar(v,"retained yield") for v in values])
+    if np.any(pair<0.):
+        raise ValueError("retained yields must be nonnegative")
+    return pair
+
+
 def proxy(y,factor):
-    return (factor*np.array([mp,m])*np.asarray(y)).tolist()
+    y=_retained_pair(y)
+    factor=_finite_scalar(factor,"conversion factor",positive=True)
+    with np.errstate(over="ignore",under="ignore",invalid="ignore"):
+        weights=factor*np.array([mp,m])
+        val=weights*y
+    if not np.all(np.isfinite(weights)) or np.any(weights<=0.) or not np.all(np.isfinite(val)) or np.any((y>0.) & (val==0.)):
+        raise ValueError("conditional Omega must be finite and representable")
+    return val.tolist()
 
 
 def archives(eos,rows,factor,reference=.120):
+    factor=_finite_scalar(factor,"conversion factor",positive=True)
+    reference=_finite_scalar(reference,"density reference",positive=True)
     out=[]
     for label,r in rows:
-        y=np.array(r["final_counts_div_initial_visible_entropy"])
-        s0=eos.state(r["initial_visible_T_GeV"])[2]
+        y=_retained_pair(r["final_counts_div_initial_visible_entropy"])
+        initial=_finite_scalar(r["initial_visible_T_GeV"],"initial temperature",positive=True)
+        final=_finite_scalar(r["final_visible_temperature_GeV"],"final temperature",positive=True)
+        s0=_finite_scalar(eos.state(initial)[2],"initial entropy",positive=True)
         visible=r["visible_bath_feedback"]
-        entropy_factor=1+visible["visible_comoving_entropy_change"]/s0
-        y=y/entropy_factor
-        val=proxy(y,factor)
-        out.append(dict(archive=label,final_visible_temperature_GeV=r["final_visible_temperature_GeV"],
-                        yield_per_retained_species=y.tolist(),visible_entropy_ratio=entropy_factor,
-                        conditional_Omega_h2=val,stable_proxy_over_Planck=val[1]/reference,
-                        stable_depletion_fraction_if_no_extra_dilution=max(0.,1.-reference/val[1])))
+        delta=_finite_scalar(visible["visible_comoving_entropy_change"],"visible entropy change")
+        entropy_factor=_finite_scalar(1+delta/s0,"visible entropy ratio",positive=True)
+        with np.errstate(over="ignore",under="ignore",invalid="ignore",divide="ignore"):
+            normalized=y/entropy_factor
+        if not np.all(np.isfinite(normalized)) or np.any((y>0.) & (normalized==0.)):
+            raise ValueError("entropy-normalized yields must be finite and representable")
+        val=proxy(normalized,factor)
+        stable=_finite_scalar(val[1],"stable Omega",positive=True)
+        ratio=_finite_scalar(stable/reference,"stable proxy over reference",positive=True)
+        depletion=0. if stable<=reference else 1.-reference/stable
+        out.append(dict(archive=label,final_visible_temperature_GeV=final,
+                        yield_per_retained_species=normalized.tolist(),visible_entropy_ratio=entropy_factor,
+                        conditional_Omega_h2=val,stable_proxy_over_Planck=ratio,
+                        stable_depletion_fraction_if_no_extra_dilution=depletion))
+    if not out:
+        raise ValueError("at least one archive row is required")
     return out
 
 
