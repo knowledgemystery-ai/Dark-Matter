@@ -14,11 +14,32 @@ from class_exact_coordinate_remap_reference import scan
 
 def prepare(psd,manifest,out):
     source=json.loads(manifest.read_text())
+    # The producer contract has two histories and two exact smoothing widths.
+    # Preflight identity before scanning or writing any of the requested subset.
+    if not isinstance(source,dict) or not isinstance(source.get("components"),list):
+        raise ValueError("finite-cooling manifest requires component rows")
+    if ("pairs_sha256" in source)!=("prompt_sha256" in source):
+        raise ValueError("incomplete pair-mixture manifest markers")
     pairmix=("pairs_sha256" in source and "prompt_sha256" in source)
-    prepared=[]
+    scalar_rows=[]
+    identities=set()
     for a in source["components"]:
+        if not isinstance(a,dict) or "species" not in a:
+            raise ValueError("invalid finite-cooling manifest component")
         if a["species"]!="scalar":
             continue
+        key,sigma=a.get("case"),a.get("sigma_ln_q")
+        if (key not in ("instant","ratio5") or type(sigma) not in (int,float)
+                or sigma not in (.10,.14)):
+            raise ValueError("unsupported finite-cooling scalar history or smoothing width")
+        if (key,sigma) in identities:
+            raise ValueError("duplicate finite-cooling scalar history/width")
+        identities.add((key,sigma))
+        scalar_rows.append(a)
+    if not scalar_rows:
+        raise ValueError("finite-cooling manifest requires at least one scalar component")
+    prepared=[]
+    for a in scalar_rows:
         key,sigma=a["case"],a["sigma_ln_q"]
         p=psd/a["file"]
         if hashlib.sha256(p.read_bytes()).hexdigest()!=a["sha256"]:
