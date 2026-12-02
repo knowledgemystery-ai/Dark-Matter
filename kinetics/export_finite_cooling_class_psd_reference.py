@@ -30,7 +30,8 @@ def smooth(p,n,sigma,grid):
 
 def write(eos,distribution,out,nodes):
     raw=json.loads(Path(distribution).read_text())
-    assert raw["eos_sha256"]==checksum(eos)
+    if raw["eos_sha256"]!=checksum(eos):
+        raise ValueError("distribution EOS SHA-256 mismatch")
     b=Background(eos)
     factor=(2*np.pi**2/45)*b.gs0/conversion(eos)["Omega_h2_per_GeV_times_yield"]
     q_factor=float(b.scale(TF))*TF/b.T0
@@ -44,7 +45,8 @@ def write(eos,distribution,out,nodes):
         for j,(mass,name) in enumerate(((mp,"scalar"),(m,"stable"))):
             allprob,allp2=N[j],P2[j]*q_factor**2
             keep=(allprob>1e-15)&(allp2>0.)
-            assert np.sum(allprob[~keep])<1e-12 and np.sum(allp2[~keep])/allp2.sum()<1e-11
+            if not (np.sum(allprob[~keep])<1e-12 and np.sum(allp2[~keep])/allp2.sum()<1e-11):
+                raise ValueError("clipped number or squared momentum exceeds tolerance")
             p=np.sqrt(allp2[keep]/allprob[keep])
             omega=case["species"][j]["Omega_h2"]
             n=allprob[keep]*(factor*omega/(mass*allprob[keep].sum()))
@@ -55,10 +57,12 @@ def write(eos,distribution,out,nodes):
                 f*=fr
                 cs=CubicSpline(q,f)
                 targets=(q[:-1,None]*np.array([.8,.5,.2])+q[1:,None]*np.array([.2,.5,.8])).ravel()
-                assert np.min(cs(targets))>0 and 0<f[-1]<f[-2]
+                if not (np.min(cs(targets))>0 and 0<f[-1]<f[-2]):
+                    raise ValueError("sampled spline positivity or decreasing tail failed")
                 evald=[float(4*np.pi*np.trapezoid(q**i*f,q)) for i in (2,4)]
                 defect=np.array(evald)/expect-1.
-                assert np.max(np.abs(defect))<1e-7
+                if not np.max(np.abs(defect))<1e-7:
+                    raise ValueError("number or squared momentum drift exceeds tolerance")
                 fname=f"{val}-{name}-sigma{sigma:.2f}.dat"
                 path=root/fname
                 np.savetxt(path,np.column_stack([q,f]),fmt="%.16e")
