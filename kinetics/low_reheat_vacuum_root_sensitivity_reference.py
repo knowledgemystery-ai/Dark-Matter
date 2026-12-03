@@ -28,9 +28,18 @@ class NumberFold:
 
     def rate_vec(self,u):
         T=np.exp(u)
-        s=2*np.pi**2/45*np.exp(self.bg.entropy_log(u))
-        H=np.sqrt(np.pi**2/90*np.exp(4*u+self.bg.rg(u)))/MPL
-        measure=(3.+self.bg.sg.derivative()(u))/(3*H*s)
+        slope=3.+self.bg.sg.derivative()(u)
+        if not np.isfinite(slope) or slope<=0.:
+            raise ValueError("sampled log-entropy slope must be finite and positive")
+        with np.errstate(over="ignore",under="ignore",invalid="ignore",divide="ignore"):
+            s=2*np.pi**2/45*np.exp(self.bg.entropy_log(u))
+            H=np.sqrt(np.pi**2/90*np.exp(4*u+self.bg.rg(u)))/MPL
+            denominator=3*H*s
+            if not np.isfinite(denominator) or denominator<=0.:
+                raise ValueError("NumberFold measure denominator must be finite and positive")
+            measure=slope/denominator
+        if not np.isfinite(measure) or measure<=0.:
+            raise ValueError("NumberFold measure must be finite and positive")
         return 2*measure*np.array([x.event_moments(T)[3].sum() for x in self.src])
 
     def panel(self,a,b):
@@ -40,9 +49,18 @@ class NumberFold:
         return (self.w@np.asarray([self.rate_vec(x) for x in u]))*(b-a)/2
 
     def at(self,T):
+        # The cumulative integral is defined on the closed 1--25 MeV interval.
+        if isinstance(T,(bool,np.bool_)) or not isinstance(T,(int,float,np.integer,np.floating)):
+            raise ValueError("NumberFold temperature must be a real numeric scalar")
+        value=T.item() if isinstance(T,np.generic) else T
+        if not .001<=value<=.025:
+            raise ValueError("NumberFold temperature outside [0.001, 0.025] GeV")
         u=np.log(T)
+        if not self.edges[0]<=u<=self.edges[-1]:
+            raise ValueError("represented log temperature outside NumberFold interval")
+        if u==self.edges[-1]:
+            return self.cum[-1].copy()
         j=np.searchsorted(self.edges,u,side="right")-1
-        assert 0<=j<len(self.edges)-1
         return self.cum[j]+self.panel(self.edges[j],u)
 
 
