@@ -106,7 +106,15 @@ def run(eos):
         for j,mj in enumerate(masses):
             def f(T,fac=1.):
                 R=K.at(T)
-                return fac*fac*nfactor*np.array([mp*R[-1],mj*(R[j]+R[-1])])
+                with np.errstate(over="ignore",under="ignore",invalid="ignore"):
+                    counts=np.array([R[-1],R[j]+R[-1]])
+                    if not np.all(np.isfinite(counts)) or np.any(counts<0.):
+                        raise ValueError("NumberFold retained counts must be finite and nonnegative")
+                    omega=fac*fac*nfactor*np.array([mp*counts[0],mj*counts[1]])
+                if (not np.all(np.isfinite(omega)) or np.any(omega<0.)
+                        or np.any((counts>0.)&(omega==0.))):
+                    raise ValueError("NumberFold conditional Omega must be finite, nonnegative and representably positive for positive counts")
+                return omega
             def root(fac):
                 return brentq(lambda T:f(T,fac)[1]-target,.004,.016,xtol=1e-12)
             nom=root(1.)
