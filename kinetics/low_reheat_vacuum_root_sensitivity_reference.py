@@ -40,7 +40,23 @@ class NumberFold:
             measure=slope/denominator
         if not np.isfinite(measure) or measure<=0.:
             raise ValueError("NumberFold measure must be finite and positive")
-        return 2*measure*np.array([x.event_moments(T)[3].sum() for x in self.src])
+        counts=[]
+        with np.errstate(over="ignore",under="ignore",invalid="ignore"):
+            for src in self.src:
+                N=src.event_moments(T)[3]
+                if (not isinstance(N,np.ndarray) or N.dtype.kind!="f" or N.size==0
+                        or not np.all(np.isfinite(N)) or np.any(N<0.)):
+                    raise ValueError("NumberFold source event counts must be nonempty finite nonnegative floating arrays")
+                count=N.sum()
+                if not np.isfinite(count) or count<0.:
+                    raise ValueError("NumberFold source event-count sum must be finite and nonnegative")
+                counts.append(count)
+            counts=np.array(counts)
+            rates=2*measure*counts
+        if (not np.all(np.isfinite(rates)) or np.any(rates<0.)
+                or np.any((counts>0.)&(rates==0.))):
+            raise ValueError("NumberFold source rates must be finite, nonnegative and representably positive for positive counts")
+        return rates
 
     def panel(self,a,b):
         if b==a:
