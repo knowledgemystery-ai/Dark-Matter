@@ -43,17 +43,33 @@ def interval(bg,lo,hi,order,time):
     return count
 
 
+def _channel_pair(values,name,positive=False):
+    if not isinstance(values,(list,tuple,np.ndarray)) or np.shape(values)!=(2,):
+        raise ValueError(f"{name} must contain exactly two channels")
+    result=np.array([_finite_scalar(v,name) for v in values])
+    if np.any(result<0.) or (positive and np.any(result<=0.)):
+        raise ValueError(f"{name} outside the required nonnegative/positive domain")
+    return result
+
+
 def test(file,base):
+    if not isinstance(base,dict) or "yield_per_channel" not in base:
+        raise ValueError("missing 12 MeV cumulative yield")
+    den=_channel_pair(base["yield_per_channel"],"12 MeV cumulative yield",positive=True)
     bg=TabulatedRadiation(file,.012)
     rows=[]
-    den=np.array(base["yield_per_channel"])
     for lo,hi in ((.0093,.012),(.004,.0093),(.001,.004)):
-        a=interval(bg,lo,hi,(8,18,14),5)
-        b=interval(bg,lo,hi,(11,28,18),8)
-        d=np.max(abs(a/b-1.))
-        assert d<3e-4
+        a=_channel_pair(interval(bg,lo,hi,(8,18,14),5),"coarse quadrature yield")
+        b=_channel_pair(interval(bg,lo,hi,(11,28,18),8),"fine quadrature yield",positive=True)
+        with np.errstate(divide="ignore",invalid="ignore",over="ignore",under="ignore"):
+            d=np.max(abs(a/b-1.))
+            ratio=b/den
+        if not np.isfinite(d) or not d<3e-4:
+            raise ValueError("residual pair quadrature fails the existing convergence tolerance")
+        if not np.all(np.isfinite(ratio)) or np.any(ratio<=0.):
+            raise ValueError("relative cumulative yield is not positive and representable")
         rows.append(dict(T_GeV=[lo,hi],additional_yield_per_channel=b.tolist(),
-                         relative_to_each_12_MeV_cumulative_yield=(b/den).tolist(),
+                         relative_to_each_12_MeV_cumulative_yield=ratio.tolist(),
                          relative_quadrature_change=float(d)))
     return rows
 
