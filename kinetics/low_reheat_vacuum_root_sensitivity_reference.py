@@ -84,10 +84,12 @@ def run(eos):
             log_slope=(gp[j]+gp[-1])/(g[j]+g[-1])
             h=1e-4
             dif=(np.log(f(nom*np.exp(h))[1])-np.log(f(nom*np.exp(-h))[1]))/(2*h)
-            assert abs(log_slope/dif-1)<2e-7
+            if not abs(log_slope/dif-1)<2e-7:
+                raise ValueError("NumberFold log-count slope finite-difference check failed")
             rminus,rplus=root(1.-h),root(1.+h)
             epsd=(np.log(rplus)-np.log(rminus))/(np.log(1.+h)-np.log(1.-h))
-            assert abs(epsd/(-2/log_slope)-1)<2e-7
+            if not abs(epsd/(-2/log_slope)-1)<2e-7:
+                raise ValueError("NumberFold mixing slope finite-difference check failed")
             rows.append(dict(stable_mass_GeV=mj,root_visible_reheat_GeV=nom,
                 scalar_direct_prompt_omega_h2_at_root=f(nom)[0],
                 local_log_count_slope_to_log_TR=log_slope,
@@ -98,7 +100,8 @@ def run(eos):
         controls.append(dict(order=order,time_order=t,rows=rows))
     num=max(abs(a["root_visible_reheat_GeV"]/b["root_visible_reheat_GeV"]-1.)
        for a,b in zip(controls[0]["rows"],controls[1]["rows"]))
-    assert num<5e-5
+    if not num<5e-5:
+        raise ValueError("NumberFold root refinement check failed")
     return dict(reference_stable_Omega_h2=target,eos_sha256=hashlib.sha256(Path(eos).read_bytes()).hexdigest(),
                 max_root_refinement_difference=num,controls=controls,
                 scope="Vacuum final states, exact FD incoming leptons, prompt heavy decay counts, prescribed thermal radiation from instant reheating to 1 MeV. Mixing variation multiplies the fixed spectral normalization by epsilon squared at fixed widths and masses. No feedback, inverse depletion, dark reactions, dominant scalar or fit.")
