@@ -44,7 +44,7 @@ class NumberFold:
         with np.errstate(over="ignore",under="ignore",invalid="ignore"):
             for src in self.src:
                 N=src.event_moments(T)[3]
-                if (not isinstance(N,np.ndarray) or N.dtype.kind!="f" or N.size==0
+                if (type(N) is not np.ndarray or N.dtype.kind!="f" or N.size==0
                         or not np.all(np.isfinite(N)) or np.any(N<0.)):
                     raise ValueError("NumberFold source event counts must be nonempty finite nonnegative floating arrays")
                 count=N.sum()
