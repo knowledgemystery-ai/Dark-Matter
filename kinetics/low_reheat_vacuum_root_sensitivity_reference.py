@@ -24,7 +24,10 @@ class NumberFold:
         lo,hi=np.log([.001,.025])
         self.edges=np.unique(np.clip(np.r_[lo,hi,self.bg.sg.x],lo,hi))
         panel=[self.panel(a,b) for a,b in zip(self.edges[:-1],self.edges[1:])]
-        self.cum=np.cumsum(np.vstack([np.zeros(len(self.src)),panel]),axis=0)
+        with np.errstate(over="ignore",invalid="ignore"):
+            self.cum=np.cumsum(np.vstack([np.zeros(len(self.src)),panel]),axis=0)
+        if not np.all(np.isfinite(self.cum)) or np.any(self.cum<0.):
+            raise ValueError("NumberFold cumulative counts must be finite and nonnegative")
 
     def rate_vec(self,u):
         T=np.exp(u)
@@ -59,10 +62,17 @@ class NumberFold:
         return rates
 
     def panel(self,a,b):
+        if not np.isfinite(a) or not np.isfinite(b) or b<a:
+            raise ValueError("NumberFold panel bounds must be finite and ordered")
         if b==a:
             return np.zeros(len(self.src))
         u=(a+b)/2+(b-a)/2*self.x
-        return (self.w@np.asarray([self.rate_vec(x) for x in u]))*(b-a)/2
+        rates=np.asarray([self.rate_vec(x) for x in u])
+        with np.errstate(over="ignore",invalid="ignore"):
+            result=(self.w@rates)*(b-a)/2
+        if not np.all(np.isfinite(result)) or np.any(result<0.):
+            raise ValueError("NumberFold panel counts must be finite and nonnegative")
+        return result
 
     def at(self,T):
         # The cumulative integral is defined on the closed 1--25 MeV interval.
@@ -77,7 +87,12 @@ class NumberFold:
         if u==self.edges[-1]:
             return self.cum[-1].copy()
         j=np.searchsorted(self.edges,u,side="right")-1
-        return self.cum[j]+self.panel(self.edges[j],u)
+        partial=self.panel(self.edges[j],u)
+        with np.errstate(over="ignore",invalid="ignore"):
+            result=self.cum[j]+partial
+        if not np.all(np.isfinite(result)) or np.any(result<0.):
+            raise ValueError("NumberFold queried counts must be finite and nonnegative")
+        return result
 
 
 def run(eos):
