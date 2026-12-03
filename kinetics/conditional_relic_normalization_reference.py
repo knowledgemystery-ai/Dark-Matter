@@ -12,14 +12,28 @@ from three_species_decay_onsager_reference import m,mp
 
 
 def conversion(table,T0=2.72548):
-    g=float(np.loadtxt(table)[0,1])
-    entropy=2*np.pi**2/45*g*(constants.k*T0/(constants.hbar*constants.c))**3
-    H100=100000./(1e6*constants.parsec)
-    critical=3*H100**2/(8*np.pi*constants.G)
-    unit=1e9*constants.e/constants.c**2
-    return dict(CMB_temperature_K=T0,late_standard_model_entropy_degrees=g,
-                entropy_cm3=entropy/1e6,critical_kg_per_m3_over_h2=critical,
-                Omega_h2_per_GeV_times_yield=entropy*unit/critical)
+    T0=_finite_scalar(T0,"CMB temperature",positive=True)
+    data=np.loadtxt(table,ndmin=2)
+    if data.shape[1]!=3 or len(data)<2 or not np.all(np.isfinite(data)):
+        raise ValueError("radiation table requires at least two finite three-column rows")
+    t,gs,gr=data.T
+    if t[0]!=0. or np.any(t[1:]<=t[:-1]) or np.any(gs<=0.) or np.any(gr<=0.):
+        raise ValueError("radiation table requires a zero endpoint, increasing temperatures and positive degrees of freedom")
+    g=float(gs[0])
+    try:
+        with np.errstate(over="ignore",under="ignore",invalid="ignore"):
+            entropy=2*np.pi**2/45*g*(constants.k*T0/(constants.hbar*constants.c))**3
+            H100=100000./(1e6*constants.parsec)
+            critical=3*H100**2/(8*np.pi*constants.G)
+            unit=1e9*constants.e/constants.c**2
+            result=dict(CMB_temperature_K=T0,late_standard_model_entropy_degrees=g,
+                        entropy_cm3=entropy/1e6,critical_kg_per_m3_over_h2=critical,
+                        Omega_h2_per_GeV_times_yield=entropy*unit/critical)
+    except OverflowError as exc:
+        raise ValueError("relic conversion is not representable") from exc
+    if not all(np.isfinite(v) and v>0. for v in result.values()):
+        raise ValueError("relic conversion must be finite, positive and representable")
+    return result
 
 
 def _finite_scalar(value,name,positive=False):
@@ -94,12 +108,17 @@ def sweep(table,factor):
     for T in (.003,.005,.007,.009,.012,.015,.018,.020,.024,.03,.05):
         o=sample(T)
         samples.append(dict(T_R_GeV=T,conditional_Omega_h2=o))
-    assert np.all(np.diff([q["conditional_Omega_h2"][1] for q in samples])>0)
-    a,b=next((a,b) for a,b in zip(samples,samples[1:])
-             if a["conditional_Omega_h2"][1]<.120<b["conditional_Omega_h2"][1])
+    if not np.all(np.diff([q["conditional_Omega_h2"][1] for q in samples])>0):
+        raise ValueError("stable proxy must be strictly increasing on the sampled grid")
+    bracket=next(((a,b) for a,b in zip(samples,samples[1:])
+                  if a["conditional_Omega_h2"][1]<.120<b["conditional_Omega_h2"][1]),None)
+    if bracket is None:
+        raise ValueError("no strict sampled bracket for the stable reference")
+    a,b=bracket
     T=brentq(lambda u:sample(u)[1]-.120,a["T_R_GeV"],b["T_R_GeV"],xtol=3e-9)
     fine=sample(T,(11,28,18),8)
-    assert abs(fine[1]/.120-1.)<3e-5
+    if not abs(fine[1]/.120-1.)<3e-5:
+        raise ValueError("fine stable proxy fails the existing relative root tolerance")
     return dict(rows=samples,vacuum_only_nominal_T_reheat_for_Planck_stable_count_GeV=T,
                 fine_proxy_at_nominal_T=fine,
                 scope="prescribed radiation, vacuum direct+prompt pair production only; no inverse/depletion or visible feedback")
