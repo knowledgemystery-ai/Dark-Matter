@@ -111,7 +111,12 @@ def comparison(radiation, normalization, shapes, target=.120):
             u=(l+r)/2+(r-l)/2*x
             H=np.sqrt(C/3)*np.exp(2*u+table.rg(u)/2)/MPL
             s=4*C/3*np.exp(3*u+table.sg(u))
-            integ+=(r-l)/2*np.sum(w*s/H*(3+table.sg.derivative()(u))/3)
+            slope=3+table.sg.derivative()(u)
+            # A positive integrated optical depth cannot certify the sign of
+            # each sampled entropy-clock contribution. Reject, do not clip.
+            if not np.all(np.isfinite(slope)) or np.any(slope<0.):
+                raise ValueError("sampled log-entropy slope must be finite and nonnegative")
+            integ+=(r-l)/2*np.sum(w*s/H*slope/3)
         g_r=float(np.exp(table.rg(lower)))
         integ+=(4*C/3)*gs[1]*np.exp(lower)/(np.sqrt(C*g_r/3)/MPL)
         optical_rad=K*Y/2*integ
