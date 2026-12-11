@@ -2,12 +2,31 @@
 import argparse
 import json
 import math
+from fractions import Fraction
 from pathlib import Path
 
 import numpy as np
 
 from charged_lepton_portal_local_longitudinal_reference import model
 from positive_fd_portal_quadrature_reference import PositivePortal
+
+
+def _validate_momentum_row(row):
+    # Necessary producer kinematic constraints, not a provenance certificate.
+    values={}
+    for key in ('timelike_heat','timelike_bulk','spacelike_heat','spacelike_bulk'):
+        value=row.get(key)
+        try:
+            valid=type(value) in (int,float) and math.isfinite(value) and value>0
+        except OverflowError:
+            valid=False
+        if not valid:
+            raise ValueError(f"Crossover receipt requires positive finite {key}.")
+        values[key]=Fraction(value)
+    if not 3*values['timelike_bulk']<values['timelike_heat']:
+        raise ValueError("Crossover receipt violates timelike bulk/heat bound.")
+    if not 3*values['spacelike_bulk']>values['spacelike_heat']:
+        raise ValueError("Crossover receipt violates spacelike bulk/heat bound.")
 
 
 def _crossover_rows(receipt):
@@ -28,6 +47,8 @@ def _crossover_rows(receipt):
             selected[T]=row
     if len(selected)!=len(temperatures):
         raise ValueError("Crossover receipt requires both T=0.015 and T=0.05 GeV.")
+    for T in temperatures:
+        _validate_momentum_row(selected[T])
     return [selected[T] for T in temperatures]
 
 
