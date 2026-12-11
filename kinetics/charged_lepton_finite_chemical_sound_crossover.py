@@ -1,6 +1,7 @@
 """Noncommuting slow-chemistry and long-wavelength limits in a static control."""
 import argparse
 import json
+import math
 from pathlib import Path
 
 import numpy as np
@@ -9,10 +10,32 @@ from charged_lepton_portal_local_longitudinal_reference import model
 from positive_fd_portal_quadrature_reference import PositivePortal
 
 
+def _crossover_rows(receipt):
+    rows=receipt.get('rows') if isinstance(receipt,dict) else None
+    if not isinstance(rows,list):
+        raise ValueError("Crossover receipt must contain a rows list.")
+    temperatures=(.015,.05)
+    selected={}
+    for row in rows:
+        if not isinstance(row,dict):
+            raise ValueError("Crossover receipt row must be an object.")
+        T=row.get('T')
+        if type(T) not in (int,float) or (type(T) is float and not math.isfinite(T)):
+            raise ValueError("Crossover receipt requires finite numeric temperatures.")
+        if T in temperatures:
+            if T in selected:
+                raise ValueError(f"Duplicate crossover temperature: {T}.")
+            selected[T]=row
+    if len(selected)!=len(temperatures):
+        raise ValueError("Crossover receipt requires both T=0.015 and T=0.05 GeV.")
+    return [selected[T] for T in temperatures]
+
+
 def run(receipt):
+    rows=_crossover_rows(receipt)
     portal=PositivePortal((13,36,26),tail=65.)
     out=[]
-    for row in receipt['rows'][:2]:
+    for row in rows:
         T=row['T']
         xi=10.
         get=lambda k,e:model(T,xi,portal,row,k,elastic_only=e)
