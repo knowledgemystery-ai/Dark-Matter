@@ -9,8 +9,8 @@ def state(T,n,m=.02):
         raise ValueError("positive state required")
     x=m/T
     r=kve(1,x)/kve(2,x)
-    neq=m*m*T*(2/np.pi**2)*kve(2,x)*np.exp(-x)
-    eta=np.log(n/neq)
+    log_neq=2*np.log(m)+np.log(T)+np.log(2/np.pi**2)+np.log(kve(2,x))-x
+    eta=np.log(n)-log_neq
     mean=m*r+3*T
     dmean=3-x*x*(r*r+3*r/x-1)
     rad=C*T**4
@@ -20,7 +20,7 @@ def state(T,n,m=.02):
     cv=cv_phi+n*dmean
     return dict(rho=rho,pressure=p,cv_fixed_number=cv,
                 chemical_energy=mean,eta=eta,entropy=(rho+p)/T-eta*n,
-                log_eq_density=float(np.log(neq)))
+                log_eq_density=float(log_neq))
 
 def test():
     checks=[]
